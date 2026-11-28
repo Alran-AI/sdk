@@ -2,7 +2,7 @@ import {
   createIdGenerator,
   type ModelMessage,
   type UserModelMessage,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { InvalidArgumentError } from '../error/invalid-argument-error';
 
 const generateSteeringId = createIdGenerator({ prefix: 'steer', size: 24 });

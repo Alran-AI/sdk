@@ -1,4 +1,4 @@
-import { tool, type InferUITools, type Tool, type UIMessage } from 'ai';
+import { tool, type InferUITools, type Tool, type UIMessage } from '@alran/sdk';
 import { z } from 'zod';
 
 type WeatherTool = Tool<

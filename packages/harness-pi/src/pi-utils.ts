@@ -2,8 +2,8 @@ import {
   HarnessCapabilityUnsupportedError,
   type HarnessV1Prompt,
   type HarnessV1Skill,
-} from '@ai-sdk/harness';
-import { extractHarnessPromptContent } from '@ai-sdk/harness/utils';
+} from '@alran/harness';
+import { extractHarnessPromptContent } from '@alran/harness/utils';
 
 const HARNESS_ID = 'pi';
 

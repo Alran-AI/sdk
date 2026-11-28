@@ -6,8 +6,8 @@ import ChatInput from '@/components/chat-input';
 import AnthropicToolSearchView from '@/components/tool/anthropic-tool-search-view';
 import WeatherView from '@/components/tool/weather-view';
 import SendEmailView from '@/components/tool/send-email-view';
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 
 export default function ChatAnthropicToolSearch() {
   const { error, status, sendMessage, messages, regenerate } =

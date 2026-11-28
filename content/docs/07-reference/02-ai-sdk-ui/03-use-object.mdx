@@ -16,7 +16,7 @@ You can use it together with [`streamText`](/docs/reference/ai-sdk-core/stream-t
 ```tsx
 'use client';
 
-import { useObject } from '@ai-sdk/react';
+import { useObject } from '@alran/react';
 
 export default function Page() {
   const { object, submit } = useObject({
@@ -38,21 +38,21 @@ export default function Page() {
 <Tabs items={['React', 'Svelte', 'Vue']}>
   <Tab>
     <Snippet
-      text="import { useObject } from '@ai-sdk/react'"
+      text="import { useObject } from '@alran/react'"
       dark
       prompt={false}
     />
   </Tab>
   <Tab>
     <Snippet
-      text="import { StructuredObject } from '@ai-sdk/svelte'"
+      text="import { StructuredObject } from '@alran/svelte'"
       dark
       prompt={false}
     />
   </Tab>
   <Tab>
     <Snippet
-      text="import { useObject } from '@ai-sdk/vue'"
+      text="import { useObject } from '@alran/vue'"
       dark
       prompt={false}
     />

@@ -1,4 +1,4 @@
-import type { GeneratedAudioFile } from 'ai';
+import type { GeneratedAudioFile } from '@alran/sdk';
 import fs from 'node:fs';
 import path from 'node:path';
 

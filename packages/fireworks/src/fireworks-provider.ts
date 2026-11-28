@@ -4,13 +4,13 @@ import {
   OpenAICompatibleCompletionLanguageModel,
   OpenAICompatibleEmbeddingModel,
   type ProviderErrorStructure,
-} from '@ai-sdk/openai-compatible';
+} from '@alran/openai-compatible';
 import type {
   EmbeddingModelV4,
   ImageModelV4,
   LanguageModelV4,
   ProviderV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   type Resolvable,
   resolveWith,
@@ -19,7 +19,7 @@ import {
   withoutTrailingSlash,
   withUserAgentSuffix,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import type { FireworksChatModelId } from './fireworks-chat-options';
 import type { FireworksCompletionModelId } from './fireworks-completion-options';

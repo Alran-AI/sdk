@@ -1,5 +1,5 @@
 import { expect, it, vi } from 'vitest';
-import type { StreamTextResult } from 'ai';
+import type { StreamTextResult } from '@alran/sdk';
 import { printStream } from './print-stream';
 
 it('escapes controls in streamed text, reasoning, and serialized tool data', async () => {

@@ -1,5 +1,5 @@
-import { google, type GoogleLanguageModelOptions } from '@ai-sdk/google';
-import { streamText } from 'ai';
+import { google, type GoogleLanguageModelOptions } from '@alran/google';
+import { streamText } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

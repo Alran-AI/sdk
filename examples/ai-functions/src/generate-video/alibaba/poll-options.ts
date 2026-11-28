@@ -1,5 +1,5 @@
-import { type AlibabaVideoModelOptions, alibaba } from '@ai-sdk/alibaba';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { type AlibabaVideoModelOptions, alibaba } from '@alran/alibaba';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 import { presentVideos } from '../../lib/present-video';
 import { run } from '../../lib/run';
 

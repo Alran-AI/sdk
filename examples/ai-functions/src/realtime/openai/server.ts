@@ -1,6 +1,6 @@
-import { openai } from '@ai-sdk/openai';
-import { parseJSON } from '@ai-sdk/provider-utils';
-import type { Experimental_RealtimeClientEvent } from 'ai';
+import { openai } from '@alran/openai';
+import { parseJSON } from '@alran/provider-utils';
+import type { Experimental_RealtimeClientEvent } from '@alran/sdk';
 import { WebSocket } from 'ws';
 import { run } from '../../lib/run';
 

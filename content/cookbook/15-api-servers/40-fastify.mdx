@@ -28,7 +28,7 @@ curl -X POST http://localhost:8080
 You can use the `toUIMessageStream` helper to convert the result stream to a UI message stream and then send it in the response.
 
 ```ts filename='index.ts'
-import { streamText, toUIMessageStream } from 'ai';
+import { streamText, toUIMessageStream } from '@alran/sdk';
 import Fastify from 'fastify';
 
 const fastify = Fastify({ logger: true });
@@ -52,7 +52,7 @@ fastify.listen({ port: 8080 });
 `createUIMessageStream` can be used to send custom data to the client.
 
 ```ts filename='index.ts' highlight="12-17"
-import { createUIMessageStream, streamText, toUIMessageStream } from 'ai';
+import { createUIMessageStream, streamText, toUIMessageStream } from '@alran/sdk';
 import Fastify from 'fastify';
 
 const fastify = Fastify({ logger: true });
@@ -99,7 +99,7 @@ fastify.listen({ port: 8080 });
 You can use the `textStream` property to get a text stream from the result and then pipe it to the response.
 
 ```ts filename='index.ts' highlight="14"
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 import Fastify from 'fastify';
 
 const fastify = Fastify({ logger: true });

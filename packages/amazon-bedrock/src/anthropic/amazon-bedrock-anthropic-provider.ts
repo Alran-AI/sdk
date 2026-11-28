@@ -2,7 +2,7 @@ import {
   NoSuchModelError,
   type LanguageModelV4,
   type ProviderV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   loadOptionalSetting,
   loadSetting,
@@ -10,11 +10,11 @@ import {
   withUserAgentSuffix,
   type FetchFunction,
   type Resolvable,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   anthropicTools,
   AnthropicLanguageModel,
-} from '@ai-sdk/anthropic/internal';
+} from '@alran/anthropic/internal';
 import {
   createApiKeyFetchFunction,
   createSigV4FetchFunction,

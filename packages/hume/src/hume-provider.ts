@@ -3,14 +3,14 @@ import {
   NoSuchModelError,
   type SpeechModelV4,
   type ProviderV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolveWith,
   type Resolvable,
   loadApiKey,
   withUserAgentSuffix,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { HumeSpeechModel } from './hume-speech-model';
 import { VERSION } from './version';
 

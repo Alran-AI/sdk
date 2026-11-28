@@ -3,8 +3,8 @@ import {
   type Experimental_SandboxSession,
   type ToolResultOutput,
   type ToolSet,
-} from '@ai-sdk/provider-utils';
-import type { TextStreamPart } from 'ai';
+} from '@alran/provider-utils';
+import type { TextStreamPart } from '@alran/sdk';
 import { describe, expect, test, vi } from 'vitest';
 import { z } from 'zod/v4';
 import type {

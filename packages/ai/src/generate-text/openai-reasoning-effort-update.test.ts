@@ -1,6 +1,6 @@
-import { createOpenAI } from '@ai-sdk/openai';
-import type { ModelMessage } from '@ai-sdk/provider-utils';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import { createOpenAI } from '@alran/openai';
+import type { ModelMessage } from '@alran/provider-utils';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { describe, expect, it } from 'vitest';
 import { generateText } from './generate-text';
 import { streamText } from './stream-text';

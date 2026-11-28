@@ -8,7 +8,7 @@ export {
   type GatewayAsyncJobMetadata,
   type GatewayModelId,
   type GatewayProviderMetadata,
-} from '@ai-sdk/gateway';
+} from '@alran/gateway';
 export {
   asSchema,
   createIdGenerator,
@@ -36,7 +36,7 @@ export {
   type ToolExecuteFunction,
   type ToolExecutionOptions,
   type ToolSet,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 
 // directory exports
 export * from './agent';
@@ -67,3 +67,15 @@ export * from './ui-message-stream';
 export * from './upload-file';
 export * from './upload-skill';
 export * from './util';
+
+// Ottili / Alran first-party models.
+export {
+  createAlran,
+  createOttili,
+  DEFAULT_BASE_URL,
+  DEFAULT_MODEL_ID,
+} from './providers/ottili/provider';
+export type {
+  OttiliProvider,
+  OttiliProviderOptions,
+} from './providers/ottili/provider';

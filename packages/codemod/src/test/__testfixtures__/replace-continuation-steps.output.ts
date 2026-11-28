@@ -1,6 +1,6 @@
 // @ts-nocheck
-import { generateText } from 'ai';
-import { generateText as genText } from 'ai';
+import { generateText } from '@alran/sdk';
+import { generateText as genText } from '@alran/sdk';
 import { generateText as otherGen } from 'other-pkg';
 
 // Should rename - direct import

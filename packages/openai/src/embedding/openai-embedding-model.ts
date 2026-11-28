@@ -1,7 +1,7 @@
 import {
   TooManyEmbeddingValuesForCallError,
   type EmbeddingModelV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolve,
   combineHeaders,
@@ -12,7 +12,7 @@ import {
   serializeModelOptions,
   WORKFLOW_DESERIALIZE,
   WORKFLOW_SERIALIZE,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { OpenAIConfig } from '../openai-config';
 import { openaiFailedResponseHandler } from '../openai-error';
 import {

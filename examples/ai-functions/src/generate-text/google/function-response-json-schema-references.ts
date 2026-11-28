@@ -1,5 +1,5 @@
-import { google } from '@ai-sdk/google';
-import { generateText, isStepCount, jsonSchema, tool } from 'ai';
+import { google } from '@alran/google';
+import { generateText, isStepCount, jsonSchema, tool } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

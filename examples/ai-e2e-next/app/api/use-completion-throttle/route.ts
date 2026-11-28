@@ -1,4 +1,7 @@
-import { createUIMessageStreamResponse, simulateReadableStream } from 'ai';
+import {
+  createUIMessageStreamResponse,
+  simulateReadableStream,
+} from '@alran/sdk';
 
 export async function POST(req: Request) {
   return createUIMessageStreamResponse({

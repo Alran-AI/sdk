@@ -1,5 +1,5 @@
-import type { ProviderErrorStructure } from '@ai-sdk/openai-compatible';
-import { createJsonErrorResponseHandler } from '@ai-sdk/provider-utils';
+import type { ProviderErrorStructure } from '@alran/openai-compatible';
+import { createJsonErrorResponseHandler } from '@alran/provider-utils';
 import { z } from 'zod/v4';
 
 export type BasetenErrorData = z.infer<typeof basetenErrorSchema>;

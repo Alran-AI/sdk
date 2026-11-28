@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { embed } from 'ai';
+import { openai } from '@alran/openai';
+import { embed } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

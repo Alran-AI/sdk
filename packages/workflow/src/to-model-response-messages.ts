@@ -1,5 +1,5 @@
-import type { LanguageModelV4Prompt } from '@ai-sdk/provider';
-import type { GenerateTextResult } from 'ai';
+import type { LanguageModelV4Prompt } from '@alran/provider';
+import type { GenerateTextResult } from '@alran/sdk';
 
 /** Convert provider file references back to public message data without re-running tool output hooks. */
 export function toModelResponseMessages(

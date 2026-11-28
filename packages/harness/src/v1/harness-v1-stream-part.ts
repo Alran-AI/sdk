@@ -7,7 +7,7 @@ import type {
   LanguageModelV4ToolResult,
   LanguageModelV4Usage,
   SharedV4ProviderMetadata,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import { z } from 'zod/v4';
 import type { HarnessV1CallWarning } from './harness-v1-call-warning';
 import type { HarnessV1Metadata } from './harness-v1-metadata';

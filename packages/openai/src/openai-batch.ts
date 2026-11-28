@@ -17,7 +17,7 @@ import {
   type LanguageModelV4GenerateResult,
   type SharedV4ProviderMetadata,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolve,
   combineHeaders,
@@ -33,7 +33,7 @@ import {
   safeValidateTypes,
   zodSchema,
   type InferSchema,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import {
   openaiErrorDataSchemaValidator,

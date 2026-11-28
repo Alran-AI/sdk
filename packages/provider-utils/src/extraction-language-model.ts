@@ -10,7 +10,7 @@ import {
   type Experimental_ExtractionModelV4Result as ExtractionModelV4Result,
   type JSONSchema7,
   type LanguageModelV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import { WORKFLOW_DESERIALIZE, WORKFLOW_SERIALIZE } from '@workflow/serde';
 import { getTopLevelMediaType } from './detect-media-type';
 import { isRecord } from './is-record';

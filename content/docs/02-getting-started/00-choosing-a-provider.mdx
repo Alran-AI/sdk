@@ -8,7 +8,7 @@ description: Learn how to configure and authenticate with AI providers in the AI
 The AI SDK supports dozens of model providers through [first-party](/providers/ai-sdk-providers), [OpenAI-compatible](/providers/openai-compatible-providers), and [community](/providers/community-providers) packages.
 
 ```ts
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { text } = await generateText({
@@ -42,7 +42,7 @@ AI_GATEWAY_API_KEY=your_api_key_here
 The AI Gateway is the default [global provider](/docs/ai-sdk-core/provider-management#global-provider-configuration), so you can access models using a simple string:
 
 ```ts
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: 'anthropic/claude-sonnet-5.5',
@@ -53,12 +53,12 @@ const { text } = await generateText({
 You can also explicitly import and use the gateway provider:
 
 ```ts
-// Option 1: Import from 'ai' package (included by default)
-import { gateway } from 'ai';
+// Option 1: Import from '@alran/sdk' package (included by default)
+import { gateway } from '@alran/sdk';
 model: gateway('anthropic/claude-sonnet-5.5');
 
-// Option 2: Install and import from '@ai-sdk/gateway' package
-import { gateway } from '@ai-sdk/gateway';
+// Option 2: Install and import from '@alran/gateway' package
+import { gateway } from '@alran/gateway';
 model: gateway('anthropic/claude-sonnet-5.5');
 ```
 
@@ -66,10 +66,10 @@ model: gateway('anthropic/claude-sonnet-5.5');
 
 You can also use [first-party](/providers/ai-sdk-providers), [OpenAI-compatible](/providers/openai-compatible-providers), and [community](/providers/community-providers) provider packages directly. Install the package and create a provider instance. For example, to use Anthropic:
 
-<InstallPackages packages="@ai-sdk/anthropic" />
+<InstallPackages packages="@alran/anthropic" />
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
+import { anthropic } from '@alran/anthropic';
 
 model: anthropic('claude-sonnet-5-5');
 ```
@@ -83,7 +83,7 @@ See [available providers](/providers/ai-sdk-providers) for setup instructions fo
 You can build your own provider to integrate any service with the AI SDK. The AI SDK provides a [Language Model Specification](https://github.com/vercel/ai/tree/main/packages/provider/src/language-model/v4) that ensures compatibility across providers.
 
 ```ts
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 import { yourProvider } from 'your-custom-provider';
 
 const { text } = await generateText({

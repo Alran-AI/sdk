@@ -13,7 +13,7 @@ import {
   type SpeechModelV4,
   type SharedV4AudioFormat,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolve,
   combineHeaders,
@@ -29,7 +29,7 @@ import {
   toWebSocketUrl,
   WORKFLOW_SERIALIZE,
   WORKFLOW_DESERIALIZE,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import type { ElevenLabsConfig } from './elevenlabs-config';
 import { elevenlabsFailedResponseHandler } from './elevenlabs-error';

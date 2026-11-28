@@ -1,4 +1,4 @@
-import { InvalidArgumentError } from 'ai';
+import { InvalidArgumentError } from '@alran/sdk';
 import { describe, expect, it } from 'vitest';
 import { resolveTimeoutSettings } from './workflow-agent-timeout.js';
 

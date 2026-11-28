@@ -1,5 +1,5 @@
-import { google } from '@ai-sdk/google';
-import { streamText, type ModelMessage } from 'ai';
+import { google } from '@alran/google';
+import { streamText, type ModelMessage } from '@alran/sdk';
 import * as readline from 'node:readline/promises';
 import { presentImages } from '../../lib/present-image';
 import { run } from '../../lib/run';

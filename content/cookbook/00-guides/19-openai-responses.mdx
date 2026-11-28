@@ -23,8 +23,8 @@ The AI SDK abstracts away the differences between model providers, eliminates bo
 At the center of the AI SDK is [AI SDK Core](/docs/ai-sdk-core/overview), which provides a unified API to call any LLM. The code snippet below is all you need to call GPT-6 Astra with the new Responses API using the AI SDK:
 
 ```ts
-import { generateText } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 const { text } = await generateText({
   model: openai.responses('gpt-6-astra'),
@@ -37,8 +37,8 @@ const { text } = await generateText({
 While text generation can be useful, you might want to generate structured JSON data. For example, you might want to extract information from text, classify data, or generate synthetic data. AI SDK Core provides [`generateText`](/docs/reference/ai-sdk-core/generate-text) and [`streamText`](/docs/reference/ai-sdk-core/stream-text) with `Output` to generate structured data, allowing you to constrain model outputs to a specific schema.
 
 ```ts
-import { generateText, Output } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText, Output } from '@alran/sdk';
+import { openai } from '@alran/openai';
 import { z } from 'zod';
 
 const { output } = await generateText({
@@ -65,8 +65,8 @@ This code snippet will generate a type-safe recipe that conforms to the specifie
 The Responses API supports tool calling out of the box, allowing it to interact with external systems and perform discrete tasks. Here's an example of using tool calling with the AI SDK:
 
 ```ts
-import { generateText, isStepCount, tool } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText, isStepCount, tool } from '@alran/sdk';
+import { openai } from '@alran/openai';
 import { z } from 'zod';
 
 const { text } = await generateText({
@@ -95,8 +95,8 @@ This example demonstrates how `stopWhen` transforms a single LLM call into an ag
 The Responses API introduces a built-in tool for grounding responses called `webSearch`. With this tool, the model can access the internet to find relevant information for its responses.
 
 ```ts
-import { openai } from '@ai-sdk/openai';
-import { generateText } from 'ai';
+import { openai } from '@alran/openai';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: openai.responses('gpt-6-luna'),
@@ -113,7 +113,7 @@ console.log(result.sources);
 The `webSearch` tool also allows you to specify query-specific metadata that can be used to improve the quality of the search results.
 
 ```ts
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: openai.responses('gpt-6-luna'),
@@ -139,8 +139,8 @@ console.log(result.sources);
 The Responses API also supports connecting to [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) servers. This allows models to call tools exposed by remote MCP servers or service connectors.
 
 ```ts
-import { openai } from '@ai-sdk/openai';
-import { generateText } from 'ai';
+import { openai } from '@alran/openai';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: openai.responses('gpt-6-luna'),
@@ -168,8 +168,8 @@ There are two options available to use persistence:
 ### With previousResponseId
 
 ```tsx filename="app/api/chat/route.ts"
-import { openai } from '@ai-sdk/openai';
-import { generateText } from 'ai';
+import { openai } from '@alran/openai';
+import { generateText } from '@alran/sdk';
 
 const result1 = await generateText({
   model: openai.responses('gpt-6-luna'),
@@ -194,8 +194,8 @@ You can use the [Conversation API](https://platform.openai.com/docs/api-referenc
 Once you have created a conversation, you can continue it:
 
 ```tsx filename="app/api/chat/route.ts"
-import { openai } from '@ai-sdk/openai';
-import { generateText } from 'ai';
+import { openai } from '@alran/openai';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: openai.responses('gpt-6-luna'),
@@ -214,8 +214,8 @@ const result = await generateText({
 Migrating from the OpenAI Chat Completions API to the Responses API is simple. To select each API explicitly, change your provider instance from `openai.chat(modelId)` to `openai.responses(modelId)`. The Responses API is also the default for `openai(modelId)`:
 
 ```ts
-import { generateText } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 // Chat Completions API
 const { text } = await generateText({
@@ -233,8 +233,8 @@ const { text } = await generateText({
 When using the Responses API, provider specific options that were previously specified on the model provider instance have now moved to the `providerOptions` object:
 
 ```ts
-import { generateText } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 // Chat Completions API
 const { text } = await generateText({

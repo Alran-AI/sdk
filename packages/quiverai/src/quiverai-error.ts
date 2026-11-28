@@ -2,8 +2,8 @@ import {
   lazySchema,
   zodSchema,
   createJsonErrorResponseHandler,
-} from '@ai-sdk/provider-utils';
-import type { OpenResponsesProviderSettings } from '@ai-sdk/open-responses';
+} from '@alran/provider-utils';
+import type { OpenResponsesProviderSettings } from '@alran/open-responses';
 import { z } from 'zod/v4';
 
 const quiveraiErrorSchema = lazySchema(() =>

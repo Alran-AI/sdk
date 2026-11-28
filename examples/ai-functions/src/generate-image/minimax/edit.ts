@@ -1,6 +1,6 @@
 import { readFile } from 'node:fs/promises';
-import { minimax } from '@ai-sdk/minimax';
-import { generateImage } from 'ai';
+import { minimax } from '@alran/minimax';
+import { generateImage } from '@alran/sdk';
 import { presentImages } from '../../lib/present-image';
 import { run } from '../../lib/run';
 

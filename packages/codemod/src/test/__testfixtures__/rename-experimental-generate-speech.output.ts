@@ -1,7 +1,7 @@
 import {
   generateSpeech,
   type SpeechResult,
-} from 'ai';
+} from '@alran/sdk';
 
 declare const speechModel: any;
 

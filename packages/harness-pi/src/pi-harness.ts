@@ -2,8 +2,8 @@ import {
   commonTool,
   type HarnessV1,
   type HarnessV1BuiltinTool,
-} from '@ai-sdk/harness';
-import { tool } from '@ai-sdk/provider-utils';
+} from '@alran/harness';
+import { tool } from '@alran/provider-utils';
 import type { ProviderConfig } from '@earendil-works/pi-coding-agent';
 import { z } from 'zod/v4';
 import type { PiAuthenticationMode, PiCredentialStore } from './pi-auth';

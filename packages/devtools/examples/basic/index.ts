@@ -1,4 +1,9 @@
-import { gateway, isStepCount, registerTelemetry, streamText } from 'ai';
+import {
+  gateway,
+  isStepCount,
+  registerTelemetry,
+  streamText,
+} from '@alran/sdk';
 import { tools } from './tools';
 import { DevToolsTelemetry } from '../../src';
 import { print } from './utils';

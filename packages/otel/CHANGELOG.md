@@ -1,4 +1,4 @@
-# @ai-sdk/otel
+# @alran/otel
 
 ## 1.0.184
 
@@ -88,7 +88,7 @@
 
   Plain `google.mcp_server` tool definitions do not carry a provider-owned
   telemetry redaction annotation, for example when they are built by hand or come
-  from an older `@ai-sdk/google` version. Both OTel integrations now redact every
+  from an older `@alran/google` version. Both OTel integrations now redact every
   `google.mcp_server` header value in telemetry-only copies, so MCP connector
   credentials no longer reach `ai.prompt.tools` or `gen_ai.tool.definitions`.
 
@@ -99,7 +99,7 @@
 - Updated dependencies [718824c]
 - Updated dependencies [d99098a]
   - ai@7.0.174
-  - @ai-sdk/provider@4.0.39
+  - @alran/provider@4.0.39
 
 ## 1.0.173
 
@@ -130,7 +130,7 @@
 - Updated dependencies [ceeee29]
 - Updated dependencies [1a94af3]
   - ai@7.0.171
-  - @ai-sdk/provider@4.0.38
+  - @alran/provider@4.0.38
 
 ## 1.0.170
 
@@ -181,7 +181,7 @@
 - Updated dependencies [6d21e8e]
 - Updated dependencies [c70adf6]
   - ai@7.0.165
-  - @ai-sdk/provider@4.0.37
+  - @alran/provider@4.0.37
 
 ## 1.0.164
 
@@ -211,7 +211,7 @@
 - Updated dependencies [4bb73b0]
 - Updated dependencies [2e44144]
   - ai@7.0.163
-  - @ai-sdk/provider@4.0.36
+  - @alran/provider@4.0.36
 
 ## 1.0.162
 
@@ -255,7 +255,7 @@
 - Updated dependencies [5c247e9]
 - Updated dependencies [dcd2f8d]
   - ai@7.0.158
-  - @ai-sdk/provider@4.0.35
+  - @alran/provider@4.0.35
 
 ## 1.0.157
 
@@ -296,7 +296,7 @@
 - e729d58: chore(docs): update `README.md` for consistent format and to avoid duplication
 - Updated dependencies [5475347]
 - Updated dependencies [e729d58]
-  - @ai-sdk/provider@4.0.34
+  - @alran/provider@4.0.34
   - ai@7.0.153
 
 ## 1.0.152
@@ -318,7 +318,7 @@
 - Updated dependencies [8e18d59]
 - Updated dependencies [85d84a1]
   - ai@7.0.150
-  - @ai-sdk/provider@4.0.33
+  - @alran/provider@4.0.33
 
 ## 1.0.149
 
@@ -329,7 +329,7 @@
 - Updated dependencies [0a5d0e7]
 - Updated dependencies [10026d1]
   - ai@7.0.149
-  - @ai-sdk/provider@4.0.32
+  - @alran/provider@4.0.32
 
 ## 1.0.148
 
@@ -352,7 +352,7 @@
 - Updated dependencies [3785b2e]
 - Updated dependencies [ab8eb61]
   - ai@7.0.146
-  - @ai-sdk/provider@4.0.31
+  - @alran/provider@4.0.31
 
 ## 1.0.145
 
@@ -366,7 +366,7 @@
 
 - Updated dependencies [60cc252]
 - Updated dependencies [0ed59e2]
-  - @ai-sdk/provider@4.0.30
+  - @alran/provider@4.0.30
   - ai@7.0.144
 
 ## 1.0.143
@@ -377,14 +377,14 @@
 - Updated dependencies [894e130]
 - Updated dependencies [0957554]
   - ai@7.0.143
-  - @ai-sdk/provider@4.0.29
+  - @alran/provider@4.0.29
 
 ## 1.0.142
 
 ### Patch Changes
 
 - Updated dependencies [130e871]
-  - @ai-sdk/provider@4.0.28
+  - @alran/provider@4.0.28
   - ai@7.0.142
 
 ## 1.0.141
@@ -422,7 +422,7 @@
 - Updated dependencies [9aef724]
 - Updated dependencies [7d0458b]
   - ai@7.0.138
-  - @ai-sdk/provider@4.0.27
+  - @alran/provider@4.0.27
 
 ## 1.0.137
 
@@ -448,7 +448,7 @@
 - Updated dependencies [ff18b73]
 - Updated dependencies [9be846c]
   - ai@7.0.135
-  - @ai-sdk/provider@4.0.26
+  - @alran/provider@4.0.26
 
 ## 1.0.134
 
@@ -474,7 +474,7 @@
 
 - Updated dependencies [9184a35]
   - ai@7.0.133
-  - @ai-sdk/provider@4.0.25
+  - @alran/provider@4.0.25
 
 ## 1.0.132
 
@@ -496,7 +496,7 @@
 - Updated dependencies [6f6b9c0]
 - Updated dependencies [d3bcad9]
   - ai@7.0.130
-  - @ai-sdk/provider@4.0.24
+  - @alran/provider@4.0.24
 
 ## 1.0.129
 
@@ -513,7 +513,7 @@
 - Updated dependencies [0af2f7c]
 - Updated dependencies [4c6979c]
   - ai@7.0.129
-  - @ai-sdk/provider@4.0.23
+  - @alran/provider@4.0.23
 
 ## 1.0.128
 
@@ -528,7 +528,7 @@
 - Updated dependencies [ed6e72d]
 - Updated dependencies [2136151]
   - ai@7.0.128
-  - @ai-sdk/provider@4.0.22
+  - @alran/provider@4.0.22
 
 ## 1.0.127
 
@@ -562,7 +562,7 @@
   provider usage propagation and experimental streaming lifecycle callbacks
 - Updated dependencies [8c65988]
   - ai@7.0.124
-  - @ai-sdk/provider@4.0.21
+  - @alran/provider@4.0.21
 
 ## 1.0.123
 
@@ -575,7 +575,7 @@
 - Updated dependencies [2a625cf]
 - Updated dependencies [50a26d5]
   - ai@7.0.123
-  - @ai-sdk/provider@4.0.20
+  - @alran/provider@4.0.20
 
 ## 1.0.122
 
@@ -612,7 +612,7 @@
 - Updated dependencies [def4df8]
 - Updated dependencies [525efc5]
   - ai@7.0.119
-  - @ai-sdk/provider@4.0.19
+  - @alran/provider@4.0.19
 
 ## 1.0.118
 
@@ -674,7 +674,7 @@
 - Updated dependencies [ffb0e76]
 - Updated dependencies [fde0d66]
   - ai@7.0.112
-  - @ai-sdk/provider@4.0.18
+  - @alran/provider@4.0.18
 
 ## 1.0.111
 
@@ -761,7 +761,7 @@
 - Updated dependencies [3456e2c]
 - Updated dependencies [c4e76de]
   - ai@7.0.104
-  - @ai-sdk/provider@4.0.17
+  - @alran/provider@4.0.17
 
 ## 1.0.103
 
@@ -773,7 +773,7 @@
 - Updated dependencies [d06bb2a]
 - Updated dependencies [123d71f]
   - ai@7.0.103
-  - @ai-sdk/provider@4.0.16
+  - @alran/provider@4.0.16
 
 ## 1.0.102
 
@@ -784,7 +784,7 @@
 - Updated dependencies [8b92ba9]
 - Updated dependencies [4b306c2]
 - Updated dependencies [4b306c2]
-  - @ai-sdk/provider@4.0.15
+  - @alran/provider@4.0.15
   - ai@7.0.102
 
 ## 1.0.101
@@ -821,7 +821,7 @@
 - Updated dependencies [f87bf07]
 - Updated dependencies [bc5cb7a]
 - Updated dependencies [a5f449a]
-  - @ai-sdk/provider@4.0.14
+  - @alran/provider@4.0.14
   - ai@7.0.98
 
 ## 1.0.97
@@ -831,7 +831,7 @@
 - Updated dependencies [ef3bac4]
 - Updated dependencies [9942196]
   - ai@7.0.97
-  - @ai-sdk/provider@4.0.13
+  - @alran/provider@4.0.13
 
 ## 1.0.96
 
@@ -839,7 +839,7 @@
 
 - Updated dependencies [912fb01]
 - Updated dependencies [c595e6e]
-  - @ai-sdk/provider@4.0.12
+  - @alran/provider@4.0.12
   - ai@7.0.96
 
 ## 1.0.95
@@ -857,7 +857,7 @@
 - Updated dependencies [36b3364]
 - Updated dependencies [45099da]
   - ai@7.0.94
-  - @ai-sdk/provider@4.0.11
+  - @alran/provider@4.0.11
 
 ## 1.0.93
 
@@ -902,7 +902,7 @@
 ### Patch Changes
 
 - Updated dependencies [5190b67]
-  - @ai-sdk/provider@4.0.10
+  - @alran/provider@4.0.10
   - ai@7.0.89
 
 ## 1.0.88
@@ -936,7 +936,7 @@
 - Updated dependencies [aa45741]
 - Updated dependencies [cc29073]
   - ai@7.0.85
-  - @ai-sdk/provider@4.0.9
+  - @alran/provider@4.0.9
 
 ## 1.0.84
 
@@ -988,7 +988,7 @@
 - Updated dependencies [591d25b]
 - Updated dependencies [9de0baf]
   - ai@7.0.79
-  - @ai-sdk/provider@4.0.8
+  - @alran/provider@4.0.8
 
 ## 1.0.78
 
@@ -1143,7 +1143,7 @@
 - Updated dependencies [ad6a650]
 - Updated dependencies [81cd026]
   - ai@7.0.58
-  - @ai-sdk/provider@4.0.7
+  - @alran/provider@4.0.7
 
 ## 1.0.57
 
@@ -1166,7 +1166,7 @@
 ### Patch Changes
 
 - Updated dependencies [3469d0c]
-  - @ai-sdk/provider@4.0.6
+  - @alran/provider@4.0.6
   - ai@7.0.55
 
 ## 1.0.54
@@ -1206,7 +1206,7 @@
 
 - Updated dependencies [79e133c]
 - Updated dependencies [da64b51]
-  - @ai-sdk/provider@4.0.5
+  - @alran/provider@4.0.5
   - ai@7.0.50
 
 ## 1.0.49
@@ -1295,7 +1295,7 @@
 - Updated dependencies [7bd6bdd]
 - Updated dependencies [1e2f324]
   - ai@7.0.38
-  - @ai-sdk/provider@4.0.4
+  - @alran/provider@4.0.4
 
 ## 1.0.37
 
@@ -1438,7 +1438,7 @@
 - Updated dependencies [aad737d]
 - Updated dependencies [0f93c57]
   - ai@7.0.19
-  - @ai-sdk/provider@4.0.3
+  - @alran/provider@4.0.3
 
 ## 1.0.18
 
@@ -1472,7 +1472,7 @@
 - 5c5c0f5: Add experimental streaming transcription support for transcription models, including OpenAI `gpt-realtime-whisper` and xAI WebSocket STT.
 - Updated dependencies [5c5c0f5]
   - ai@7.0.14
-  - @ai-sdk/provider@4.0.2
+  - @alran/provider@4.0.2
 
 ## 1.0.13
 
@@ -1513,7 +1513,7 @@
 ### Patch Changes
 
 - Updated dependencies [0274f34]
-  - @ai-sdk/provider@4.0.1
+  - @alran/provider@4.0.1
   - ai@7.0.8
 
 ## 1.0.7
@@ -1570,7 +1570,7 @@
 - 8284dfa: feat(otel): rename OpenTelemetry to LegacyOpenTelemetry
 - ef992f8: Remove CommonJS exports from all packages. All packages are now ESM-only (`"type": "module"`). Consumers using `require()` must switch to ESM `import` syntax.
 - 116c89f: feat(ai): remove telemetry data from the user-facing event data
-- b3c9f6a: feat(ai): create new opentelemetry package (@ai-sdk/otel)
+- b3c9f6a: feat(ai): create new opentelemetry package (@alran/otel)
 
 ### Patch Changes
 
@@ -1637,7 +1637,7 @@
 - b94d22f: Sanitize OpenTelemetry span array attributes so they no longer emit invalid OTLP values (arrays containing `undefined`/`null`/objects, or arrays mixing primitive types). Such values previously failed telemetry ingestion with `deserializing message invalid value: map, expected map with a single key` and flooded function logs with errors.
 - d5cac7c: feat(otel): emit performance metrics via gen ai semantics
 - Updated dependencies [0416e3e]
-  - @ai-sdk/provider@4.0.0-beta.20
+  - @alran/provider@4.0.0-beta.20
   - ai@7.0.0-beta.184
 
 ## 1.0.0-beta.129
@@ -1686,7 +1686,7 @@
 
 - b8396f0: trigger initial beta release
 - Updated dependencies [b8396f0]
-  - @ai-sdk/provider@4.0.0-beta.19
+  - @alran/provider@4.0.0-beta.19
   - ai@7.0.0-beta.177
 
 ## 1.0.0-canary.122
@@ -1784,7 +1784,7 @@
 ### Patch Changes
 
 - Updated dependencies [ce769dd]
-  - @ai-sdk/provider@4.0.0-canary.18
+  - @alran/provider@4.0.0-canary.18
   - ai@7.0.0-canary.165
 
 ## 1.0.0-canary.110
@@ -1931,7 +1931,7 @@
 - 7fc6bd6: Raise minimum supported Node.js version to 22. Supported versions: 22, 24, and 26.
 - Updated dependencies [7fc6bd6]
   - ai@7.0.0-canary.144
-  - @ai-sdk/provider@4.0.0-canary.17
+  - @alran/provider@4.0.0-canary.17
 
 ## 1.0.0-canary.89
 
@@ -2127,7 +2127,7 @@
 ### Patch Changes
 
 - Updated dependencies [5463d0d]
-  - @ai-sdk/provider@4.0.0-canary.16
+  - @alran/provider@4.0.0-canary.16
   - ai@7.0.0-canary.120
 
 ## 1.0.0-canary.65
@@ -2149,7 +2149,7 @@
 
 - 0c4c275: trigger initial canary release
 - Updated dependencies [0c4c275]
-  - @ai-sdk/provider@4.0.0-canary.15
+  - @alran/provider@4.0.0-canary.15
   - ai@7.0.0-canary.117
 
 ## 1.0.0-beta.62
@@ -2180,7 +2180,7 @@
 - Updated dependencies [258c093]
 - Updated dependencies [6147cdf]
   - ai@7.0.0-beta.114
-  - @ai-sdk/provider@4.0.0-beta.14
+  - @alran/provider@4.0.0-beta.14
 
 ## 1.0.0-beta.59
 
@@ -2189,7 +2189,7 @@
 - 9f0e36c: trigger release for all packages after provenance setup
 - Updated dependencies [9f0e36c]
   - ai@7.0.0-beta.113
-  - @ai-sdk/provider@4.0.0-beta.13
+  - @alran/provider@4.0.0-beta.13
 
 ## 1.0.0-beta.58
 
@@ -2404,7 +2404,7 @@
 ### Patch Changes
 
 - Updated dependencies [ff5eba1]
-  - @ai-sdk/provider@4.0.0-beta.12
+  - @alran/provider@4.0.0-beta.12
   - ai@7.0.0-beta.89
 
 ## 1.0.0-beta.34
@@ -2417,7 +2417,7 @@
 
 - Updated dependencies [ef992f8]
   - ai@7.0.0-beta.88
-  - @ai-sdk/provider@4.0.0-beta.11
+  - @alran/provider@4.0.0-beta.11
 
 ## 1.0.0-beta.33
 
@@ -2508,7 +2508,7 @@
 ### Patch Changes
 
 - Updated dependencies [176466a]
-  - @ai-sdk/provider@4.0.0-beta.10
+  - @alran/provider@4.0.0-beta.10
   - ai@7.0.0-beta.75
 
 ## 1.0.0-beta.20
@@ -2517,7 +2517,7 @@
 
 - Updated dependencies [e311194]
   - ai@7.0.0-beta.74
-  - @ai-sdk/provider@4.0.0-beta.9
+  - @alran/provider@4.0.0-beta.9
 
 ## 1.0.0-beta.19
 
@@ -2553,7 +2553,7 @@
 - Updated dependencies [34bd95d]
 - Updated dependencies [008271d]
 - Updated dependencies [72223e7]
-  - @ai-sdk/provider@4.0.0-beta.8
+  - @alran/provider@4.0.0-beta.8
   - ai@7.0.0-beta.69
 
 ## 1.0.0-beta.14
@@ -2594,7 +2594,7 @@
 ### Patch Changes
 
 - Updated dependencies [6fd51c0]
-  - @ai-sdk/provider@4.0.0-beta.7
+  - @alran/provider@4.0.0-beta.7
   - ai@7.0.0-beta.63
 
 ## 1.0.0-beta.8
@@ -2608,7 +2608,7 @@
 ### Patch Changes
 
 - Updated dependencies [c29a26f]
-  - @ai-sdk/provider@4.0.0-beta.6
+  - @alran/provider@4.0.0-beta.6
   - ai@7.0.0-beta.61
 
 ## 1.0.0-beta.6
@@ -2649,7 +2649,7 @@
 
 ### Major Changes
 
-- b3c9f6a: feat(ai): create new opentelemetry package (@ai-sdk/otel)
+- b3c9f6a: feat(ai): create new opentelemetry package (@alran/otel)
 
 ### Patch Changes
 

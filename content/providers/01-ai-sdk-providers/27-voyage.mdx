@@ -6,10 +6,10 @@ description: Learn how to use Voyage AI with AI Gateway and the direct provider.
 # Voyage AI Provider
 
 The [Voyage AI](https://www.voyageai.com/) provider contains embedding and reranking model support for the Voyage AI API.
-You can use Voyage AI models through [AI Gateway](/providers/ai-sdk-providers/ai-gateway) (recommended) or connect directly with `@ai-sdk/voyage`.
+You can use Voyage AI models through [AI Gateway](/providers/ai-sdk-providers/ai-gateway) (recommended) or connect directly with `@alran/voyage`.
 
 ```ts provider="voyage" model="voyage/voyage-4"
-import { embed } from 'ai';
+import { embed } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { embedding } = await embed({
@@ -37,11 +37,11 @@ See the [AI Gateway provider documentation](/providers/ai-sdk-providers/ai-gatew
 
 Gateway feature and provider-option support depends on the model and the provider serving the request. See [Gateway provider options](https://vercel.com/docs/ai-gateway/models-and-providers/provider-options).
 
-## Using `@ai-sdk/voyage`
+## Using `@alran/voyage`
 
-For direct access to Voyage AI, install `ai` and `@ai-sdk/voyage`:
+For direct access to Voyage AI, install `ai` and `@alran/voyage`:
 
-<InstallPackages packages="ai @ai-sdk/voyage" />
+<InstallPackages packages="ai @alran/voyage" />
 
 Set your Voyage AI API credential in the `VOYAGE_API_KEY` environment variable:
 
@@ -49,27 +49,27 @@ Set your Voyage AI API credential in the `VOYAGE_API_KEY` environment variable:
 export VOYAGE_API_KEY=your_api_key_here
 ```
 
-AI Gateway does not expose every API in `@ai-sdk/voyage`. Use the direct provider for provider-specific APIs or custom connection settings.
+AI Gateway does not expose every API in `@alran/voyage`. Use the direct provider for provider-specific APIs or custom connection settings.
 
 <Note>
-  The following sections document the direct `@ai-sdk/voyage` provider,
+  The following sections document the direct `@alran/voyage` provider,
   including its model factories and settings. Gateway model and feature
   availability can differ.
 </Note>
 
 ## Provider Instance
 
-You can import the default provider instance `voyage` from `@ai-sdk/voyage`:
+You can import the default provider instance `voyage` from `@alran/voyage`:
 
 ```ts
-import { voyage } from '@ai-sdk/voyage';
+import { voyage } from '@alran/voyage';
 ```
 
-If you need a customized setup, you can import `createVoyage` from `@ai-sdk/voyage`
+If you need a customized setup, you can import `createVoyage` from `@alran/voyage`
 and create a provider instance with your settings:
 
 ```ts
-import { createVoyage } from '@ai-sdk/voyage';
+import { createVoyage } from '@alran/voyage';
 
 const voyage = createVoyage({
   // custom settings
@@ -115,8 +115,8 @@ const model = voyage.embedding('voyage-4');
 You can use Voyage AI embedding models to generate embeddings with the `embed` function:
 
 ```ts
-import { voyage } from '@ai-sdk/voyage';
-import { embed } from 'ai';
+import { voyage } from '@alran/voyage';
+import { embed } from '@alran/sdk';
 
 const { embedding } = await embed({
   model: voyage.embedding('voyage-4'),
@@ -127,8 +127,8 @@ const { embedding } = await embed({
 Voyage AI embedding models support additional provider options that can be passed via `providerOptions.voyage`:
 
 ```ts
-import { voyage, type VoyageEmbeddingModelOptions } from '@ai-sdk/voyage';
-import { embed } from 'ai';
+import { voyage, type VoyageEmbeddingModelOptions } from '@alran/voyage';
+import { embed } from '@alran/sdk';
 
 const { embedding } = await embed({
   model: voyage.embedding('voyage-4-large'),
@@ -205,8 +205,8 @@ const model = voyage.reranking('rerank-2.5');
 You can use Voyage AI reranking models to rerank documents with the `rerank` function:
 
 ```ts
-import { voyage } from '@ai-sdk/voyage';
-import { rerank } from 'ai';
+import { voyage } from '@alran/voyage';
+import { rerank } from '@alran/sdk';
 
 const documents = [
   'sunny day at the beach',
@@ -227,8 +227,8 @@ console.log(ranking);
 Voyage AI reranking models support additional provider options that can be passed via `providerOptions.voyage`:
 
 ```ts
-import { voyage, type VoyageRerankingModelOptions } from '@ai-sdk/voyage';
-import { rerank } from 'ai';
+import { voyage, type VoyageRerankingModelOptions } from '@alran/voyage';
+import { rerank } from '@alran/sdk';
 
 const { ranking } = await rerank({
   model: voyage.reranking('rerank-2.5'),

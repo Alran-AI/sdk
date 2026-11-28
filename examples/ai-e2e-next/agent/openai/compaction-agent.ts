@@ -1,8 +1,12 @@
 import {
   openai,
   type OpenAILanguageModelResponsesOptions,
-} from '@ai-sdk/openai';
-import { ToolLoopAgent, type ModelMessage, type InferAgentUIMessage } from 'ai';
+} from '@alran/openai';
+import {
+  ToolLoopAgent,
+  type ModelMessage,
+  type InferAgentUIMessage,
+} from '@alran/sdk';
 import { readFileSync } from 'fs';
 import { join } from 'path';
 

@@ -3,8 +3,8 @@ import type {
   InferToolSetContext,
   ModelMessage,
   ToolSet,
-} from '@ai-sdk/provider-utils';
-import { createRestrictedTelemetryDispatcher } from 'ai/internal';
+} from '@alran/provider-utils';
+import { createRestrictedTelemetryDispatcher } from '@alran/sdk/internal';
 import type {
   ContentPart,
   GenerateTextOnEndCallback,
@@ -24,7 +24,7 @@ import type {
   TypedToolCall,
   TypedToolError,
   TypedToolResult,
-} from 'ai';
+} from '@alran/sdk';
 import type { HarnessV1ToolSpec } from '../../v1';
 
 export type HarnessAgentLifecycleCallbacks<

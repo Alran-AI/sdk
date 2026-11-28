@@ -1,5 +1,5 @@
 import { getFishAudioSpeechModelEntry } from './fish-audio-model-catalog';
-import type { SharedV4Warning, SpeechModelV4 } from '@ai-sdk/provider';
+import type { SharedV4Warning, SpeechModelV4 } from '@alran/provider';
 import {
   resolve,
   combineHeaders,
@@ -9,7 +9,7 @@ import {
   serializeModelOptions,
   WORKFLOW_DESERIALIZE,
   WORKFLOW_SERIALIZE,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { FishAudioConfig } from './fish-audio-config';
 import { fishAudioFailedResponseHandler } from './fish-audio-error';
 import type {

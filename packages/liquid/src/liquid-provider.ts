@@ -2,7 +2,7 @@ import {
   NoSuchModelError,
   type ProviderV4,
   type Experimental_DecisionModelV4 as DecisionModelV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   loadApiKey,
   resolveWith,
@@ -10,7 +10,7 @@ import {
   withUserAgentSuffix,
   type FetchFunction,
   type Resolvable,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { DecisionLiquidModel } from './liquid-decision-model';
 import type { LiquidDecisionModelId } from './liquid-decision-model-options';
 import { VERSION } from './version';

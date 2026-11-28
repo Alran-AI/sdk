@@ -10,8 +10,8 @@ Rerank a set of documents based on their relevance to a query using a reranking 
 This is ideal for improving search relevance by reordering documents, emails, or other content based on semantic understanding of the query and documents.
 
 ```ts
-import { cohere } from '@ai-sdk/cohere';
-import { rerank } from 'ai';
+import { cohere } from '@alran/cohere';
+import { rerank } from '@alran/sdk';
 
 const { ranking } = await rerank({
   model: cohere.reranking('rerank-v4.0-pro'),
@@ -22,7 +22,7 @@ const { ranking } = await rerank({
 
 ## Import
 
-<Snippet text={`import { rerank } from "ai"`} prompt={false} />
+<Snippet text={`import { rerank } from "@alran/sdk"`} prompt={false} />
 
 ## API Signature
 
@@ -258,8 +258,8 @@ const { ranking } = await rerank({
 ### String Documents
 
 ```ts
-import { cohere } from '@ai-sdk/cohere';
-import { rerank } from 'ai';
+import { cohere } from '@alran/cohere';
+import { rerank } from '@alran/sdk';
 
 const { ranking, rerankedDocuments } = await rerank({
   model: cohere.reranking('rerank-v4.0-pro'),
@@ -285,8 +285,8 @@ console.log(ranking);
 ### Object Documents
 
 ```ts
-import { cohere } from '@ai-sdk/cohere';
-import { rerank } from 'ai';
+import { cohere } from '@alran/cohere';
+import { rerank } from '@alran/sdk';
 
 const documents = [
   {
@@ -315,8 +315,8 @@ console.log(ranking[0].document);
 ### With Provider Options
 
 ```ts
-import { cohere } from '@ai-sdk/cohere';
-import { rerank } from 'ai';
+import { cohere } from '@alran/cohere';
+import { rerank } from '@alran/sdk';
 
 const { ranking } = await rerank({
   model: cohere.reranking('rerank-v4.0-pro'),

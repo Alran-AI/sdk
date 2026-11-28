@@ -1,7 +1,7 @@
 import {
   convertArrayToReadableStream,
   convertReadableStreamToArray,
-} from '@ai-sdk/provider-utils/test';
+} from '@alran/provider-utils/test';
 import { transformTextToUiMessageStream } from './transform-text-to-ui-message-stream';
 import { describe, it, expect } from 'vitest';
 

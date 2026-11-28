@@ -1,8 +1,8 @@
 import {
   createCerebras,
   type CerebrasLanguageModelChatOptions,
-} from '@ai-sdk/cerebras';
-import { streamText } from 'ai';
+} from '@alran/cerebras';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

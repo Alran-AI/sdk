@@ -1,4 +1,4 @@
-import { isWriteProtectedPath } from '@ai-sdk/harness/bridge';
+import { isWriteProtectedPath } from '@alran/harness/bridge';
 
 /*
  * Workspace paths that hold Codex configuration or skills, which can run code

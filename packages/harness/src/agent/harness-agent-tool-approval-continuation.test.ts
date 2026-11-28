@@ -1,4 +1,4 @@
-import { convertToModelMessages } from 'ai';
+import { convertToModelMessages } from '@alran/sdk';
 import { describe, expect, test } from 'vitest';
 import { collectHarnessAgentToolApprovalContinuations } from './harness-agent-tool-approval-continuation';
 

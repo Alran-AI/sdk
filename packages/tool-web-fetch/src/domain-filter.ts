@@ -1,4 +1,4 @@
-import { InvalidArgumentError } from 'ai';
+import { InvalidArgumentError } from '@alran/sdk';
 
 /**
  * Normalizes a hostname for domain matching: lowercase, punycode (via the

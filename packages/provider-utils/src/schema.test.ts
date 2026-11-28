@@ -1,4 +1,4 @@
-import { TypeValidationError } from '@ai-sdk/provider';
+import { TypeValidationError } from '@alran/provider';
 import { describe, expect, it, vi } from 'vitest';
 import * as z4 from 'zod/v4';
 import * as z4mini from 'zod/v4/mini';

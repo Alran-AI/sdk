@@ -1,4 +1,4 @@
-import { createJustBashNetworkSandboxSession } from '@ai-sdk/sandbox-just-bash';
+import { createJustBashNetworkSandboxSession } from '@alran/sandbox-just-bash';
 import { run } from '../../lib/run';
 import { sandboxAgent } from './sandbox-agent';
 import { printFullStream } from '../../lib/print-full-stream';

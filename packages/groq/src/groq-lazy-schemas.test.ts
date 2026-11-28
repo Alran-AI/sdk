@@ -1,4 +1,4 @@
-import { convertReadableStreamToArray } from '@ai-sdk/provider-utils/test';
+import { convertReadableStreamToArray } from '@alran/provider-utils/test';
 import { expect, it, vi } from 'vitest';
 import type * as Zod from 'zod/v4';
 import { z } from 'zod/v4';

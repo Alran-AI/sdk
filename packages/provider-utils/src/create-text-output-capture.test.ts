@@ -1,5 +1,5 @@
 import { execFileSync } from 'node:child_process';
-import { InvalidArgumentError } from '@ai-sdk/provider';
+import { InvalidArgumentError } from '@alran/provider';
 import { describe, expect, it } from 'vitest';
 import { createTextOutputCapture } from './create-text-output-capture';
 

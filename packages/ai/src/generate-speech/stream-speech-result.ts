@@ -3,8 +3,8 @@ import type {
   JSONObject,
   SharedV4AudioFormat,
   SharedV4ProviderMetadata,
-} from '@ai-sdk/provider';
-import type { ProviderOptions } from '@ai-sdk/provider-utils';
+} from '@alran/provider';
+import type { ProviderOptions } from '@alran/provider-utils';
 import type { SpeechModelResponseMetadata } from '../types/speech-model-response-metadata';
 import type { Warning } from '../types/warning';
 import type { AsyncIterableStream } from '../util/async-iterable-stream';

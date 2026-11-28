@@ -1,5 +1,5 @@
-import { createVertexMaas } from '@ai-sdk/google-vertex/maas';
-import { generateText } from 'ai';
+import { createVertexMaas } from '@alran/google-vertex/maas';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 const project = process.env.GOOGLE_VERTEX_PROJECT!;

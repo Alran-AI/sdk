@@ -1,10 +1,10 @@
-import { amazonBedrock } from '@ai-sdk/amazon-bedrock';
+import { amazonBedrock } from '@alran/amazon-bedrock';
 import {
   convertToModelMessages,
   streamText,
   type ModelMessage,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 
 export async function POST(req: Request) {
   try {

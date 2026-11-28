@@ -1,5 +1,5 @@
-import { minimax, type MiniMaxLanguageModelOptions } from '@ai-sdk/minimax';
-import { streamText } from 'ai';
+import { minimax, type MiniMaxLanguageModelOptions } from '@alran/minimax';
+import { streamText } from '@alran/sdk';
 import { printFullStream } from '../../lib/print-full-stream';
 import { run } from '../../lib/run';
 

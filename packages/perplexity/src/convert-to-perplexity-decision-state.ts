@@ -3,12 +3,12 @@ import {
   UnsupportedFunctionalityError,
   type Experimental_DecisionModelV4State as DecisionModelV4State,
   type JSONValue,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   convertUint8ArrayToBase64,
   detectMediaType,
   isFullMediaType,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { perplexityDecisionModelLimits } from './perplexity-model-catalog';
 
 export function convertToPerplexityDecisionState(state: DecisionModelV4State) {

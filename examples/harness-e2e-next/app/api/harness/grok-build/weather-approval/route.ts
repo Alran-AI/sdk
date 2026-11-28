@@ -10,7 +10,7 @@ import {
   createUIMessageStreamResponse,
   toUIMessageStream,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 
 export async function POST(request: Request) {
   const body: {

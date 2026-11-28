@@ -1,5 +1,5 @@
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
-import { APICallError, InvalidArgumentError } from '@ai-sdk/provider';
+import { createTestServer } from '@alran/test-server/with-vitest';
+import { APICallError, InvalidArgumentError } from '@alran/provider';
 import { createDeepgram } from './deepgram-provider';
 import { DeepgramSpeechModel } from './deepgram-speech-model';
 import { describe, it, expect, vi } from 'vitest';

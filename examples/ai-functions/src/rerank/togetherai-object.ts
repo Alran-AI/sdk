@@ -1,8 +1,8 @@
 import {
   togetherai,
   type TogetherAIRerankingModelOptions,
-} from '@ai-sdk/togetherai';
-import { rerank } from 'ai';
+} from '@alran/togetherai';
+import { rerank } from '@alran/sdk';
 import { print } from '../lib/print';
 import { run } from '../lib/run';
 import { documents } from './documents';

@@ -48,8 +48,8 @@ For reasoning models (e.g. `gpt-6-astra`, `gpt-6-sol`, `gpt-6-luna`), `reasoning
 import {
   openai,
   type OpenAILanguageModelResponsesOptions,
-} from '@ai-sdk/openai';
-import { generateText } from 'ai';
+} from '@alran/openai';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: openai('gpt-6-astra'),
@@ -96,8 +96,8 @@ When `reasoningEffort` is set to a value other than `'none'`, the OpenAI Respons
 import {
   openai,
   type OpenAILanguageModelResponsesOptions,
-} from '@ai-sdk/openai';
-import { streamText } from 'ai';
+} from '@alran/openai';
+import { streamText } from '@alran/sdk';
 
 const result = streamText({
   model: openai('gpt-6-astra'),
@@ -124,8 +124,8 @@ for await (const part of result.stream) {
 import {
   openai,
   type OpenAILanguageModelResponsesOptions,
-} from '@ai-sdk/openai';
-import { generateText } from 'ai';
+} from '@alran/openai';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: openai('gpt-6-astra'),
@@ -153,8 +153,8 @@ Control the length and detail of the model's text response independently of reas
 import {
   openai,
   type OpenAILanguageModelResponsesOptions,
-} from '@ai-sdk/openai';
-import { generateText } from 'ai';
+} from '@alran/openai';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: openai('gpt-6-luna'),
@@ -182,8 +182,8 @@ const result = await generateText({
 Anthropic's thinking feature gives Claude models a dedicated "thinking" phase before they respond. You enable it by providing a `thinking` object with a token budget.
 
 ```ts
-import { anthropic, AnthropicLanguageModelOptions } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { anthropic, AnthropicLanguageModelOptions } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 
 const { text, reasoning, reasoningText } = await generateText({
   model: anthropic('claude-opus-4-20250514'),
@@ -211,8 +211,8 @@ The `budgetTokens` value sets the upper limit on how many tokens the model can u
 The `effort` option provides a simpler way to control reasoning depth without specifying a token budget. It affects thinking, text responses, and function calls.
 
 ```ts
-import { anthropic, AnthropicLanguageModelOptions } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { anthropic, AnthropicLanguageModelOptions } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 
 const { text, usage } = await generateText({
   model: anthropic('claude-opus-5-5'),
@@ -236,8 +236,8 @@ const { text, usage } = await generateText({
 For `claude-opus-4-6`, the `speed` option enables approximately 2.5x faster output token speeds:
 
 ```ts
-import { anthropic, AnthropicLanguageModelOptions } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { anthropic, AnthropicLanguageModelOptions } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: anthropic('claude-opus-4-6'),
@@ -260,8 +260,8 @@ You can combine multiple provider options in a single call. For example, using b
 import {
   openai,
   type OpenAILanguageModelResponsesOptions,
-} from '@ai-sdk/openai';
-import { generateText } from 'ai';
+} from '@alran/openai';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: openai('gpt-6-astra'),
@@ -278,8 +278,8 @@ const result = await generateText({
 Or enabling thinking with a low effort level for Anthropic:
 
 ```ts
-import { anthropic, AnthropicLanguageModelOptions } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { anthropic, AnthropicLanguageModelOptions } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: anthropic('claude-opus-4-20250514'),
@@ -298,8 +298,8 @@ const result = await generateText({
 Provider options work the same way when using the [Vercel AI Gateway](/providers/ai-sdk-providers/ai-gateway). Use the underlying provider name (e.g. `openai`, `anthropic`) as the key — not `gateway`. The AI Gateway forwards these options to the target provider automatically.
 
 ```ts
-import type { OpenAILanguageModelResponsesOptions } from '@ai-sdk/openai';
-import { generateText } from 'ai';
+import type { OpenAILanguageModelResponsesOptions } from '@alran/openai';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: 'openai/gpt-6-astra', // AI Gateway model string
@@ -316,9 +316,9 @@ const result = await generateText({
 You can also combine gateway-specific options (like routing and fallbacks) with provider-specific options in the same call:
 
 ```ts
-import type { AnthropicLanguageModelOptions } from '@ai-sdk/anthropic';
-import type { GatewayProviderOptions } from '@ai-sdk/gateway';
-import { generateText } from 'ai';
+import type { AnthropicLanguageModelOptions } from '@alran/anthropic';
+import type { GatewayProviderOptions } from '@alran/gateway';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: 'anthropic/claude-sonnet-4',
@@ -343,8 +343,8 @@ For more on gateway routing, fallbacks, and other gateway-specific options, see 
 Each provider exports a type for its options, which you can use with `satisfies` to get autocomplete and catch typos at build time:
 
 ```ts
-import { type OpenAILanguageModelResponsesOptions } from '@ai-sdk/openai';
-import { type AnthropicLanguageModelOptions } from '@ai-sdk/anthropic';
+import { type OpenAILanguageModelResponsesOptions } from '@alran/openai';
+import { type AnthropicLanguageModelOptions } from '@alran/anthropic';
 ```
 
 For a full list of available options, see the provider-specific documentation:

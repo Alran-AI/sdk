@@ -2,7 +2,7 @@ import type {
   ImageModelV4,
   ImageModelV4File,
   ImageModelV4ProviderMetadata,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   lazySchema,
   zodSchema,
@@ -18,7 +18,7 @@ import {
   WORKFLOW_SERIALIZE,
   WORKFLOW_DESERIALIZE,
   type Resolvable,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from './zod';
 import type { GatewayConfig } from './gateway-config';
 import { asGatewayError } from './errors';

@@ -1,11 +1,14 @@
-import { createIdGenerator } from '@ai-sdk/provider-utils';
+import { createIdGenerator } from '@alran/provider-utils';
 import {
   DefaultGeneratedFile,
   type DurableTelemetryContext,
   type Telemetry,
   type ToolSet,
-} from 'ai';
-import { createTelemetryDispatcher, DefaultStepResult } from 'ai/internal';
+} from '@alran/sdk';
+import {
+  createTelemetryDispatcher,
+  DefaultStepResult,
+} from '@alran/sdk/internal';
 
 /**
  * Durable WorkflowAgent runs report telemetry when the run ends.

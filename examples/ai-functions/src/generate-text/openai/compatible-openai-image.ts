@@ -1,5 +1,5 @@
-import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
-import { generateText } from 'ai';
+import { createOpenAICompatible } from '@alran/openai-compatible';
+import { generateText } from '@alran/sdk';
 import fs from 'node:fs';
 import { run } from '../../lib/run';
 

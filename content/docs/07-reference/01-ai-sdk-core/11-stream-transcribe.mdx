@@ -13,8 +13,8 @@ Streams a transcript from live raw audio using a transcription model with
 streaming support.
 
 ```ts
-import { experimental_streamTranscribe as streamTranscribe } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { experimental_streamTranscribe as streamTranscribe } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 const result = streamTranscribe({
   model: openai.transcription('gpt-realtime-whisper'),
@@ -34,7 +34,7 @@ console.log(await result.text);
 ## Import
 
 <Snippet
-  text={`import { experimental_streamTranscribe as streamTranscribe } from "ai"`}
+  text={`import { experimental_streamTranscribe as streamTranscribe } from "@alran/sdk"`}
   prompt={false}
 />
 
@@ -158,7 +158,7 @@ console.log(await result.text);
 ## Wire format (experimental)
 
 Streaming transcription over WebSocket is serialized with the experimental
-transcription-stream envelope defined in `@ai-sdk/provider-utils`
+transcription-stream envelope defined in `@alran/provider-utils`
 (`experimental_parseTranscriptionStreamClientFrame`,
 `experimental_serializeTranscriptionStreamPart`,
 `experimental_parseTranscriptionStreamPart`): the client sends one

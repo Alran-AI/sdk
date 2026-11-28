@@ -1,4 +1,4 @@
-import type { LanguageModelMiddleware } from 'ai';
+import type { LanguageModelMiddleware } from '@alran/sdk';
 
 const cache = new Map<string, any>();
 

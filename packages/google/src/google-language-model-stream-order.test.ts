@@ -1,5 +1,5 @@
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
-import { convertReadableStreamToArray } from '@ai-sdk/provider-utils/test';
+import { createTestServer } from '@alran/test-server/with-vitest';
+import { convertReadableStreamToArray } from '@alran/provider-utils/test';
 import { describe, expect, it } from 'vitest';
 import { GoogleLanguageModel } from './google-language-model';
 

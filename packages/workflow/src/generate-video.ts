@@ -3,7 +3,7 @@ import {
   experimental_startVideo,
   type GetVideoStatusResult,
   type StartVideoResult,
-} from 'ai';
+} from '@alran/sdk';
 import { createWebhook, getStepMetadata } from 'workflow';
 
 type StartVideoOptions = Parameters<typeof experimental_startVideo>[0];

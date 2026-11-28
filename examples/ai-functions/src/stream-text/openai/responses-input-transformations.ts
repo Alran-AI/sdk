@@ -1,8 +1,8 @@
 import {
   openai,
   type OpenAILanguageModelResponsesOptions,
-} from '@ai-sdk/openai';
-import { streamText, type ModelMessage } from 'ai';
+} from '@alran/openai';
+import { streamText, type ModelMessage } from '@alran/sdk';
 import { print } from '../../lib/print';
 import { run } from '../../lib/run';
 

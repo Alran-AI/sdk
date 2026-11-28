@@ -2,8 +2,8 @@ import type {
   Experimental_ExtractionModelV4CallOptions as ExtractionModelV4CallOptions,
   Experimental_ExtractionModelV4Field as ExtractionField,
   Experimental_ExtractionModelV4Result as ExtractionModelV4Result,
-} from '@ai-sdk/provider';
-import type { Context, ProviderOptions } from '@ai-sdk/provider-utils';
+} from '@alran/provider';
+import type { Context, ProviderOptions } from '@alran/provider-utils';
 import type { DecisionState } from '../decide/decision-state';
 import type { ExtractionResult } from './extraction-result';
 

@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { transcribe } from 'ai';
+import { openai } from '@alran/openai';
+import { transcribe } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

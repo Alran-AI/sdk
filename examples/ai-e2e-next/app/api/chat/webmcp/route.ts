@@ -1,12 +1,12 @@
-import { createMCPTools, MCPClientError } from '@ai-sdk/mcp';
-import { openai } from '@ai-sdk/openai';
+import { createMCPTools, MCPClientError } from '@alran/mcp';
+import { openai } from '@alran/openai';
 import {
   convertToModelMessages,
   createUIMessageStreamResponse,
   safeValidateUIMessages,
   streamText,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 import { isLocalDevelopmentRequest } from '../../code-execution-files/is-local-development-request';
 
 export async function POST(request: Request) {

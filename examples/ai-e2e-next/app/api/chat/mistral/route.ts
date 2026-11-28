@@ -1,11 +1,11 @@
-import { mistral } from '@ai-sdk/mistral';
+import { mistral } from '@alran/mistral';
 import {
   convertToModelMessages,
   createUIMessageStreamResponse,
   streamText,
   toUIMessageStream,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 // Allow streaming responses up to 30 seconds
 export const maxDuration = 30;
 

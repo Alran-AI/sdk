@@ -1,8 +1,8 @@
 import {
   openai,
   type OpenAILanguageModelResponsesOptions,
-} from '@ai-sdk/openai';
-import { generateText, streamText } from 'ai';
+} from '@alran/openai';
+import { generateText, streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

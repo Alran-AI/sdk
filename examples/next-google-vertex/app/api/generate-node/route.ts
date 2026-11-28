@@ -1,5 +1,5 @@
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { generateText } from 'ai';
+import { googleVertex } from '@alran/google-vertex';
+import { generateText } from '@alran/sdk';
 
 export async function GET() {
   const model = googleVertex('gemini-4-hydrogen');

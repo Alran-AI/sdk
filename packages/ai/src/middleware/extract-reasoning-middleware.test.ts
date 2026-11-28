@@ -1,8 +1,8 @@
-import type { LanguageModelV4Usage } from '@ai-sdk/provider';
+import type { LanguageModelV4Usage } from '@alran/provider';
 import {
   convertArrayToReadableStream,
   convertAsyncIterableToArray,
-} from '@ai-sdk/provider-utils/test';
+} from '@alran/provider-utils/test';
 import { describe, expect, it } from 'vitest';
 import { generateText, Output, streamText } from '../generate-text';
 import type { TextStreamPart } from '../generate-text/stream-text-result';

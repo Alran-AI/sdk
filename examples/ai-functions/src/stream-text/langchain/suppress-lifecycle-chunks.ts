@@ -1,6 +1,6 @@
-import { toUIMessageStream } from '@ai-sdk/langchain';
+import { toUIMessageStream } from '@alran/langchain';
 import { AIMessageChunk } from '@langchain/core/messages';
-import { createUIMessageStream } from 'ai';
+import { createUIMessageStream } from '@alran/sdk';
 
 const langchainStream = new ReadableStream<AIMessageChunk>({
   start(controller) {

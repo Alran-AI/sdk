@@ -6,7 +6,7 @@ import {
   type Experimental_DecisionModelV4Answer as DecisionModelV4Answer,
   type Experimental_DecisionModelV4State as DecisionModelV4State,
   type JSONValue,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   combineHeaders,
   convertUint8ArrayToBase64,
@@ -21,7 +21,7 @@ import {
   WORKFLOW_DESERIALIZE,
   WORKFLOW_SERIALIZE,
   zodSchema,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import type { LiquidConfig } from './liquid-config';
 import type { LiquidDecisionModelId } from './liquid-decision-model-options';

@@ -1,8 +1,8 @@
 import {
   azure,
   type AzureResponsesSourceDocumentProviderMetadata,
-} from '@ai-sdk/azure';
-import { generateText } from 'ai';
+} from '@alran/azure';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

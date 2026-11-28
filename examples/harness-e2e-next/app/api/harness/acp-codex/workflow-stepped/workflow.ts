@@ -2,7 +2,7 @@ import {
   createHarnessWorkflowState,
   finalizeHarnessWorkflow,
   type HarnessWorkflowInput,
-} from '@ai-sdk/workflow-harness';
+} from '@alran/workflow-harness';
 import {
   loadResumeStep,
   persistResumeStep,

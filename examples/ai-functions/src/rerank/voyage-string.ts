@@ -1,5 +1,5 @@
-import { voyage } from '@ai-sdk/voyage';
-import { rerank } from 'ai';
+import { voyage } from '@alran/voyage';
+import { rerank } from '@alran/sdk';
 import { run } from '../lib/run';
 import { print } from '../lib/print';
 

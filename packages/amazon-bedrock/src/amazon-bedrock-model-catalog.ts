@@ -4,8 +4,8 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
-import { getModelCapabilities } from '@ai-sdk/anthropic/internal';
+} from '@alran/provider';
+import { getModelCapabilities } from '@alran/anthropic/internal';
 import type { AmazonBedrockLanguageModelChatOptions } from './amazon-bedrock-chat-language-model-options';
 import type { AmazonBedrockEmbeddingModelOptions } from './amazon-bedrock-embedding-model-options';
 import type { AmazonBedrockImageModelOptions } from './amazon-bedrock-image-model-options';
@@ -105,7 +105,7 @@ export type AmazonBedrockRejectedSetting =
  */
 type AmazonBedrockClaudeCells = {
   claude: true;
-  /** Model ID in `@ai-sdk/anthropic` that this model extends. */
+  /** Model ID in `@alran/anthropic` that this model extends. */
   anthropicModelId: string;
   /** Bedrock accepts `strict` on the tools of this model. */
   strictTools: boolean;

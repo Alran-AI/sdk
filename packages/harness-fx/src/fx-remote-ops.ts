@@ -1,6 +1,6 @@
 import path from 'node:path';
-import { shellQuote } from '@ai-sdk/harness/utils';
-import type { Experimental_SandboxSession as SandboxSession } from '@ai-sdk/provider-utils';
+import { shellQuote } from '@alran/harness/utils';
+import type { Experimental_SandboxSession as SandboxSession } from '@alran/provider-utils';
 
 export function createFxRemoteOps(options: {
   sandbox: SandboxSession;

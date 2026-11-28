@@ -1,5 +1,5 @@
 import { posix } from 'node:path';
-import type { Experimental_SandboxSession as SandboxSession } from '@ai-sdk/provider-utils';
+import type { Experimental_SandboxSession as SandboxSession } from '@alran/provider-utils';
 
 /**
  * Connection details for a sandbox-exposed port. Headers are scoped to the

@@ -1,5 +1,5 @@
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { embed } from 'ai';
+import { googleVertex } from '@alran/google-vertex';
+import { embed } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

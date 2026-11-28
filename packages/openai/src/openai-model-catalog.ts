@@ -4,7 +4,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { OpenAILanguageModelResponsesOptions } from './responses/openai-responses-language-model-options';
 
 type OpenAILanguageProviderOption = keyof OpenAILanguageModelResponsesOptions;

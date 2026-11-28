@@ -1,28 +1,28 @@
-# @ai-sdk/tencent
+# @alran/tencent
 
 ## 3.0.7
 
 ### Patch Changes
 
 - Updated dependencies [80d778a]
-  - @ai-sdk/provider-utils@5.0.85
-  - @ai-sdk/openai-compatible@3.0.96
+  - @alran/provider-utils@5.0.85
+  - @alran/openai-compatible@3.0.96
 
 ## 3.0.6
 
 ### Patch Changes
 
 - Updated dependencies [aa7cb79]
-  - @ai-sdk/provider-utils@5.0.84
-  - @ai-sdk/openai-compatible@3.0.95
+  - @alran/provider-utils@5.0.84
+  - @alran/openai-compatible@3.0.95
 
 ## 3.0.5
 
 ### Patch Changes
 
 - Updated dependencies [1d2c2ff]
-  - @ai-sdk/provider-utils@5.0.83
-  - @ai-sdk/openai-compatible@3.0.94
+  - @alran/provider-utils@5.0.83
+  - @alran/openai-compatible@3.0.94
 
 ## 3.0.4
 
@@ -31,17 +31,17 @@
 - Updated dependencies [10ff0b1]
 - Updated dependencies [e878ab3]
 - Updated dependencies [d99098a]
-  - @ai-sdk/provider@4.0.39
-  - @ai-sdk/provider-utils@5.0.82
-  - @ai-sdk/openai-compatible@3.0.93
+  - @alran/provider@4.0.39
+  - @alran/provider-utils@5.0.82
+  - @alran/openai-compatible@3.0.93
 
 ## 3.0.3
 
 ### Patch Changes
 
 - Updated dependencies [6d50947]
-  - @ai-sdk/provider-utils@5.0.81
-  - @ai-sdk/openai-compatible@3.0.92
+  - @alran/provider-utils@5.0.81
+  - @alran/openai-compatible@3.0.92
 
 ## 3.0.2
 
@@ -51,9 +51,9 @@
 - Updated dependencies [2ebc78b]
 - Updated dependencies [2ebc78b]
 - Updated dependencies [cb4fa52]
-  - @ai-sdk/openai-compatible@3.0.91
-  - @ai-sdk/provider-utils@5.0.80
-  - @ai-sdk/provider@4.0.38
+  - @alran/openai-compatible@3.0.91
+  - @alran/provider-utils@5.0.80
+  - @alran/provider@4.0.38
 
 ## 3.0.1
 
@@ -61,8 +61,8 @@
 
 - Updated dependencies [4311fa1]
 - Updated dependencies [4311fa1]
-  - @ai-sdk/provider-utils@5.0.79
-  - @ai-sdk/openai-compatible@3.0.90
+  - @alran/provider-utils@5.0.79
+  - @alran/openai-compatible@3.0.90
 
 ## 3.0.0
 
@@ -73,5 +73,5 @@
 ### Patch Changes
 
 - Updated dependencies [88b9575]
-  - @ai-sdk/provider-utils@5.0.78
-  - @ai-sdk/openai-compatible@3.0.89
+  - @alran/provider-utils@5.0.78
+  - @alran/openai-compatible@3.0.89

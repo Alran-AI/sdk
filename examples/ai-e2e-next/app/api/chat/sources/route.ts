@@ -1,4 +1,4 @@
-import { anthropic } from '@ai-sdk/anthropic';
+import { anthropic } from '@alran/anthropic';
 import {
   convertToModelMessages,
   createUIMessageStreamResponse,
@@ -7,7 +7,7 @@ import {
   type InferUITool,
   type UIDataTypes,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 export type SourcesChatMessage = UIMessage<
   never,
   UIDataTypes,

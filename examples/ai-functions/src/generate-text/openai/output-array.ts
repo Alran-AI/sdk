@@ -1,8 +1,8 @@
 import {
   openai,
   type OpenAILanguageModelResponsesOptions,
-} from '@ai-sdk/openai';
-import { generateText, Output, isStepCount } from 'ai';
+} from '@alran/openai';
+import { generateText, Output, isStepCount } from '@alran/sdk';
 import { z } from 'zod';
 import { print } from '../../lib/print';
 import { run } from '../../lib/run';

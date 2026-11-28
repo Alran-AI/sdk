@@ -5,13 +5,13 @@ import type {
   Experimental_RealtimeModelV4ClientSecretResult as RealtimeModelV4ClientSecretResult,
   Experimental_RealtimeModelV4ServerEvent as RealtimeModelV4ServerEvent,
   Experimental_RealtimeModelV4SessionConfig as RealtimeModelV4SessionConfig,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolve,
   type Resolvable,
   convertBase64ToUint8Array,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { CartesiaRealtimeModelId } from './cartesia-realtime-model-options';
 
 export type CartesiaRealtimeModelConfig = {

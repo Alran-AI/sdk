@@ -3,13 +3,13 @@ import {
   Experimental_ExtractionUnsupportedFieldTypeError as ExtractionUnsupportedFieldTypeError,
   type Experimental_ExtractionModelV4CallOptions as ExtractionCallOptions,
   type Experimental_ExtractionModelV4Field as ExtractionField,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   createIdGenerator,
   withUserAgentSuffix,
   type Context,
   type ProviderOptions,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   prepareDecisionState,
   type DecisionState,

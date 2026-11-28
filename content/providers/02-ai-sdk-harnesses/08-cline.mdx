@@ -18,7 +18,7 @@ so the workspace the model reasons about lives entirely inside the sandbox.
 
 ## Setup
 
-<InstallPackages packages="@ai-sdk/harness @ai-sdk/harness-cline @ai-sdk/sandbox-vercel" />
+<InstallPackages packages="@alran/harness @alran/harness-cline @alran/sandbox-vercel" />
 
 The Cline runtime has no bootstrap step: nothing is installed inside the
 sandbox when a session starts.
@@ -26,7 +26,7 @@ sandbox when a session starts.
 ## Import
 
 ```ts
-import { cline, createCline } from '@ai-sdk/harness-cline';
+import { cline, createCline } from '@alran/harness-cline';
 ```
 
 `cline` is equivalent to `createCline()` with its default configuration.
@@ -34,9 +34,9 @@ import { cline, createCline } from '@ai-sdk/harness-cline';
 ## Basic Usage
 
 ```ts
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { cline } from '@ai-sdk/harness-cline';
-import { createVercelNetworkSandboxSession } from '@ai-sdk/sandbox-vercel';
+import { HarnessAgent } from '@alran/harness/agent';
+import { cline } from '@alran/harness-cline';
+import { createVercelNetworkSandboxSession } from '@alran/sandbox-vercel';
 
 const agent = new HarnessAgent({
   harness: cline,

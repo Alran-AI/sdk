@@ -1,6 +1,6 @@
-import { type GoogleLanguageModelInteractionsOptions } from '@ai-sdk/google';
-import { createGoogleVertex } from '@ai-sdk/google-vertex';
-import { generateText } from 'ai';
+import { type GoogleLanguageModelInteractionsOptions } from '@alran/google';
+import { createGoogleVertex } from '@alran/google-vertex';
+import { generateText } from '@alran/sdk';
 import { presentVideos } from '../../lib/present-video';
 import { run } from '../../lib/run';
 import { withSpinner } from '../../lib/spinner';

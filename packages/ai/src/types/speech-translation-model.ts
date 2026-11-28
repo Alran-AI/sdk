@@ -1,4 +1,4 @@
-import type { Experimental_SpeechTranslationModelV4 } from '@ai-sdk/provider';
+import type { Experimental_SpeechTranslationModelV4 } from '@alran/provider';
 
 /**
  * Speech translation model that is used by the AI SDK.

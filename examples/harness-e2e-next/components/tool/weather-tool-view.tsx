@@ -1,6 +1,6 @@
 import type { WeatherUIToolInvocation } from '@/lib/tools/weather-tool';
 import HarnessToolView from '@/components/tool/harness-tool-view';
-import type { ChatAddToolApproveResponseFunction } from 'ai';
+import type { ChatAddToolApproveResponseFunction } from '@alran/sdk';
 
 export default function WeatherView({
   invocation,

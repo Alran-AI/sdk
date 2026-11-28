@@ -3,7 +3,7 @@ import type {
   ImageModelV4,
   ImageModelV4File,
   SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   type Resolvable,
   resolve,
@@ -20,7 +20,7 @@ import {
   WORKFLOW_SERIALIZE,
   WORKFLOW_DESERIALIZE,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import {
   deepInfraImageModelOptionsSchema,

@@ -22,7 +22,7 @@ import {
   pruneMessages,
   streamText,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 export async function POST(req: Request) {
@@ -48,7 +48,7 @@ export async function POST(req: Request) {
 
 ## Import
 
-<Snippet text={`import { pruneMessages } from "ai"`} prompt={false} />
+<Snippet text={`import { pruneMessages } from "@alran/sdk"`} prompt={false} />
 
 ## API Signature
 
@@ -99,7 +99,7 @@ An array of [`ModelMessage`](/docs/reference/ai-sdk-core/model-message) objects,
 ## Example Usage
 
 ```ts
-import { pruneMessages } from 'ai';
+import { pruneMessages } from '@alran/sdk';
 
 const pruned = pruneMessages({
   messages,

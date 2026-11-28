@@ -1,5 +1,5 @@
 import type { WeatherUIToolInvocation } from '@/tool/weather-tool';
-import type { ChatAddToolApproveResponseFunction } from 'ai';
+import type { ChatAddToolApproveResponseFunction } from '@alran/sdk';
 
 export default function WeatherWithApprovalView({
   invocation,

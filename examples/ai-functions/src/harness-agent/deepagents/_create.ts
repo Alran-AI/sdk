@@ -1,7 +1,7 @@
 import {
   createDeepAgents as createDeepAgentsHarness,
   type DeepAgentsHarnessSettings,
-} from '@ai-sdk/harness-deepagents';
+} from '@alran/harness-deepagents';
 
 export function createDeepAgents(
   settings: DeepAgentsHarnessSettings = {},

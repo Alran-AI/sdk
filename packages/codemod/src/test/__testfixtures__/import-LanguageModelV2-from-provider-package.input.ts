@@ -1,9 +1,9 @@
 // @ts-nocheck
-import { LanguageModelV1 } from 'ai';
-import { LanguageModelV2 } from 'ai';
-import { LanguageModelV1Middleware } from 'ai';
-import { LanguageModelV2Middleware } from 'ai';
-import { someOtherFunction } from 'ai';
+import { LanguageModelV1 } from '@alran/sdk';
+import { LanguageModelV2 } from '@alran/sdk';
+import { LanguageModelV1Middleware } from '@alran/sdk';
+import { LanguageModelV2Middleware } from '@alran/sdk';
+import { someOtherFunction } from '@alran/sdk';
 
 // Multiple imports in one declaration
 import { 
@@ -12,13 +12,13 @@ import {
   LanguageModelV1Middleware as LMV1MiddlewareMulti,
   LanguageModelV2Middleware as LMV2MiddlewareMulti,
   anotherFunction 
-} from 'ai';
+} from '@alran/sdk';
 
 // Import with alias
-import { LanguageModelV1 as LMV1 } from 'ai';
+import { LanguageModelV1 as LMV1 } from '@alran/sdk';
 
 // Mixed imports
-import { LanguageModelV1 as LMV1Mixed, generateText } from 'ai';
+import { LanguageModelV1 as LMV1Mixed, generateText } from '@alran/sdk';
 
 // Should not affect other packages
 import { LanguageModelV1 as LMV1Other } from 'some-other-package';

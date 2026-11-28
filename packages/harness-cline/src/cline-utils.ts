@@ -3,10 +3,10 @@ import type {
   JSONValue,
   LanguageModelV4FinishReason,
   LanguageModelV4Usage,
-} from '@ai-sdk/provider';
-import type { HarnessV1Prompt } from '@ai-sdk/harness';
-import { extractHarnessPromptContent } from '@ai-sdk/harness/utils';
-import { secureJsonParse } from '@ai-sdk/provider-utils';
+} from '@alran/provider';
+import type { HarnessV1Prompt } from '@alran/harness';
+import { extractHarnessPromptContent } from '@alran/harness/utils';
+import { secureJsonParse } from '@alran/provider-utils';
 import type { AgentMessage, AgentRunInput, AgentUsage } from '@cline/agents';
 
 export function extractUserInput(prompt: HarnessV1Prompt): AgentRunInput {

@@ -1,11 +1,11 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import {
   createMCPClient,
   type MCPClient,
   type McpProviderMetadata,
-} from '@ai-sdk/mcp';
+} from '@alran/mcp';
 import { StreamableHTTPClientTransport } from '@modelcontextprotocol/sdk/client/streamableHttp.js';
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 import 'dotenv/config';
 
 async function main() {

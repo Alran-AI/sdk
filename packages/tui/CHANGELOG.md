@@ -1,4 +1,4 @@
-# @ai-sdk/tui
+# @alran/tui
 
 ## 1.0.185
 

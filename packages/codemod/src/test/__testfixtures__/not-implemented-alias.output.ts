@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { StreamData as SData, appendClientMessage as ACM } from 'ai';
+import { StreamData as SData, appendClientMessage as ACM } from '@alran/sdk';
 import { appendClientMessage } from 'some-other-package';
 
 /* FIXME(@ai-sdk-upgrade-v5): The `StreamData` type has been removed. Please manually migrate following https://ai-sdk.dev/docs/migration-guides/migration-guide-5-0#stream-data-removal */

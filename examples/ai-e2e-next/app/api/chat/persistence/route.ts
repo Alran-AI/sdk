@@ -1,4 +1,4 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import { saveChat } from '@util/chat-store';
 import {
   convertToModelMessages,
@@ -6,7 +6,7 @@ import {
   streamText,
   toUIMessageStream,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 export async function POST(req: Request) {
   const { messages, chatId }: { messages: UIMessage[]; chatId: string } =
     await req.json();

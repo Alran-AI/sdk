@@ -4,7 +4,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type {
   MistralChatModelId,
   MistralLanguageModelChatOptions,

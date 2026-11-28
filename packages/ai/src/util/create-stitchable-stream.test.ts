@@ -1,7 +1,7 @@
 import {
   convertArrayToReadableStream,
   convertReadableStreamToArray,
-} from '@ai-sdk/provider-utils/test';
+} from '@alran/provider-utils/test';
 import { describe, it, expect } from 'vitest';
 import { createStitchableStream } from './create-stitchable-stream';
 

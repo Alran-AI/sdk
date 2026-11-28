@@ -1,5 +1,5 @@
-import { moonshotai } from '@ai-sdk/moonshotai';
-import { generateText, isStepCount, jsonSchema, tool } from 'ai';
+import { moonshotai } from '@alran/moonshotai';
+import { generateText, isStepCount, jsonSchema, tool } from '@alran/sdk';
 import { z } from 'zod';
 import { print } from '../../lib/print';
 import { run } from '../../lib/run';

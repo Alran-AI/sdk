@@ -1,6 +1,6 @@
-import { DevToolsTelemetry } from '@ai-sdk/devtools';
-import { generateText, registerTelemetry, tool } from 'ai';
-import { MockLanguageModelV4 } from 'ai/test';
+import { DevToolsTelemetry } from '@alran/devtools';
+import { generateText, registerTelemetry, tool } from '@alran/sdk';
+import { MockLanguageModelV4 } from '@alran/sdk/test';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 
@@ -76,6 +76,6 @@ run(async () => {
 
   console.log(`Captured ${result.toolResults.length} tool result.`);
   console.log(
-    'Run `npx @ai-sdk/devtools@latest` and inspect the captureScreenshot tool result to view the image preview.',
+    'Run `npx @alran/devtools@latest` and inspect the captureScreenshot tool result to view the image preview.',
   );
 });

@@ -2,8 +2,8 @@ import { convertDataContentToUint8Array } from '../prompt/data-content';
 import {
   convertBase64ToUint8Array,
   convertUint8ArrayToBase64,
-} from '@ai-sdk/provider-utils';
-import type { JSONObject } from '@ai-sdk/provider';
+} from '@alran/provider-utils';
+import type { JSONObject } from '@alran/provider';
 
 /**
  * A generated file.

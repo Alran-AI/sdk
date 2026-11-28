@@ -1,5 +1,5 @@
-import { deepInfra, type DeepInfraImageModelOptions } from '@ai-sdk/deepinfra';
-import { generateImage } from 'ai';
+import { deepInfra, type DeepInfraImageModelOptions } from '@alran/deepinfra';
+import { generateImage } from '@alran/sdk';
 import { presentImages } from '../../lib/present-image';
 import { run } from '../../lib/run';
 

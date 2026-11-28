@@ -4,9 +4,9 @@ import {
   createACP,
   type ACPPermissionModeMapping,
   type ACPResolveHostToolCall,
-} from '@ai-sdk/harness-acp';
-import { createCredentialRequestTransformation } from '@ai-sdk/harness/utils';
-import { secureJsonParse } from '@ai-sdk/provider-utils';
+} from '@alran/harness-acp';
+import { createCredentialRequestTransformation } from '@alran/harness/utils';
+import { secureJsonParse } from '@alran/provider-utils';
 import { z } from 'zod';
 import { codexACPBuiltinTools } from './builtin-tools';
 

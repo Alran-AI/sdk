@@ -1,8 +1,4 @@
-import {
-  lazySchema,
-  zodSchema,
-  type InferSchema,
-} from '@ai-sdk/provider-utils';
+import { lazySchema, zodSchema, type InferSchema } from '@alran/provider-utils';
 import { z } from 'zod/v4';
 
 // Strict objects reject unknown keys (e.g. `diarization.maxSpeakers`, which

@@ -1,7 +1,7 @@
 import 'dotenv/config';
 import { expect } from 'vitest';
-import { amazonBedrock as provider } from '@ai-sdk/amazon-bedrock';
-import type { APICallError } from 'ai';
+import { amazonBedrock as provider } from '@alran/amazon-bedrock';
+import type { APICallError } from '@alran/sdk';
 import {
   createFeatureTestSuite,
   createLanguageModelWithCapabilities,

@@ -1,4 +1,4 @@
-# @ai-sdk/langchain
+# @alran/langchain
 
 ## 3.0.184
 
@@ -11,7 +11,7 @@
 ### Patch Changes
 
 - Updated dependencies [80d778a]
-  - @ai-sdk/provider-utils@5.0.85
+  - @alran/provider-utils@5.0.85
   - ai@7.0.183
 
 ## 3.0.182
@@ -20,7 +20,7 @@
 
 - Updated dependencies [aa7cb79]
 - Updated dependencies [ac22e59]
-  - @ai-sdk/provider-utils@5.0.84
+  - @alran/provider-utils@5.0.84
   - ai@7.0.182
 
 ## 3.0.181
@@ -58,7 +58,7 @@
 - Updated dependencies [2613bb4]
 - Updated dependencies [63593a7]
   - ai@7.0.178
-  - @ai-sdk/provider-utils@5.0.83
+  - @alran/provider-utils@5.0.83
 
 ## 3.0.177
 
@@ -92,7 +92,7 @@
 - Updated dependencies [e878ab3]
 - Updated dependencies [d99098a]
   - ai@7.0.174
-  - @ai-sdk/provider-utils@5.0.82
+  - @alran/provider-utils@5.0.82
 
 ## 3.0.173
 
@@ -112,7 +112,7 @@
 
 - Updated dependencies [6d50947]
 - Updated dependencies [79d2004]
-  - @ai-sdk/provider-utils@5.0.81
+  - @alran/provider-utils@5.0.81
   - ai@7.0.172
 
 ## 3.0.171
@@ -126,7 +126,7 @@
 - Updated dependencies [ceeee29]
 - Updated dependencies [1a94af3]
   - ai@7.0.171
-  - @ai-sdk/provider-utils@5.0.80
+  - @alran/provider-utils@5.0.80
 
 ## 3.0.170
 
@@ -143,7 +143,7 @@
 - Updated dependencies [4311fa1]
 - Updated dependencies [4311fa1]
 - Updated dependencies [d9dd2b7]
-  - @ai-sdk/provider-utils@5.0.79
+  - @alran/provider-utils@5.0.79
   - ai@7.0.169
 
 ## 3.0.168
@@ -154,7 +154,7 @@
 - Updated dependencies [8585d7e]
 - Updated dependencies [88b9575]
   - ai@7.0.168
-  - @ai-sdk/provider-utils@5.0.78
+  - @alran/provider-utils@5.0.78
 
 ## 3.0.167
 
@@ -162,7 +162,7 @@
 
 - Updated dependencies [9f37b45]
 - Updated dependencies [404ce3b]
-  - @ai-sdk/provider-utils@5.0.77
+  - @alran/provider-utils@5.0.77
   - ai@7.0.167
 
 ## 3.0.166
@@ -180,7 +180,7 @@
 - Updated dependencies [883fcde]
 - Updated dependencies [cab9c1f]
 - Updated dependencies [6d21e8e]
-  - @ai-sdk/provider-utils@5.0.76
+  - @alran/provider-utils@5.0.76
   - ai@7.0.165
 
 ## 3.0.164
@@ -208,7 +208,7 @@
 - Updated dependencies [9754014]
 - Updated dependencies [2e44144]
   - ai@7.0.163
-  - @ai-sdk/provider-utils@5.0.75
+  - @alran/provider-utils@5.0.75
 
 ## 3.0.162
 
@@ -217,7 +217,7 @@
 - Updated dependencies [fa15312]
 - Updated dependencies [857ca45]
 - Updated dependencies [4d6d830]
-  - @ai-sdk/provider-utils@5.0.74
+  - @alran/provider-utils@5.0.74
   - ai@7.0.162
 
 ## 3.0.161
@@ -231,7 +231,7 @@
 - Updated dependencies [dc6f1c3]
 - Updated dependencies [4ae6986]
   - ai@7.0.161
-  - @ai-sdk/provider-utils@5.0.73
+  - @alran/provider-utils@5.0.73
 
 ## 3.0.160
 
@@ -255,7 +255,7 @@
 - Updated dependencies [7716e18]
 - Updated dependencies [8ba3a5c]
 - Updated dependencies [5c247e9]
-  - @ai-sdk/provider-utils@5.0.72
+  - @alran/provider-utils@5.0.72
   - ai@7.0.158
 
 ## 3.0.157
@@ -267,7 +267,7 @@
 - Updated dependencies [077cfb3]
 - Updated dependencies [eb768e2]
   - ai@7.0.157
-  - @ai-sdk/provider-utils@5.0.71
+  - @alran/provider-utils@5.0.71
 
 ## 3.0.156
 
@@ -282,7 +282,7 @@
 - Updated dependencies [57086ff]
 - Updated dependencies [b6b9dca]
 - Updated dependencies [95348b3]
-  - @ai-sdk/provider-utils@5.0.70
+  - @alran/provider-utils@5.0.70
   - ai@7.0.155
 
 ## 3.0.154
@@ -294,7 +294,7 @@
 - Updated dependencies [e64ed82]
 - Updated dependencies [1cf95c6]
   - ai@7.0.154
-  - @ai-sdk/provider-utils@5.0.69
+  - @alran/provider-utils@5.0.69
 
 ## 3.0.153
 
@@ -304,7 +304,7 @@
 - Updated dependencies [5475347]
 - Updated dependencies [e729d58]
   - ai@7.0.153
-  - @ai-sdk/provider-utils@5.0.68
+  - @alran/provider-utils@5.0.68
 
 ## 3.0.152
 
@@ -324,7 +324,7 @@
 
 - Updated dependencies [8202f5b]
 - Updated dependencies [8e18d59]
-  - @ai-sdk/provider-utils@5.0.67
+  - @alran/provider-utils@5.0.67
   - ai@7.0.150
 
 ## 3.0.149
@@ -335,7 +335,7 @@
 - Updated dependencies [0a5d0e7]
 - Updated dependencies [10026d1]
   - ai@7.0.149
-  - @ai-sdk/provider-utils@5.0.66
+  - @alran/provider-utils@5.0.66
 
 ## 3.0.148
 
@@ -345,7 +345,7 @@
 - 5046699: Harden LangChain tool argument JSON parsing against prototype pollution while preserving the fallback for invalid arguments.
 - Updated dependencies [b089ce8]
 - Updated dependencies [39a776b]
-  - @ai-sdk/provider-utils@5.0.65
+  - @alran/provider-utils@5.0.65
   - ai@7.0.148
 
 ## 3.0.147
@@ -5587,7 +5587,7 @@
 ### Patch Changes
 
 - Updated dependencies
-  - @ai-sdk/provider-utils@3.0.0-canary.15
+  - @alran/provider-utils@3.0.0-canary.15
   - ai@5.0.0-canary.18
 
 ## 1.0.0-canary.5
@@ -5596,7 +5596,7 @@
 
 - Updated dependencies
   - ai@5.0.0-canary.17
-  - @ai-sdk/provider-utils@3.0.0-canary.14
+  - @alran/provider-utils@3.0.0-canary.14
 
 ## 1.0.0-canary.4
 
@@ -5611,7 +5611,7 @@
 
 - Updated dependencies
   - ai@5.0.0-canary.15
-  - @ai-sdk/provider-utils@3.0.0-canary.13
+  - @alran/provider-utils@3.0.0-canary.13
 
 ## 1.0.0-canary.2
 
@@ -5619,7 +5619,7 @@
 
 - Updated dependencies
   - ai@5.0.0-canary.14
-  - @ai-sdk/provider-utils@3.0.0-canary.12
+  - @alran/provider-utils@3.0.0-canary.12
 
 ## 1.0.0-canary.1
 
@@ -5628,4 +5628,4 @@
 - c9fbc57: chore(providers/langchain): extract to separate package
 - Updated dependencies
   - ai@5.0.0-canary.13
-  - @ai-sdk/provider-utils@3.0.0-canary.11
+  - @alran/provider-utils@3.0.0-canary.11

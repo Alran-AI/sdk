@@ -3,7 +3,7 @@ import {
   type Experimental_RealtimeModelV4ClientEvent as RealtimeModelV4ClientEvent,
   type Experimental_RealtimeModelV4SessionConfig as RealtimeModelV4SessionConfig,
   type Experimental_RealtimeModelV4SessionIntent as RealtimeModelV4SessionIntent,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolveWith,
   resolve,
@@ -11,7 +11,7 @@ import {
   zodSchema,
   createJsonResponseHandler,
   postJsonToApi,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import { openaiFailedResponseHandler } from '../openai-error';
 import { openaiLiveRealtimeCapabilities } from '../openai-model-catalog';

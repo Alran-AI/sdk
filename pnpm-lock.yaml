@@ -321,70 +321,73 @@ importers:
 
   examples/ai-e2e-next:
     dependencies:
-      '@ai-sdk/amazon-bedrock':
+      '@alran/amazon-bedrock':
         specifier: workspace:*
         version: link:../../packages/amazon-bedrock
-      '@ai-sdk/anthropic':
+      '@alran/anthropic':
         specifier: workspace:*
         version: link:../../packages/anthropic
-      '@ai-sdk/azure':
+      '@alran/azure':
         specifier: workspace:*
         version: link:../../packages/azure
-      '@ai-sdk/code-mode':
+      '@alran/code-mode':
         specifier: workspace:*
         version: link:../../packages/code-mode
-      '@ai-sdk/cohere':
+      '@alran/cohere':
         specifier: workspace:*
         version: link:../../packages/cohere
-      '@ai-sdk/deepseek':
+      '@alran/deepseek':
         specifier: workspace:*
         version: link:../../packages/deepseek
-      '@ai-sdk/fireworks':
+      '@alran/fireworks':
         specifier: workspace:*
         version: link:../../packages/fireworks
-      '@ai-sdk/google':
+      '@alran/google':
         specifier: workspace:*
         version: link:../../packages/google
-      '@ai-sdk/google-vertex':
+      '@alran/google-vertex':
         specifier: workspace:*
         version: link:../../packages/google-vertex
-      '@ai-sdk/groq':
+      '@alran/groq':
         specifier: workspace:*
         version: link:../../packages/groq
-      '@ai-sdk/mcp':
+      '@alran/mcp':
         specifier: workspace:*
         version: link:../../packages/mcp
-      '@ai-sdk/mistral':
+      '@alran/mistral':
         specifier: workspace:*
         version: link:../../packages/mistral
-      '@ai-sdk/openai':
+      '@alran/openai':
         specifier: workspace:*
         version: link:../../packages/openai
-      '@ai-sdk/otel':
+      '@alran/otel':
         specifier: workspace:*
         version: link:../../packages/otel
-      '@ai-sdk/perplexity':
+      '@alran/perplexity':
         specifier: workspace:*
         version: link:../../packages/perplexity
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../../packages/provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../../packages/provider-utils
-      '@ai-sdk/react':
+      '@alran/react':
         specifier: workspace:*
         version: link:../../packages/react
-      '@ai-sdk/rsc':
+      '@alran/rsc':
         specifier: workspace:*
         version: link:../../packages/rsc
-      '@ai-sdk/sandbox-vercel':
+      '@alran/sandbox-vercel':
         specifier: workspace:*
         version: link:../../packages/sandbox-vercel
-      '@ai-sdk/valibot':
+      '@alran/sdk':
+        specifier: workspace:*
+        version: link:../../packages/ai
+      '@alran/valibot':
         specifier: workspace:*
         version: link:../../packages/valibot
-      '@ai-sdk/xai':
+      '@alran/xai':
         specifier: workspace:*
         version: link:../../packages/xai
       '@langfuse/otel':
@@ -414,9 +417,6 @@ importers:
       '@vercel/sandbox':
         specifier: ^3.9.0
         version: 3.9.0
-      ai:
-        specifier: workspace:*
-        version: link:../../packages/ai
       class-variance-authority:
         specifier: ^0.7.1
         version: 0.7.1
@@ -499,238 +499,241 @@ importers:
 
   examples/ai-functions:
     dependencies:
-      '@ai-sdk/alibaba':
+      '@alran/alibaba':
         specifier: workspace:*
         version: link:../../packages/alibaba
-      '@ai-sdk/amazon-bedrock':
+      '@alran/amazon-bedrock':
         specifier: workspace:*
         version: link:../../packages/amazon-bedrock
-      '@ai-sdk/anthropic':
+      '@alran/anthropic':
         specifier: workspace:*
         version: link:../../packages/anthropic
-      '@ai-sdk/anthropic-aws':
+      '@alran/anthropic-aws':
         specifier: workspace:*
         version: link:../../packages/anthropic-aws
-      '@ai-sdk/assemblyai':
+      '@alran/assemblyai':
         specifier: workspace:*
         version: link:../../packages/assemblyai
-      '@ai-sdk/azure':
+      '@alran/azure':
         specifier: workspace:*
         version: link:../../packages/azure
-      '@ai-sdk/baseten':
+      '@alran/baseten':
         specifier: workspace:*
         version: link:../../packages/baseten
-      '@ai-sdk/black-forest-labs':
+      '@alran/black-forest-labs':
         specifier: workspace:*
         version: link:../../packages/black-forest-labs
-      '@ai-sdk/bytedance':
+      '@alran/bytedance':
         specifier: workspace:*
         version: link:../../packages/bytedance
-      '@ai-sdk/cartesia':
+      '@alran/cartesia':
         specifier: workspace:*
         version: link:../../packages/cartesia
-      '@ai-sdk/cerebras':
+      '@alran/cerebras':
         specifier: workspace:*
         version: link:../../packages/cerebras
-      '@ai-sdk/code-mode':
+      '@alran/code-mode':
         specifier: workspace:*
         version: link:../../packages/code-mode
-      '@ai-sdk/cohere':
+      '@alran/cohere':
         specifier: workspace:*
         version: link:../../packages/cohere
-      '@ai-sdk/deepgram':
+      '@alran/deepgram':
         specifier: workspace:*
         version: link:../../packages/deepgram
-      '@ai-sdk/deepinfra':
+      '@alran/deepinfra':
         specifier: workspace:*
         version: link:../../packages/deepinfra
-      '@ai-sdk/deepseek':
+      '@alran/deepseek':
         specifier: workspace:*
         version: link:../../packages/deepseek
-      '@ai-sdk/devtools':
+      '@alran/devtools':
         specifier: workspace:^
         version: link:../../packages/devtools
-      '@ai-sdk/elevenlabs':
+      '@alran/elevenlabs':
         specifier: workspace:*
         version: link:../../packages/elevenlabs
-      '@ai-sdk/fal':
+      '@alran/fal':
         specifier: workspace:*
         version: link:../../packages/fal
-      '@ai-sdk/fireworks':
+      '@alran/fireworks':
         specifier: workspace:*
         version: link:../../packages/fireworks
-      '@ai-sdk/fish-audio':
+      '@alran/fish-audio':
         specifier: workspace:*
         version: link:../../packages/fish-audio
-      '@ai-sdk/gateway':
+      '@alran/gateway':
         specifier: workspace:*
         version: link:../../packages/gateway
-      '@ai-sdk/gladia':
+      '@alran/gladia':
         specifier: workspace:*
         version: link:../../packages/gladia
-      '@ai-sdk/gmicloud':
+      '@alran/gmicloud':
         specifier: workspace:*
         version: link:../../packages/gmicloud
-      '@ai-sdk/google':
+      '@alran/google':
         specifier: workspace:*
         version: link:../../packages/google
-      '@ai-sdk/google-vertex':
+      '@alran/google-vertex':
         specifier: workspace:*
         version: link:../../packages/google-vertex
-      '@ai-sdk/groq':
+      '@alran/groq':
         specifier: workspace:*
         version: link:../../packages/groq
-      '@ai-sdk/harness':
+      '@alran/harness':
         specifier: workspace:*
         version: link:../../packages/harness
-      '@ai-sdk/harness-acp':
+      '@alran/harness-acp':
         specifier: workspace:*
         version: link:../../packages/harness-acp
-      '@ai-sdk/harness-claude-code':
+      '@alran/harness-claude-code':
         specifier: workspace:*
         version: link:../../packages/harness-claude-code
-      '@ai-sdk/harness-cline':
+      '@alran/harness-cline':
         specifier: workspace:*
         version: link:../../packages/harness-cline
-      '@ai-sdk/harness-codex':
+      '@alran/harness-codex':
         specifier: workspace:*
         version: link:../../packages/harness-codex
-      '@ai-sdk/harness-cursor':
+      '@alran/harness-cursor':
         specifier: workspace:*
         version: link:../../packages/harness-cursor
-      '@ai-sdk/harness-deepagents':
+      '@alran/harness-deepagents':
         specifier: workspace:*
         version: link:../../packages/harness-deepagents
-      '@ai-sdk/harness-fx':
+      '@alran/harness-fx':
         specifier: workspace:*
         version: link:../../packages/harness-fx
-      '@ai-sdk/harness-github-copilot':
+      '@alran/harness-github-copilot':
         specifier: workspace:*
         version: link:../../packages/harness-github-copilot
-      '@ai-sdk/harness-grok-build':
+      '@alran/harness-grok-build':
         specifier: workspace:*
         version: link:../../packages/harness-grok-build
-      '@ai-sdk/harness-opencode':
+      '@alran/harness-opencode':
         specifier: workspace:*
         version: link:../../packages/harness-opencode
-      '@ai-sdk/harness-pi':
+      '@alran/harness-pi':
         specifier: workspace:*
         version: link:../../packages/harness-pi
-      '@ai-sdk/heygen':
+      '@alran/heygen':
         specifier: workspace:*
         version: link:../../packages/heygen
-      '@ai-sdk/huggingface':
+      '@alran/huggingface':
         specifier: workspace:*
         version: link:../../packages/huggingface
-      '@ai-sdk/hume':
+      '@alran/hume':
         specifier: workspace:*
         version: link:../../packages/hume
-      '@ai-sdk/klingai':
+      '@alran/klingai':
         specifier: workspace:*
         version: link:../../packages/klingai
-      '@ai-sdk/langchain':
+      '@alran/langchain':
         specifier: workspace:*
         version: link:../../packages/langchain
-      '@ai-sdk/liquid':
+      '@alran/liquid':
         specifier: workspace:*
         version: link:../../packages/liquid
-      '@ai-sdk/luma':
+      '@alran/luma':
         specifier: workspace:*
         version: link:../../packages/luma
-      '@ai-sdk/mcp':
+      '@alran/mcp':
         specifier: workspace:*
         version: link:../../packages/mcp
-      '@ai-sdk/minimax':
+      '@alran/minimax':
         specifier: workspace:*
         version: link:../../packages/minimax
-      '@ai-sdk/mistral':
+      '@alran/mistral':
         specifier: workspace:*
         version: link:../../packages/mistral
-      '@ai-sdk/moonshotai':
+      '@alran/moonshotai':
         specifier: workspace:*
         version: link:../../packages/moonshotai
-      '@ai-sdk/open-responses':
+      '@alran/open-responses':
         specifier: workspace:*
         version: link:../../packages/open-responses
-      '@ai-sdk/openai':
+      '@alran/openai':
         specifier: workspace:*
         version: link:../../packages/openai
-      '@ai-sdk/openai-compatible':
+      '@alran/openai-compatible':
         specifier: workspace:*
         version: link:../../packages/openai-compatible
-      '@ai-sdk/otel':
+      '@alran/otel':
         specifier: workspace:*
         version: link:../../packages/otel
-      '@ai-sdk/parallel':
+      '@alran/parallel':
         specifier: workspace:*
         version: link:../../packages/parallel
-      '@ai-sdk/perplexity':
+      '@alran/perplexity':
         specifier: workspace:*
         version: link:../../packages/perplexity
-      '@ai-sdk/prodia':
+      '@alran/prodia':
         specifier: workspace:*
         version: link:../../packages/prodia
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../../packages/provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../../packages/provider-utils
-      '@ai-sdk/quiverai':
+      '@alran/quiverai':
         specifier: workspace:*
         version: link:../../packages/quiverai
-      '@ai-sdk/replicate':
+      '@alran/replicate':
         specifier: workspace:*
         version: link:../../packages/replicate
-      '@ai-sdk/revai':
+      '@alran/revai':
         specifier: workspace:*
         version: link:../../packages/revai
-      '@ai-sdk/sandbox-just-bash':
+      '@alran/sandbox-just-bash':
         specifier: workspace:*
         version: link:../../packages/sandbox-just-bash
-      '@ai-sdk/sandbox-vercel':
+      '@alran/sandbox-vercel':
         specifier: workspace:*
         version: link:../../packages/sandbox-vercel
-      '@ai-sdk/scaledown':
+      '@alran/scaledown':
         specifier: workspace:*
         version: link:../../packages/scaledown
-      '@ai-sdk/tencent':
+      '@alran/sdk':
+        specifier: workspace:*
+        version: link:../../packages/ai
+      '@alran/tencent':
         specifier: workspace:*
         version: link:../../packages/tencent
-      '@ai-sdk/togetherai':
+      '@alran/togetherai':
         specifier: workspace:*
         version: link:../../packages/togetherai
-      '@ai-sdk/tool-bash':
+      '@alran/tool-bash':
         specifier: workspace:*
         version: link:../../packages/tool-bash
-      '@ai-sdk/tool-web-fetch':
+      '@alran/tool-web-fetch':
         specifier: workspace:*
         version: link:../../packages/tool-web-fetch
-      '@ai-sdk/topaz':
+      '@alran/topaz':
         specifier: workspace:*
         version: link:../../packages/topaz
-      '@ai-sdk/tui':
+      '@alran/tui':
         specifier: workspace:*
         version: link:../../packages/tui
-      '@ai-sdk/typesafe-ai':
+      '@alran/typesafe-ai':
         specifier: workspace:*
         version: link:../../packages/typesafe-ai
-      '@ai-sdk/valibot':
+      '@alran/valibot':
         specifier: workspace:*
         version: link:../../packages/valibot
-      '@ai-sdk/voyage':
+      '@alran/voyage':
         specifier: workspace:*
         version: link:../../packages/voyage
-      '@ai-sdk/workflow':
+      '@alran/workflow':
         specifier: workspace:*
         version: link:../../packages/workflow
-      '@ai-sdk/workflow-harness':
+      '@alran/workflow-harness':
         specifier: workspace:*
         version: link:../../packages/workflow-harness
-      '@ai-sdk/xai':
+      '@alran/xai':
         specifier: workspace:*
         version: link:../../packages/xai
-      '@ai-sdk/zai':
+      '@alran/zai':
         specifier: workspace:*
         version: link:../../packages/zai
       '@anthropic-ai/sdk':
@@ -750,7 +753,7 @@ importers:
         version: 4.6.1(@opentelemetry/api@1.9.1)(@opentelemetry/core@2.11.0(@opentelemetry/api@1.9.1))(@opentelemetry/exporter-trace-otlp-http@0.219.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.7.1(@opentelemetry/api@1.9.1))
       '@langfuse/vercel-ai-sdk':
         specifier: ^5.11.1
-        version: 5.11.1(@opentelemetry/api@1.9.1)(ai@packages+ai)(zod@4.6.7)
+        version: 5.11.1(@opentelemetry/api@1.9.1)(ai@7.0.166(zod@4.6.7))(zod@4.6.7)
       '@opentelemetry/api':
         specifier: 1.9.1
         version: 1.9.1
@@ -778,9 +781,6 @@ importers:
       '@vercel/sandbox':
         specifier: ^3.9.0
         version: 3.9.0
-      ai:
-        specifier: workspace:*
-        version: link:../../packages/ai
       arktype:
         specifier: 2.1.28
         version: 2.1.28
@@ -845,12 +845,15 @@ importers:
 
   examples/angular:
     dependencies:
-      '@ai-sdk/angular':
+      '@alran/angular':
         specifier: workspace:*
         version: link:../../packages/angular
-      '@ai-sdk/openai':
+      '@alran/openai':
         specifier: workspace:*
         version: link:../../packages/openai
+      '@alran/sdk':
+        specifier: workspace:*
+        version: link:../../packages/ai
       '@angular/common':
         specifier: 21.2.24
         version: 21.2.24(@angular/core@21.2.24(@angular/compiler@21.2.24)(rxjs@7.8.2)(zone.js@0.15.1))(rxjs@7.8.2)
@@ -872,9 +875,6 @@ importers:
       '@angular/router':
         specifier: 21.2.25
         version: 21.2.25(@angular/common@21.2.24(@angular/core@21.2.24(@angular/compiler@21.2.24)(rxjs@7.8.2)(zone.js@0.15.1))(rxjs@7.8.2))(@angular/core@21.2.24(@angular/compiler@21.2.24)(rxjs@7.8.2)(zone.js@0.15.1))(@angular/platform-browser@21.2.24(@angular/common@21.2.24(@angular/core@21.2.24(@angular/compiler@21.2.24)(rxjs@7.8.2)(zone.js@0.15.1))(rxjs@7.8.2))(@angular/core@21.2.24(@angular/compiler@21.2.24)(rxjs@7.8.2)(zone.js@0.15.1)))(rxjs@7.8.2)
-      ai:
-        specifier: workspace:*
-        version: link:../../packages/ai
       dotenv:
         specifier: 16.4.5
         version: 16.4.5
@@ -915,10 +915,10 @@ importers:
 
   examples/express:
     dependencies:
-      '@ai-sdk/openai':
+      '@alran/openai':
         specifier: workspace:*
         version: link:../../packages/openai
-      ai:
+      '@alran/sdk':
         specifier: workspace:*
         version: link:../../packages/ai
       dotenv:
@@ -943,10 +943,10 @@ importers:
 
   examples/fastify:
     dependencies:
-      '@ai-sdk/openai':
+      '@alran/openai':
         specifier: workspace:*
         version: link:../../packages/openai
-      ai:
+      '@alran/sdk':
         specifier: workspace:*
         version: link:../../packages/ai
       dotenv:
@@ -968,52 +968,55 @@ importers:
 
   examples/harness-e2e-next:
     dependencies:
-      '@ai-sdk/harness':
+      '@alran/harness':
         specifier: workspace:*
         version: link:../../packages/harness
-      '@ai-sdk/harness-acp':
+      '@alran/harness-acp':
         specifier: workspace:*
         version: link:../../packages/harness-acp
-      '@ai-sdk/harness-claude-code':
+      '@alran/harness-claude-code':
         specifier: workspace:*
         version: link:../../packages/harness-claude-code
-      '@ai-sdk/harness-cline':
+      '@alran/harness-cline':
         specifier: workspace:*
         version: link:../../packages/harness-cline
-      '@ai-sdk/harness-codex':
+      '@alran/harness-codex':
         specifier: workspace:*
         version: link:../../packages/harness-codex
-      '@ai-sdk/harness-cursor':
+      '@alran/harness-cursor':
         specifier: workspace:*
         version: link:../../packages/harness-cursor
-      '@ai-sdk/harness-deepagents':
+      '@alran/harness-deepagents':
         specifier: workspace:*
         version: link:../../packages/harness-deepagents
-      '@ai-sdk/harness-fx':
+      '@alran/harness-fx':
         specifier: workspace:*
         version: link:../../packages/harness-fx
-      '@ai-sdk/harness-github-copilot':
+      '@alran/harness-github-copilot':
         specifier: workspace:*
         version: link:../../packages/harness-github-copilot
-      '@ai-sdk/harness-grok-build':
+      '@alran/harness-grok-build':
         specifier: workspace:*
         version: link:../../packages/harness-grok-build
-      '@ai-sdk/harness-opencode':
+      '@alran/harness-opencode':
         specifier: workspace:*
         version: link:../../packages/harness-opencode
-      '@ai-sdk/harness-pi':
+      '@alran/harness-pi':
         specifier: workspace:*
         version: link:../../packages/harness-pi
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../../packages/provider-utils
-      '@ai-sdk/react':
+      '@alran/react':
         specifier: workspace:*
         version: link:../../packages/react
-      '@ai-sdk/sandbox-vercel':
+      '@alran/sandbox-vercel':
         specifier: workspace:*
         version: link:../../packages/sandbox-vercel
-      '@ai-sdk/workflow-harness':
+      '@alran/sdk':
+        specifier: workspace:*
+        version: link:../../packages/ai
+      '@alran/workflow-harness':
         specifier: workspace:*
         version: link:../../packages/workflow-harness
       '@cline/agents':
@@ -1031,9 +1034,6 @@ importers:
       '@xai-official/grok':
         specifier: 1.0.77
         version: 1.0.77
-      ai:
-        specifier: workspace:*
-        version: link:../../packages/ai
       clsx:
         specifier: ^2.1.1
         version: 2.1.1
@@ -1086,28 +1086,31 @@ importers:
 
   examples/harness-e2e-tui:
     dependencies:
-      '@ai-sdk/harness':
+      '@alran/harness':
         specifier: workspace:*
         version: link:../../packages/harness
-      '@ai-sdk/harness-claude-code':
+      '@alran/harness-claude-code':
         specifier: workspace:*
         version: link:../../packages/harness-claude-code
-      '@ai-sdk/harness-codex':
+      '@alran/harness-codex':
         specifier: workspace:*
         version: link:../../packages/harness-codex
-      '@ai-sdk/harness-deepagents':
+      '@alran/harness-deepagents':
         specifier: workspace:*
         version: link:../../packages/harness-deepagents
-      '@ai-sdk/harness-opencode':
+      '@alran/harness-opencode':
         specifier: workspace:*
         version: link:../../packages/harness-opencode
-      '@ai-sdk/harness-pi':
+      '@alran/harness-pi':
         specifier: workspace:*
         version: link:../../packages/harness-pi
-      '@ai-sdk/sandbox-vercel':
+      '@alran/sandbox-vercel':
         specifier: workspace:*
         version: link:../../packages/sandbox-vercel
-      '@ai-sdk/tui':
+      '@alran/sdk':
+        specifier: workspace:*
+        version: link:../../packages/ai
+      '@alran/tui':
         specifier: workspace:*
         version: link:../../packages/tui
       '@earendil-works/pi-coding-agent':
@@ -1116,9 +1119,6 @@ importers:
       '@vercel/sandbox':
         specifier: ^3.0.0
         version: 3.1.0
-      ai:
-        specifier: workspace:*
-        version: link:../../packages/ai
       dotenv:
         specifier: 16.4.5
         version: 16.4.5
@@ -1138,15 +1138,15 @@ importers:
 
   examples/hono:
     dependencies:
-      '@ai-sdk/openai':
+      '@alran/openai':
         specifier: workspace:*
         version: link:../../packages/openai
+      '@alran/sdk':
+        specifier: workspace:*
+        version: link:../../packages/ai
       '@hono/node-server':
         specifier: 2.1.6
         version: 2.1.6(hono@4.13.16)
-      ai:
-        specifier: workspace:*
-        version: link:../../packages/ai
       dotenv:
         specifier: 16.4.5
         version: 16.4.5
@@ -1166,9 +1166,12 @@ importers:
 
   examples/mcp:
     dependencies:
-      '@ai-sdk/openai':
+      '@alran/openai':
         specifier: workspace:*
         version: link:../../packages/openai
+      '@alran/sdk':
+        specifier: workspace:*
+        version: link:../../packages/ai
       '@modelcontextprotocol/node':
         specifier: ^2.1.0
         version: 2.1.0(@modelcontextprotocol/server@2.3.0)(hono@4.13.16)
@@ -1178,9 +1181,6 @@ importers:
       '@modelcontextprotocol/server':
         specifier: ^2.3.0
         version: 2.3.0
-      ai:
-        specifier: workspace:*
-        version: link:../../packages/ai
       dotenv:
         specifier: 16.4.5
         version: 16.4.5
@@ -1194,7 +1194,7 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
     devDependencies:
-      '@ai-sdk/mcp':
+      '@alran/mcp':
         specifier: workspace:*
         version: link:../../packages/mcp
       '@types/express':
@@ -1212,9 +1212,12 @@ importers:
 
   examples/nest:
     dependencies:
-      '@ai-sdk/openai':
+      '@alran/openai':
         specifier: workspace:*
         version: link:../../packages/openai
+      '@alran/sdk':
+        specifier: workspace:*
+        version: link:../../packages/ai
       '@nestjs/common':
         specifier: ^10.4.22
         version: 10.4.22(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@10.2.2)
@@ -1224,9 +1227,6 @@ importers:
       '@nestjs/platform-express':
         specifier: ^10.4.22
         version: 10.4.22(@nestjs/common@10.4.22(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@10.2.2))(@nestjs/core@11.1.18)(supports-color@10.2.2)
-      ai:
-        specifier: workspace:*
-        version: link:../../packages/ai
       reflect-metadata:
         specifier: ^0.2.2
         version: 0.2.2
@@ -1282,15 +1282,15 @@ importers:
 
   examples/next:
     dependencies:
-      '@ai-sdk/react':
+      '@alran/react':
         specifier: workspace:*
         version: link:../../packages/react
+      '@alran/sdk':
+        specifier: workspace:*
+        version: link:../../packages/ai
       '@vercel/blob':
         specifier: ^0.26.0
         version: 0.26.0
-      ai:
-        specifier: workspace:*
-        version: link:../../packages/ai
       next:
         specifier: ^16.4.6
         version: 16.4.6(@babel/core@7.29.7(supports-color@10.2.2))(@opentelemetry/api@1.9.1)(@playwright/test@1.61.1)(@types/node@22.19.19)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.97.3)
@@ -1337,18 +1337,18 @@ importers:
 
   examples/next-agent:
     dependencies:
-      '@ai-sdk/openai':
+      '@alran/openai':
         specifier: workspace:*
         version: link:../../packages/openai
-      '@ai-sdk/react':
+      '@alran/react':
         specifier: workspace:*
         version: link:../../packages/react
+      '@alran/sdk':
+        specifier: workspace:*
+        version: link:../../packages/ai
       '@vercel/blob':
         specifier: ^0.26.0
         version: 0.26.0
-      ai:
-        specifier: workspace:*
-        version: link:../../packages/ai
       next:
         specifier: ^16.4.6
         version: 16.4.6(@babel/core@7.29.7(supports-color@10.2.2))(@opentelemetry/api@1.9.1)(@playwright/test@1.61.1)(@types/node@22.19.19)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.97.3)
@@ -1392,10 +1392,10 @@ importers:
 
   examples/next-fastapi:
     dependencies:
-      '@ai-sdk/react':
+      '@alran/react':
         specifier: workspace:*
         version: link:../../packages/react
-      ai:
+      '@alran/sdk':
         specifier: workspace:*
         version: link:../../packages/ai
       geist:
@@ -1438,10 +1438,10 @@ importers:
 
   examples/next-google-vertex:
     dependencies:
-      '@ai-sdk/google-vertex':
+      '@alran/google-vertex':
         specifier: workspace:*
         version: link:../../packages/google-vertex
-      ai:
+      '@alran/sdk':
         specifier: workspace:*
         version: link:../../packages/ai
       geist:
@@ -1478,12 +1478,15 @@ importers:
 
   examples/next-langchain:
     dependencies:
-      '@ai-sdk/langchain':
+      '@alran/langchain':
         specifier: workspace:*
         version: link:../../packages/langchain
-      '@ai-sdk/react':
+      '@alran/react':
         specifier: workspace:*
         version: link:../../packages/react
+      '@alran/sdk':
+        specifier: workspace:*
+        version: link:../../packages/ai
       '@langchain/core':
         specifier: ^1.2.3
         version: 1.2.3(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.219.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.11.0(@opentelemetry/api@1.9.1))(openai@7.19.0(@aws-sdk/credential-provider-node@3.972.84)(@smithy/signature-v4@5.7.4)(undici@8.12.3)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)
@@ -1496,9 +1499,6 @@ importers:
       '@langchain/openai':
         specifier: ^1.4.5
         version: 1.4.5(@langchain/core@1.2.3(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.219.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.11.0(@opentelemetry/api@1.9.1))(openai@7.19.0(@aws-sdk/credential-provider-node@3.972.84)(@smithy/signature-v4@5.7.4)(undici@8.12.3)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3))(ws@8.21.3)
-      ai:
-        specifier: workspace:*
-        version: link:../../packages/ai
       langchain:
         specifier: ^1.5.3
         version: 1.5.3(@langchain/core@1.2.3(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.219.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.11.0(@opentelemetry/api@1.9.1))(openai@7.19.0(@aws-sdk/credential-provider-node@3.972.84)(@smithy/signature-v4@5.7.4)(undici@8.12.3)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.219.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.11.0(@opentelemetry/api@1.9.1))(openai@7.19.0(@aws-sdk/credential-provider-node@3.972.84)(@smithy/signature-v4@5.7.4)(undici@8.12.3)(ws@8.21.3)(zod@4.6.7))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(ws@8.21.3)
@@ -1545,18 +1545,18 @@ importers:
 
   examples/next-openai-kasada-bot-protection:
     dependencies:
-      '@ai-sdk/openai':
+      '@alran/openai':
         specifier: workspace:*
         version: link:../../packages/openai
-      '@ai-sdk/react':
+      '@alran/react':
         specifier: workspace:*
         version: link:../../packages/react
+      '@alran/sdk':
+        specifier: workspace:*
+        version: link:../../packages/ai
       '@vercel/functions':
         specifier: ^3.6.0
         version: 3.6.0(@aws-sdk/credential-provider-web-identity@3.972.78)
-      ai:
-        specifier: workspace:*
-        version: link:../../packages/ai
       next:
         specifier: ^16.4.6
         version: 16.4.6(@babel/core@7.29.7(supports-color@10.2.2))(@opentelemetry/api@1.9.1)(@playwright/test@1.61.1)(@types/node@22.19.19)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.97.3)
@@ -1594,13 +1594,13 @@ importers:
 
   examples/next-openai-pages:
     dependencies:
-      '@ai-sdk/openai':
+      '@alran/openai':
         specifier: workspace:*
         version: link:../../packages/openai
-      '@ai-sdk/react':
+      '@alran/react':
         specifier: workspace:*
         version: link:../../packages/react
-      ai:
+      '@alran/sdk':
         specifier: workspace:*
         version: link:../../packages/ai
       next:
@@ -1640,12 +1640,15 @@ importers:
 
   examples/next-openai-telemetry:
     dependencies:
-      '@ai-sdk/openai':
+      '@alran/openai':
         specifier: workspace:*
         version: link:../../packages/openai
-      '@ai-sdk/react':
+      '@alran/react':
         specifier: workspace:*
         version: link:../../packages/react
+      '@alran/sdk':
+        specifier: workspace:*
+        version: link:../../packages/ai
       '@opentelemetry/api-logs':
         specifier: 0.55.0
         version: 0.55.0
@@ -1658,9 +1661,6 @@ importers:
       '@vercel/otel':
         specifier: 1.10.0
         version: 1.10.0(@opentelemetry/api-logs@0.55.0)(@opentelemetry/api@1.9.1)(@opentelemetry/instrumentation@0.52.1(@opentelemetry/api@1.9.1)(supports-color@10.2.2))(@opentelemetry/resources@1.28.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.55.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-metrics@1.30.1(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@1.30.1(@opentelemetry/api@1.9.1))
-      ai:
-        specifier: workspace:*
-        version: link:../../packages/ai
       next:
         specifier: ^16.4.6
         version: 16.4.6(@babel/core@7.29.7(supports-color@10.2.2))(@opentelemetry/api@1.9.1)(@playwright/test@1.61.1)(@types/node@22.19.19)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.97.3)
@@ -1698,12 +1698,15 @@ importers:
 
   examples/next-openai-telemetry-sentry:
     dependencies:
-      '@ai-sdk/openai':
+      '@alran/openai':
         specifier: workspace:*
         version: link:../../packages/openai
-      '@ai-sdk/react':
+      '@alran/react':
         specifier: workspace:*
         version: link:../../packages/react
+      '@alran/sdk':
+        specifier: workspace:*
+        version: link:../../packages/ai
       '@opentelemetry/api-logs':
         specifier: 0.55.0
         version: 0.55.0
@@ -1722,9 +1725,6 @@ importers:
       '@vercel/otel':
         specifier: 1.10.0
         version: 1.10.0(@opentelemetry/api-logs@0.55.0)(@opentelemetry/api@1.9.1)(@opentelemetry/instrumentation@0.52.1(@opentelemetry/api@1.9.1)(supports-color@10.2.2))(@opentelemetry/resources@1.30.1(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.55.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-metrics@1.30.1(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@1.30.1(@opentelemetry/api@1.9.1))
-      ai:
-        specifier: workspace:*
-        version: link:../../packages/ai
       next:
         specifier: ^16.4.6
         version: 16.4.6(@babel/core@7.29.7(supports-color@10.2.2))(@opentelemetry/api@1.9.1)(@playwright/test@1.61.1)(@types/node@22.19.19)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.97.3)
@@ -1762,21 +1762,21 @@ importers:
 
   examples/next-openai-upstash-rate-limits:
     dependencies:
-      '@ai-sdk/openai':
+      '@alran/openai':
         specifier: workspace:*
         version: link:../../packages/openai
-      '@ai-sdk/react':
+      '@alran/react':
         specifier: workspace:*
         version: link:../../packages/react
+      '@alran/sdk':
+        specifier: workspace:*
+        version: link:../../packages/ai
       '@upstash/ratelimit':
         specifier: ^0.4.4
         version: 0.4.4
       '@vercel/kv':
         specifier: ^0.2.4
         version: 0.2.4
-      ai:
-        specifier: workspace:*
-        version: link:../../packages/ai
       next:
         specifier: ^16.4.6
         version: 16.4.6(@babel/core@7.29.7(supports-color@10.2.2))(@opentelemetry/api@1.9.1)(@playwright/test@1.61.1)(@types/node@22.19.19)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.97.3)
@@ -1814,27 +1814,27 @@ importers:
 
   examples/next-workflow:
     dependencies:
-      '@ai-sdk/anthropic':
+      '@alran/anthropic':
         specifier: workspace:*
         version: link:../../packages/anthropic
-      '@ai-sdk/devtools':
+      '@alran/devtools':
         specifier: workspace:*
         version: link:../../packages/devtools
-      '@ai-sdk/fal':
+      '@alran/fal':
         specifier: workspace:*
         version: link:../../packages/fal
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../../packages/provider-utils
-      '@ai-sdk/react':
+      '@alran/react':
         specifier: workspace:*
         version: link:../../packages/react
-      '@ai-sdk/workflow':
-        specifier: workspace:*
-        version: link:../../packages/workflow
-      ai:
+      '@alran/sdk':
         specifier: workspace:*
         version: link:../../packages/ai
+      '@alran/workflow':
+        specifier: workspace:*
+        version: link:../../packages/workflow
       next:
         specifier: ^16.4.6
         version: 16.4.6(@babel/core@7.29.7(supports-color@10.2.2))(@opentelemetry/api@1.9.1)(@playwright/test@1.61.1)(@types/node@22.19.19)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.97.3)
@@ -1875,10 +1875,10 @@ importers:
 
   examples/node-http-server:
     dependencies:
-      '@ai-sdk/openai':
+      '@alran/openai':
         specifier: workspace:*
         version: link:../../packages/openai
-      ai:
+      '@alran/sdk':
         specifier: workspace:*
         version: link:../../packages/ai
       dotenv:
@@ -1900,15 +1900,15 @@ importers:
 
   examples/nuxt-openai:
     dependencies:
-      '@ai-sdk/openai':
+      '@alran/openai':
         specifier: workspace:*
         version: link:../../packages/openai
-      '@ai-sdk/vue':
-        specifier: workspace:*
-        version: link:../../packages/vue
-      ai:
+      '@alran/sdk':
         specifier: workspace:*
         version: link:../../packages/ai
+      '@alran/vue':
+        specifier: workspace:*
+        version: link:../../packages/vue
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -1952,13 +1952,16 @@ importers:
 
   examples/sveltekit-openai:
     devDependencies:
-      '@ai-sdk/openai':
+      '@alran/openai':
         specifier: workspace:*
         version: link:../../packages/openai
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../../packages/provider-utils
-      '@ai-sdk/svelte':
+      '@alran/sdk':
+        specifier: workspace:*
+        version: link:../../packages/ai
+      '@alran/svelte':
         specifier: workspace:*
         version: link:../../packages/svelte
       '@sveltejs/adapter-vercel':
@@ -1973,9 +1976,6 @@ importers:
       '@types/node':
         specifier: 22.19.19
         version: 22.19.19
-      ai:
-        specifier: workspace:*
-        version: link:../../packages/ai
       autoprefixer:
         specifier: ^10.5.0
         version: 10.5.0(postcss@8.5.33)
@@ -2015,50 +2015,50 @@ importers:
 
   examples/xai-tts-demo:
     dependencies:
-      '@ai-sdk/xai':
-        specifier: workspace:*
-        version: link:../../packages/xai
-      ai:
+      '@alran/sdk':
         specifier: workspace:*
         version: link:../../packages/ai
+      '@alran/xai':
+        specifier: workspace:*
+        version: link:../../packages/xai
 
   packages/ai:
     dependencies:
-      '@ai-sdk/gateway':
+      '@alran/gateway':
         specifier: workspace:*
         version: link:../gateway
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/amazon-bedrock':
+      '@alran/amazon-bedrock':
         specifier: workspace:*
         version: link:../amazon-bedrock
-      '@ai-sdk/deepseek':
+      '@alran/deepseek':
         specifier: workspace:*
         version: link:../deepseek
-      '@ai-sdk/google':
+      '@alran/google':
         specifier: workspace:*
         version: link:../google
-      '@ai-sdk/groq':
+      '@alran/groq':
         specifier: workspace:*
         version: link:../groq
-      '@ai-sdk/huggingface':
+      '@alran/huggingface':
         specifier: workspace:*
         version: link:../huggingface
-      '@ai-sdk/moonshotai':
+      '@alran/moonshotai':
         specifier: workspace:*
         version: link:../moonshotai
-      '@ai-sdk/openai':
+      '@alran/openai':
         specifier: workspace:*
         version: link:../openai
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
-      '@ai-sdk/xai':
+      '@alran/xai':
         specifier: workspace:*
         version: link:../xai
       '@edge-runtime/vm':
@@ -2100,14 +2100,14 @@ importers:
 
   packages/alibaba:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -2131,16 +2131,16 @@ importers:
 
   packages/amazon-bedrock:
     dependencies:
-      '@ai-sdk/anthropic':
+      '@alran/anthropic':
         specifier: workspace:*
         version: link:../anthropic
-      '@ai-sdk/openai':
+      '@alran/openai':
         specifier: workspace:*
         version: link:../openai
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
       '@smithy/eventstream-codec':
@@ -2153,7 +2153,7 @@ importers:
         specifier: ^1.0.20
         version: 1.0.20
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -2177,17 +2177,17 @@ importers:
 
   packages/angular:
     dependencies:
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
+      '@alran/sdk':
+        specifier: workspace:*
+        version: link:../ai
       '@angular/core':
         specifier: '>=16.0.0'
         version: 21.2.24(@angular/compiler@21.2.24)(rxjs@7.8.2)(zone.js@0.15.1)
-      ai:
-        specifier: workspace:*
-        version: link:../ai
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -2217,14 +2217,14 @@ importers:
 
   packages/anthropic:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -2248,20 +2248,20 @@ importers:
 
   packages/anthropic-aws:
     dependencies:
-      '@ai-sdk/anthropic':
+      '@alran/anthropic':
         specifier: workspace:*
         version: link:../anthropic
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
       aws4fetch:
         specifier: ^1.0.20
         version: 1.0.20
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -2285,14 +2285,14 @@ importers:
 
   packages/assemblyai:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -2316,20 +2316,23 @@ importers:
 
   packages/azure:
     dependencies:
-      '@ai-sdk/deepseek':
+      '@alran/deepseek':
         specifier: workspace:*
         version: link:../deepseek
-      '@ai-sdk/openai':
+      '@alran/openai':
         specifier: workspace:*
         version: link:../openai
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/sdk':
+        specifier: workspace:*
+        version: link:../ai
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -2341,9 +2344,6 @@ importers:
       '@vercel/ai-tsdown-config':
         specifier: workspace:*
         version: link:../../tools/tsdown-config
-      ai:
-        specifier: workspace:*
-        version: link:../ai
       tsdown:
         specifier: ^0.23.0
         version: 0.23.0(@vue/language-core@3.3.11)(publint@0.3.21)(tsx@4.23.12)(typescript@6.0.3)
@@ -2356,17 +2356,17 @@ importers:
 
   packages/baseten:
     dependencies:
-      '@ai-sdk/openai-compatible':
+      '@alran/openai-compatible':
         specifier: workspace:*
         version: link:../openai-compatible
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -2390,14 +2390,14 @@ importers:
 
   packages/black-forest-labs:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -2421,14 +2421,14 @@ importers:
 
   packages/bytedance:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -2452,14 +2452,14 @@ importers:
 
   packages/cartesia:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -2483,13 +2483,13 @@ importers:
 
   packages/cerebras:
     dependencies:
-      '@ai-sdk/openai-compatible':
+      '@alran/openai-compatible':
         specifier: workspace:*
         version: link:../openai-compatible
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
@@ -2518,6 +2518,9 @@ importers:
         specifier: ^2.1.8
         version: 2.1.8(typescript@6.0.3)
     devDependencies:
+      '@alran/sdk':
+        specifier: workspace:*
+        version: link:../ai
       '@types/node':
         specifier: 22.19.19
         version: 22.19.19
@@ -2527,9 +2530,6 @@ importers:
       '@vercel/ai-tsdown-config':
         specifier: workspace:*
         version: link:../../tools/tsdown-config
-      ai:
-        specifier: workspace:*
-        version: link:../ai
       tsdown:
         specifier: ^0.23.0
         version: 0.23.0(@vue/language-core@3.3.11)(publint@0.3.21)(tsx@4.23.12)(typescript@6.0.3)
@@ -2555,6 +2555,9 @@ importers:
         specifier: ^17.3.0
         version: 17.3.0(@babel/preset-env@7.29.2(@babel/core@7.29.0(supports-color@10.2.2))(supports-color@10.2.2))(supports-color@10.2.2)
     devDependencies:
+      '@alran/sdk':
+        specifier: workspace:*
+        version: link:../ai
       '@types/cli-progress':
         specifier: ^3.11.6
         version: 3.11.6
@@ -2576,9 +2579,6 @@ importers:
       '@vercel/ai-tsdown-config':
         specifier: workspace:*
         version: link:../../tools/tsdown-config
-      ai:
-        specifier: workspace:*
-        version: link:../ai
       msw:
         specifier: 2.6.4
         version: 2.6.4(@types/node@22.19.19)(typescript@6.0.3)
@@ -2597,14 +2597,14 @@ importers:
 
   packages/cohere:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -2628,14 +2628,14 @@ importers:
 
   packages/deepgram:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -2659,17 +2659,17 @@ importers:
 
   packages/deepinfra:
     dependencies:
-      '@ai-sdk/openai-compatible':
+      '@alran/openai-compatible':
         specifier: workspace:*
         version: link:../openai-compatible
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -2693,14 +2693,14 @@ importers:
 
   packages/deepseek:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -2724,15 +2724,15 @@ importers:
 
   packages/devtools:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
+      '@alran/sdk':
+        specifier: workspace:*
+        version: link:../ai
       '@hono/node-server':
         specifier: ^2.1.6
         version: 2.1.6(hono@4.13.16)
-      ai:
-        specifier: workspace:*
-        version: link:../ai
       hono:
         specifier: ^4.13.16
         version: 4.13.16
@@ -2824,14 +2824,14 @@ importers:
 
   packages/elevenlabs:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -2855,14 +2855,14 @@ importers:
 
   packages/fal:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -2886,17 +2886,17 @@ importers:
 
   packages/fireworks:
     dependencies:
-      '@ai-sdk/openai-compatible':
+      '@alran/openai-compatible':
         specifier: workspace:*
         version: link:../openai-compatible
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -2920,14 +2920,14 @@ importers:
 
   packages/fish-audio:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -2951,17 +2951,17 @@ importers:
 
   packages/gateway:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
       '@vercel/oidc':
         specifier: 3.2.0
         version: 3.2.0
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -2988,14 +2988,14 @@ importers:
 
   packages/gladia:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -3019,13 +3019,13 @@ importers:
 
   packages/gmicloud:
     dependencies:
-      '@ai-sdk/openai-compatible':
+      '@alran/openai-compatible':
         specifier: workspace:*
         version: link:../openai-compatible
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
@@ -3050,14 +3050,14 @@ importers:
 
   packages/google:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -3081,26 +3081,26 @@ importers:
 
   packages/google-vertex:
     dependencies:
-      '@ai-sdk/anthropic':
+      '@alran/anthropic':
         specifier: workspace:*
         version: link:../anthropic
-      '@ai-sdk/google':
+      '@alran/google':
         specifier: workspace:*
         version: link:../google
-      '@ai-sdk/openai-compatible':
+      '@alran/openai-compatible':
         specifier: workspace:*
         version: link:../openai-compatible
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
       google-auth-library:
         specifier: ^11.3.1
         version: 11.3.1(supports-color@10.2.2)
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -3124,14 +3124,14 @@ importers:
 
   packages/groq:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -3155,17 +3155,17 @@ importers:
 
   packages/harness:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
-      ai:
+      '@alran/sdk':
         specifier: workspace:*
         version: link:../ai
     devDependencies:
-      '@ai-sdk/otel':
+      '@alran/otel':
         specifier: workspace:*
         version: link:../otel
       '@opentelemetry/sdk-trace-base':
@@ -3198,10 +3198,10 @@ importers:
 
   packages/harness-acp:
     dependencies:
-      '@ai-sdk/harness':
+      '@alran/harness':
         specifier: workspace:*
         version: link:../harness
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
       ws:
@@ -3238,13 +3238,13 @@ importers:
 
   packages/harness-claude-code:
     dependencies:
-      '@ai-sdk/harness':
+      '@alran/harness':
         specifier: workspace:*
         version: link:../harness
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
       ws:
@@ -3281,13 +3281,13 @@ importers:
 
   packages/harness-cline:
     dependencies:
-      '@ai-sdk/harness':
+      '@alran/harness':
         specifier: workspace:*
         version: link:../harness
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
       '@cline/agents':
@@ -3318,13 +3318,13 @@ importers:
 
   packages/harness-codex:
     dependencies:
-      '@ai-sdk/harness':
+      '@alran/harness':
         specifier: workspace:*
         version: link:../harness
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
       ws:
@@ -3358,16 +3358,16 @@ importers:
 
   packages/harness-cursor:
     dependencies:
-      '@ai-sdk/harness':
+      '@alran/harness':
         specifier: workspace:*
         version: link:../harness
-      '@ai-sdk/harness-acp':
+      '@alran/harness-acp':
         specifier: workspace:*
         version: link:../harness-acp
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
@@ -3392,10 +3392,10 @@ importers:
 
   packages/harness-deepagents:
     dependencies:
-      '@ai-sdk/harness':
+      '@alran/harness':
         specifier: workspace:*
         version: link:../harness
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
       ws:
@@ -3450,16 +3450,16 @@ importers:
 
   packages/harness-fx:
     dependencies:
-      '@ai-sdk/harness':
+      '@alran/harness':
         specifier: workspace:*
         version: link:../harness
-      '@ai-sdk/mcp':
+      '@alran/mcp':
         specifier: workspace:*
         version: link:../mcp
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
       libfx:
@@ -3490,16 +3490,16 @@ importers:
 
   packages/harness-github-copilot:
     dependencies:
-      '@ai-sdk/harness':
+      '@alran/harness':
         specifier: workspace:*
         version: link:../harness
-      '@ai-sdk/harness-acp':
+      '@alran/harness-acp':
         specifier: workspace:*
         version: link:../harness-acp
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
       jsonc-parser:
@@ -3530,16 +3530,16 @@ importers:
 
   packages/harness-grok-build:
     dependencies:
-      '@ai-sdk/harness':
+      '@alran/harness':
         specifier: workspace:*
         version: link:../harness
-      '@ai-sdk/harness-acp':
+      '@alran/harness-acp':
         specifier: workspace:*
         version: link:../harness-acp
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
       '@iarna/toml':
@@ -3570,13 +3570,13 @@ importers:
 
   packages/harness-opencode:
     dependencies:
-      '@ai-sdk/harness':
+      '@alran/harness':
         specifier: workspace:*
         version: link:../harness
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
       ws:
@@ -3616,10 +3616,10 @@ importers:
 
   packages/harness-pi:
     dependencies:
-      '@ai-sdk/harness':
+      '@alran/harness':
         specifier: workspace:*
         version: link:../harness
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
       '@earendil-works/pi-coding-agent':
@@ -3629,7 +3629,7 @@ importers:
         specifier: ^1.1.38
         version: 1.2.2
     devDependencies:
-      '@ai-sdk/sandbox-just-bash':
+      '@alran/sandbox-just-bash':
         specifier: workspace:*
         version: link:../sandbox-just-bash
       '@types/node':
@@ -3653,14 +3653,14 @@ importers:
 
   packages/heygen:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -3684,17 +3684,17 @@ importers:
 
   packages/huggingface:
     dependencies:
-      '@ai-sdk/openai-compatible':
+      '@alran/openai-compatible':
         specifier: workspace:*
         version: link:../openai-compatible
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -3718,14 +3718,14 @@ importers:
 
   packages/hume:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -3749,14 +3749,14 @@ importers:
 
   packages/klingai:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -3780,10 +3780,10 @@ importers:
 
   packages/langchain:
     dependencies:
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
-      ai:
+      '@alran/sdk':
         specifier: workspace:*
         version: link:../ai
     devDependencies:
@@ -3811,10 +3811,10 @@ importers:
 
   packages/liquid:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
@@ -3839,7 +3839,7 @@ importers:
 
   packages/llamaindex:
     dependencies:
-      ai:
+      '@alran/sdk':
         specifier: workspace:*
         version: link:../ai
     devDependencies:
@@ -3861,14 +3861,14 @@ importers:
 
   packages/luma:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -3892,10 +3892,10 @@ importers:
 
   packages/mcp:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
       cross-spawn:
@@ -3905,7 +3905,7 @@ importers:
         specifier: ^5.0.1
         version: 5.0.1
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/cross-spawn':
@@ -3935,17 +3935,17 @@ importers:
 
   packages/minimax:
     dependencies:
-      '@ai-sdk/anthropic':
+      '@alran/anthropic':
         specifier: workspace:*
         version: link:../anthropic
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -3969,14 +3969,14 @@ importers:
 
   packages/mistral:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -4003,14 +4003,14 @@ importers:
 
   packages/moonshotai:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -4034,14 +4034,14 @@ importers:
 
   packages/open-responses:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -4065,14 +4065,14 @@ importers:
 
   packages/openai:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -4096,14 +4096,14 @@ importers:
 
   packages/openai-compatible:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -4127,17 +4127,17 @@ importers:
 
   packages/otel:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
+      '@alran/sdk':
+        specifier: workspace:*
+        version: link:../ai
       '@opentelemetry/api':
         specifier: 1.9.1
         version: 1.9.1
-      ai:
-        specifier: workspace:*
-        version: link:../ai
     devDependencies:
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
       '@opentelemetry/sdk-metrics':
@@ -4167,14 +4167,14 @@ importers:
 
   packages/parallel:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@edge-runtime/vm':
@@ -4201,14 +4201,14 @@ importers:
 
   packages/perplexity:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -4232,10 +4232,10 @@ importers:
 
   packages/policy-opa:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
       '@open-policy-agent/opa':
@@ -4245,6 +4245,9 @@ importers:
         specifier: ^1.0.0
         version: 1.10.0
     devDependencies:
+      '@alran/sdk':
+        specifier: workspace:*
+        version: link:../ai
       '@types/node':
         specifier: 22.19.19
         version: 22.19.19
@@ -4254,9 +4257,6 @@ importers:
       '@vercel/ai-tsdown-config':
         specifier: workspace:*
         version: link:../../tools/tsdown-config
-      ai:
-        specifier: workspace:*
-        version: link:../ai
       tsdown:
         specifier: ^0.23.0
         version: 0.23.0(@vue/language-core@3.3.11)(publint@0.3.21)(tsx@4.23.12)(typescript@6.0.3)
@@ -4266,14 +4266,14 @@ importers:
 
   packages/prodia:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -4322,7 +4322,7 @@ importers:
 
   packages/provider-utils:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
       '@standard-schema/spec':
@@ -4359,17 +4359,20 @@ importers:
 
   packages/quiverai:
     dependencies:
-      '@ai-sdk/open-responses':
+      '@alran/open-responses':
         specifier: workspace:*
         version: link:../open-responses
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/sdk':
+        specifier: workspace:*
+        version: link:../ai
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -4381,9 +4384,6 @@ importers:
       '@vercel/ai-tsdown-config':
         specifier: workspace:*
         version: link:../../tools/tsdown-config
-      ai:
-        specifier: workspace:*
-        version: link:../ai
       tsdown:
         specifier: ^0.23.0
         version: 0.23.0(@vue/language-core@3.3.11)(publint@0.3.21)(tsx@4.23.12)(typescript@6.0.3)
@@ -4396,16 +4396,16 @@ importers:
 
   packages/react:
     dependencies:
-      '@ai-sdk/mcp':
+      '@alran/mcp':
         specifier: workspace:*
         version: link:../mcp
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
-      ai:
+      '@alran/sdk':
         specifier: workspace:*
         version: link:../ai
       swr:
@@ -4415,7 +4415,7 @@ importers:
         specifier: 2.1.0
         version: 2.1.0
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@testing-library/jest-dom':
@@ -4469,14 +4469,14 @@ importers:
 
   packages/replicate:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -4500,14 +4500,14 @@ importers:
 
   packages/revai:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -4531,13 +4531,13 @@ importers:
 
   packages/rsc:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
-      ai:
+      '@alran/sdk':
         specifier: workspace:*
         version: link:../ai
       jsondiffpatch:
@@ -4598,10 +4598,10 @@ importers:
 
   packages/rsc/tests/e2e/next-server:
     dependencies:
-      '@ai-sdk/rsc':
+      '@alran/rsc':
         specifier: workspace:*
         version: link:../../..
-      ai:
+      '@alran/sdk':
         specifier: workspace:*
         version: link:../../../../ai
       next:
@@ -4616,10 +4616,10 @@ importers:
 
   packages/sandbox-just-bash:
     dependencies:
-      '@ai-sdk/harness':
+      '@alran/harness':
         specifier: workspace:*
         version: link:../harness
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
       just-bash:
@@ -4644,10 +4644,10 @@ importers:
 
   packages/sandbox-vercel:
     dependencies:
-      '@ai-sdk/harness':
+      '@alran/harness':
         specifier: workspace:*
         version: link:../harness
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
       '@vercel/sandbox':
@@ -4672,14 +4672,14 @@ importers:
 
   packages/scaledown:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@edge-runtime/vm':
@@ -4706,14 +4706,14 @@ importers:
 
   packages/svelte:
     dependencies:
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
-      ai:
+      '@alran/sdk':
         specifier: workspace:*
         version: link:../ai
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@sveltejs/package':
@@ -4761,17 +4761,17 @@ importers:
 
   packages/tencent:
     dependencies:
-      '@ai-sdk/openai-compatible':
+      '@alran/openai-compatible':
         specifier: workspace:*
         version: link:../openai-compatible
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -4817,17 +4817,17 @@ importers:
 
   packages/togetherai:
     dependencies:
-      '@ai-sdk/openai-compatible':
+      '@alran/openai-compatible':
         specifier: workspace:*
         version: link:../openai-compatible
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -4855,12 +4855,15 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
     devDependencies:
-      '@ai-sdk/sandbox-just-bash':
+      '@alran/sandbox-just-bash':
         specifier: workspace:*
         version: link:../sandbox-just-bash
-      '@ai-sdk/sandbox-vercel':
+      '@alran/sandbox-vercel':
         specifier: workspace:*
         version: link:../sandbox-vercel
+      '@alran/sdk':
+        specifier: workspace:*
+        version: link:../ai
       '@types/node':
         specifier: 22.19.19
         version: 22.19.19
@@ -4870,9 +4873,6 @@ importers:
       '@vercel/ai-tsdown-config':
         specifier: workspace:*
         version: link:../../tools/tsdown-config
-      ai:
-        specifier: workspace:*
-        version: link:../ai
       tsdown:
         specifier: ^0.23.0
         version: 0.23.0(@vue/language-core@3.3.11)(publint@0.3.21)(tsx@4.23.12)(typescript@6.0.3)
@@ -4882,7 +4882,7 @@ importers:
 
   packages/tool-web-fetch:
     dependencies:
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
       defuddle:
@@ -4895,6 +4895,9 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
     devDependencies:
+      '@alran/sdk':
+        specifier: workspace:*
+        version: link:../ai
       '@types/node':
         specifier: 22.19.19
         version: 22.19.19
@@ -4904,9 +4907,6 @@ importers:
       '@vercel/ai-tsdown-config':
         specifier: workspace:*
         version: link:../../tools/tsdown-config
-      ai:
-        specifier: workspace:*
-        version: link:../ai
       tsdown:
         specifier: ^0.23.0
         version: 0.23.0(@vue/language-core@3.3.11)(publint@0.3.21)(tsx@4.23.12)(typescript@6.0.3)
@@ -4916,14 +4916,14 @@ importers:
 
   packages/topaz:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -4947,11 +4947,11 @@ importers:
 
   packages/tui:
     dependencies:
-      ai:
+      '@alran/sdk':
         specifier: workspace:*
         version: link:../ai
     devDependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
       '@types/node':
@@ -4978,14 +4978,14 @@ importers:
 
   packages/typesafe-ai:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@edge-runtime/vm':
@@ -5012,7 +5012,7 @@ importers:
 
   packages/valibot:
     dependencies:
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
@@ -5040,14 +5040,14 @@ importers:
 
   packages/voyage:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -5071,10 +5071,10 @@ importers:
 
   packages/vue:
     dependencies:
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
-      ai:
+      '@alran/sdk':
         specifier: workspace:*
         version: link:../ai
       swrv:
@@ -5084,7 +5084,7 @@ importers:
         specifier: ^3.3.4
         version: 3.5.46(typescript@6.0.3)
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@testing-library/jest-dom':
@@ -5129,20 +5129,20 @@ importers:
 
   packages/workflow:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
-      ai:
+      '@alran/sdk':
         specifier: workspace:*
         version: link:../ai
       ajv:
         specifier: ^8.20.0
         version: 8.20.0
     devDependencies:
-      '@ai-sdk/otel':
+      '@alran/otel':
         specifier: workspace:*
         version: link:../otel
       '@opentelemetry/api':
@@ -5181,10 +5181,13 @@ importers:
 
   packages/workflow-harness:
     dependencies:
-      '@ai-sdk/harness':
+      '@alran/harness':
         specifier: workspace:*
         version: link:../harness
     devDependencies:
+      '@alran/sdk':
+        specifier: workspace:*
+        version: link:../ai
       '@types/node':
         specifier: 22.19.19
         version: 22.19.19
@@ -5194,9 +5197,6 @@ importers:
       '@vercel/ai-tsdown-config':
         specifier: workspace:*
         version: link:../../tools/tsdown-config
-      ai:
-        specifier: workspace:*
-        version: link:../ai
       tsdown:
         specifier: ^0.23.0
         version: 0.23.0(@vue/language-core@3.3.11)(publint@0.3.21)(tsx@4.23.12)(typescript@6.0.3)
@@ -5209,14 +5209,14 @@ importers:
 
   packages/xai:
     dependencies:
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
-      '@ai-sdk/test-server':
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../test-server
       '@types/node':
@@ -5240,13 +5240,13 @@ importers:
 
   packages/zai:
     dependencies:
-      '@ai-sdk/openai-compatible':
+      '@alran/openai-compatible':
         specifier: workspace:*
         version: link:../openai-compatible
-      '@ai-sdk/provider':
+      '@alran/provider':
         specifier: workspace:*
         version: link:../provider
-      '@ai-sdk/provider-utils':
+      '@alran/provider-utils':
         specifier: workspace:*
         version: link:../provider-utils
     devDependencies:
@@ -5280,10 +5280,10 @@ importers:
 
   tools/bundler-tests:
     devDependencies:
-      '@ai-sdk/openai':
+      '@alran/openai':
         specifier: workspace:*
         version: link:../../packages/openai
-      ai:
+      '@alran/sdk':
         specifier: workspace:*
         version: link:../../packages/ai
 
@@ -5298,13 +5298,16 @@ importers:
 
   tools/integration-tests:
     devDependencies:
-      '@ai-sdk/google-vertex':
+      '@alran/google-vertex':
         specifier: workspace:*
         version: link:../../packages/google-vertex
-      '@ai-sdk/open-responses':
+      '@alran/open-responses':
         specifier: workspace:*
         version: link:../../packages/open-responses
-      '@ai-sdk/test-server':
+      '@alran/sdk':
+        specifier: workspace:*
+        version: link:../../packages/ai
+      '@alran/test-server':
         specifier: workspace:*
         version: link:../../packages/test-server
       '@edge-runtime/vm':
@@ -5316,9 +5319,6 @@ importers:
       '@vercel/ai-tsconfig':
         specifier: workspace:*
         version: link:../tsconfig
-      ai:
-        specifier: workspace:*
-        version: link:../../packages/ai
       typescript:
         specifier: 6.0.3
         version: 6.0.3
@@ -5347,19 +5347,19 @@ importers:
 
   tools/load-time:
     devDependencies:
-      '@ai-sdk/anthropic':
+      '@alran/anthropic':
         specifier: workspace:*
         version: link:../../packages/anthropic
-      '@ai-sdk/google':
+      '@alran/google':
         specifier: workspace:*
         version: link:../../packages/google
-      '@ai-sdk/openai':
+      '@alran/openai':
         specifier: workspace:*
         version: link:../../packages/openai
-      '@ai-sdk/openai-compatible':
+      '@alran/openai-compatible':
         specifier: workspace:*
         version: link:../../packages/openai-compatible
-      ai:
+      '@alran/sdk':
         specifier: workspace:*
         version: link:../../packages/ai
 
@@ -30839,12 +30839,12 @@ snapshots:
       '@langfuse/core': 5.3.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/api': 1.9.1
 
-  '@langfuse/vercel-ai-sdk@5.11.1(@opentelemetry/api@1.9.1)(ai@packages+ai)(zod@4.6.7)':
+  '@langfuse/vercel-ai-sdk@5.11.1(@opentelemetry/api@1.9.1)(ai@7.0.166(zod@4.6.7))(zod@4.6.7)':
     dependencies:
       '@ai-sdk/otel': 1.0.107(zod@4.6.7)
       '@langfuse/core': 5.11.1(@opentelemetry/api@1.9.1)
       '@opentelemetry/api': 1.9.1
-      ai: link:packages/ai
+      ai: 7.0.166(zod@4.6.7)
     transitivePeerDependencies:
       - zod
 

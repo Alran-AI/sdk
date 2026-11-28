@@ -1,5 +1,5 @@
-import type { HarnessV1StreamPart } from '@ai-sdk/harness';
-import { createJustBashNetworkSandboxSession } from '@ai-sdk/sandbox-just-bash';
+import type { HarnessV1StreamPart } from '@alran/harness';
+import { createJustBashNetworkSandboxSession } from '@alran/sandbox-just-bash';
 import { describe, expect, it } from 'vitest';
 import { piResumeStateSchema } from './pi-resume-state';
 import {

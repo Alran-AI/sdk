@@ -2,7 +2,7 @@ import {
   NoSuchModelError,
   type Experimental_DecisionModelV4 as DecisionModelV4,
   type ProviderV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolveWith,
   type Resolvable,
@@ -11,7 +11,7 @@ import {
   withoutTrailingSlash,
   withUserAgentSuffix,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   DecisionTypeSafeAiModel,
   type TypeSafeAiDecisionModelId,

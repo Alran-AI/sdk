@@ -1,7 +1,7 @@
 'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 import { ChatContainer } from '../../components/chat-container';
 import type { CustomDataMessage } from '../types';
 

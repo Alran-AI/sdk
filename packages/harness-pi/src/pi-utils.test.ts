@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { HarnessCapabilityUnsupportedError } from '@ai-sdk/harness';
+import { HarnessCapabilityUnsupportedError } from '@alran/harness';
 import {
   extractPiPromptContent,
   frameInstructions,

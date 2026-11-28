@@ -1,6 +1,6 @@
-import { streamText, tool } from 'ai';
+import { streamText, tool } from '@alran/sdk';
 import { z } from 'zod';
-import { mistral, type MistralLanguageModelChatOptions } from '@ai-sdk/mistral';
+import { mistral, type MistralLanguageModelChatOptions } from '@alran/mistral';
 import { run } from '../../lib/run';
 
 run(async () => {

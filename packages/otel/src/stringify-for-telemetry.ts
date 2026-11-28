@@ -1,13 +1,13 @@
 import type {
   LanguageModelV4Message,
   LanguageModelV4Prompt,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   convertDataContentToBase64String,
   type Experimental_DecisionState as DecisionState,
   type Experimental_DecisionStatePart as DecisionStatePart,
   type FilePart,
-} from 'ai';
+} from '@alran/sdk';
 
 /**
  * Helper utility to serialize prompt content for OpenTelemetry tracing.

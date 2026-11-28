@@ -20,7 +20,7 @@ import {
   type Experimental_SandboxSpawnOptionsWithStdin as SpawnOptionsWithStdin,
   type Experimental_SandboxSpawnOptionsWithoutStdin as SpawnOptionsWithoutStdin,
   type Experimental_WritableSandboxProcess as WritableSandboxProcess,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { Sandbox, Command } from '@vercel/sandbox';
 
 // Distinct from the exit codes bash and coreutils use for their own errors.

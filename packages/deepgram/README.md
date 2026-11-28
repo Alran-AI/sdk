@@ -8,7 +8,7 @@ contains transcription model support for the Deepgram transcription API and spee
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/deepgram
+npm i ai @alran/deepgram
 ```
 
 ## Skill for Coding Agents
@@ -22,13 +22,13 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { deepgram } from '@ai-sdk/deepgram';
-import { transcribe } from 'ai';
+import { deepgram } from '@alran/deepgram';
+import { transcribe } from '@alran/sdk';
 
 const { text } = await transcribe({
   model: deepgram.transcription('nova-3'),
   audio: new URL(
-    'https://github.com/vercel/ai/raw/refs/heads/main/examples/ai-functions/data/galileo.mp3',
+    'https://github.com/Alran-AI/sdk/raw/refs/heads/main/examples/ai-functions/data/galileo.mp3',
   ),
 });
 ```

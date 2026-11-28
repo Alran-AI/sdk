@@ -1,5 +1,5 @@
-import { alibaba } from '@ai-sdk/alibaba';
-import { isStepCount, streamText, tool } from 'ai';
+import { alibaba } from '@alran/alibaba';
+import { isStepCount, streamText, tool } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

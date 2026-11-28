@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it, vi } from 'vitest';
 import { createFxTransport, parseFxEvent } from './fx-transport';
 import type { FxTurnState } from './fx-resume-state';
-import { secureJsonParse } from '@ai-sdk/provider-utils';
+import { secureJsonParse } from '@alran/provider-utils';
 
 const fixture = readFileSync(
   new URL('./__fixtures__/gateway-0.sse.txt', import.meta.url),

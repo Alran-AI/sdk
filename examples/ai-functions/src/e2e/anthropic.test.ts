@@ -1,7 +1,7 @@
 import 'dotenv/config';
 import { expect } from 'vitest';
-import { anthropic as provider } from '@ai-sdk/anthropic';
-import type { APICallError } from 'ai';
+import { anthropic as provider } from '@alran/anthropic';
+import type { APICallError } from '@alran/sdk';
 import {
   createFeatureTestSuite,
   createLanguageModelWithCapabilities,

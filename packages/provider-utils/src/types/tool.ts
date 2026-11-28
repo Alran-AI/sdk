@@ -1,4 +1,4 @@
-import type { JSONValue, JSONObject } from '@ai-sdk/provider';
+import type { JSONValue, JSONObject } from '@alran/provider';
 import type { FlexibleSchema } from '../schema';
 import type { ToolResultOutput } from './content-part';
 import type { Context } from './context';

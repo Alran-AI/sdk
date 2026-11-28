@@ -1,10 +1,10 @@
-import { azure } from '@ai-sdk/azure';
+import { azure } from '@alran/azure';
 import {
   generateText,
   isStepCount,
   type ModelMessage,
   type ToolApprovalResponse,
-} from 'ai';
+} from '@alran/sdk';
 import * as readline from 'node:readline/promises';
 import { executeShellCommand } from '../../lib/shell-executor';
 import { run } from '../../lib/run';

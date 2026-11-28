@@ -1,5 +1,5 @@
-import { quiverai, type QuiverAILanguageModelOptions } from '@ai-sdk/quiverai';
-import { generateText, isStepCount, tool } from 'ai';
+import { quiverai, type QuiverAILanguageModelOptions } from '@alran/quiverai';
+import { generateText, isStepCount, tool } from '@alran/sdk';
 import { z } from 'zod';
 import { presentImages } from '../../lib/present-image';
 import { run } from '../../lib/run';

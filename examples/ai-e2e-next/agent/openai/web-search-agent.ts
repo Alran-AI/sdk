@@ -1,8 +1,8 @@
 import {
   openai,
   type OpenAILanguageModelResponsesOptions,
-} from '@ai-sdk/openai';
-import { ToolLoopAgent, type InferAgentUIMessage } from 'ai';
+} from '@alran/openai';
+import { ToolLoopAgent, type InferAgentUIMessage } from '@alran/sdk';
 export const openaiWebSearchAgent = new ToolLoopAgent({
   model: openai('gpt-6-luna'),
   tools: {

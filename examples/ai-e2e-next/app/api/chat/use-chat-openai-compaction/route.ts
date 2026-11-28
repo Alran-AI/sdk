@@ -1,5 +1,5 @@
 import { openaiCompactionAgent } from '@/agent/openai/compaction-agent';
-import { createAgentUIStreamResponse } from 'ai';
+import { createAgentUIStreamResponse } from '@alran/sdk';
 
 export const maxDuration = 60;
 

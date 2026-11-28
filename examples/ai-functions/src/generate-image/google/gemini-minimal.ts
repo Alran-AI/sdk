@@ -1,5 +1,5 @@
-import { google } from '@ai-sdk/google';
-import { generateImage } from 'ai';
+import { google } from '@alran/google';
+import { generateImage } from '@alran/sdk';
 import { run } from '../../lib/run';
 import { presentImages } from '../../lib/present-image';
 

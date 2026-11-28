@@ -1,11 +1,11 @@
-# @ai-sdk/alibaba
+# @alran/alibaba
 
 ## 2.0.95
 
 ### Patch Changes
 
 - Updated dependencies [80d778a]
-  - @ai-sdk/provider-utils@5.0.85
+  - @alran/provider-utils@5.0.85
 
 ## 2.0.94
 
@@ -13,14 +13,14 @@
 
 - 6ac3b8e: refactor(alibaba): declare model capabilities per model ID
 - Updated dependencies [aa7cb79]
-  - @ai-sdk/provider-utils@5.0.84
+  - @alran/provider-utils@5.0.84
 
 ## 2.0.93
 
 ### Patch Changes
 
 - Updated dependencies [1d2c2ff]
-  - @ai-sdk/provider-utils@5.0.83
+  - @alran/provider-utils@5.0.83
 
 ## 2.0.92
 
@@ -29,8 +29,8 @@
 - Updated dependencies [10ff0b1]
 - Updated dependencies [e878ab3]
 - Updated dependencies [d99098a]
-  - @ai-sdk/provider@4.0.39
-  - @ai-sdk/provider-utils@5.0.82
+  - @alran/provider@4.0.39
+  - @alran/provider-utils@5.0.82
 
 ## 2.0.91
 
@@ -43,7 +43,7 @@
 ### Patch Changes
 
 - Updated dependencies [6d50947]
-  - @ai-sdk/provider-utils@5.0.81
+  - @alran/provider-utils@5.0.81
 
 ## 2.0.89
 
@@ -51,8 +51,8 @@
 
 - Updated dependencies [2ebc78b]
 - Updated dependencies [cb4fa52]
-  - @ai-sdk/provider-utils@5.0.80
-  - @ai-sdk/provider@4.0.38
+  - @alran/provider-utils@5.0.80
+  - @alran/provider@4.0.38
 
 ## 2.0.88
 
@@ -60,21 +60,21 @@
 
 - Updated dependencies [4311fa1]
 - Updated dependencies [4311fa1]
-  - @ai-sdk/provider-utils@5.0.79
+  - @alran/provider-utils@5.0.79
 
 ## 2.0.87
 
 ### Patch Changes
 
 - Updated dependencies [88b9575]
-  - @ai-sdk/provider-utils@5.0.78
+  - @alran/provider-utils@5.0.78
 
 ## 2.0.86
 
 ### Patch Changes
 
 - Updated dependencies [9f37b45]
-  - @ai-sdk/provider-utils@5.0.77
+  - @alran/provider-utils@5.0.77
 
 ## 2.0.85
 
@@ -84,8 +84,8 @@
 - Updated dependencies [f608c05]
 - Updated dependencies [cab9c1f]
 - Updated dependencies [c70adf6]
-  - @ai-sdk/provider-utils@5.0.76
-  - @ai-sdk/provider@4.0.37
+  - @alran/provider-utils@5.0.76
+  - @alran/provider@4.0.37
 
 ## 2.0.84
 
@@ -106,15 +106,15 @@
 - Updated dependencies [9754014]
 - Updated dependencies [4bb73b0]
 - Updated dependencies [2e44144]
-  - @ai-sdk/provider@4.0.36
-  - @ai-sdk/provider-utils@5.0.75
+  - @alran/provider@4.0.36
+  - @alran/provider-utils@5.0.75
 
 ## 2.0.82
 
 ### Patch Changes
 
 - Updated dependencies [fa15312]
-  - @ai-sdk/provider-utils@5.0.74
+  - @alran/provider-utils@5.0.74
 
 ## 2.0.81
 
@@ -123,7 +123,7 @@
 - Updated dependencies [51ca5b7]
 - Updated dependencies [dc6f1c3]
 - Updated dependencies [4ae6986]
-  - @ai-sdk/provider-utils@5.0.73
+  - @alran/provider-utils@5.0.73
 
 ## 2.0.80
 
@@ -136,8 +136,8 @@
 - Updated dependencies [7716e18]
 - Updated dependencies [5c247e9]
 - Updated dependencies [dcd2f8d]
-  - @ai-sdk/provider-utils@5.0.72
-  - @ai-sdk/provider@4.0.35
+  - @alran/provider-utils@5.0.72
+  - @alran/provider@4.0.35
 
 ## 2.0.79
 
@@ -154,7 +154,7 @@
   `mapReasoningToProviderEffort` now accepts any `reasoning` value, returns an optional `providerOptionsEffort` unchanged, and rounds levels that are missing from the effort map to the closest supported level. `mapReasoningToProviderBudget` maps `'none'` to the minimum reasoning budget, always returns a budget, and uses the default percentage for levels missing from `budgetPercentages`. `OpenAICompatibleChatConfig` adds an optional `mapReasoning` function for mapping the top-level `reasoning` option.
 
 - Updated dependencies [61a315e]
-  - @ai-sdk/provider-utils@5.0.71
+  - @alran/provider-utils@5.0.71
 
 ## 2.0.78
 
@@ -162,14 +162,14 @@
 
 - Updated dependencies [57086ff]
 - Updated dependencies [95348b3]
-  - @ai-sdk/provider-utils@5.0.70
+  - @alran/provider-utils@5.0.70
 
 ## 2.0.77
 
 ### Patch Changes
 
 - Updated dependencies [e64ed82]
-  - @ai-sdk/provider-utils@5.0.69
+  - @alran/provider-utils@5.0.69
 
 ## 2.0.76
 
@@ -178,8 +178,8 @@
 - e729d58: chore(docs): update `README.md` for consistent format and to avoid duplication
 - Updated dependencies [5475347]
 - Updated dependencies [e729d58]
-  - @ai-sdk/provider@4.0.34
-  - @ai-sdk/provider-utils@5.0.68
+  - @alran/provider@4.0.34
+  - @alran/provider-utils@5.0.68
 
 ## 2.0.75
 
@@ -187,8 +187,8 @@
 
 - Updated dependencies [8202f5b]
 - Updated dependencies [85d84a1]
-  - @ai-sdk/provider-utils@5.0.67
-  - @ai-sdk/provider@4.0.33
+  - @alran/provider-utils@5.0.67
+  - @alran/provider@4.0.33
 
 ## 2.0.74
 
@@ -203,8 +203,8 @@
   Explicit unknown completion reasons still map to `other`. Actual provider, parsing, and transport errors retain their error paths; affected error paths that previously left the finish reason as `other` now report `error`. OpenAI-compatible remains unchanged.
 
 - Updated dependencies [10026d1]
-  - @ai-sdk/provider@4.0.32
-  - @ai-sdk/provider-utils@5.0.66
+  - @alran/provider@4.0.32
+  - @alran/provider-utils@5.0.66
 
 ## 2.0.73
 
@@ -214,7 +214,7 @@
 - debdc6a: Defer construction of provider validation schemas until first use to reduce package import time.
 - Updated dependencies [b089ce8]
 - Updated dependencies [39a776b]
-  - @ai-sdk/provider-utils@5.0.65
+  - @alran/provider-utils@5.0.65
 
 ## 2.0.72
 
@@ -222,8 +222,8 @@
 
 - Updated dependencies [0c2a9de]
 - Updated dependencies [200c47f]
-  - @ai-sdk/provider@4.0.31
-  - @ai-sdk/provider-utils@5.0.64
+  - @alran/provider@4.0.31
+  - @alran/provider-utils@5.0.64
 
 ## 2.0.71
 
@@ -236,31 +236,31 @@
 ### Patch Changes
 
 - Updated dependencies [60cc252]
-  - @ai-sdk/provider@4.0.30
-  - @ai-sdk/provider-utils@5.0.63
+  - @alran/provider@4.0.30
+  - @alran/provider-utils@5.0.63
 
 ## 2.0.69
 
 ### Patch Changes
 
 - Updated dependencies [0957554]
-  - @ai-sdk/provider@4.0.29
-  - @ai-sdk/provider-utils@5.0.62
+  - @alran/provider@4.0.29
+  - @alran/provider-utils@5.0.62
 
 ## 2.0.68
 
 ### Patch Changes
 
 - Updated dependencies [130e871]
-  - @ai-sdk/provider@4.0.28
-  - @ai-sdk/provider-utils@5.0.61
+  - @alran/provider@4.0.28
+  - @alran/provider-utils@5.0.61
 
 ## 2.0.67
 
 ### Patch Changes
 
 - Updated dependencies [2e89fa4]
-  - @ai-sdk/provider-utils@5.0.60
+  - @alran/provider-utils@5.0.60
 
 ## 2.0.66
 
@@ -270,8 +270,8 @@
 - Updated dependencies [9667bf2]
 - Updated dependencies [e57803c]
 - Updated dependencies [81663cc]
-  - @ai-sdk/provider-utils@5.0.59
-  - @ai-sdk/provider@4.0.27
+  - @alran/provider-utils@5.0.59
+  - @alran/provider@4.0.27
 
 ## 2.0.65
 
@@ -279,24 +279,24 @@
 
 - 5cf13d2: feat: map the top level embedding dimensions to provider settings
 - Updated dependencies [4dbc902]
-  - @ai-sdk/provider@4.0.26
-  - @ai-sdk/provider-utils@5.0.58
+  - @alran/provider@4.0.26
+  - @alran/provider-utils@5.0.58
 
 ## 2.0.64
 
 ### Patch Changes
 
 - Updated dependencies [9184a35]
-  - @ai-sdk/provider@4.0.25
-  - @ai-sdk/provider-utils@5.0.57
+  - @alran/provider@4.0.25
+  - @alran/provider-utils@5.0.57
 
 ## 2.0.63
 
 ### Patch Changes
 
 - Updated dependencies [d3bcad9]
-  - @ai-sdk/provider@4.0.24
-  - @ai-sdk/provider-utils@5.0.56
+  - @alran/provider@4.0.24
+  - @alran/provider-utils@5.0.56
 
 ## 2.0.62
 
@@ -316,8 +316,8 @@
 - Updated dependencies [5094ebd]
 - Updated dependencies [268225c]
 - Updated dependencies [0af2f7c]
-  - @ai-sdk/provider-utils@5.0.55
-  - @ai-sdk/provider@4.0.23
+  - @alran/provider-utils@5.0.55
+  - @alran/provider@4.0.23
 
 ## 2.0.61
 
@@ -325,8 +325,8 @@
 
 - Updated dependencies [2959d35]
 - Updated dependencies [59116e6]
-  - @ai-sdk/provider@4.0.22
-  - @ai-sdk/provider-utils@5.0.54
+  - @alran/provider@4.0.22
+  - @alran/provider-utils@5.0.54
 
 ## 2.0.60
 
@@ -334,8 +334,8 @@
 
 - Updated dependencies [8c65988]
 - Updated dependencies [527a163]
-  - @ai-sdk/provider@4.0.21
-  - @ai-sdk/provider-utils@5.0.53
+  - @alran/provider@4.0.21
+  - @alran/provider-utils@5.0.53
 
 ## 2.0.59
 
@@ -343,8 +343,8 @@
 
 - ede5b89: chore: migrate package builds from tsup to tsdown
 - Updated dependencies [ede5b89]
-  - @ai-sdk/provider@4.0.20
-  - @ai-sdk/provider-utils@5.0.52
+  - @alran/provider@4.0.20
+  - @alran/provider-utils@5.0.52
 
 ## 2.0.58
 
@@ -352,7 +352,7 @@
 
 - c2511c1: fix: use standards-compliant User-Agent header
 - Updated dependencies [c2511c1]
-  - @ai-sdk/provider-utils@5.0.51
+  - @alran/provider-utils@5.0.51
 
 ## 2.0.57
 
@@ -361,8 +361,8 @@
 - e3605f6: Fix streamed tool calls with missing, blank, or repeated IDs.
 - Updated dependencies [e3605f6]
 - Updated dependencies [525efc5]
-  - @ai-sdk/provider-utils@5.0.50
-  - @ai-sdk/provider@4.0.19
+  - @alran/provider-utils@5.0.50
+  - @alran/provider@4.0.19
 
 ## 2.0.56
 
@@ -370,14 +370,14 @@
 
 - Updated dependencies [af9597b]
 - Updated dependencies [bc49f78]
-  - @ai-sdk/provider-utils@5.0.49
+  - @alran/provider-utils@5.0.49
 
 ## 2.0.55
 
 ### Patch Changes
 
 - Updated dependencies [be877ff]
-  - @ai-sdk/provider-utils@5.0.48
+  - @alran/provider-utils@5.0.48
 
 ## 2.0.54
 
@@ -386,15 +386,15 @@
 - Updated dependencies [fe07867]
 - Updated dependencies [a4b0940]
 - Updated dependencies [771e74b]
-  - @ai-sdk/provider-utils@5.0.47
+  - @alran/provider-utils@5.0.47
 
 ## 2.0.53
 
 ### Patch Changes
 
 - Updated dependencies [ffb0e76]
-  - @ai-sdk/provider@4.0.18
-  - @ai-sdk/provider-utils@5.0.46
+  - @alran/provider@4.0.18
+  - @alran/provider-utils@5.0.46
 
 ## 2.0.52
 
@@ -409,14 +409,14 @@
 - Updated dependencies [2973485]
 - Updated dependencies [a4db5ea]
 - Updated dependencies [2937ea2]
-  - @ai-sdk/provider-utils@5.0.45
+  - @alran/provider-utils@5.0.45
 
 ## 2.0.50
 
 ### Patch Changes
 
 - Updated dependencies [0455398]
-  - @ai-sdk/provider-utils@5.0.44
+  - @alran/provider-utils@5.0.44
 
 ## 2.0.49
 
@@ -433,8 +433,8 @@
 - Updated dependencies [a7dd893]
 - Updated dependencies [3456e2c]
 - Updated dependencies [c4e76de]
-  - @ai-sdk/provider-utils@5.0.43
-  - @ai-sdk/provider@4.0.17
+  - @alran/provider-utils@5.0.43
+  - @alran/provider@4.0.17
 
 ## 2.0.47
 
@@ -445,8 +445,8 @@
 - Updated dependencies [d06bb2a]
 - Updated dependencies [123d71f]
 - Updated dependencies [2fa5e0e]
-  - @ai-sdk/provider-utils@5.0.42
-  - @ai-sdk/provider@4.0.16
+  - @alran/provider-utils@5.0.42
+  - @alran/provider@4.0.16
 
 ## 2.0.46
 
@@ -454,8 +454,8 @@
 
 - Updated dependencies [5c0054d]
 - Updated dependencies [39535af]
-  - @ai-sdk/provider@4.0.15
-  - @ai-sdk/provider-utils@5.0.41
+  - @alran/provider@4.0.15
+  - @alran/provider-utils@5.0.41
 
 ## 2.0.45
 
@@ -466,24 +466,24 @@
 - Updated dependencies [7469a3b]
 - Updated dependencies [813bb36]
 - Updated dependencies [c43e4b7]
-  - @ai-sdk/provider@4.0.14
-  - @ai-sdk/provider-utils@5.0.40
+  - @alran/provider@4.0.14
+  - @alran/provider-utils@5.0.40
 
 ## 2.0.44
 
 ### Patch Changes
 
 - Updated dependencies [9942196]
-  - @ai-sdk/provider@4.0.13
-  - @ai-sdk/provider-utils@5.0.39
+  - @alran/provider@4.0.13
+  - @alran/provider-utils@5.0.39
 
 ## 2.0.43
 
 ### Patch Changes
 
 - Updated dependencies [912fb01]
-  - @ai-sdk/provider@4.0.12
-  - @ai-sdk/provider-utils@5.0.38
+  - @alran/provider@4.0.12
+  - @alran/provider-utils@5.0.38
 
 ## 2.0.42
 
@@ -493,45 +493,45 @@
 - Updated dependencies [45099da]
 - Updated dependencies [9e1d1b2]
 - Updated dependencies [a495511]
-  - @ai-sdk/provider@4.0.11
-  - @ai-sdk/provider-utils@5.0.37
+  - @alran/provider@4.0.11
+  - @alran/provider-utils@5.0.37
 
 ## 2.0.41
 
 ### Patch Changes
 
 - Updated dependencies [6bcc0f8]
-  - @ai-sdk/provider-utils@5.0.36
+  - @alran/provider-utils@5.0.36
 
 ## 2.0.40
 
 ### Patch Changes
 
 - Updated dependencies [5190b67]
-  - @ai-sdk/provider@4.0.10
-  - @ai-sdk/provider-utils@5.0.35
+  - @alran/provider@4.0.10
+  - @alran/provider-utils@5.0.35
 
 ## 2.0.39
 
 ### Patch Changes
 
 - Updated dependencies [aa45741]
-  - @ai-sdk/provider@4.0.9
-  - @ai-sdk/provider-utils@5.0.34
+  - @alran/provider@4.0.9
+  - @alran/provider-utils@5.0.34
 
 ## 2.0.38
 
 ### Patch Changes
 
 - Updated dependencies [90192f1]
-  - @ai-sdk/provider-utils@5.0.33
+  - @alran/provider-utils@5.0.33
 
 ## 2.0.37
 
 ### Patch Changes
 
 - Updated dependencies [3e125ba]
-  - @ai-sdk/provider-utils@5.0.32
+  - @alran/provider-utils@5.0.32
 
 ## 2.0.36
 
@@ -540,7 +540,7 @@
 - Updated dependencies [a9782e1]
 - Updated dependencies [35841f5]
 - Updated dependencies [d2f3353]
-  - @ai-sdk/provider-utils@5.0.31
+  - @alran/provider-utils@5.0.31
 
 ## 2.0.35
 
@@ -549,15 +549,15 @@
 - 3789213: feat(provider/alibaba): support wan3 all-in-one video generation
 - 2214258: Prevent negative text output token counts when providers report reasoning tokens. Perplexity reasoning tokens are now treated as separate from completion tokens.
 - Updated dependencies [591d25b]
-  - @ai-sdk/provider@4.0.8
-  - @ai-sdk/provider-utils@5.0.30
+  - @alran/provider@4.0.8
+  - @alran/provider-utils@5.0.30
 
 ## 2.0.34
 
 ### Patch Changes
 
 - Updated dependencies [b74971f]
-  - @ai-sdk/provider-utils@5.0.29
+  - @alran/provider-utils@5.0.29
 
 ## 2.0.33
 
@@ -565,7 +565,7 @@
 
 - e6087c9: fix: handle empty string tool call IDs
 - Updated dependencies [e6087c9]
-  - @ai-sdk/provider-utils@5.0.28
+  - @alran/provider-utils@5.0.28
 
 ## 2.0.32
 
@@ -578,14 +578,14 @@
 ### Patch Changes
 
 - Updated dependencies [7fbfc6d]
-  - @ai-sdk/provider-utils@5.0.27
+  - @alran/provider-utils@5.0.27
 
 ## 2.0.30
 
 ### Patch Changes
 
 - Updated dependencies [401a4ba]
-  - @ai-sdk/provider-utils@5.0.26
+  - @alran/provider-utils@5.0.26
 
 ## 2.0.29
 
@@ -593,8 +593,8 @@
 
 - Updated dependencies [ad6a650]
 - Updated dependencies [81cd026]
-  - @ai-sdk/provider@4.0.7
-  - @ai-sdk/provider-utils@5.0.25
+  - @alran/provider@4.0.7
+  - @alran/provider-utils@5.0.25
 
 ## 2.0.28
 
@@ -611,32 +611,32 @@
   A response carrying no usage now maps to a fully null usage object rather than
   one with `noCache` and `cacheWrite` zeroed and every other field undefined.
 
-  This provider no longer depends on `@ai-sdk/openai-compatible`. It implements
+  This provider no longer depends on `@alran/openai-compatible`. It implements
   its own language model rather than building on the shared one, but still
   reached into that package's internals for usage conversion, tool preparation
   and finish-reason mapping. Those now live in the provider, alongside the
-  equivalents in `@ai-sdk/deepseek`, `@ai-sdk/groq`, `@ai-sdk/mistral` and
-  `@ai-sdk/xai`. Behavior is unchanged.
+  equivalents in `@alran/deepseek`, `@alran/groq`, `@alran/mistral` and
+  `@alran/xai`. Behavior is unchanged.
 
 - Updated dependencies [1937bef]
-  - @ai-sdk/provider-utils@5.0.24
+  - @alran/provider-utils@5.0.24
 
 ## 2.0.27
 
 ### Patch Changes
 
 - Updated dependencies [3469d0c]
-  - @ai-sdk/provider@4.0.6
-  - @ai-sdk/openai-compatible@3.0.25
-  - @ai-sdk/provider-utils@5.0.23
+  - @alran/provider@4.0.6
+  - @alran/openai-compatible@3.0.25
+  - @alran/provider-utils@5.0.23
 
 ## 2.0.26
 
 ### Patch Changes
 
 - Updated dependencies [2b60826]
-  - @ai-sdk/provider-utils@5.0.22
-  - @ai-sdk/openai-compatible@3.0.24
+  - @alran/provider-utils@5.0.22
+  - @alran/openai-compatible@3.0.24
 
 ## 2.0.25
 
@@ -644,16 +644,16 @@
 
 - 1bec07d: Fix streamed tool calls with non-zero, non-contiguous, reused, or missing indexes.
 - Updated dependencies [1bec07d]
-  - @ai-sdk/provider-utils@5.0.21
-  - @ai-sdk/openai-compatible@3.0.23
+  - @alran/provider-utils@5.0.21
+  - @alran/openai-compatible@3.0.23
 
 ## 2.0.24
 
 ### Patch Changes
 
 - Updated dependencies [160ccdb]
-  - @ai-sdk/provider-utils@5.0.20
-  - @ai-sdk/openai-compatible@3.0.22
+  - @alran/provider-utils@5.0.20
+  - @alran/openai-compatible@3.0.22
 
 ## 2.0.23
 
@@ -669,9 +669,9 @@
   a custom delay implementation for durable workflow compatibility.
 
 - Updated dependencies [79e133c]
-  - @ai-sdk/provider@4.0.5
-  - @ai-sdk/openai-compatible@3.0.21
-  - @ai-sdk/provider-utils@5.0.19
+  - @alran/provider@4.0.5
+  - @alran/openai-compatible@3.0.21
+  - @alran/provider-utils@5.0.19
 
 ## 2.0.22
 
@@ -679,16 +679,16 @@
 
 - Updated dependencies [5fc7da5]
 - Updated dependencies [93b2acd]
-  - @ai-sdk/provider-utils@5.0.18
-  - @ai-sdk/openai-compatible@3.0.20
+  - @alran/provider-utils@5.0.18
+  - @alran/openai-compatible@3.0.20
 
 ## 2.0.21
 
 ### Patch Changes
 
 - Updated dependencies [fa95504]
-  - @ai-sdk/provider-utils@5.0.17
-  - @ai-sdk/openai-compatible@3.0.19
+  - @alran/provider-utils@5.0.17
+  - @alran/openai-compatible@3.0.19
 
 ## 2.0.20
 
@@ -696,8 +696,8 @@
 
 - Updated dependencies [d8210b6]
 - Updated dependencies [b192878]
-  - @ai-sdk/provider-utils@5.0.16
-  - @ai-sdk/openai-compatible@3.0.18
+  - @alran/provider-utils@5.0.16
+  - @alran/openai-compatible@3.0.18
 
 ## 2.0.19
 
@@ -705,8 +705,8 @@
 
 - Updated dependencies [1659cd5]
 - Updated dependencies [6a5bdff]
-  - @ai-sdk/provider-utils@5.0.15
-  - @ai-sdk/openai-compatible@3.0.17
+  - @alran/provider-utils@5.0.15
+  - @alran/openai-compatible@3.0.17
 
 ## 2.0.18
 
@@ -714,17 +714,17 @@
 
 - Updated dependencies [0c464d9]
 - Updated dependencies [c49380c]
-  - @ai-sdk/provider-utils@5.0.14
-  - @ai-sdk/openai-compatible@3.0.16
+  - @alran/provider-utils@5.0.14
+  - @alran/openai-compatible@3.0.16
 
 ## 2.0.17
 
 ### Patch Changes
 
 - Updated dependencies [1e2f324]
-  - @ai-sdk/provider@4.0.4
-  - @ai-sdk/openai-compatible@3.0.15
-  - @ai-sdk/provider-utils@5.0.13
+  - @alran/provider@4.0.4
+  - @alran/openai-compatible@3.0.15
+  - @alran/provider-utils@5.0.13
 
 ## 2.0.16
 
@@ -732,38 +732,38 @@
 
 - Updated dependencies [02ffdcb]
 - Updated dependencies [76cb673]
-  - @ai-sdk/provider-utils@5.0.12
-  - @ai-sdk/openai-compatible@3.0.14
+  - @alran/provider-utils@5.0.12
+  - @alran/openai-compatible@3.0.14
 
 ## 2.0.15
 
 ### Patch Changes
 
 - Updated dependencies [8b52503]
-  - @ai-sdk/openai-compatible@3.0.13
+  - @alran/openai-compatible@3.0.13
 
 ## 2.0.14
 
 ### Patch Changes
 
 - Updated dependencies [cd06458]
-  - @ai-sdk/provider-utils@5.0.11
-  - @ai-sdk/openai-compatible@3.0.12
+  - @alran/provider-utils@5.0.11
+  - @alran/openai-compatible@3.0.12
 
 ## 2.0.13
 
 ### Patch Changes
 
 - Updated dependencies [0b61267]
-  - @ai-sdk/openai-compatible@3.0.11
+  - @alran/openai-compatible@3.0.11
 
 ## 2.0.12
 
 ### Patch Changes
 
 - Updated dependencies [31c7be8]
-  - @ai-sdk/provider-utils@5.0.10
-  - @ai-sdk/openai-compatible@3.0.10
+  - @alran/provider-utils@5.0.10
+  - @alran/openai-compatible@3.0.10
 
 ## 2.0.11
 
@@ -782,16 +782,16 @@
 - Updated dependencies [4be62c1]
 - Updated dependencies [7805e4a]
 - Updated dependencies [cd12954]
-  - @ai-sdk/provider-utils@5.0.9
-  - @ai-sdk/openai-compatible@3.0.9
+  - @alran/provider-utils@5.0.9
+  - @alran/openai-compatible@3.0.9
 
 ## 2.0.10
 
 ### Patch Changes
 
 - Updated dependencies [e193290]
-  - @ai-sdk/provider-utils@5.0.8
-  - @ai-sdk/openai-compatible@3.0.8
+  - @alran/provider-utils@5.0.8
+  - @alran/openai-compatible@3.0.8
 
 ## 2.0.9
 
@@ -799,9 +799,9 @@
 
 - 0f93c57: feat (video): support video (not just image) reference inputs in `inputReferences` for reference-to-video generation
 - Updated dependencies [0f93c57]
-  - @ai-sdk/provider@4.0.3
-  - @ai-sdk/openai-compatible@3.0.7
-  - @ai-sdk/provider-utils@5.0.7
+  - @alran/provider@4.0.3
+  - @alran/openai-compatible@3.0.7
+  - @alran/provider-utils@5.0.7
 
 ## 2.0.8
 
@@ -809,8 +809,8 @@
 
 - ac306ed: Fix `StreamingToolCallTracker` finalizing streaming tool calls on parsable partial JSON. Tool calls now only finalize during stream flush, restoring the behavior of #13137: a parsable argument buffer can still be the prefix of a longer argument string, so finalizing early could act on truncated tool inputs.
 - Updated dependencies [ac306ed]
-  - @ai-sdk/provider-utils@5.0.6
-  - @ai-sdk/openai-compatible@3.0.6
+  - @alran/provider-utils@5.0.6
+  - @alran/openai-compatible@3.0.6
 
 ## 2.0.7
 
@@ -824,25 +824,25 @@
 
 - 5c5c0f5: Add experimental streaming transcription support for transcription models, including OpenAI `gpt-realtime-whisper` and xAI WebSocket STT.
 - Updated dependencies [5c5c0f5]
-  - @ai-sdk/provider@4.0.2
-  - @ai-sdk/provider-utils@5.0.5
-  - @ai-sdk/openai-compatible@3.0.5
+  - @alran/provider@4.0.2
+  - @alran/provider-utils@5.0.5
+  - @alran/openai-compatible@3.0.5
 
 ## 2.0.5
 
 ### Patch Changes
 
 - Updated dependencies [c6f5e62]
-  - @ai-sdk/provider-utils@5.0.4
-  - @ai-sdk/openai-compatible@3.0.4
+  - @alran/provider-utils@5.0.4
+  - @alran/openai-compatible@3.0.4
 
 ## 2.0.4
 
 ### Patch Changes
 
 - Updated dependencies [8c616f0]
-  - @ai-sdk/provider-utils@5.0.3
-  - @ai-sdk/openai-compatible@3.0.3
+  - @alran/provider-utils@5.0.3
+  - @alran/openai-compatible@3.0.3
 
 ## 2.0.3
 
@@ -850,17 +850,17 @@
 
 - 0274f34: feat (video): add first-class `frameImages` and `inputReferences` call options for video generation
 - Updated dependencies [0274f34]
-  - @ai-sdk/provider@4.0.1
-  - @ai-sdk/openai-compatible@3.0.2
-  - @ai-sdk/provider-utils@5.0.2
+  - @alran/provider@4.0.1
+  - @alran/openai-compatible@3.0.2
+  - @alran/provider-utils@5.0.2
 
 ## 2.0.2
 
 ### Patch Changes
 
 - Updated dependencies [6a436e3]
-  - @ai-sdk/provider-utils@5.0.1
-  - @ai-sdk/openai-compatible@3.0.1
+  - @alran/provider-utils@5.0.1
+  - @alran/openai-compatible@3.0.1
 
 ## 2.0.1
 
@@ -894,7 +894,7 @@
 - f7295cb: revert incorrect fix https://github.com/vercel/ai/pull/13172
 - 4ab27b9: chore(alibaba): update v3 specs to v4
 - 7fc6bd6: Raise minimum supported Node.js version to 22. Supported versions: 22, 24, and 26.
-- f807e45: Extract shared `StreamingToolCallTracker` class into `@ai-sdk/provider-utils` to deduplicate streaming tool call handling across OpenAI-compatible providers. Also adds missing `generateId()` fallback for `toolCallId` in Alibaba's `doGenerate` path and ensures all providers finalize unfinished tool calls during stream flush.
+- f807e45: Extract shared `StreamingToolCallTracker` class into `@alran/provider-utils` to deduplicate streaming tool call handling across OpenAI-compatible providers. Also adds missing `generateId()` fallback for `toolCallId` in Alibaba's `doGenerate` path and ensures all providers finalize unfinished tool calls during stream flush.
 - 0c4c275: trigger initial canary release
 - 616bb31: feat(aliababa): add embedding model support
 - 9bd6512: feat(provider): change file part data property to be tagged with a type and remove the image part type
@@ -904,7 +904,7 @@
 - 0416e3e: feat (video): add first-class `generateAudio` call option
 - b3976a2: Add workflow serialization support to all provider models.
 
-  **`@ai-sdk/provider-utils`:** New `serializeModel()` helper that extracts only serializable properties from a model instance, filtering out functions and objects containing functions. Third-party provider authors can use this to add workflow support to their own models.
+  **`@alran/provider-utils`:** New `serializeModel()` helper that extracts only serializable properties from a model instance, filtering out functions and objects containing functions. Third-party provider authors can use this to add workflow support to their own models.
 
   **All providers:** `headers` is now optional in provider config types. This is non-breaking — existing code that passes `headers` continues to work. Custom provider implementations that construct model configs manually can now omit `headers`, which is useful when models are deserialized from a workflow step boundary where auth is provided separately.
 
@@ -916,9 +916,9 @@
 
 - 0416e3e: feat (video): add first-class `generateAudio` call option
 - Updated dependencies [0416e3e]
-  - @ai-sdk/provider@4.0.0-beta.20
-  - @ai-sdk/openai-compatible@3.0.0-beta.58
-  - @ai-sdk/provider-utils@5.0.0-beta.50
+  - @alran/provider@4.0.0-beta.20
+  - @alran/openai-compatible@3.0.0-beta.58
+  - @alran/provider-utils@5.0.0-beta.50
 
 ## 2.0.0-beta.60
 
@@ -926,9 +926,9 @@
 
 - b8396f0: trigger initial beta release
 - Updated dependencies [b8396f0]
-  - @ai-sdk/openai-compatible@3.0.0-beta.57
-  - @ai-sdk/provider-utils@5.0.0-beta.49
-  - @ai-sdk/provider@4.0.0-beta.19
+  - @alran/openai-compatible@3.0.0-beta.57
+  - @alran/provider-utils@5.0.0-beta.49
+  - @alran/provider@4.0.0-beta.19
 
 ## 2.0.0-canary.59
 
@@ -937,25 +937,25 @@
 - Updated dependencies [aeda373]
 - Updated dependencies [375fdd7]
 - Updated dependencies [b4507d5]
-  - @ai-sdk/provider-utils@5.0.0-canary.48
-  - @ai-sdk/openai-compatible@3.0.0-canary.56
+  - @alran/provider-utils@5.0.0-canary.48
+  - @alran/openai-compatible@3.0.0-canary.56
 
 ## 2.0.0-canary.58
 
 ### Patch Changes
 
 - Updated dependencies [bae5e2b]
-  - @ai-sdk/provider-utils@5.0.0-canary.47
-  - @ai-sdk/openai-compatible@3.0.0-canary.55
+  - @alran/provider-utils@5.0.0-canary.47
+  - @alran/openai-compatible@3.0.0-canary.55
 
 ## 2.0.0-canary.57
 
 ### Patch Changes
 
 - Updated dependencies [ce769dd]
-  - @ai-sdk/provider@4.0.0-canary.18
-  - @ai-sdk/openai-compatible@3.0.0-canary.54
-  - @ai-sdk/provider-utils@5.0.0-canary.46
+  - @alran/provider@4.0.0-canary.18
+  - @alran/openai-compatible@3.0.0-canary.54
+  - @alran/provider-utils@5.0.0-canary.46
 
 ## 2.0.0-canary.56
 
@@ -964,8 +964,8 @@
 - 616bb31: feat(aliababa): add embedding model support
 - Updated dependencies [ee798eb]
 - Updated dependencies [daf6637]
-  - @ai-sdk/provider-utils@5.0.0-canary.45
-  - @ai-sdk/openai-compatible@3.0.0-canary.53
+  - @alran/provider-utils@5.0.0-canary.45
+  - @alran/openai-compatible@3.0.0-canary.53
 
 ## 2.0.0-canary.55
 
@@ -973,15 +973,15 @@
 
 - Updated dependencies [6c93e36]
 - Updated dependencies [f617ac2]
-  - @ai-sdk/provider-utils@5.0.0-canary.44
-  - @ai-sdk/openai-compatible@3.0.0-canary.52
+  - @alran/provider-utils@5.0.0-canary.44
+  - @alran/openai-compatible@3.0.0-canary.52
 
 ## 2.0.0-canary.54
 
 ### Patch Changes
 
 - Updated dependencies [9f1e1ba]
-  - @ai-sdk/openai-compatible@3.0.0-canary.51
+  - @alran/openai-compatible@3.0.0-canary.51
 
 ## 2.0.0-canary.53
 
@@ -995,17 +995,17 @@
 
 - 7fc6bd6: Raise minimum supported Node.js version to 22. Supported versions: 22, 24, and 26.
 - Updated dependencies [7fc6bd6]
-  - @ai-sdk/openai-compatible@3.0.0-canary.50
-  - @ai-sdk/provider-utils@5.0.0-canary.43
-  - @ai-sdk/provider@4.0.0-canary.17
+  - @alran/openai-compatible@3.0.0-canary.50
+  - @alran/provider-utils@5.0.0-canary.43
+  - @alran/provider@4.0.0-canary.17
 
 ## 2.0.0-canary.51
 
 ### Patch Changes
 
 - Updated dependencies [a6617c5]
-  - @ai-sdk/provider-utils@5.0.0-canary.42
-  - @ai-sdk/openai-compatible@3.0.0-canary.49
+  - @alran/provider-utils@5.0.0-canary.42
+  - @alran/openai-compatible@3.0.0-canary.49
 
 ## 2.0.0-canary.50
 
@@ -1013,56 +1013,56 @@
 
 - Updated dependencies [28dfa06]
 - Updated dependencies [e93fa91]
-  - @ai-sdk/provider-utils@5.0.0-canary.41
-  - @ai-sdk/openai-compatible@3.0.0-canary.48
+  - @alran/provider-utils@5.0.0-canary.41
+  - @alran/openai-compatible@3.0.0-canary.48
 
 ## 2.0.0-canary.49
 
 ### Patch Changes
 
 - Updated dependencies [a7de9c9]
-  - @ai-sdk/provider-utils@5.0.0-canary.40
-  - @ai-sdk/openai-compatible@3.0.0-canary.47
+  - @alran/provider-utils@5.0.0-canary.40
+  - @alran/openai-compatible@3.0.0-canary.47
 
 ## 2.0.0-canary.48
 
 ### Patch Changes
 
 - Updated dependencies [105f95b]
-  - @ai-sdk/provider-utils@5.0.0-canary.39
-  - @ai-sdk/openai-compatible@3.0.0-canary.46
+  - @alran/provider-utils@5.0.0-canary.39
+  - @alran/openai-compatible@3.0.0-canary.46
 
 ## 2.0.0-canary.47
 
 ### Patch Changes
 
 - Updated dependencies [ca446f8]
-  - @ai-sdk/provider-utils@5.0.0-canary.38
-  - @ai-sdk/openai-compatible@3.0.0-canary.45
+  - @alran/provider-utils@5.0.0-canary.38
+  - @alran/openai-compatible@3.0.0-canary.45
 
 ## 2.0.0-canary.46
 
 ### Patch Changes
 
 - Updated dependencies [d848405]
-  - @ai-sdk/provider-utils@5.0.0-canary.37
-  - @ai-sdk/openai-compatible@3.0.0-canary.44
+  - @alran/provider-utils@5.0.0-canary.37
+  - @alran/openai-compatible@3.0.0-canary.44
 
 ## 2.0.0-canary.45
 
 ### Patch Changes
 
 - Updated dependencies [ca39020]
-  - @ai-sdk/provider-utils@5.0.0-canary.36
-  - @ai-sdk/openai-compatible@3.0.0-canary.43
+  - @alran/provider-utils@5.0.0-canary.36
+  - @alran/openai-compatible@3.0.0-canary.43
 
 ## 2.0.0-canary.44
 
 ### Patch Changes
 
 - Updated dependencies [f634bac]
-  - @ai-sdk/provider-utils@5.0.0-canary.35
-  - @ai-sdk/openai-compatible@3.0.0-canary.42
+  - @alran/provider-utils@5.0.0-canary.35
+  - @alran/openai-compatible@3.0.0-canary.42
 
 ## 2.0.0-canary.43
 
@@ -1070,32 +1070,32 @@
 
 - Updated dependencies [69254e0]
 - Updated dependencies [3015fc3]
-  - @ai-sdk/provider-utils@5.0.0-canary.34
-  - @ai-sdk/openai-compatible@3.0.0-canary.41
+  - @alran/provider-utils@5.0.0-canary.34
+  - @alran/openai-compatible@3.0.0-canary.41
 
 ## 2.0.0-canary.42
 
 ### Patch Changes
 
 - Updated dependencies [2427d88]
-  - @ai-sdk/provider-utils@5.0.0-canary.33
-  - @ai-sdk/openai-compatible@3.0.0-canary.40
+  - @alran/provider-utils@5.0.0-canary.33
+  - @alran/openai-compatible@3.0.0-canary.40
 
 ## 2.0.0-canary.41
 
 ### Patch Changes
 
 - Updated dependencies [5463d0d]
-  - @ai-sdk/provider-utils@5.0.0-canary.32
-  - @ai-sdk/provider@4.0.0-canary.16
-  - @ai-sdk/openai-compatible@3.0.0-canary.39
+  - @alran/provider-utils@5.0.0-canary.32
+  - @alran/provider@4.0.0-canary.16
+  - @alran/openai-compatible@3.0.0-canary.39
 
 ## 2.0.0-canary.40
 
 ### Patch Changes
 
 - Updated dependencies [cd9c311]
-  - @ai-sdk/openai-compatible@3.0.0-canary.38
+  - @alran/openai-compatible@3.0.0-canary.38
 
 ## 2.0.0-canary.39
 
@@ -1103,16 +1103,16 @@
 
 - 0c4c275: trigger initial canary release
 - Updated dependencies [0c4c275]
-  - @ai-sdk/openai-compatible@3.0.0-canary.37
-  - @ai-sdk/provider-utils@5.0.0-canary.31
-  - @ai-sdk/provider@4.0.0-canary.15
+  - @alran/openai-compatible@3.0.0-canary.37
+  - @alran/provider-utils@5.0.0-canary.31
+  - @alran/provider@4.0.0-canary.15
 
 ## 2.0.0-beta.38
 
 ### Patch Changes
 
 - Updated dependencies [e59c955]
-  - @ai-sdk/openai-compatible@3.0.0-beta.36
+  - @alran/openai-compatible@3.0.0-beta.36
 
 ## 2.0.0-beta.37
 
@@ -1126,8 +1126,8 @@
 
 - Updated dependencies [08d2129]
 - Updated dependencies [04e9009]
-  - @ai-sdk/provider-utils@5.0.0-beta.30
-  - @ai-sdk/openai-compatible@3.0.0-beta.35
+  - @alran/provider-utils@5.0.0-beta.30
+  - @alran/openai-compatible@3.0.0-beta.35
 
 ## 2.0.0-beta.36
 
@@ -1138,9 +1138,9 @@
 - Updated dependencies [9bd6512]
 - Updated dependencies [258c093]
 - Updated dependencies [b6783da]
-  - @ai-sdk/openai-compatible@3.0.0-beta.34
-  - @ai-sdk/provider-utils@5.0.0-beta.29
-  - @ai-sdk/provider@4.0.0-beta.14
+  - @alran/openai-compatible@3.0.0-beta.34
+  - @alran/provider-utils@5.0.0-beta.29
+  - @alran/provider@4.0.0-beta.14
 
 ## 2.0.0-beta.35
 
@@ -1148,9 +1148,9 @@
 
 - 9f0e36c: trigger release for all packages after provenance setup
 - Updated dependencies [9f0e36c]
-  - @ai-sdk/openai-compatible@3.0.0-beta.33
-  - @ai-sdk/provider@4.0.0-beta.13
-  - @ai-sdk/provider-utils@5.0.0-beta.28
+  - @alran/openai-compatible@3.0.0-beta.33
+  - @alran/provider@4.0.0-beta.13
+  - @alran/provider-utils@5.0.0-beta.28
 
 ## 2.0.0-beta.34
 
@@ -1165,8 +1165,8 @@
 - Updated dependencies [58a2ad7]
 - Updated dependencies [5852c0a]
 - Updated dependencies [fc92055]
-  - @ai-sdk/openai-compatible@3.0.0-beta.32
-  - @ai-sdk/provider-utils@5.0.0-beta.27
+  - @alran/openai-compatible@3.0.0-beta.32
+  - @alran/provider-utils@5.0.0-beta.27
 
 ## 2.0.0-beta.33
 
@@ -1174,49 +1174,49 @@
 
 - Updated dependencies [2e98477]
 - Updated dependencies [bfb756d]
-  - @ai-sdk/provider-utils@5.0.0-beta.26
-  - @ai-sdk/openai-compatible@3.0.0-beta.31
+  - @alran/provider-utils@5.0.0-beta.26
+  - @alran/openai-compatible@3.0.0-beta.31
 
 ## 2.0.0-beta.32
 
 ### Patch Changes
 
 - Updated dependencies [eea8d98]
-  - @ai-sdk/provider-utils@5.0.0-beta.25
-  - @ai-sdk/openai-compatible@3.0.0-beta.30
+  - @alran/provider-utils@5.0.0-beta.25
+  - @alran/openai-compatible@3.0.0-beta.30
 
 ## 2.0.0-beta.31
 
 ### Patch Changes
 
-- f807e45: Extract shared `StreamingToolCallTracker` class into `@ai-sdk/provider-utils` to deduplicate streaming tool call handling across OpenAI-compatible providers. Also adds missing `generateId()` fallback for `toolCallId` in Alibaba's `doGenerate` path and ensures all providers finalize unfinished tool calls during stream flush.
+- f807e45: Extract shared `StreamingToolCallTracker` class into `@alran/provider-utils` to deduplicate streaming tool call handling across OpenAI-compatible providers. Also adds missing `generateId()` fallback for `toolCallId` in Alibaba's `doGenerate` path and ensures all providers finalize unfinished tool calls during stream flush.
 - Updated dependencies [f807e45]
-  - @ai-sdk/provider-utils@5.0.0-beta.24
-  - @ai-sdk/openai-compatible@3.0.0-beta.29
+  - @alran/provider-utils@5.0.0-beta.24
+  - @alran/openai-compatible@3.0.0-beta.29
 
 ## 2.0.0-beta.30
 
 ### Patch Changes
 
 - Updated dependencies [350ea38]
-  - @ai-sdk/provider-utils@5.0.0-beta.23
-  - @ai-sdk/openai-compatible@3.0.0-beta.28
+  - @alran/provider-utils@5.0.0-beta.23
+  - @alran/openai-compatible@3.0.0-beta.28
 
 ## 2.0.0-beta.29
 
 ### Patch Changes
 
 - Updated dependencies [083947b]
-  - @ai-sdk/provider-utils@5.0.0-beta.22
-  - @ai-sdk/openai-compatible@3.0.0-beta.27
+  - @alran/provider-utils@5.0.0-beta.22
+  - @alran/openai-compatible@3.0.0-beta.27
 
 ## 2.0.0-beta.28
 
 ### Patch Changes
 
 - Updated dependencies [add1126]
-  - @ai-sdk/provider-utils@5.0.0-beta.21
-  - @ai-sdk/openai-compatible@3.0.0-beta.26
+  - @alran/provider-utils@5.0.0-beta.21
+  - @alran/openai-compatible@3.0.0-beta.26
 
 ## 2.0.0-beta.27
 
@@ -1224,7 +1224,7 @@
 
 - b3976a2: Add workflow serialization support to all provider models.
 
-  **`@ai-sdk/provider-utils`:** New `serializeModel()` helper that extracts only serializable properties from a model instance, filtering out functions and objects containing functions. Third-party provider authors can use this to add workflow support to their own models.
+  **`@alran/provider-utils`:** New `serializeModel()` helper that extracts only serializable properties from a model instance, filtering out functions and objects containing functions. Third-party provider authors can use this to add workflow support to their own models.
 
   **All providers:** `headers` is now optional in provider config types. This is non-breaking — existing code that passes `headers` continues to work. Custom provider implementations that construct model configs manually can now omit `headers`, which is useful when models are deserialized from a workflow step boundary where auth is provided separately.
 
@@ -1232,9 +1232,9 @@
 
 - Updated dependencies [b3976a2]
 - Updated dependencies [ff5eba1]
-  - @ai-sdk/provider-utils@5.0.0-beta.20
-  - @ai-sdk/openai-compatible@3.0.0-beta.25
-  - @ai-sdk/provider@4.0.0-beta.12
+  - @alran/provider-utils@5.0.0-beta.20
+  - @alran/openai-compatible@3.0.0-beta.25
+  - @alran/provider@4.0.0-beta.12
 
 ## 2.0.0-beta.26
 
@@ -1245,9 +1245,9 @@
 ### Patch Changes
 
 - Updated dependencies [ef992f8]
-  - @ai-sdk/openai-compatible@3.0.0-beta.24
-  - @ai-sdk/provider@4.0.0-beta.11
-  - @ai-sdk/provider-utils@5.0.0-beta.19
+  - @alran/openai-compatible@3.0.0-beta.24
+  - @alran/provider@4.0.0-beta.11
+  - @alran/provider-utils@5.0.0-beta.19
 
 ## 2.0.0-beta.25
 
@@ -1255,34 +1255,34 @@
 
 - 90e2d8a: chore: fix unused vars not being flagged by our lint tooling
 - Updated dependencies [90e2d8a]
-  - @ai-sdk/openai-compatible@3.0.0-beta.23
-  - @ai-sdk/provider-utils@5.0.0-beta.18
+  - @alran/openai-compatible@3.0.0-beta.23
+  - @alran/provider-utils@5.0.0-beta.18
 
 ## 2.0.0-beta.24
 
 ### Patch Changes
 
 - Updated dependencies [3ae1786]
-  - @ai-sdk/provider-utils@5.0.0-beta.17
-  - @ai-sdk/openai-compatible@3.0.0-beta.22
+  - @alran/provider-utils@5.0.0-beta.17
+  - @alran/openai-compatible@3.0.0-beta.22
 
 ## 2.0.0-beta.23
 
 ### Patch Changes
 
 - Updated dependencies [176466a]
-  - @ai-sdk/provider@4.0.0-beta.10
-  - @ai-sdk/openai-compatible@3.0.0-beta.21
-  - @ai-sdk/provider-utils@5.0.0-beta.16
+  - @alran/provider@4.0.0-beta.10
+  - @alran/openai-compatible@3.0.0-beta.21
+  - @alran/provider-utils@5.0.0-beta.16
 
 ## 2.0.0-beta.22
 
 ### Patch Changes
 
 - Updated dependencies [e311194]
-  - @ai-sdk/provider@4.0.0-beta.9
-  - @ai-sdk/openai-compatible@3.0.0-beta.20
-  - @ai-sdk/provider-utils@5.0.0-beta.15
+  - @alran/provider@4.0.0-beta.9
+  - @alran/openai-compatible@3.0.0-beta.20
+  - @alran/provider-utils@5.0.0-beta.15
 
 ## 2.0.0-beta.21
 
@@ -1290,9 +1290,9 @@
 
 - Updated dependencies [34bd95d]
 - Updated dependencies [008271d]
-  - @ai-sdk/provider@4.0.0-beta.8
-  - @ai-sdk/openai-compatible@3.0.0-beta.19
-  - @ai-sdk/provider-utils@5.0.0-beta.14
+  - @alran/provider@4.0.0-beta.8
+  - @alran/openai-compatible@3.0.0-beta.19
+  - @alran/provider-utils@5.0.0-beta.14
 
 ## 2.0.0-beta.20
 
@@ -1300,32 +1300,32 @@
 
 - Updated dependencies [b0c2869]
 - Updated dependencies [7e26e81]
-  - @ai-sdk/provider-utils@5.0.0-beta.13
-  - @ai-sdk/openai-compatible@3.0.0-beta.18
+  - @alran/provider-utils@5.0.0-beta.13
+  - @alran/openai-compatible@3.0.0-beta.18
 
 ## 2.0.0-beta.19
 
 ### Patch Changes
 
 - Updated dependencies [816ff67]
-  - @ai-sdk/openai-compatible@3.0.0-beta.17
+  - @alran/openai-compatible@3.0.0-beta.17
 
 ## 2.0.0-beta.18
 
 ### Patch Changes
 
 - Updated dependencies [46d1149]
-  - @ai-sdk/provider-utils@5.0.0-beta.12
-  - @ai-sdk/openai-compatible@3.0.0-beta.16
+  - @alran/provider-utils@5.0.0-beta.12
+  - @alran/openai-compatible@3.0.0-beta.16
 
 ## 2.0.0-beta.17
 
 ### Patch Changes
 
 - Updated dependencies [6fd51c0]
-  - @ai-sdk/provider-utils@5.0.0-beta.11
-  - @ai-sdk/provider@4.0.0-beta.7
-  - @ai-sdk/openai-compatible@3.0.0-beta.15
+  - @alran/provider-utils@5.0.0-beta.11
+  - @alran/provider@4.0.0-beta.7
+  - @alran/openai-compatible@3.0.0-beta.15
 
 ## 2.0.0-beta.16
 
@@ -1333,9 +1333,9 @@
 
 - c29a26f: feat(provider): add support for provider references and uploading files as supported per provider
 - Updated dependencies [c29a26f]
-  - @ai-sdk/openai-compatible@3.0.0-beta.14
-  - @ai-sdk/provider-utils@5.0.0-beta.10
-  - @ai-sdk/provider@4.0.0-beta.6
+  - @alran/openai-compatible@3.0.0-beta.14
+  - @alran/provider-utils@5.0.0-beta.10
+  - @alran/provider@4.0.0-beta.6
 
 ## 2.0.0-beta.15
 
@@ -1343,15 +1343,15 @@
 
 - 38fc777: Add AI Gateway hint to provider READMEs
 - Updated dependencies [38fc777]
-  - @ai-sdk/openai-compatible@3.0.0-beta.13
+  - @alran/openai-compatible@3.0.0-beta.13
 
 ## 2.0.0-beta.14
 
 ### Patch Changes
 
 - Updated dependencies [2e17091]
-  - @ai-sdk/provider-utils@5.0.0-beta.9
-  - @ai-sdk/openai-compatible@3.0.0-beta.12
+  - @alran/provider-utils@5.0.0-beta.9
+  - @alran/openai-compatible@3.0.0-beta.12
 
 ## 2.0.0-beta.13
 
@@ -1359,17 +1359,17 @@
 
 - Updated dependencies [986c6fd]
 - Updated dependencies [493295c]
-  - @ai-sdk/provider-utils@5.0.0-beta.8
-  - @ai-sdk/openai-compatible@3.0.0-beta.11
+  - @alran/provider-utils@5.0.0-beta.8
+  - @alran/openai-compatible@3.0.0-beta.11
 
 ## 2.0.0-beta.12
 
 ### Patch Changes
 
 - Updated dependencies [1f509d4]
-  - @ai-sdk/provider-utils@5.0.0-beta.7
-  - @ai-sdk/provider@4.0.0-beta.5
-  - @ai-sdk/openai-compatible@3.0.0-beta.10
+  - @alran/provider-utils@5.0.0-beta.7
+  - @alran/provider@4.0.0-beta.5
+  - @alran/openai-compatible@3.0.0-beta.10
 
 ## 2.0.0-beta.11
 
@@ -1377,33 +1377,33 @@
 
 - 74d520f: feat: migrate providers to support new top-level `reasoning` parameter
 - Updated dependencies [74d520f]
-  - @ai-sdk/openai-compatible@3.0.0-beta.9
+  - @alran/openai-compatible@3.0.0-beta.9
 
 ## 2.0.0-beta.10
 
 ### Patch Changes
 
 - Updated dependencies [3887c70]
-  - @ai-sdk/provider-utils@5.0.0-beta.6
-  - @ai-sdk/provider@4.0.0-beta.4
-  - @ai-sdk/openai-compatible@3.0.0-beta.8
+  - @alran/provider-utils@5.0.0-beta.6
+  - @alran/provider@4.0.0-beta.4
+  - @alran/openai-compatible@3.0.0-beta.8
 
 ## 2.0.0-beta.9
 
 ### Patch Changes
 
 - Updated dependencies [776b617]
-  - @ai-sdk/provider-utils@5.0.0-beta.5
-  - @ai-sdk/provider@4.0.0-beta.3
-  - @ai-sdk/openai-compatible@3.0.0-beta.7
+  - @alran/provider-utils@5.0.0-beta.5
+  - @alran/provider@4.0.0-beta.3
+  - @alran/openai-compatible@3.0.0-beta.7
 
 ## 2.0.0-beta.8
 
 ### Patch Changes
 
 - Updated dependencies [61753c3]
-  - @ai-sdk/provider-utils@5.0.0-beta.4
-  - @ai-sdk/openai-compatible@3.0.0-beta.6
+  - @alran/provider-utils@5.0.0-beta.4
+  - @alran/openai-compatible@3.0.0-beta.6
 
 ## 2.0.0-beta.7
 
@@ -1416,25 +1416,25 @@
 ### Patch Changes
 
 - Updated dependencies [f7d4f01]
-  - @ai-sdk/provider-utils@5.0.0-beta.3
-  - @ai-sdk/provider@4.0.0-beta.2
-  - @ai-sdk/openai-compatible@3.0.0-beta.5
+  - @alran/provider-utils@5.0.0-beta.3
+  - @alran/provider@4.0.0-beta.2
+  - @alran/openai-compatible@3.0.0-beta.5
 
 ## 2.0.0-beta.5
 
 ### Patch Changes
 
 - Updated dependencies [5c2a5a2]
-  - @ai-sdk/provider@4.0.0-beta.1
-  - @ai-sdk/openai-compatible@3.0.0-beta.4
-  - @ai-sdk/provider-utils@5.0.0-beta.2
+  - @alran/provider@4.0.0-beta.1
+  - @alran/openai-compatible@3.0.0-beta.4
+  - @alran/provider-utils@5.0.0-beta.2
 
 ## 2.0.0-beta.4
 
 ### Patch Changes
 
 - Updated dependencies [8f3e1da]
-  - @ai-sdk/openai-compatible@3.0.0-beta.3
+  - @alran/openai-compatible@3.0.0-beta.3
 
 ## 2.0.0-beta.3
 
@@ -1453,15 +1453,15 @@
 - f7295cb: revert incorrect fix https://github.com/vercel/ai/pull/13172
 - Updated dependencies [45b3d76]
 - Updated dependencies [f7295cb]
-  - @ai-sdk/openai-compatible@3.0.0-beta.2
+  - @alran/openai-compatible@3.0.0-beta.2
 
 ## 2.0.0-beta.1
 
 ### Patch Changes
 
 - Updated dependencies [531251e]
-  - @ai-sdk/provider-utils@5.0.0-beta.1
-  - @ai-sdk/openai-compatible@3.0.0-beta.1
+  - @alran/provider-utils@5.0.0-beta.1
+  - @alran/openai-compatible@3.0.0-beta.1
 
 ## 2.0.0-beta.0
 
@@ -1472,48 +1472,48 @@
 ### Patch Changes
 
 - Updated dependencies [8359612]
-  - @ai-sdk/openai-compatible@3.0.0-beta.0
-  - @ai-sdk/provider@4.0.0-beta.0
-  - @ai-sdk/provider-utils@5.0.0-beta.0
+  - @alran/openai-compatible@3.0.0-beta.0
+  - @alran/provider@4.0.0-beta.0
+  - @alran/provider-utils@5.0.0-beta.0
 
 ## 1.0.10
 
 ### Patch Changes
 
 - Updated dependencies [ad4cfc2]
-  - @ai-sdk/provider-utils@4.0.19
-  - @ai-sdk/openai-compatible@2.0.35
+  - @alran/provider-utils@4.0.19
+  - @alran/openai-compatible@2.0.35
 
 ## 1.0.9
 
 ### Patch Changes
 
 - Updated dependencies [824b295]
-  - @ai-sdk/provider-utils@4.0.18
-  - @ai-sdk/openai-compatible@2.0.34
+  - @alran/provider-utils@4.0.18
+  - @alran/openai-compatible@2.0.34
 
 ## 1.0.8
 
 ### Patch Changes
 
 - Updated dependencies [89caf28]
-  - @ai-sdk/openai-compatible@2.0.33
+  - @alran/openai-compatible@2.0.33
 
 ## 1.0.7
 
 ### Patch Changes
 
 - Updated dependencies [08336f1]
-  - @ai-sdk/provider-utils@4.0.17
-  - @ai-sdk/openai-compatible@2.0.32
+  - @alran/provider-utils@4.0.17
+  - @alran/openai-compatible@2.0.32
 
 ## 1.0.6
 
 ### Patch Changes
 
 - Updated dependencies [58bc42d]
-  - @ai-sdk/provider-utils@4.0.16
-  - @ai-sdk/openai-compatible@2.0.31
+  - @alran/provider-utils@4.0.16
+  - @alran/openai-compatible@2.0.31
 
 ## 1.0.5
 
@@ -1526,8 +1526,8 @@
 ### Patch Changes
 
 - Updated dependencies [4024a3a]
-  - @ai-sdk/provider-utils@4.0.15
-  - @ai-sdk/openai-compatible@2.0.30
+  - @alran/provider-utils@4.0.15
+  - @alran/openai-compatible@2.0.30
 
 ## 1.0.3
 
@@ -1535,7 +1535,7 @@
 
 - 99fbed8: feat: normalize provider specific model options type names and ensure they are exported
 - Updated dependencies [99fbed8]
-  - @ai-sdk/openai-compatible@2.0.29
+  - @alran/openai-compatible@2.0.29
 
 ## 1.0.2
 
@@ -1548,9 +1548,9 @@
 ### Patch Changes
 
 - Updated dependencies [7168375]
-  - @ai-sdk/provider@3.0.8
-  - @ai-sdk/openai-compatible@2.0.28
-  - @ai-sdk/provider-utils@4.0.14
+  - @alran/provider@3.0.8
+  - @alran/openai-compatible@2.0.28
+  - @alran/provider-utils@4.0.14
 
 ## 1.0.0
 

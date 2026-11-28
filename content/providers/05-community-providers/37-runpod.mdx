@@ -65,7 +65,7 @@ You can create language models using the provider instance. The first argument i
 
 ```ts
 import { runpod } from '@runpod/ai-sdk-provider';
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: runpod('qwen/qwen3-32b-awq'),
@@ -83,7 +83,7 @@ const { text } = await generateText({
 
 ```ts
 import { runpod } from '@runpod/ai-sdk-provider';
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 
 const { textStream } = await streamText({
   model: runpod('qwen/qwen3-32b-awq'),
@@ -121,7 +121,7 @@ const { text } = await generateText({
 ### Tool Calling
 
 ```ts
-import { generateText, tool } from 'ai';
+import { generateText, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const { text, toolCalls } = await generateText({
@@ -154,7 +154,7 @@ You can still return structured data by instructing the model to return JSON and
 
 ```ts
 import { runpod } from '@runpod/ai-sdk-provider';
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 import { z } from 'zod';
 
 const RecipeSchema = z.object({
@@ -194,7 +194,7 @@ You can create Runpod image models using the `.imageModel()` factory method.
 
 ```ts
 import { runpod } from '@runpod/ai-sdk-provider';
-import { generateImage } from 'ai';
+import { generateImage } from '@alran/sdk';
 
 const { image } = await generateImage({
   model: runpod.imageModel('qwen/qwen-image'),

@@ -31,7 +31,7 @@ Create a `Chat` instance and an agent. When someone mentions the bot, subscribe 
 import { Chat } from 'chat';
 import { createSlackAdapter } from '@chat-adapter/slack';
 import { createRedisState } from '@chat-adapter/state-redis';
-import { ToolLoopAgent } from 'ai';
+import { ToolLoopAgent } from '@alran/sdk';
 
 export const bot = new Chat({
   userName: 'mybot',
@@ -108,7 +108,7 @@ bot.onSubscribedMessage(async thread => {
 `createChatTools` returns AI SDK tools that let the agent read and act in the chat: fetch messages, look up channels, post, react, and more. Use a preset to limit the tools to what the agent needs:
 
 ```ts filename="lib/bot.ts"
-import { ToolLoopAgent } from 'ai';
+import { ToolLoopAgent } from '@alran/sdk';
 import { createChatTools } from 'chat/ai';
 
 const agent = new ToolLoopAgent({

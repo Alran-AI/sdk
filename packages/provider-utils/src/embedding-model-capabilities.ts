@@ -1,4 +1,4 @@
-import type { SharedV4ProviderOptions } from '@ai-sdk/provider';
+import type { SharedV4ProviderOptions } from '@alran/provider';
 
 /**
  * Symbol for exposing the UTF-8 input byte budget of an embedding model.

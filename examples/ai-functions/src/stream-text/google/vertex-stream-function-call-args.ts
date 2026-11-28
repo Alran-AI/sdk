@@ -1,5 +1,5 @@
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { streamText } from 'ai';
+import { googleVertex } from '@alran/google-vertex';
+import { streamText } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 import { saveRawChunks } from '../../lib/save-raw-chunks';

@@ -5,14 +5,14 @@ The **[ScaleDown provider](https://ai-sdk.dev/providers/ai-sdk-providers/scaledo
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/scaledown
+npm i ai @alran/scaledown
 ```
 
 ## Usage
 
 ```ts
-import { scaledown } from '@ai-sdk/scaledown';
-import { experimental_decide } from 'ai';
+import { scaledown } from '@alran/scaledown';
+import { experimental_decide } from '@alran/sdk';
 
 // Set SCALEDOWN_API_KEY in your environment.
 const result = await experimental_decide({

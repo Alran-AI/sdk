@@ -1,4 +1,4 @@
-import type { GoogleSpeechModelOptions } from '@ai-sdk/google';
+import type { GoogleSpeechModelOptions } from '@alran/google';
 import type { GoogleVertexModelIds } from './google-vertex-model-catalog';
 
 // Gemini TTS models (Vertex `generateContent` endpoint):

@@ -7,14 +7,14 @@ A local development tool for debugging and inspecting AI SDK applications. View 
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/devtools
+npm i ai @alran/devtools
 ```
 
 ## Usage
 
 ```typescript
-import { registerTelemetry } from 'ai';
-import { DevToolsTelemetry } from '@ai-sdk/devtools';
+import { registerTelemetry } from '@alran/sdk';
+import { DevToolsTelemetry } from '@alran/devtools';
 
 registerTelemetry(DevToolsTelemetry());
 ```

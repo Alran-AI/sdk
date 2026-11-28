@@ -1,5 +1,5 @@
-import { mistral, type MistralLanguageModelChatOptions } from '@ai-sdk/mistral';
-import { generateText, Output } from 'ai';
+import { mistral, type MistralLanguageModelChatOptions } from '@alran/mistral';
+import { generateText, Output } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

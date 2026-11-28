@@ -1,6 +1,6 @@
 import type * as McpTransportModule from './mcp-transport';
 import type { MCPTransport } from './mcp-transport';
-import type { Tool } from '@ai-sdk/provider-utils';
+import type { Tool } from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import { MCPClientError } from '../error/mcp-client-error';
 import { createMCPClient } from './mcp-client';

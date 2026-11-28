@@ -1,10 +1,10 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import { tracingChannel } from 'node:diagnostics_channel';
 import {
   AI_SDK_TELEMETRY_TRACING_CHANNEL,
   experimental_extract,
   type TelemetryTracingChannelMessage,
-} from 'ai';
+} from '@alran/sdk';
 import { run } from '../../lib/run';
 
 tracingChannel(AI_SDK_TELEMETRY_TRACING_CHANNEL).subscribe({

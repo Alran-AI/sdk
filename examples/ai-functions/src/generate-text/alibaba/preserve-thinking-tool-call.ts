@@ -1,5 +1,5 @@
-import { alibaba, type AlibabaLanguageModelChatOptions } from '@ai-sdk/alibaba';
-import { generateText, isStepCount, tool } from 'ai';
+import { alibaba, type AlibabaLanguageModelChatOptions } from '@alran/alibaba';
+import { generateText, isStepCount, tool } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

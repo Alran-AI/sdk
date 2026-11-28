@@ -11,7 +11,7 @@ search matches their names and descriptions and makes them available on the
 **next model step**.
 
 Use it with `generateText`, `streamText`, `ToolLoopAgent`, or `WorkflowAgent` from
-`@ai-sdk/workflow`. The model supplies a search query; the factory optionally
+`@alran/workflow`. The model supplies a search query; the factory optionally
 accepts an application-defined `search` callback and a `maxResults` limit.
 `WorkflowAgent` supports direct tool calling; the other APIs also support
 cache-preserving code mode.
@@ -23,7 +23,7 @@ added to the provider's tool list and the model calls those tools directly. This
 changes the tool definitions and can invalidate the cached prompt prefix.
 
 ```ts
-import { generateText, isStepCount, tool, toolSearch } from 'ai';
+import { generateText, isStepCount, tool, toolSearch } from '@alran/sdk';
 import { z } from 'zod/v4';
 
 const weather = tool({
@@ -52,7 +52,7 @@ Actual prompt-cache reuse depends on the provider.
 Using the `weather` tool defined above:
 
 ```ts
-import { experimental_codeModeTool as codeModeTool } from '@ai-sdk/code-mode';
+import { experimental_codeModeTool as codeModeTool } from '@alran/code-mode';
 
 const result = await generateText({
   model: __MODEL__,

@@ -1,4 +1,4 @@
-import { Output, tool } from 'ai';
+import { Output, tool } from '@alran/sdk';
 import { expectTypeOf, it } from 'vitest';
 import { z } from 'zod/v4';
 import { WorkflowAgent } from './index.js';

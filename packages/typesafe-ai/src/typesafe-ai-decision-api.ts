@@ -2,7 +2,7 @@ import {
   lazySchema,
   zodSchema,
   createJsonErrorResponseHandler,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import * as z from 'zod/v4';
 
 // Verified against the official SDK at 66880ccded6cb642dc1809620c2b108c33730214.

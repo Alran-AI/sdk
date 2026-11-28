@@ -1,4 +1,4 @@
-import { InvalidArgumentError } from '@ai-sdk/provider';
+import { InvalidArgumentError } from '@alran/provider';
 
 /**
  * Keeps a prefix of a text stream while counting all UTF-16 code units, like

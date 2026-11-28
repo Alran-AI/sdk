@@ -79,7 +79,7 @@ the context it expects with `contextSchema`; the matching `toolsContext` entry i
 validated and passed to the tool as `context`.
 
 ```ts highlight="9-12,25-30"
-import { generateText, tool } from 'ai';
+import { generateText, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const weatherTool = tool({
@@ -136,7 +136,7 @@ include selected top-level runtime context properties in telemetry, and
 properties per tool.
 
 ```ts
-import { ToolLoopAgent, tool } from 'ai';
+import { ToolLoopAgent, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const customerLookup = tool({

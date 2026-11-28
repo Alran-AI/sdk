@@ -7,10 +7,10 @@ description: Learn how to use Replicate with AI Gateway and the direct provider.
 
 [Replicate](https://replicate.com/) is a platform for running open-source AI models.
 It is a popular choice for running image generation models.
-Use [AI Gateway](/providers/ai-sdk-providers/ai-gateway) for the shared models shown below, served by Gateway's supported providers, or use `@ai-sdk/replicate` to send requests directly to Replicate. Gateway does not currently route requests to Replicate.
+Use [AI Gateway](/providers/ai-sdk-providers/ai-gateway) for the shared models shown below, served by Gateway's supported providers, or use `@alran/replicate` to send requests directly to Replicate. Gateway does not currently route requests to Replicate.
 
 ```ts provider="replicate" model="bfl/flux-2-pro"
-import { generateImage } from 'ai';
+import { generateImage } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { image } = await generateImage({
@@ -38,11 +38,11 @@ See the [AI Gateway provider documentation](/providers/ai-sdk-providers/ai-gatew
 
 The current [Gateway provider list](https://vercel.com/docs/ai-gateway/models-and-providers/provider-options#available-providers) does not include Replicate as an inference provider. The Gateway tab calls models also available from Replicate, but Gateway routes them through its supported inference providers. It does not send the request to Replicate. Use the direct tab to call Replicate; do not set `providerOptions.gateway.order` to an unsupported provider slug.
 
-## Using `@ai-sdk/replicate`
+## Using `@alran/replicate`
 
-For direct access to Replicate, install `ai` and `@ai-sdk/replicate`:
+For direct access to Replicate, install `ai` and `@alran/replicate`:
 
-<InstallPackages packages="ai @ai-sdk/replicate" />
+<InstallPackages packages="ai @alran/replicate" />
 
 Set your Replicate API credential in the `REPLICATE_API_TOKEN` environment variable:
 
@@ -50,27 +50,27 @@ Set your Replicate API credential in the `REPLICATE_API_TOKEN` environment varia
 export REPLICATE_API_TOKEN=your_api_key_here
 ```
 
-Use `@ai-sdk/replicate` to authenticate with your Replicate account and call its platform APIs directly. The Gateway alternative above uses a supported inference provider instead.
+Use `@alran/replicate` to authenticate with your Replicate account and call its platform APIs directly. The Gateway alternative above uses a supported inference provider instead.
 
 <Note>
-  The following sections document the direct `@ai-sdk/replicate` provider,
+  The following sections document the direct `@alran/replicate` provider,
   including its model factories and settings. Gateway model and feature
   availability can differ.
 </Note>
 
 ## Provider Instance
 
-You can import the default provider instance `replicate` from `@ai-sdk/replicate`:
+You can import the default provider instance `replicate` from `@alran/replicate`:
 
 ```ts
-import { replicate } from '@ai-sdk/replicate';
+import { replicate } from '@alran/replicate';
 ```
 
-If you need a customized setup, you can import `createReplicate` from `@ai-sdk/replicate`
+If you need a customized setup, you can import `createReplicate` from `@alran/replicate`
 and create a provider instance with your settings:
 
 ```ts
-import { createReplicate } from '@ai-sdk/replicate';
+import { createReplicate } from '@alran/replicate';
 
 const replicate = createReplicate({
   apiToken: process.env.REPLICATE_API_TOKEN ?? '',
@@ -170,8 +170,8 @@ The id for versioned models is the Replicate model id followed by a colon and th
 ### Basic Usage
 
 ```ts
-import { replicate } from '@ai-sdk/replicate';
-import { generateImage } from 'ai';
+import { replicate } from '@alran/replicate';
+import { generateImage } from '@alran/sdk';
 import { writeFile } from 'node:fs/promises';
 
 const { image } = await generateImage({
@@ -188,8 +188,8 @@ console.log('Image saved as image.webp');
 ### Model-specific options
 
 ```ts highlight="9-11"
-import { replicate, type ReplicateImageModelOptions } from '@ai-sdk/replicate';
-import { generateImage } from 'ai';
+import { replicate, type ReplicateImageModelOptions } from '@alran/replicate';
+import { generateImage } from '@alran/sdk';
 
 const { image } = await generateImage({
   model: replicate.image('recraft-ai/recraft-v3'),
@@ -206,8 +206,8 @@ const { image } = await generateImage({
 ### Versioned Models
 
 ```ts
-import { replicate } from '@ai-sdk/replicate';
-import { generateImage } from 'ai';
+import { replicate } from '@alran/replicate';
+import { generateImage } from '@alran/sdk';
 
 const { image } = await generateImage({
   model: replicate.image(
@@ -272,8 +272,8 @@ const { images } = await generateImage({
 Flux-2 models support up to 8 input reference images for style transfer, composition, and multi-subject generation:
 
 ```ts
-import { replicate } from '@ai-sdk/replicate';
-import { generateImage } from 'ai';
+import { replicate } from '@alran/replicate';
+import { generateImage } from '@alran/sdk';
 
 const reference1 = readFileSync('./style-reference.png');
 const reference2 = readFileSync('./subject-reference.png');

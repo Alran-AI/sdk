@@ -1,5 +1,5 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { uploadFile } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { uploadFile } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

@@ -17,7 +17,7 @@ Agents that call tools can build up large message histories. Each tool call and 
 This example uses a tool that returns long results:
 
 ```ts
-import { ToolLoopAgent, isStepCount, tool } from 'ai';
+import { ToolLoopAgent, isStepCount, tool } from '@alran/sdk';
 import { z } from 'zod';
 __PROVIDER_IMPORT__;
 
@@ -56,7 +56,7 @@ You decide when compaction should happen.
 This example uses a simple token estimate:
 
 ```ts
-import type { ModelMessage } from 'ai';
+import type { ModelMessage } from '@alran/sdk';
 
 const COMPACT_AFTER_TOKENS = 100_000;
 
@@ -80,7 +80,7 @@ import {
   pruneMessages,
   tool,
   type ModelMessage,
-} from 'ai';
+} from '@alran/sdk';
 import { z } from 'zod';
 __PROVIDER_IMPORT__;
 
@@ -153,7 +153,7 @@ This is useful when you do not want previous `messages` overrides to be the star
 The same `prepareStep` behavior works with `generateText` and `streamText`:
 
 ```ts
-import { generateText, isStepCount, pruneMessages } from 'ai';
+import { generateText, isStepCount, pruneMessages } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const result = await generateText({

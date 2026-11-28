@@ -2,11 +2,11 @@ import path from 'node:path';
 import {
   harnessSessionDataDirectoryPath,
   harnessStateDirectoryPath,
-} from '@ai-sdk/harness';
+} from '@alran/harness';
 import {
   safeParseJSON,
   type Experimental_SandboxSession,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { AgentMessage } from '@cline/agents';
 import { z } from 'zod/v4';
 

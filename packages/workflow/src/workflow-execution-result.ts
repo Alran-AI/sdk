@@ -1,4 +1,4 @@
-import type { ToolSet, GenerateTextResult } from 'ai';
+import type { ToolSet, GenerateTextResult } from '@alran/sdk';
 import type { WorkflowAgentStreamResult } from './workflow-agent.js';
 
 /** Reconstructed workflow data, never the payload of a durable model step. */

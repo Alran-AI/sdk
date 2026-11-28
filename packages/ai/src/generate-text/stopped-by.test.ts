@@ -3,9 +3,9 @@ import type {
   LanguageModelV4FinishReason,
   LanguageModelV4StreamPart,
   LanguageModelV4Usage,
-} from '@ai-sdk/provider';
-import { tool, type ToolSet } from '@ai-sdk/provider-utils';
-import { convertArrayToReadableStream } from '@ai-sdk/provider-utils/test';
+} from '@alran/provider';
+import { tool, type ToolSet } from '@alran/provider-utils';
+import { convertArrayToReadableStream } from '@alran/provider-utils/test';
 import { describe, expect, it, vi } from 'vitest';
 import { z } from 'zod/v4';
 import { ToolLoopAgent } from '../agent/tool-loop-agent';

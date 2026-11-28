@@ -1,4 +1,4 @@
-import { jsonSchema, tool, type Tool } from '@ai-sdk/provider-utils';
+import { jsonSchema, tool, type Tool } from '@alran/provider-utils';
 import { InvalidArgumentError } from '../error/invalid-argument-error';
 
 const toolSearchSymbol = Symbol.for('vercel.ai.toolSearch');

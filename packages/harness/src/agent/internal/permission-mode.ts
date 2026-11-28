@@ -1,4 +1,4 @@
-import type { ToolApprovalStatus } from 'ai';
+import type { ToolApprovalStatus } from '@alran/sdk';
 import type { HarnessV1PermissionMode } from '../../v1';
 import type { HarnessAgentToolApprovalConfiguration } from '../harness-agent-settings';
 

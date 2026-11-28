@@ -34,9 +34,9 @@ Navigate to the newly created directory:
 
 ### Install Dependencies
 
-Install `ai` and `@ai-sdk/angular`, the AI package and AI SDK's Angular bindings. You'll also install `express` for the backend, `dotenv` to load environment variables, and `zod` to define tool inputs.
+Install `ai` and `@alran/angular`, the AI package and AI SDK's Angular bindings. You'll also install `express` for the backend, `dotenv` to load environment variables, and `zod` to define tool inputs.
 
-<InstallPackages packages="ai @ai-sdk/angular express dotenv zod" />
+<InstallPackages packages="ai @alran/angular express dotenv zod" />
 
 Install the TypeScript runner and server type definitions:
 
@@ -69,7 +69,7 @@ import {
   convertToModelMessages,
   pipeUIMessageStreamToResponse,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 __PROVIDER_IMPORT__;
 import 'dotenv/config';
 import express from 'express';
@@ -137,14 +137,14 @@ To use a provider directly, install its package and create a provider instance. 
 
 ## Wire Up the UI
 
-The `@ai-sdk/angular` package provides a `Chat` class that manages messages, streams responses, and exposes the current request status. Its state is backed by Angular signals, so the template updates as new content arrives.
+The `@alran/angular` package provides a `Chat` class that manages messages, streams responses, and exposes the current request status. Its state is backed by Angular signals, so the template updates as new content arrives.
 
 Replace `src/app/app.ts` with the following component:
 
 ```ts filename="src/app/app.ts"
 import { JsonPipe } from '@angular/common';
 import { Component, signal } from '@angular/core';
-import { Chat } from '@ai-sdk/angular';
+import { Chat } from '@alran/angular';
 
 @Component({
   selector: 'app-root',
@@ -267,7 +267,7 @@ import {
   toUIMessageStream,
   tool,
   isStepCount,
-} from 'ai';
+} from '@alran/sdk';
 __PROVIDER_IMPORT__;
 import 'dotenv/config';
 import express from 'express';

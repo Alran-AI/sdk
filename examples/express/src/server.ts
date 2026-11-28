@@ -1,11 +1,11 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import {
   createUIMessageStream,
   pipeAgentUIStreamToResponse,
   pipeUIMessageStreamToResponse,
   streamText,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 import 'dotenv/config';
 import express, { type Request, type Response } from 'express';
 import { openaiWebSearchAgent } from './openai-web-search-agent.js';

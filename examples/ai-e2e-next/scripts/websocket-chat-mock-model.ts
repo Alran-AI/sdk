@@ -1,6 +1,6 @@
-import type { LanguageModelV4StreamPart } from '@ai-sdk/provider';
-import { generateId, simulateReadableStream } from 'ai';
-import { MockLanguageModelV4 } from 'ai/test';
+import type { LanguageModelV4StreamPart } from '@alran/provider';
+import { generateId, simulateReadableStream } from '@alran/sdk';
+import { MockLanguageModelV4 } from '@alran/sdk/test';
 
 // Tests replace only the model. useChat, streamText, and the WebSocket protocol
 // still run end to end over a real socket.

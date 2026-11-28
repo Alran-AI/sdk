@@ -9,7 +9,7 @@ import {
   type LanguageModelV4StreamResult,
   type SharedV4ProviderMetadata,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   type Resolvable,
   resolve,
@@ -28,7 +28,7 @@ import {
   WORKFLOW_SERIALIZE,
   type FetchFunction,
   type ParseResult,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { z } from 'zod/v4';
 import { convertPerplexityUsage } from './convert-perplexity-usage';
 import { convertToPerplexityInput } from './convert-to-perplexity-input';

@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { Output, streamText, type LanguageModelUsage } from 'ai';
+import { openai } from '@alran/openai';
+import { Output, streamText, type LanguageModelUsage } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

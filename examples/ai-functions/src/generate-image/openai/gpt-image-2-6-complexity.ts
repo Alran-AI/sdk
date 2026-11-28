@@ -1,5 +1,5 @@
-import { openai, type OpenAIImageModelGenerationOptions } from '@ai-sdk/openai';
-import { generateImage } from 'ai';
+import { openai, type OpenAIImageModelGenerationOptions } from '@alran/openai';
+import { generateImage } from '@alran/sdk';
 import { presentImages } from '../../lib/present-image';
 import { run } from '../../lib/run';
 

@@ -9,9 +9,9 @@ import {
   HarnessAgent,
   createFileReporter,
   createTraceTreeReporter,
-} from '@ai-sdk/harness/agent';
-import { claudeCode } from '@ai-sdk/harness-claude-code';
-import type { InferUITools, UIMessage } from 'ai';
+} from '@alran/harness/agent';
+import { claudeCode } from '@alran/harness-claude-code';
+import type { InferUITools, UIMessage } from '@alran/sdk';
 
 export const weatherClaudeCodeHarnessAgent = new HarnessAgent({
   harness: claudeCode,

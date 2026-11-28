@@ -1,6 +1,6 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { gateway, generateText, stepCountIs, tool } from 'ai';
+import { gateway, generateText, stepCountIs, tool } from '@alran/sdk';
 import { describe, expect, it } from 'vitest';
 import { z } from 'zod/v4';
 import {

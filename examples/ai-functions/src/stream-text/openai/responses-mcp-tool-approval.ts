@@ -1,10 +1,10 @@
-import { createOpenAI } from '@ai-sdk/openai';
+import { createOpenAI } from '@alran/openai';
 import {
   isStepCount,
   streamText,
   type ModelMessage,
   type ToolApprovalResponse,
-} from 'ai';
+} from '@alran/sdk';
 import * as readline from 'node:readline/promises';
 import { run } from '../../lib/run';
 

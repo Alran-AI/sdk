@@ -1,6 +1,6 @@
 import { sandboxShellTool } from '@/tool/sandbox-shell-tool';
-import { openai } from '@ai-sdk/openai';
-import { ToolLoopAgent, type InferAgentUIMessage } from 'ai';
+import { openai } from '@alran/openai';
+import { ToolLoopAgent, type InferAgentUIMessage } from '@alran/sdk';
 
 export const sandboxAgent = new ToolLoopAgent({
   model: openai('gpt-6-astra'),

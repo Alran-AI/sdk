@@ -1,5 +1,5 @@
-import { google } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google } from '@alran/google';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 // Long decode: when a response uses up its `maxOutputTokens` budget it stops

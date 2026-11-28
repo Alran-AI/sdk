@@ -1,12 +1,12 @@
 import { getGoogleVertexRequestConfig } from './google-vertex-model-matrix';
 import { getGoogleVertexImageModelEntry } from './google-vertex-model-catalog';
-import type { GoogleLanguageModelOptions } from '@ai-sdk/google';
-import { GoogleLanguageModel } from '@ai-sdk/google/internal';
+import type { GoogleLanguageModelOptions } from '@alran/google';
+import { GoogleLanguageModel } from '@alran/google/internal';
 import type {
   ImageModelV4,
   LanguageModelV4Prompt,
   SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   convertToBase64,
   generateId as defaultGenerateId,
@@ -14,7 +14,7 @@ import {
   WORKFLOW_SERIALIZE,
   WORKFLOW_DESERIALIZE,
   type Resolvable,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { GoogleVertexImageModelId } from './google-vertex-image-settings';
 
 interface GoogleVertexImageModelConfig {

@@ -7,13 +7,13 @@ import {
   type FlexibleSchema,
   type InferSchema,
   type Resolvable,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   asSchema,
   isDeepEqualData,
   parsePartialJson,
   type DeepPartial,
-} from 'ai';
+} from '@alran/sdk';
 import { useCallback, useId, useRef, useState } from 'react';
 import useSWR from 'swr';
 

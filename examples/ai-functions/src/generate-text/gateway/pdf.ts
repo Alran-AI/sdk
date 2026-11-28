@@ -1,4 +1,4 @@
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 import fs from 'node:fs';
 import { run } from '../../lib/run';
 

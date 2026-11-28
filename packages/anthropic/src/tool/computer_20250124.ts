@@ -2,7 +2,7 @@ import {
   createProviderDefinedToolFactory,
   lazySchema,
   zodSchema,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 
 const computer_20250124InputSchema = lazySchema(() =>

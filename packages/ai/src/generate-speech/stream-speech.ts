@@ -4,14 +4,14 @@ import {
   type Experimental_SpeechModelV4StreamTextPart,
   type JSONObject,
   type SharedV4AudioFormat,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   convertAsyncIteratorToReadableStream,
   convertBase64ToUint8Array,
   DelayedPromise,
   withUserAgentSuffix,
   type ProviderOptions,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { NoSpeechGeneratedError } from '../error/no-speech-generated-error';
 import { StreamProviderError } from '../error/stream-provider-error';
 import { logWarnings } from '../logger/log-warnings';
@@ -159,7 +159,7 @@ export function streamSpeech({
           ? ' String model IDs resolve through the global provider (AI Gateway by default).' +
             ' If that provider does not support streaming speech, pass a provider model' +
             " instance instead (e.g. elevenLabs.speech('eleven_flash_v2_5'))" +
-            ' or upgrade @ai-sdk/gateway to a version with streaming speech support.'
+            ' or upgrade @alran/gateway to a version with streaming speech support.'
           : ''),
     });
   }

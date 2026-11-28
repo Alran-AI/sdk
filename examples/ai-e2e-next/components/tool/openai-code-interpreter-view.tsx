@@ -1,5 +1,5 @@
-import type { openai } from '@ai-sdk/openai';
-import type { UIToolInvocation } from 'ai';
+import type { openai } from '@alran/openai';
+import type { UIToolInvocation } from '@alran/sdk';
 
 export default function CodeInterpreterView({
   invocation,

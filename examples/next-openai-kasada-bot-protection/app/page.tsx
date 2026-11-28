@@ -1,6 +1,6 @@
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import { useState } from 'react';
 import { toast } from 'sonner';
 

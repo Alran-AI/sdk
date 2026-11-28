@@ -1,4 +1,7 @@
-import { experimental_createSteering, type Experimental_Steering } from 'ai';
+import {
+  experimental_createSteering,
+  type Experimental_Steering,
+} from '@alran/sdk';
 
 // Use globalThis so that the chat route and the steer route share the map,
 // also when Next.js reloads modules in development:

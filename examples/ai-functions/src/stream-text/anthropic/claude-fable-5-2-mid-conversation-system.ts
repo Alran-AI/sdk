@@ -1,5 +1,5 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { streamText } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { streamText } from '@alran/sdk';
 import { print } from '../../lib/print';
 import { printFullStream } from '../../lib/print-full-stream';
 import { run } from '../../lib/run';

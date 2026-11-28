@@ -1,5 +1,5 @@
-import { groq, type GroqTranscriptionModelOptions } from '@ai-sdk/groq';
-import { transcribe } from 'ai';
+import { groq, type GroqTranscriptionModelOptions } from '@alran/groq';
+import { transcribe } from '@alran/sdk';
 import 'dotenv/config';
 import { readFile } from 'fs/promises';
 import path from 'path';

@@ -14,8 +14,8 @@ Unlike [`ToolLoopAgent`](/docs/reference/ai-sdk-core/tool-loop-agent) from the `
 `WorkflowAgent` supports `runtimeContext` for shared agent state and `toolsContext` for per-tool context. Because these values can cross workflow and step boundaries, keep them serializable durable data. Unlike `ToolLoopAgent`, do not place functions, class instances, symbols, database clients, or SDK clients in context; pass identifiers or configuration and recreate non-serializable resources inside step functions.
 
 ```ts
-import { WorkflowAgent } from '@ai-sdk/workflow';
-import { tool } from 'ai';
+import { WorkflowAgent } from '@alran/workflow';
+import { tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const agent = new WorkflowAgent({
@@ -52,7 +52,7 @@ To see `WorkflowAgent` in action, check out [these examples](#examples).
 ## Import
 
 <Snippet
-  text={`import { WorkflowAgent } from "@ai-sdk/workflow"`}
+  text={`import { WorkflowAgent } from "@alran/workflow"`}
   prompt={false}
 />
 
@@ -911,7 +911,7 @@ for repair strategies.
 Creates a `TransformStream` that converts raw `ModelCallStreamPart` chunks (written by the agent to the `writable` stream) into `UIMessageChunk` objects suitable for client consumption.
 
 ```ts
-import { createModelCallToUIChunkTransform } from '@ai-sdk/workflow';
+import { createModelCallToUIChunkTransform } from '@alran/workflow';
 
 return createUIMessageStreamResponse({
   stream: run.readable.pipeThrough(createModelCallToUIChunkTransform()),
@@ -937,7 +937,7 @@ stores `UIMessageChunk` objects.
 Converts a single `ModelCallStreamPart` to a `UIMessageChunk`. Returns `undefined` for parts that don't map to UI chunks.
 
 ```ts
-import { toUIMessageChunk } from '@ai-sdk/workflow';
+import { toUIMessageChunk } from '@alran/workflow';
 
 const uiChunk = toUIMessageChunk(modelCallPart);
 ```
@@ -974,7 +974,7 @@ The `timeout` option of `generate()` and `stream()`. A number is the total deadl
 Infers the UI message type for a `WorkflowAgent` instance. Optionally accepts a second type argument for custom message metadata.
 
 ```ts
-import { WorkflowAgent, InferWorkflowAgentUIMessage } from '@ai-sdk/workflow';
+import { WorkflowAgent, InferWorkflowAgentUIMessage } from '@alran/workflow';
 
 const agent = new WorkflowAgent({
   model: 'anthropic/claude-sonnet-5.5',
@@ -989,7 +989,7 @@ type MyAgentUIMessage = InferWorkflowAgentUIMessage<typeof agent>;
 Infers the tool set type of a `WorkflowAgent` instance.
 
 ```ts
-import { WorkflowAgent, InferWorkflowAgentTools } from '@ai-sdk/workflow';
+import { WorkflowAgent, InferWorkflowAgentTools } from '@alran/workflow';
 
 type MyTools = InferWorkflowAgentTools<typeof myAgent>;
 ```
@@ -999,8 +999,8 @@ type MyTools = InferWorkflowAgentTools<typeof myAgent>;
 ### Basic Agent with Tools
 
 ```ts
-import { WorkflowAgent } from '@ai-sdk/workflow';
-import { tool } from 'ai';
+import { WorkflowAgent } from '@alran/workflow';
+import { tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const agent = new WorkflowAgent({
@@ -1037,8 +1037,8 @@ console.log(result.steps);
 ### Agent in a Workflow with Durable Tools
 
 ```ts filename="workflow/agent-chat.ts"
-import { WorkflowAgent, type ModelCallStreamPart } from '@ai-sdk/workflow';
-import { convertToModelMessages, tool, type UIMessage } from 'ai';
+import { WorkflowAgent, type ModelCallStreamPart } from '@alran/workflow';
+import { convertToModelMessages, tool, type UIMessage } from '@alran/sdk';
 import { getWritable } from 'workflow';
 import { z } from 'zod';
 
@@ -1083,8 +1083,8 @@ export async function chat(messages: UIMessage[]) {
 ```
 
 ```ts filename="app/api/chat/route.ts"
-import { createModelCallToUIChunkTransform } from '@ai-sdk/workflow';
-import { createUIMessageStreamResponse, type UIMessage } from 'ai';
+import { createModelCallToUIChunkTransform } from '@alran/workflow';
+import { createUIMessageStreamResponse, type UIMessage } from '@alran/sdk';
 import { start } from 'workflow/api';
 import { chat } from '@/workflow/agent-chat';
 
@@ -1102,7 +1102,7 @@ export async function POST(request: Request) {
 ### Agent with Structured Output
 
 ```ts
-import { WorkflowAgent, Output } from '@ai-sdk/workflow';
+import { WorkflowAgent, Output } from '@alran/workflow';
 import { z } from 'zod';
 
 const analysisAgent = new WorkflowAgent({
@@ -1141,8 +1141,8 @@ the agent with `toolApproval`. The `toolApproval` configuration takes precedence
 over `needsApproval`.
 
 ```ts
-import { WorkflowAgent } from '@ai-sdk/workflow';
-import { tool } from 'ai';
+import { WorkflowAgent } from '@alran/workflow';
+import { tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const agent = new WorkflowAgent({
@@ -1175,7 +1175,7 @@ serialize it. A stream-level reference overrides the constructor value.
 ### Agent with Lifecycle Callbacks
 
 ```ts
-import { WorkflowAgent } from '@ai-sdk/workflow';
+import { WorkflowAgent } from '@alran/workflow';
 
 const agent = new WorkflowAgent({
   model: 'anthropic/claude-sonnet-5.5',

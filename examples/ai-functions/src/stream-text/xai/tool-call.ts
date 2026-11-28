@@ -1,10 +1,10 @@
-import { xai } from '@ai-sdk/xai';
+import { xai } from '@alran/xai';
 import {
   streamText,
   type ModelMessage,
   type ToolCallPart,
   type ToolResultPart,
-} from 'ai';
+} from '@alran/sdk';
 import { weatherTool } from '../../tools/weather-tool';
 import { run } from '../../lib/run';
 

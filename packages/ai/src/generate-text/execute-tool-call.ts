@@ -7,7 +7,7 @@ import {
   type InferToolSetContext,
   type ModelMessage,
   type ToolSet,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   getToolTimeoutMs,
   type TimeoutConfiguration,

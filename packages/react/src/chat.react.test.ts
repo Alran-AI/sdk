@@ -1,4 +1,4 @@
-import type { ChatTransport, UIMessage, UIMessageChunk } from 'ai';
+import type { ChatTransport, UIMessage, UIMessageChunk } from '@alran/sdk';
 import { describe, expect, it, vi } from 'vitest';
 import { Chat } from './chat.react';
 

@@ -4,12 +4,12 @@ import type { OpenAISteeringMessage } from '@/agent/openai/steering-agent';
 import type { SteerRequest } from '@/app/api/chat/steering/steer/route';
 import { Response } from '@/components/ai-elements/response';
 import WeatherView from '@/components/tool/weather-view';
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import {
   DefaultChatTransport,
   generateId,
   type Experimental_SteeringOutcome,
-} from 'ai';
+} from '@alran/sdk';
 import { useState } from 'react';
 
 type SentMessage = {

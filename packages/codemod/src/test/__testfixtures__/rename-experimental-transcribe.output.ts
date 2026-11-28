@@ -1,7 +1,7 @@
 import {
   transcribe,
   type TranscriptionResult,
-} from 'ai';
+} from '@alran/sdk';
 
 declare const transcriptionModel: any;
 declare const audio: Uint8Array;

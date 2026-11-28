@@ -59,7 +59,7 @@ export const RecipesLanding = ({
         </p>
         <Link
           className="mt-4 inline-flex rounded-lg border border-gray-alpha-400 px-4 py-2 font-medium text-gray-1000 hover:border-gray-500"
-          href="https://github.com/vercel/ai"
+          href="https://github.com/Alran-AI/sdk"
           rel="noopener noreferrer"
           target="_blank"
         >

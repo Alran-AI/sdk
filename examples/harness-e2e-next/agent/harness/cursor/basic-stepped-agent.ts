@@ -2,10 +2,10 @@ import {
   HarnessAgent,
   createFileReporter,
   createTraceTreeReporter,
-} from '@ai-sdk/harness/agent';
-import { cursor } from '@ai-sdk/harness-cursor';
+} from '@alran/harness/agent';
+import { cursor } from '@alran/harness-cursor';
 import { getUserNameTool } from '@/lib/tools/get-user-name-tool';
-import { isStepCount } from 'ai';
+import { isStepCount } from '@alran/sdk';
 
 export const cursorSteppedWorkflowAgent = new HarnessAgent({
   harness: cursor,

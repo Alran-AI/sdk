@@ -1,12 +1,12 @@
-import { OpenAICompatibleChatLanguageModel } from '@ai-sdk/openai-compatible';
-import type { LanguageModelV4 } from '@ai-sdk/provider';
+import { OpenAICompatibleChatLanguageModel } from '@alran/openai-compatible';
+import type { LanguageModelV4 } from '@alran/provider';
 import {
   type FetchFunction,
   type Resolvable,
   serializeModelOptions,
   WORKFLOW_DESERIALIZE,
   WORKFLOW_SERIALIZE,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { TencentChatModelId } from './tencent-chat-language-model-options';
 
 type OpenAICompatibleChatConfig = ConstructorParameters<

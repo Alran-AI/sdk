@@ -1,5 +1,5 @@
-import { google } from '@ai-sdk/google';
-import { isStepCount, streamText, tool } from 'ai';
+import { google } from '@alran/google';
+import { isStepCount, streamText, tool } from '@alran/sdk';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { run } from '../../lib/run';

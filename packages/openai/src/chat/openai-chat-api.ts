@@ -1,9 +1,5 @@
-import type { JSONSchema7 } from '@ai-sdk/provider';
-import {
-  lazySchema,
-  zodSchema,
-  type InferSchema,
-} from '@ai-sdk/provider-utils';
+import type { JSONSchema7 } from '@alran/provider';
+import { lazySchema, zodSchema, type InferSchema } from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import { openaiErrorDataSchema } from '../openai-error';
 

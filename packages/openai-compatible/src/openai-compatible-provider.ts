@@ -3,14 +3,14 @@ import type {
   ImageModelV4,
   LanguageModelV4,
   ProviderV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolveWith,
   type Resolvable,
   withoutTrailingSlash,
   withUserAgentSuffix,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   OpenAICompatibleChatLanguageModel,
   type OpenAICompatibleChatConfig,

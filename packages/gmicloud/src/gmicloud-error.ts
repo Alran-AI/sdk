@@ -1,5 +1,5 @@
-import type { ProviderErrorStructure } from '@ai-sdk/openai-compatible';
-import { secureJsonParse } from '@ai-sdk/provider-utils';
+import type { ProviderErrorStructure } from '@alran/openai-compatible';
+import { secureJsonParse } from '@alran/provider-utils';
 import { z } from 'zod/v4';
 
 export const gmicloudErrorDataSchema = z.object({

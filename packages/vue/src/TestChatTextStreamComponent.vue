@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { reactive } from 'vue';
-import { TextStreamChatTransport, type UIMessage } from 'ai';
+import { TextStreamChatTransport, type UIMessage } from '@alran/sdk';
 import { Chat } from './chat.vue';
 
 const onFinishCalls: Array<{ message: UIMessage }> = reactive([]);

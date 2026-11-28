@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
-import { fireworks, type FireworksImageModelOptions } from '@ai-sdk/fireworks';
-import { generateImage } from 'ai';
+import { fireworks, type FireworksImageModelOptions } from '@alran/fireworks';
+import { generateImage } from '@alran/sdk';
 import { presentImages } from '../../lib/present-image';
 import { run } from '../../lib/run';
 

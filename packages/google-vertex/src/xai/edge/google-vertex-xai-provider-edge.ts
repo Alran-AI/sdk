@@ -1,4 +1,4 @@
-import { resolve, type FetchFunction } from '@ai-sdk/provider-utils';
+import { resolve, type FetchFunction } from '@alran/provider-utils';
 import {
   generateAuthToken,
   type GoogleCredentials,

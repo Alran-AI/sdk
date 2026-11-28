@@ -20,8 +20,8 @@ import {
   readMacOSKeychainPassword,
   readWindowsCredentialManagerPassword,
   shouldResolveNativeSubscription,
-} from '@ai-sdk/harness/utils';
-import { isRecord, safeParseJSON } from '@ai-sdk/provider-utils';
+} from '@alran/harness/utils';
+import { isRecord, safeParseJSON } from '@alran/provider-utils';
 import { resolveFxEnv, type FxAuthenticationMode } from './fx-auth';
 
 export type FxProvider = 'gateway' | 'codex' | 'grok';

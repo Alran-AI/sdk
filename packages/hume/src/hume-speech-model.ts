@@ -2,7 +2,7 @@ import {
   getHumeSpeechModelEntry,
   type HumeModelIds,
 } from './hume-model-catalog';
-import type { SpeechModelV4, SharedV4Warning } from '@ai-sdk/provider';
+import type { SpeechModelV4, SharedV4Warning } from '@alran/provider';
 import {
   resolve,
   combineHeaders,
@@ -12,7 +12,7 @@ import {
   serializeModelOptions,
   WORKFLOW_SERIALIZE,
   WORKFLOW_DESERIALIZE,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { HumeConfig } from './hume-config';
 import { humeFailedResponseHandler } from './hume-error';
 import { humeSpeechModelOptionsSchema } from './hume-speech-model-options';

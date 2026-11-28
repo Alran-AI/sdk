@@ -5,9 +5,9 @@ import path from 'node:path';
 import {
   convertArrayToReadableStream,
   convertReadableStreamToArray,
-} from '@ai-sdk/provider-utils/test';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
-import { UnsupportedFunctionalityError } from '@ai-sdk/provider';
+} from '@alran/provider-utils/test';
+import { createTestServer } from '@alran/test-server/with-vitest';
+import { UnsupportedFunctionalityError } from '@alran/provider';
 import { createOpenAI } from '../openai-provider';
 import { OpenAITranscriptionModel } from './openai-transcription-model';
 import { describe, it, expect, vi } from 'vitest';

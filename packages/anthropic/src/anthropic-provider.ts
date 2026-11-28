@@ -8,7 +8,7 @@ import {
   type LanguageModelV4,
   type ProviderV4,
   type SkillsV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   generateId,
   loadApiKey,
@@ -19,9 +19,9 @@ import {
   withUserAgentSuffix,
   type FetchFunction,
   type Resolvable,
-} from '@ai-sdk/provider-utils';
-import { Experimental_DecisionLanguageModel as DecisionLanguageModel } from '@ai-sdk/provider-utils/experimental-decision';
-import { Experimental_ExtractionLanguageModel as ExtractionLanguageModel } from '@ai-sdk/provider-utils/experimental-extraction';
+} from '@alran/provider-utils';
+import { Experimental_DecisionLanguageModel as DecisionLanguageModel } from '@alran/provider-utils/experimental-decision';
+import { Experimental_ExtractionLanguageModel as ExtractionLanguageModel } from '@alran/provider-utils/experimental-extraction';
 import { AnthropicFiles } from './files/anthropic-files';
 import { AnthropicLanguageModel } from './anthropic-language-model';
 import { AnthropicBatch } from './anthropic-batch';

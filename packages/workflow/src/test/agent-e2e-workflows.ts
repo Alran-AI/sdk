@@ -1,7 +1,7 @@
 /**
  * Integration test workflows for WorkflowAgent using mock providers.
  */
-import { tool, type ModelMessage, type LanguageModelUsage } from 'ai';
+import { tool, type ModelMessage, type LanguageModelUsage } from '@alran/sdk';
 import { WorkflowAgent } from '../workflow-agent.js';
 import { mockTextModel, mockSequenceModel } from '../providers/mock.js';
 import { retryingModel } from './retrying-model.js';

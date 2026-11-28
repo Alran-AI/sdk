@@ -1,5 +1,5 @@
-import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
-import { streamText } from 'ai';
+import { createOpenAICompatible } from '@alran/openai-compatible';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 const lmstudio = createOpenAICompatible({

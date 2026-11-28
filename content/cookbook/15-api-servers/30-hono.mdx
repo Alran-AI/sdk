@@ -33,7 +33,7 @@ import {
   createUIMessageStreamResponse,
   streamText,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 import { Hono } from 'hono';
 
 const app = new Hono();
@@ -57,7 +57,7 @@ You can use `createTextStreamResponse` with `toTextStream` to return a text stre
 
 ```ts filename='index.ts'
 import { serve } from '@hono/node-server';
-import { createTextStreamResponse, streamText, toTextStream } from 'ai';
+import { createTextStreamResponse, streamText, toTextStream } from '@alran/sdk';
 import { Hono } from 'hono';
 
 const app = new Hono();
@@ -86,7 +86,7 @@ import {
   createUIMessageStreamResponse,
   streamText,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 import { Hono } from 'hono';
 
 const app = new Hono();

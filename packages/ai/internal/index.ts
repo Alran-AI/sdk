@@ -2,7 +2,7 @@
 import '../src/global';
 
 // internal re-exports
-export { convertAsyncIteratorToReadableStream } from '@ai-sdk/provider-utils';
+export { convertAsyncIteratorToReadableStream } from '@alran/provider-utils';
 
 // internal
 export { createAsyncIterableStream } from '../src/util/async-iterable-stream';

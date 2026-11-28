@@ -3,7 +3,7 @@ import {
   jsonSchema,
   tool,
   type Experimental_ToolCallerTool,
-} from 'ai';
+} from '@alran/sdk';
 import { runCodeMode } from './run-code-mode.js';
 import {
   buildCodeModeToolCatalogMessage,

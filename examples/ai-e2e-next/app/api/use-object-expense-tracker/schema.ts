@@ -1,4 +1,4 @@
-import type { DeepPartial } from 'ai';
+import type { DeepPartial } from '@alran/sdk';
 import { z } from 'zod';
 
 export const expenseSchema = z.object({

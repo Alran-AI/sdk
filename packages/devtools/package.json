@@ -1,5 +1,5 @@
 {
-  "name": "@ai-sdk/devtools",
+  "name": "@alran/devtools",
   "version": "1.0.88",
   "type": "module",
   "main": "./dist/index.js",
@@ -41,9 +41,9 @@
     "prepublishOnly": "pnpm build"
   },
   "dependencies": {
-    "@ai-sdk/provider": "workspace:*",
+    "@alran/provider": "workspace:*",
     "@hono/node-server": "^2.1.6",
-    "ai": "workspace:*",
+    "@alran/sdk": "workspace:*",
     "hono": "^4.13.16"
   },
   "devDependencies": {
@@ -80,14 +80,14 @@
     "access": "public",
     "provenance": true
   },
-  "homepage": "https://ai-sdk.dev/docs",
+  "homepage": "https://github.com/Alran-AI/sdk#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/vercel/ai",
+    "url": "https://github.com/Alran-AI/sdk.git",
     "directory": "packages/devtools"
   },
   "bugs": {
-    "url": "https://github.com/vercel/ai/issues"
+    "url": "https://github.com/Alran-AI/sdk/issues"
   },
   "license": "Apache-2.0",
   "sideEffects": false,

@@ -1,4 +1,4 @@
-import { getErrorMessage } from '@ai-sdk/provider';
+import { getErrorMessage } from '@alran/provider';
 import { asGatewayError, createGatewayErrorFromResponse } from './errors';
 
 /**

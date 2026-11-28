@@ -4,7 +4,7 @@ import type {
   Experimental_RealtimeModelV4SessionConfig as RealtimeModelV4SessionConfig,
   Experimental_RealtimeModelV4SessionIntent as RealtimeModelV4SessionIntent,
   Experimental_RealtimeModelV4Usage as RealtimeModelV4Usage,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 
 type OpenAIRealtimeSessionOptions = {
   intent?: RealtimeModelV4SessionIntent;

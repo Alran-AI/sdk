@@ -2,8 +2,8 @@
 
 import { useState } from 'react';
 import ChatInput from '@/components/chat-input';
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 import type { ToolTimeoutMessage } from '@/app/api/chat/tool-timeout/route';
 
 function ErrorDetails({

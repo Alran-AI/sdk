@@ -1,5 +1,5 @@
-import { createGoogle } from '@ai-sdk/google';
-import { generateText, tool } from 'ai';
+import { createGoogle } from '@alran/google';
+import { generateText, tool } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

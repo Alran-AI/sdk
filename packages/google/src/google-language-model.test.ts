@@ -3,14 +3,14 @@ import {
   type JSONSchema7,
   type LanguageModelV4Prompt,
   type LanguageModelV4StreamPart,
-} from '@ai-sdk/provider';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+} from '@alran/provider';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import {
   isProviderStreamError,
   WORKFLOW_DESERIALIZE,
   WORKFLOW_SERIALIZE,
-} from '@ai-sdk/provider-utils';
-import { convertReadableStreamToArray } from '@ai-sdk/provider-utils/test';
+} from '@alran/provider-utils';
+import { convertReadableStreamToArray } from '@alran/provider-utils/test';
 import {
   GoogleLanguageModel,
   getGroundingMetadataSchema,

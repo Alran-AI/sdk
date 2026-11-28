@@ -1,8 +1,8 @@
 import {
   fireworks,
   type FireworksLanguageModelOptions,
-} from '@ai-sdk/fireworks';
-import { generateText, isStepCount } from 'ai';
+} from '@alran/fireworks';
+import { generateText, isStepCount } from '@alran/sdk';
 import { run } from '../../lib/run';
 import { weatherTool } from '../../tools/weather-tool';
 

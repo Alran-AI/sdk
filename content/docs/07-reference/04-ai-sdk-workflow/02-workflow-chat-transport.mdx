@@ -12,8 +12,8 @@ Unlike [`DefaultChatTransport`](/docs/ai-sdk-ui/transport) which assumes the ful
 ```tsx
 'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { WorkflowChatTransport } from '@ai-sdk/workflow/client';
+import { useChat } from '@alran/react';
+import { WorkflowChatTransport } from '@alran/workflow/client';
 
 export default function Chat() {
   const { messages, sendMessage } = useChat({
@@ -30,7 +30,7 @@ export default function Chat() {
 ## Import
 
 <Snippet
-  text={`import { WorkflowChatTransport } from "@ai-sdk/workflow/client"`}
+  text={`import { WorkflowChatTransport } from "@alran/workflow/client"`}
   prompt={false}
 />
 
@@ -237,8 +237,8 @@ See the [WorkflowAgent guide](/docs/agents/workflow-agent) for complete endpoint
 ```tsx
 'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { WorkflowChatTransport } from '@ai-sdk/workflow/client';
+import { useChat } from '@alran/react';
+import { WorkflowChatTransport } from '@alran/workflow/client';
 import { useMemo } from 'react';
 
 export default function Chat() {
@@ -270,8 +270,8 @@ export default function Chat() {
 ```tsx
 'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { WorkflowChatTransport } from '@ai-sdk/workflow/client';
+import { useChat } from '@alran/react';
+import { WorkflowChatTransport } from '@alran/workflow/client';
 import { useMemo } from 'react';
 
 export default function Chat() {
@@ -300,8 +300,8 @@ export default function Chat() {
 ### Server-Side Endpoints (Next.js)
 
 ```ts filename="app/api/chat/route.ts"
-import { createModelCallToUIChunkTransform } from '@ai-sdk/workflow';
-import { createUIMessageStreamResponse, type UIMessage } from 'ai';
+import { createModelCallToUIChunkTransform } from '@alran/workflow';
+import { createUIMessageStreamResponse, type UIMessage } from '@alran/sdk';
 import { start } from 'workflow/api';
 import { chat } from '@/workflow/agent-chat';
 
@@ -319,8 +319,8 @@ export async function POST(request: Request) {
 ```
 
 ```ts filename="app/api/chat/[runId]/stream/route.ts"
-import { createModelCallToUIChunkTransform } from '@ai-sdk/workflow';
-import { createUIMessageStreamResponse } from 'ai';
+import { createModelCallToUIChunkTransform } from '@alran/workflow';
+import { createUIMessageStreamResponse } from '@alran/sdk';
 import type { NextRequest } from 'next/server';
 import { getRun } from 'workflow/api';
 

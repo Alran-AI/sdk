@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import { resolveSandboxCredentialEnvironment } from '@ai-sdk/harness/utils';
+import { resolveSandboxCredentialEnvironment } from '@alran/harness/utils';
 import {
   createOpenCodeRequestTransformations,
   OPENCODE_CREDENTIAL_ENVIRONMENT_VARIABLES,

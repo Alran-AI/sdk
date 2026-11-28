@@ -4,7 +4,7 @@ import type {
   SessionHeader,
   SessionManager,
 } from '@earendil-works/pi-coding-agent';
-import { isRecord } from '@ai-sdk/provider-utils';
+import { isRecord } from '@alran/provider-utils';
 import { z } from 'zod/v4';
 
 /**

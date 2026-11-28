@@ -1,5 +1,10 @@
-import { openai } from '@ai-sdk/openai';
-import { Output, createTextStreamResponse, streamText, toTextStream } from 'ai';
+import { openai } from '@alran/openai';
+import {
+  Output,
+  createTextStreamResponse,
+  streamText,
+  toTextStream,
+} from '@alran/sdk';
 import { notificationSchema } from './schema';
 
 // Allow streaming responses up to 30 seconds

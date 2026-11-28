@@ -1,14 +1,14 @@
 import {
   UnsupportedFunctionalityError,
   type LanguageModelV4FilePart,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   convertToBase64,
   getTopLevelMediaType,
   parseProviderOptions,
   resolveFullMediaType,
   resolveProviderReference,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   minimaxImagePartOptions,
   minimaxVideoPartOptions,

@@ -5,7 +5,7 @@ Angular UI components for the AI SDK, built with Angular signals. The package in
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/angular
+npm i ai @alran/angular
 ```
 
 ## Usage
@@ -13,7 +13,7 @@ npm i ai @ai-sdk/angular
 ```ts
 import { CommonModule } from '@angular/common';
 import { Component } from '@angular/core';
-import { Chat } from '@ai-sdk/angular';
+import { Chat } from '@alran/angular';
 
 @Component({
   selector: 'app-chat',

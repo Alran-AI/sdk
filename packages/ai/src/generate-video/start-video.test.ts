@@ -1,7 +1,7 @@
 import {
   APICallError,
   type Experimental_VideoModelV4CallOptions as VideoModelV4CallOptions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import { describe, expect, it, vi } from 'vitest';
 import { MockVideoModelV4 } from '../test/mock-video-model-v4';
 import { experimental_startVideo } from './start-video';

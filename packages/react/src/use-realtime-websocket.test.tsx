@@ -21,7 +21,7 @@ import type { Experimental_UseRealtimeReturn } from './use-realtime';
 
 vi.mock('ai', async () => import('../../ai/src/realtime'));
 const { experimental_useRealtime } = await import('./use-realtime');
-const { Experimental_AbstractRealtimeSession } = await import('ai');
+const { Experimental_AbstractRealtimeSession } = await import('@alran/sdk');
 
 async function openSession(socket: FakeWebSocket) {
   socket.open();

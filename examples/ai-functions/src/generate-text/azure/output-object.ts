@@ -1,5 +1,5 @@
-import { azure } from '@ai-sdk/azure';
-import { generateText, Output } from 'ai';
+import { azure } from '@alran/azure';
+import { generateText, Output } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

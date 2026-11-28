@@ -2,8 +2,8 @@ import {
   openai,
   type OpenAILanguageModelResponsesOptions,
   type OpenAIToolOptions,
-} from '@ai-sdk/openai';
-import { tool, ToolLoopAgent, type InferAgentUIMessage } from 'ai';
+} from '@alran/openai';
+import { tool, ToolLoopAgent, type InferAgentUIMessage } from '@alran/sdk';
 import { z } from 'zod';
 
 const inventoryOutputSchema: NonNullable<OpenAIToolOptions['outputSchema']> = {

@@ -2,9 +2,12 @@ import type {
   LanguageModelV4GenerateResult,
   LanguageModelV4Prompt,
   LanguageModelV4StreamPart,
-} from '@ai-sdk/provider';
-import { ToolLoopAgent, jsonSchema, tool, type ModelMessage } from 'ai';
-import { MockLanguageModelV4, convertArrayToReadableStream } from 'ai/test';
+} from '@alran/provider';
+import { ToolLoopAgent, jsonSchema, tool, type ModelMessage } from '@alran/sdk';
+import {
+  MockLanguageModelV4,
+  convertArrayToReadableStream,
+} from '@alran/sdk/test';
 import { describe, expect, it } from 'vitest';
 import { z } from 'zod/v4';
 import { WorkflowAgent } from './workflow-agent.js';

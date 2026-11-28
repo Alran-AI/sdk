@@ -1,4 +1,4 @@
-import { LoadAPIKeyError } from '@ai-sdk/provider';
+import { LoadAPIKeyError } from '@alran/provider';
 import {
   combineHeaders,
   resolve,
@@ -7,7 +7,7 @@ import {
   withUserAgentSuffix,
   getRuntimeEnvironmentUserAgent,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { AwsV4Signer } from 'aws4fetch';
 import { VERSION } from './version';
 

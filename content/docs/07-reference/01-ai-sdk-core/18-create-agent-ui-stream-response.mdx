@@ -10,14 +10,14 @@ The `createAgentUIStreamResponse` function executes an [Agent](/docs/reference/a
 ## Import
 
 <Snippet
-  text={`import { createAgentUIStreamResponse } from "ai"`}
+  text={`import { createAgentUIStreamResponse } from "@alran/sdk"`}
   prompt={false}
 />
 
 ## Usage
 
 ```ts
-import { ToolLoopAgent, createAgentUIStreamResponse } from 'ai';
+import { ToolLoopAgent, createAgentUIStreamResponse } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const agent = new ToolLoopAgent({
@@ -164,7 +164,7 @@ Use `onUIMessageStepEnd` to persist the accumulated UI response after every agen
 ## Example: Next.js API Route Handler
 
 ```ts
-import { createAgentUIStreamResponse } from 'ai';
+import { createAgentUIStreamResponse } from '@alran/sdk';
 import { MyCustomAgent } from '@/agent/my-custom-agent';
 
 export async function POST(request: Request) {

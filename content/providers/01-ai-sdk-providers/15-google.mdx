@@ -10,10 +10,10 @@ keywords:
 # Google Provider
 
 You can use [Google](https://ai.google.dev) models through [AI Gateway](/providers/ai-sdk-providers/ai-gateway) (recommended)
-or connect directly to the [Google APIs](https://ai.google.dev/api/rest) with `@ai-sdk/google`.
+or connect directly to the [Google APIs](https://ai.google.dev/api/rest) with `@alran/google`.
 
 ```ts provider="google" model="google/gemini-4-argon" highlight="5"
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { text } = await generateText({
@@ -45,11 +45,11 @@ and the [model catalog](https://vercel.com/ai-gateway/models?search=google) for 
 Google model options can be passed through `providerOptions.google` when using AI Gateway.
 Support depends on the model and the provider serving the request; see [Gateway provider options](https://vercel.com/docs/ai-gateway/models-and-providers/provider-options).
 
-## Using `@ai-sdk/google`
+## Using `@alran/google`
 
-For direct access to the Google APIs, install `ai` and `@ai-sdk/google`:
+For direct access to the Google APIs, install `ai` and `@alran/google`:
 
-<InstallPackages packages="ai @ai-sdk/google" />
+<InstallPackages packages="ai @alran/google" />
 
 Set your [Google API key](https://aistudio.google.com/apikey) in the `GOOGLE_GENERATIVE_AI_API_KEY` environment variable:
 
@@ -57,28 +57,28 @@ Set your [Google API key](https://aistudio.google.com/apikey) in the `GOOGLE_GEN
 export GOOGLE_GENERATIVE_AI_API_KEY=your_api_key_here
 ```
 
-AI Gateway does not expose every API in `@ai-sdk/google`.
+AI Gateway does not expose every API in `@alran/google`.
 Use the direct provider for Google-specific APIs such as [`google.interactions(...)`](#interactions-api),
 or when you need to customize the Google connection with [`createGoogle`](#provider-instance).
 
 <Note>
-  The following sections document the direct `@ai-sdk/google` provider,
+  The following sections document the direct `@alran/google` provider,
   including its model factories, tools, and settings. Gateway model and feature
   availability can differ from the direct provider.
 </Note>
 
 ## Provider Instance
 
-You can import the default provider instance `google` from `@ai-sdk/google`:
+You can import the default provider instance `google` from `@alran/google`:
 
 ```ts
-import { google } from '@ai-sdk/google';
+import { google } from '@alran/google';
 ```
 
-If you need a customized setup, you can import `createGoogle` from `@ai-sdk/google` and create a provider instance with your settings:
+If you need a customized setup, you can import `createGoogle` from `@alran/google` and create a provider instance with your settings:
 
 ```ts
-import { createGoogle } from '@ai-sdk/google';
+import { createGoogle } from '@alran/google';
 
 const google = createGoogle({
   // custom settings
@@ -144,8 +144,8 @@ const model = google('gemini-4-argon');
 You can use Google language models to generate text with the `generateText` function:
 
 ```ts
-import { google } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: google('gemini-4-argon'),
@@ -171,7 +171,7 @@ Google also supports some model specific settings that are not part of the [stan
 You can pass them as an options argument:
 
 ```ts
-import { google, type GoogleLanguageModelOptions } from '@ai-sdk/google';
+import { google, type GoogleLanguageModelOptions } from '@alran/google';
 
 const model = google('gemini-4-argon');
 
@@ -331,8 +331,8 @@ The Gemini 2.5 and Gemini 3-and-later series models use an internal "thinking pr
 For Gemini 3 and later models, use the `thinkingLevel` parameter to control the depth of reasoning:
 
 ```ts
-import { google, GoogleLanguageModelOptions } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google, GoogleLanguageModelOptions } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const model = google('gemini-4-argon');
 
@@ -370,8 +370,8 @@ update to check their reasoning quality.
 For Gemini 2.5 models, use the `thinkingBudget` parameter to control the number of thinking tokens:
 
 ```ts
-import { google, GoogleLanguageModelOptions } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google, GoogleLanguageModelOptions } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const model = google('gemini-2.5-flash');
 
@@ -461,8 +461,8 @@ token as `providerOptions.google.continuationToken` and a **higher**
 budget is used up. Each response contains only the newly generated content.
 
 ```ts
-import { google } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const prompt = 'Prove that sqrt(2) is irrational, in detail.';
 
@@ -510,8 +510,8 @@ The provider polls the interaction (or streams it, reconnecting when the
 connection drops) until it finishes.
 
 ```ts
-import { google } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: google.interactions('gemini-4-argon'),
@@ -540,8 +540,8 @@ The token budget includes both thinking and output tokens. To retain the previou
 The Google provider supports file inputs, e.g. PDF files.
 
 ```ts
-import { google } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: google('gemini-4-argon'),
@@ -574,8 +574,8 @@ The metadata supports these optional fields:
 - `fps` (number): Frames per second in the range `(0, 24]`. The default is `1`.
 
 ```ts
-import { google } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: google('gemini-4-argon'),
@@ -634,8 +634,8 @@ To maximize cache hits with implicit caching:
   - Gemini 2.5 series: 2048 tokens minimum
 
 ```ts
-import { google } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 // Structure prompts with consistent content at the beginning
 const baseContext =
@@ -669,7 +669,7 @@ console.log('Cached tokens:', providerMetadata.google);
 ```
 
 <Note>
-  Usage metadata was added to `providerMetadata` in `@ai-sdk/google@1.2.23`. If
+  Usage metadata was added to `providerMetadata` in `@alran/google@1.2.23`. If
   you are using an older version, usage metadata is available in the raw HTTP
   `response` body returned as part of the return value from `generateText`.
 </Note>
@@ -679,9 +679,9 @@ console.log('Cached tokens:', providerMetadata.google);
 For guaranteed cost savings, you can still use explicit caching with Gemini 2.5 and 3 series models. Gemini 4 Argon supports implicit caching only, so this example uses `gemini-3.8-flash`. See the [models page](https://ai.google.dev/gemini-api/docs/models) to check if caching is supported for the used model:
 
 ```ts
-import { google, type GoogleLanguageModelOptions } from '@ai-sdk/google';
+import { google, type GoogleLanguageModelOptions } from '@alran/google';
 import { GoogleGenAI } from '@google/genai';
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const ai = new GoogleGenAI({
   apiKey: process.env.GOOGLE_GENERATIVE_AI_API_KEY,
@@ -731,9 +731,9 @@ With [Code Execution](https://ai.google.dev/gemini-api/docs/code-execution), cer
 You can enable code execution by adding the `code_execution` tool to your request.
 
 ```ts
-import { google } from '@ai-sdk/google';
-import { googleTools } from '@ai-sdk/google/internal';
-import { generateText } from 'ai';
+import { google } from '@alran/google';
+import { googleTools } from '@alran/google/internal';
+import { generateText } from '@alran/sdk';
 
 const { text, toolCalls, toolResults } = await generateText({
   model: google('gemini-4-argon'),
@@ -750,9 +750,9 @@ With [Google Search grounding](https://ai.google.dev/gemini-api/docs/google-sear
 the model has access to the latest information using Google Search.
 
 ```ts highlight="8,17-19"
-import { google } from '@ai-sdk/google';
-import { GoogleProviderMetadata } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google } from '@alran/google';
+import { GoogleProviderMetadata } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const { text, sources, providerMetadata } = await generateText({
   model: google('gemini-4-argon'),
@@ -848,14 +848,14 @@ the model has access to a compliance-focused web index designed for highly-regul
 
 <Note>
   Enterprise Web Search is only available on Vertex AI. You must use the Google
-  Vertex provider (`@ai-sdk/google-vertex`) instead of the standard Google
-  provider (`@ai-sdk/google`) to use this feature. Requires Gemini 2.0 or newer
+  Vertex provider (`@alran/google-vertex`) instead of the standard Google
+  provider (`@alran/google`) to use this feature. Requires Gemini 2.0 or newer
   models.
 </Note>
 
 ```ts
-import { createGoogleVertex } from '@ai-sdk/google-vertex';
-import { generateText } from 'ai';
+import { createGoogleVertex } from '@alran/google-vertex';
+import { generateText } from '@alran/sdk';
 
 const vertex = createGoogleVertex({
   project: 'my-project',
@@ -882,8 +882,8 @@ Enterprise Web Search provides the following benefits:
 The [File Search tool](https://ai.google.dev/gemini-api/docs/file-search) lets Gemini retrieve context from your own documents that you have indexed in File Search stores. The provider enables this tool for Gemini 2.5 and Gemini 3-and-later model IDs, including unrecognized future Gemini IDs.
 
 ```ts highlight="9-13"
-import { google } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const { text, sources, providerMetadata } = await generateText({
   model: google('gemini-4-argon'),
@@ -912,8 +912,8 @@ Google provides a provider-defined URL context tool.
 The URL context tool allows you to provide specific URLs that you want the model to analyze directly in from the prompt.
 
 ```ts highlight="9,13-15"
-import { google } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const { text, sources, providerMetadata } = await generateText({
   model: google('gemini-4-argon'),
@@ -967,7 +967,7 @@ With the URL context tool, you will also get the `groundingMetadata`.
             "segment": {
                 "startIndex": 67,
                 "endIndex": 157,
-                "text": "**Installation**: Install the `@ai-sdk/google` module using your preferred package manager"
+                "text": "**Installation**: Install the `@alran/google` module using your preferred package manager"
             },
             "groundingChunkIndices": [
                 0
@@ -990,8 +990,8 @@ With the URL context tool, you will also get the `groundingMetadata`.
 You can combine the URL context tool with search grounding to provide the model with the latest information from the web.
 
 ```ts highlight="9-10"
-import { google } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const { text, sources, providerMetadata } = await generateText({
   model: google('gemini-4-argon'),
@@ -1014,9 +1014,9 @@ With [Google Maps grounding](https://ai.google.dev/gemini-api/docs/maps-groundin
 the model has access to Google Maps data for location-aware responses. This enables providing local data and geospatial context, such as finding nearby restaurants.
 
 ```ts highlight="7-16"
-import { google, type GoogleLanguageModelOptions } from '@ai-sdk/google';
-import { GoogleProviderMetadata } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google, type GoogleLanguageModelOptions } from '@alran/google';
+import { GoogleProviderMetadata } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const { text, sources, providerMetadata } = await generateText({
   model: google('gemini-4-argon'),
@@ -1068,14 +1068,14 @@ This enables the model to provide answers based on your specific data sources an
 
 <Note>
   RAG Engine Grounding is only supported with Vertex Gemini models. You must use
-  the Google Vertex provider (`@ai-sdk/google-vertex`) instead of the standard
-  Google provider (`@ai-sdk/google`) to use this feature.
+  the Google Vertex provider (`@alran/google-vertex`) instead of the standard
+  Google provider (`@alran/google`) to use this feature.
 </Note>
 
 ```ts highlight="5-8,13-17,25-27"
-import { createGoogleVertex } from '@ai-sdk/google-vertex';
-import { GoogleProviderMetadata } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { createGoogleVertex } from '@alran/google-vertex';
+import { GoogleProviderMetadata } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const vertex = createGoogleVertex({
   project: 'my-project',
@@ -1170,8 +1170,8 @@ The `vertexRagStore` tool accepts the following configuration options:
 Gemini models with image generation capabilities (e.g. `gemini-3.1-flash-image-preview`) support generating images as part of a multimodal response. Images are exposed as files in the response.
 
 ```ts
-import { google } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: google('gemini-3.1-flash-image-preview'),
@@ -1344,8 +1344,8 @@ models differ.
 You can pass a `webhookUrl` to receive a notification when the batch reaches a terminal state:
 
 ```ts
-import { google } from '@ai-sdk/google';
-import { experimental_startBatch as startBatch } from 'ai';
+import { google } from '@alran/google';
+import { experimental_startBatch as startBatch } from '@alran/sdk';
 
 const model = 'gemini-4-argon';
 
@@ -1385,7 +1385,7 @@ You can create models that call the [Gemini Live API](https://ai.google.dev/gemi
 using the `.experimental_realtime()` factory method.
 
 ```ts
-import { google } from '@ai-sdk/google';
+import { google } from '@alran/google';
 
 const model = google.experimental_realtime('gemini-3.1-flash-live-preview');
 ```
@@ -1431,7 +1431,7 @@ use when creating the token:
 import {
   google,
   type Experimental_GoogleRealtimeModelOptions as GoogleRealtimeModelOptions,
-} from '@ai-sdk/google';
+} from '@alran/google';
 
 const token = await google.experimental_realtime.getToken({
   model: 'gemini-3.5-live-translate-preview',
@@ -1476,7 +1476,7 @@ set neither. Override it through `providerOptions.google.thinkingConfig`:
 import {
   google,
   type Experimental_GoogleRealtimeModelOptions as GoogleRealtimeModelOptions,
-} from '@ai-sdk/google';
+} from '@alran/google';
 
 const token = await google.experimental_realtime.getToken({
   model: 'gemini-3.8-live-extended-thinking',
@@ -1520,8 +1520,8 @@ const model = google.translation('gemini-3.5-live-translate-preview');
 ```
 
 ```ts
-import { experimental_streamTranslate as streamTranslate } from 'ai';
-import { google } from '@ai-sdk/google';
+import { experimental_streamTranslate as streamTranslate } from '@alran/sdk';
+import { google } from '@alran/google';
 
 const result = streamTranslate({
   model: google.translation('gemini-3.5-live-translate-preview'),
@@ -1564,8 +1564,8 @@ multimodal image and video output. It is reached via the
 `google.interactions(...)` factory:
 
 ```ts
-import { google } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: google.interactions('gemini-4-argon'),
@@ -1593,8 +1593,8 @@ Use the top-level `reasoning` option with `generateText` or `streamText` to
 control thinking depth on Interactions models that support thinking levels:
 
 ```ts
-import { google } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: google.interactions('gemini-4-hydrogen'),
@@ -1621,8 +1621,8 @@ The Interactions model reads its options from the shared
 import {
   google,
   type GoogleLanguageModelInteractionsOptions,
-} from '@ai-sdk/google';
-import { generateText } from 'ai';
+} from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 await generateText({
   model: google.interactions('gemini-4-argon'),
@@ -1810,8 +1810,8 @@ next request only needs to send the new user message and the
 import {
   google,
   type GoogleLanguageModelInteractionsOptions,
-} from '@ai-sdk/google';
-import { generateText } from 'ai';
+} from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const turn1 = await generateText({
   model: google.interactions('gemini-4-argon'),
@@ -1840,8 +1840,8 @@ full message history on every turn (no `previousInteractionId`):
 import {
   google,
   type GoogleLanguageModelInteractionsOptions,
-} from '@ai-sdk/google';
-import { generateText, type ModelMessage } from 'ai';
+} from '@alran/google';
+import { generateText, type ModelMessage } from '@alran/sdk';
 
 const messages: Array<ModelMessage> = [
   { role: 'user', content: 'What are the three largest cities in Spain?' },
@@ -1887,8 +1887,8 @@ Pass `GoogleInteractionsFileOptions` under `providerOptions.google` on each
 file part. For example, to inspect pages 3 through 7:
 
 ```ts
-import { google, type GoogleInteractionsFileOptions } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google, type GoogleInteractionsFileOptions } from '@alran/google';
+import { generateText } from '@alran/sdk';
 import { readFileSync } from 'node:fs';
 
 const result = await generateText({
@@ -2020,7 +2020,7 @@ parts accept `MEDIA_RESOLUTION_LOW`, `MEDIA_RESOLUTION_MEDIUM`, and
 `MEDIA_RESOLUTION_HIGH`; documents do not support ultra-high resolution.
 
 ```ts
-import { type GoogleFilePartOptions } from '@ai-sdk/google';
+import { type GoogleFilePartOptions } from '@alran/google';
 
 const googleFileOptions = {
   documentMetadata: {
@@ -2053,8 +2053,8 @@ options.
 For Interactions, a tool can return:
 
 ```ts
-import { google, type GoogleInteractionsFileOptions } from '@ai-sdk/google';
-import { generateText, isStepCount, tool } from 'ai';
+import { google, type GoogleInteractionsFileOptions } from '@alran/google';
+import { generateText, isStepCount, tool } from '@alran/sdk';
 import { readFileSync } from 'node:fs';
 import { z } from 'zod/v4';
 
@@ -2107,8 +2107,8 @@ video file part. You can validate the per-file options with
 `GoogleInteractionsVideoOptions`:
 
 ```ts
-import { google, type GoogleInteractionsVideoOptions } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google, type GoogleInteractionsVideoOptions } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: google.interactions('gemini-4-argon'),
@@ -2207,8 +2207,8 @@ helper are translated to Interactions `function` tool descriptors. Other
 tool kinds emit a warning and are dropped.
 
 ```ts
-import { google } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const { text, sources } = await generateText({
   model: google.interactions('gemini-4-argon'),
@@ -2224,8 +2224,8 @@ const { text, sources } = await generateText({
 Function tools work the same way as on the standard provider:
 
 ```ts
-import { google } from '@ai-sdk/google';
-import { generateText, isStepCount, tool } from 'ai';
+import { google } from '@alran/google';
+import { generateText, isStepCount, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const weatherTool = tool({
@@ -2252,8 +2252,8 @@ Interactions models use the same tool as `googleVertex.tools.mcpServer`, see
 [Remote MCP Server](/providers/ai-sdk-providers/google-vertex#remote-mcp-server).
 
 ```ts
-import { google } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: google.interactions('gemini-4-argon'),
@@ -2280,8 +2280,8 @@ place to set `aspectRatio`, `imageSize`, and `mimeType`.
 import {
   google,
   type GoogleLanguageModelInteractionsOptions,
-} from '@ai-sdk/google';
-import { generateText } from 'ai';
+} from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: google.interactions('gemini-3-pro-image-preview'),
@@ -2307,8 +2307,8 @@ fields to the same image entry:
 import {
   google,
   type GoogleLanguageModelInteractionsOptions,
-} from '@ai-sdk/google';
-import { generateText } from 'ai';
+} from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: google.interactions('gemini-3-pro-image-preview'),
@@ -2334,8 +2334,8 @@ text in `result.text` and the accompanying image(s) in `result.files`:
 import {
   google,
   type GoogleLanguageModelInteractionsOptions,
-} from '@ai-sdk/google';
-import { generateText } from 'ai';
+} from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: google.interactions('gemini-3.1-flash-image-preview'),
@@ -2365,8 +2365,8 @@ output:
 import {
   google,
   type GoogleLanguageModelInteractionsOptions,
-} from '@ai-sdk/google';
-import { generateText } from 'ai';
+} from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const model = google.interactions('gemini-3-pro-image-preview');
 
@@ -2405,8 +2405,8 @@ type-checks the agent name against the supported set:
 import {
   google,
   type GoogleLanguageModelInteractionsOptions,
-} from '@ai-sdk/google';
-import { generateText } from 'ai';
+} from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: google.interactions({
@@ -2437,8 +2437,8 @@ The default polling timeout is 30 minutes; raise it via
 import {
   google,
   type GoogleLanguageModelInteractionsOptions,
-} from '@ai-sdk/google';
-import { generateText } from 'ai';
+} from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 await generateText({
   model: google.interactions({ agent: 'deep-research-max-preview-04-2026' }),
@@ -2467,8 +2467,8 @@ The simplest form provisions a fresh sandbox:
 import {
   google,
   type GoogleLanguageModelInteractionsOptions,
-} from '@ai-sdk/google';
-import { generateText } from 'ai';
+} from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: google.interactions({ agent: 'antigravity-preview-05-2026' }),
@@ -2493,8 +2493,8 @@ const result = await generateText({
 import {
   google,
   type GoogleLanguageModelInteractionsOptions,
-} from '@ai-sdk/google';
-import { generateText } from 'ai';
+} from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 await generateText({
   model: google.interactions({ agent: 'antigravity-preview-05-2026' }),
@@ -2537,8 +2537,8 @@ known preset names):
 import {
   google,
   type GoogleLanguageModelInteractionsOptions,
-} from '@ai-sdk/google';
-import { generateText } from 'ai';
+} from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: google.interactions({ managedAgent: 'my-custom-agent' }),
@@ -2557,8 +2557,8 @@ const result = await generateText({
 `interactionId` on `providerMetadata.google` so callers can chain.
 
 ```ts
-import { google } from '@ai-sdk/google';
-import { streamText } from 'ai';
+import { google } from '@alran/google';
+import { streamText } from '@alran/sdk';
 
 const result = streamText({
   model: google.interactions('gemini-4-argon'),
@@ -2584,8 +2584,8 @@ The following Gemma models are available:
 Gemma models don't natively support the `systemInstruction` parameter, but the provider automatically handles system instructions by prepending them to the first user message. This allows you to use system instructions with Gemma models seamlessly:
 
 ```ts
-import { google } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: google('gemma-3-27b-it'),
@@ -2613,8 +2613,8 @@ The Google provider sends API calls to the right endpoint based on the type of e
 Google embedding models support additional settings. You can pass them as an options argument:
 
 ```ts
-import { google, type GoogleEmbeddingModelOptions } from '@ai-sdk/google';
-import { embed } from 'ai';
+import { google, type GoogleEmbeddingModelOptions } from '@alran/google';
+import { embed } from '@alran/sdk';
 
 const model = google.embedding('gemini-embedding-001');
 
@@ -2634,8 +2634,8 @@ const { embedding } = await embed({
 When using `embedMany`, provide per-value multimodal content via the `content` option. Each entry corresponds to a value at the same index; use `null` for text-only entries:
 
 ```ts
-import { google, type GoogleEmbeddingModelOptions } from '@ai-sdk/google';
-import { embedMany } from 'ai';
+import { google, type GoogleEmbeddingModelOptions } from '@alran/google';
+import { embedMany } from '@alran/sdk';
 
 const { embeddings } = await embedMany({
   model: google.embedding('gemini-embedding-2'),
@@ -2695,8 +2695,8 @@ output capabilities through the `:generateContent` API.
 [Gemini image models](https://ai.google.dev/gemini-api/docs/image-generation) (e.g. `gemini-3.1-flash-image-preview`) are technically multimodal output language models, but they can be used with the `generateImage()` function for a simpler image generation experience. Internally, the provider calls the language model API with `responseModalities: ['IMAGE']`.
 
 ```ts
-import { google } from '@ai-sdk/google';
-import { generateImage } from 'ai';
+import { google } from '@alran/google';
+import { generateImage } from '@alran/sdk';
 
 const { image } = await generateImage({
   model: google.image('gemini-3.1-flash-image-preview'),
@@ -2708,8 +2708,8 @@ const { image } = await generateImage({
 Gemini image models also support image editing by providing input images:
 
 ```ts
-import { google } from '@ai-sdk/google';
-import { generateImage } from 'ai';
+import { google } from '@alran/google';
+import { generateImage } from '@alran/sdk';
 import fs from 'node:fs';
 
 const sourceImage = fs.readFileSync('./cat.png');
@@ -2726,8 +2726,8 @@ const { image } = await generateImage({
 You can also use URLs for input images:
 
 ```ts
-import { google } from '@ai-sdk/google';
-import { generateImage } from 'ai';
+import { google } from '@alran/google';
+import { generateImage } from '@alran/sdk';
 
 const { image } = await generateImage({
   model: google.image('gemini-3.1-flash-image-preview'),
@@ -2755,8 +2755,8 @@ const { image } = await generateImage({
 Gemini image models support [Google Search grounding](#google-search) through `providerOptions.google.googleSearch`. The value matches the args of `google.tools.googleSearch(...)`; pass `{}` to enable with defaults, or `{ searchTypes: { imageSearch: {} } }` to ground on reference photos.
 
 ```ts
-import { google, type GoogleImageModelOptions } from '@ai-sdk/google';
-import { generateImage } from 'ai';
+import { google, type GoogleImageModelOptions } from '@alran/google';
+import { generateImage } from '@alran/sdk';
 
 const result = await generateImage({
   model: google.image('gemini-3.1-flash-image-preview'),
@@ -2806,8 +2806,8 @@ e.g. `Kore`, `Puck`, `Zephyr`, or `Charon`. Voice names are case-sensitive.
 The default voice is `Kore`. Custom voice IDs and replication keys are not supported.
 
 ```ts highlight="6"
-import { generateSpeech } from 'ai';
-import { google } from '@ai-sdk/google';
+import { generateSpeech } from '@alran/sdk';
+import { google } from '@alran/google';
 
 const result = await generateSpeech({
   model: google.speech('gemini-3.8-flash-tts'),
@@ -2887,8 +2887,8 @@ uses `prebuiltVoiceConfig: { voiceName: 'Kore' }`. Google supports up to two
 prebuilt voices in a multi-speaker request.
 
 ```ts
-import { generateSpeech } from 'ai';
-import { google, type GoogleSpeechModelOptions } from '@ai-sdk/google';
+import { generateSpeech } from '@alran/sdk';
+import { google, type GoogleSpeechModelOptions } from '@alran/google';
 
 const result = await generateSpeech({
   model: google.speech('gemini-3.8-flash-lite-tts'),
@@ -2951,8 +2951,8 @@ recorded audio with [`transcribe()`](/docs/reference/ai-sdk-core/transcribe), an
 over the [Live API](https://ai.google.dev/gemini-api/docs/live-api/live-transcribe).
 
 ```ts
-import { google } from '@ai-sdk/google';
-import { transcribe } from 'ai';
+import { google } from '@alran/google';
+import { transcribe } from '@alran/sdk';
 import { readFile } from 'node:fs/promises';
 
 const result = await transcribe({
@@ -2998,8 +2998,8 @@ The following provider options are available under `providerOptions.google`:
 ### Live Transcription
 
 ```ts
-import { google } from '@ai-sdk/google';
-import { experimental_streamTranscribe as streamTranscribe } from 'ai';
+import { google } from '@alran/google';
+import { experimental_streamTranscribe as streamTranscribe } from '@alran/sdk';
 
 const result = streamTranscribe({
   model: google.transcription('gemini-3.5-transcribe-live'),
@@ -3057,8 +3057,8 @@ It calls the Gemini Decisions API directly for Choice, Score, and Boolean questi
 The endpoint requires `v1beta` and is not available on Vertex AI.
 
 ```ts
-import { google } from '@ai-sdk/google';
-import { experimental_decide } from 'ai';
+import { google } from '@alran/google';
+import { experimental_decide } from '@alran/sdk';
 
 const { answers } = await experimental_decide({
   model: google.decisionModel('gemini-decision-1'),
@@ -3123,8 +3123,8 @@ It wraps a Google language model and uses the Gemini API's structured output to
 extract typed fields in one call.
 
 ```ts
-import { google } from '@ai-sdk/google';
-import { experimental_extract } from 'ai';
+import { google } from '@alran/google';
+import { experimental_extract } from '@alran/sdk';
 
 const { answers } = await experimental_extract({
   model: google.extractionModel('gemini-4-hydrogen'),

@@ -1,10 +1,10 @@
-import { createUIMessageStreamResponse, type UIMessage } from 'ai';
+import { createUIMessageStreamResponse, type UIMessage } from '@alran/sdk';
 import { NextResponse } from 'next/server';
 
 import { createAgent, humanInTheLoopMiddleware } from 'langchain';
 import { ChatOpenAI } from '@langchain/openai';
 import { tool } from '@langchain/core/tools';
-import { toBaseMessages, toUIMessageStream } from '@ai-sdk/langchain';
+import { toBaseMessages, toUIMessageStream } from '@alran/langchain';
 import { MemorySaver, Command } from '@langchain/langgraph';
 import { z } from 'zod';
 

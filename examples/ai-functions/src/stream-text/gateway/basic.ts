@@ -1,4 +1,4 @@
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

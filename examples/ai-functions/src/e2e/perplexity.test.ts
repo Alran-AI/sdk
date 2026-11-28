@@ -1,5 +1,5 @@
 import 'dotenv/config';
-import { perplexity } from '@ai-sdk/perplexity';
+import { perplexity } from '@alran/perplexity';
 import {
   APICallError,
   generateText,
@@ -7,7 +7,7 @@ import {
   Output,
   streamText,
   tool,
-} from 'ai';
+} from '@alran/sdk';
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { z } from 'zod/v4';

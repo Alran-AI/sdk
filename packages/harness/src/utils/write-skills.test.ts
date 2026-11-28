@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { Experimental_SandboxSession } from '@ai-sdk/provider-utils';
+import type { Experimental_SandboxSession } from '@alran/provider-utils';
 import { writeSkills } from './write-skills';
 
 function makeSandbox() {

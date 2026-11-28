@@ -7,7 +7,7 @@ The **[DeepSeek provider](https://ai-sdk.dev/providers/ai-sdk-providers/deepseek
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/deepseek
+npm i ai @alran/deepseek
 ```
 
 ## Skill for Coding Agents
@@ -21,8 +21,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { deepseek } from '@ai-sdk/deepseek';
-import { generateText } from 'ai';
+import { deepseek } from '@alran/deepseek';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: deepseek('deepseek-v4-flash'),

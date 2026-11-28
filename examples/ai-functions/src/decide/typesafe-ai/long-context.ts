@@ -1,8 +1,8 @@
 import {
   typeSafeAi,
   type TypeSafeAiDecisionModelOptions,
-} from '@ai-sdk/typesafe-ai';
-import { experimental_decide } from 'ai';
+} from '@alran/typesafe-ai';
+import { experimental_decide } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

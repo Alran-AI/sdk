@@ -11,7 +11,7 @@ Use `experimental_streamTextLowMemory`
 when you consume the output once and do not need to read the complete result later.
 
 ```ts
-import { experimental_streamTextLowMemory } from 'ai';
+import { experimental_streamTextLowMemory } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const result = experimental_streamTextLowMemory({
@@ -40,7 +40,7 @@ not silently skipped. The existing error semantics also apply: use `onError` or
 `stream` to observe provider errors; `textStream` contains only text deltas.
 
 ```ts
-import { experimental_streamTextLowMemory, isStepCount, tool } from 'ai';
+import { experimental_streamTextLowMemory, isStepCount, tool } from '@alran/sdk';
 import { z } from 'zod/v4';
 __PROVIDER_IMPORT__;
 

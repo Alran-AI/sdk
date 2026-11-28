@@ -1,5 +1,5 @@
-import { google, type GoogleLanguageModelOptions } from '@ai-sdk/google';
-import { generateText, Output } from 'ai';
+import { google, type GoogleLanguageModelOptions } from '@alran/google';
+import { generateText, Output } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

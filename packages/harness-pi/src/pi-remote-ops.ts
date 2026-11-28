@@ -1,7 +1,7 @@
 import { randomUUID } from 'node:crypto';
 import path from 'node:path';
-import { shellQuote } from '@ai-sdk/harness/utils';
-import type { Experimental_SandboxSession } from '@ai-sdk/provider-utils';
+import { shellQuote } from '@alran/harness/utils';
+import type { Experimental_SandboxSession } from '@alran/provider-utils';
 import { createPiPathMapper, type PiPathMapper } from './pi-paths';
 
 export type PiRemoteFileChangeKind = 'create' | 'modify';

@@ -2,10 +2,10 @@ import {
   HarnessAgent,
   createFileReporter,
   createTraceTreeReporter,
-} from '@ai-sdk/harness/agent';
+} from '@alran/harness/agent';
 import { codexACPHarness } from './harness';
 import { getUserNameTool } from '@/lib/tools/get-user-name-tool';
-import { isStepCount } from 'ai';
+import { isStepCount } from '@alran/sdk';
 
 export const codexACPSteppedWorkflowAgent = new HarnessAgent({
   harness: codexACPHarness,

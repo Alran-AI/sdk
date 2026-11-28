@@ -1,6 +1,6 @@
-import { moonshotai } from '@ai-sdk/moonshotai';
+import { moonshotai } from '@alran/moonshotai';
 import { weatherTool } from '../../tools/weather-tool';
-import { isStepCount, streamText, tool } from 'ai';
+import { isStepCount, streamText, tool } from '@alran/sdk';
 import { z } from 'zod';
 import { printFullStream } from '../../lib/print-full-stream';
 import { run } from '../../lib/run';

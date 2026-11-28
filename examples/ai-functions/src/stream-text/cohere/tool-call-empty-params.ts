@@ -1,11 +1,11 @@
-import { cohere } from '@ai-sdk/cohere';
+import { cohere } from '@alran/cohere';
 import {
   streamText,
   tool,
   type ModelMessage,
   type ToolCallPart,
   type ToolResultPart,
-} from 'ai';
+} from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

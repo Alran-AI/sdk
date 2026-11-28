@@ -1,5 +1,5 @@
-import { google } from '@ai-sdk/google';
-import { streamText } from 'ai';
+import { google } from '@alran/google';
+import { streamText } from '@alran/sdk';
 import { z } from 'zod';
 import { weatherTool } from '../../tools/weather-tool';
 import { run } from '../../lib/run';

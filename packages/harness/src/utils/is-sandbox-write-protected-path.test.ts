@@ -11,7 +11,7 @@ import {
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { promisify } from 'node:util';
-import type { Experimental_SandboxSession } from '@ai-sdk/provider-utils';
+import type { Experimental_SandboxSession } from '@alran/provider-utils';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { isSandboxWriteProtectedPath } from './is-sandbox-write-protected-path';
 
@@ -24,7 +24,7 @@ const WRITE_PROTECTION_TEST_ENTRIES = [
 /*
  * Each case prepares a fresh working directory and names the workdir-relative
  * paths that a write tool call would touch. The tests for `isWriteProtectedPath`
- * in `@ai-sdk/harness/bridge` run the same cases, since both helpers must agree.
+ * in `@alran/harness/bridge` run the same cases, since both helpers must agree.
  */
 const WRITE_PROTECTION_TEST_CASES: ReadonlyArray<{
   name: string;

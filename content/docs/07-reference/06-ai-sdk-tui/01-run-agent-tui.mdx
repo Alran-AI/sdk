@@ -12,9 +12,9 @@ displays tool and reasoning sections, and handles manual tool approvals.
 `runAgentTUI` runs until the user exits with `Esc` or `Ctrl+C`.
 
 ```ts
-import { openai } from '@ai-sdk/openai';
-import { runAgentTUI } from '@ai-sdk/tui';
-import { ToolLoopAgent } from 'ai';
+import { openai } from '@alran/openai';
+import { runAgentTUI } from '@alran/tui';
+import { ToolLoopAgent } from '@alran/sdk';
 
 const agent = new ToolLoopAgent({
   model: openai('gpt-6-astra'),
@@ -29,7 +29,7 @@ await runAgentTUI({
 
 ## Import
 
-<Snippet text={`import { runAgentTUI } from "@ai-sdk/tui"`} prompt={false} />
+<Snippet text={`import { runAgentTUI } from "@alran/tui"`} prompt={false} />
 
 ## API Signature
 
@@ -181,7 +181,7 @@ await runAgentTUI({
 ## Example with a Chat Transport
 
 ```ts
-import { DefaultChatTransport } from 'ai';
+import { DefaultChatTransport } from '@alran/sdk';
 
 await runAgentTUI({
   title: 'Remote Assistant',
@@ -194,7 +194,7 @@ await runAgentTUI({
 ## Example with Sandbox
 
 ```ts
-import { createJustBashNetworkSandboxSession } from '@ai-sdk/sandbox-just-bash';
+import { createJustBashNetworkSandboxSession } from '@alran/sandbox-just-bash';
 
 const sandboxSession = await createJustBashNetworkSandboxSession({
   cwd: '/home/user',

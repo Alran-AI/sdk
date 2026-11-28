@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { convertToCoreMessages, streamText } from 'ai';
+import { convertToCoreMessages, streamText } from '@alran/sdk';
 
 export async function POST(req: Request) {
   const { messages } = await req.json();

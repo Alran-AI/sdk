@@ -1,8 +1,5 @@
-import {
-  mistral,
-  type MistralTranscriptionModelOptions,
-} from '@ai-sdk/mistral';
-import { transcribe } from 'ai';
+import { mistral, type MistralTranscriptionModelOptions } from '@alran/mistral';
+import { transcribe } from '@alran/sdk';
 import { readFile } from 'node:fs/promises';
 import { run } from '../../lib/run';
 

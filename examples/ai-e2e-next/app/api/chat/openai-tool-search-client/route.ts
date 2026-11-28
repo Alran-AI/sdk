@@ -1,5 +1,5 @@
 import { openaiToolSearchClientAgent } from '@/agent/openai/tool-search-client-agent';
-import { createAgentUIStreamResponse } from 'ai';
+import { createAgentUIStreamResponse } from '@alran/sdk';
 
 export async function POST(req: Request) {
   const body = await req.json();

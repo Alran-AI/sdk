@@ -4,8 +4,8 @@ import {
   streamText,
   toUIMessageStream,
   type UIMessage,
-} from 'ai';
-import { openai } from '@ai-sdk/openai';
+} from '@alran/sdk';
+import { openai } from '@alran/openai';
 import { z } from 'zod';
 
 export async function POST(req: Request) {

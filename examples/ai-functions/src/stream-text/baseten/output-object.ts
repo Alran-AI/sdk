@@ -1,5 +1,5 @@
-import { baseten } from '@ai-sdk/baseten';
-import { Output, streamText } from 'ai';
+import { baseten } from '@alran/baseten';
+import { Output, streamText } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

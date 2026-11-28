@@ -1,7 +1,7 @@
 import {
   redactTelemetryValue,
   withTelemetryRedaction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 
 export type SerializableTelemetryBody = { value: Record<string, unknown> };
 

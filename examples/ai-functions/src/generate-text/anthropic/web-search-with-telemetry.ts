@@ -1,6 +1,6 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { OpenTelemetry } from '@ai-sdk/otel';
-import { generateText, registerTelemetry, type ModelMessage } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { OpenTelemetry } from '@alran/otel';
+import { generateText, registerTelemetry, type ModelMessage } from '@alran/sdk';
 import { NodeSDK } from '@opentelemetry/sdk-node';
 import { ConsoleSpanExporter } from '@opentelemetry/sdk-trace-node';
 import { run } from '../../lib/run';

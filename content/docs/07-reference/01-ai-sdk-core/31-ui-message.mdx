@@ -20,7 +20,7 @@ description: API Reference for UIMessage
 Here's an example of how to create a custom typed UIMessage for your application:
 
 ```typescript
-import { InferUITools, ToolSet, UIMessage, tool } from 'ai';
+import { InferUITools, ToolSet, UIMessage, tool } from '@alran/sdk';
 import z from 'zod';
 
 const metadataSchema = z.object({
@@ -210,7 +210,7 @@ A static or dynamic tool part whose execution failed. Use the
 not need to check the tool state discriminator directly.
 
 ```tsx
-import { isToolOutputErrorUIPart, type UIMessage } from 'ai';
+import { isToolOutputErrorUIPart, type UIMessage } from '@alran/sdk';
 
 function ToolError({ part }: { part: UIMessage['parts'][number] }) {
   if (!isToolOutputErrorUIPart(part)) {

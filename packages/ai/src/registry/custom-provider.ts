@@ -15,7 +15,7 @@ import {
   type SkillsV4,
   type SpeechModelV4,
   type TranscriptionModelV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { DecisionModel } from '../decide/decision-result';
 import type { DecisionProvider } from '../decide/decision-provider';
 import type { ExtractionModel } from '../extract/extraction-result';

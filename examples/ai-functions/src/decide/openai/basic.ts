@@ -1,5 +1,5 @@
-import { openai, type OpenAIDecisionModelOptions } from '@ai-sdk/openai';
-import { experimental_decide } from 'ai';
+import { openai, type OpenAIDecisionModelOptions } from '@alran/openai';
+import { experimental_decide } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

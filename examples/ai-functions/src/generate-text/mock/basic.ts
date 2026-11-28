@@ -1,5 +1,5 @@
-import { generateText } from 'ai';
-import { MockLanguageModelV3 } from 'ai/test';
+import { generateText } from '@alran/sdk';
+import { MockLanguageModelV3 } from '@alran/sdk/test';
 import { run } from '../../lib/run';
 
 run(async () => {

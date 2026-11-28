@@ -3,7 +3,7 @@ import {
   NoSuchModelError,
   type LanguageModelV4,
   type ProviderV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   type Resolvable,
   resolveWith,
@@ -11,7 +11,7 @@ import {
   withoutTrailingSlash,
   withUserAgentSuffix,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { MoonshotAIChatLanguageModel } from './moonshotai-chat-language-model';
 import type { MoonshotAIChatModelId } from './moonshotai-chat-options';
 import { VERSION } from './version';

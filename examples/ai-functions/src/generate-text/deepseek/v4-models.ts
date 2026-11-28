@@ -1,5 +1,5 @@
-import { deepSeek } from '@ai-sdk/deepseek';
-import { generateText } from 'ai';
+import { deepSeek } from '@alran/deepseek';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 const modelIds = ['deepseek-v4-flash', 'deepseek-v4-pro'] as const;

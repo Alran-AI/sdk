@@ -2,7 +2,7 @@ import type {
   ModelMessage,
   ToolApprovalResponse,
   ToolResultPart,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { describe, expect, it } from 'vitest';
 import { collectToolApprovals } from './collect-tool-approvals';
 

@@ -1,5 +1,5 @@
-import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
-import { generateText, tool, isStepCount, type ModelMessage } from 'ai';
+import { createOpenAICompatible } from '@alran/openai-compatible';
+import { generateText, tool, isStepCount, type ModelMessage } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

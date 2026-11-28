@@ -1,5 +1,5 @@
 /**
- * Runnable end-to-end demo of `@ai-sdk/policy-opa` with the AI SDK's mock model.
+ * Runnable end-to-end demo of `@alran/policy-opa` with the AI SDK's mock model.
  *
  * Run from the package directory:
  *   pnpm tsx examples/mock/basic.ts
@@ -19,9 +19,9 @@
  * construction with one line, e.g. `model: anthropic('claude-sonnet-4-5')`.
  * Everything else (tools, toolApproval, policy) is provider-agnostic.
  */
-import { jsonSchema } from '@ai-sdk/provider-utils';
-import { generateText, isStepCount, tool } from 'ai';
-import { MockLanguageModelV3 } from 'ai/test';
+import { jsonSchema } from '@alran/provider-utils';
+import { generateText, isStepCount, tool } from '@alran/sdk';
+import { MockLanguageModelV3 } from '@alran/sdk/test';
 import type { PolicyClient } from '../../src/policy-client';
 import { opaPolicy } from '../../src/opa/opa-policy';
 

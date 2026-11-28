@@ -4,7 +4,7 @@ import {
   createUIMessageStreamResponse,
   type UIMessage,
   type UIMessageChunk,
-} from 'ai';
+} from '@alran/sdk';
 import { getHarnessE2EErrorMessage } from '@/util/harness-ui-stream';
 import { start } from 'workflow/api';
 import { fxSteppedWorkflow } from './workflow';

@@ -1,5 +1,5 @@
-import { fal } from '@ai-sdk/fal';
-import { generateImage } from 'ai';
+import { fal } from '@alran/fal';
+import { generateImage } from '@alran/sdk';
 import { presentImages } from '../../lib/present-image';
 import { run } from '../../lib/run';
 

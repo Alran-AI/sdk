@@ -9,7 +9,7 @@ export default defineConfig({
   // the `resolve alias` is needed to mock the ai package version in tests - for user-agent span in telemetry
   resolve: {
     alias: {
-      'ai/test': path.resolve(__dirname, '../ai/test/index.ts'),
+      '@alran/sdk/test': path.resolve(__dirname, '../ai/test/index.ts'),
       ai: path.resolve(__dirname, '../ai/src/index.ts'),
     },
   },

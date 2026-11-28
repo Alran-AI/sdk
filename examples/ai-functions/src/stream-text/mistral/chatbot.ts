@@ -1,5 +1,5 @@
-import { mistral } from '@ai-sdk/mistral';
-import { isStepCount, streamText, tool, type ModelMessage } from 'ai';
+import { mistral } from '@alran/mistral';
+import { isStepCount, streamText, tool, type ModelMessage } from '@alran/sdk';
 import * as readline from 'node:readline/promises';
 import { z } from 'zod';
 import { run } from '../../lib/run';

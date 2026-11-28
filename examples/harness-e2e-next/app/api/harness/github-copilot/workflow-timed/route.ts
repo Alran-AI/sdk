@@ -4,7 +4,7 @@ import {
   createUIMessageStreamResponse,
   type UIMessage,
   type UIMessageChunk,
-} from 'ai';
+} from '@alran/sdk';
 import { getHarnessE2EErrorMessage } from '@/util/harness-ui-stream';
 import { start } from 'workflow/api';
 import { githubCopilotTimedWorkflow } from './workflow';
@@ -12,7 +12,7 @@ import { githubCopilotTimedWorkflow } from './workflow';
 /*
  * Durable, multi-turn GitHub Copilot ACP chat via the Vercel Workflow DevKit. The
  * `'use workflow'` orchestration lives in `./workflow` (kept `ai`-free so the
- * DevKit's generated step/flow routes don't pull in `@ai-sdk/gateway`); this
+ * DevKit's generated step/flow routes don't pull in `@alran/gateway`); this
  * file is the plain POST handler.
  */
 export async function POST(request: Request) {

@@ -4,7 +4,7 @@ import {
   zodSchema,
   type InferSchema,
   createJsonErrorResponseHandler,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 
 /**
  * AssemblyAI documents a flat error shape for 4xx/5xx responses:

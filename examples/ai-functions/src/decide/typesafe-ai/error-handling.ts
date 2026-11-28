@@ -1,6 +1,6 @@
-import { typeSafeAi } from '@ai-sdk/typesafe-ai';
-import { APICallError } from '@ai-sdk/provider';
-import { experimental_decide } from 'ai';
+import { typeSafeAi } from '@alran/typesafe-ai';
+import { APICallError } from '@alran/provider';
+import { experimental_decide } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

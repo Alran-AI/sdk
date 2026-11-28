@@ -1,5 +1,5 @@
-import { generateObject } from 'ai';
-import { MockLanguageModelV4 } from 'ai/test';
+import { generateObject } from '@alran/sdk';
+import { MockLanguageModelV4 } from '@alran/sdk/test';
 import { z } from 'zod/v4';
 import { run } from '../../lib/run';
 

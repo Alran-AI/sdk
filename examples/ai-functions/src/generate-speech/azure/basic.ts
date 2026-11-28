@@ -1,5 +1,5 @@
-import { azure } from '@ai-sdk/azure';
-import { generateSpeech } from 'ai';
+import { azure } from '@alran/azure';
+import { generateSpeech } from '@alran/sdk';
 import { saveAudioFile } from '../../lib/save-audio';
 import { run } from '../../lib/run';
 

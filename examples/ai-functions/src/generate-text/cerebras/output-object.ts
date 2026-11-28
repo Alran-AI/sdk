@@ -1,5 +1,5 @@
-import { cerebras } from '@ai-sdk/cerebras';
-import { generateText, Output } from 'ai';
+import { cerebras } from '@alran/cerebras';
+import { generateText, Output } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

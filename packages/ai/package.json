@@ -1,8 +1,8 @@
 {
-  "name": "ai",
-  "version": "7.0.184",
+  "name": "@alran/sdk",
+  "version": "0.1.0",
   "type": "module",
-  "description": "AI SDK by Vercel - build apps like ChatGPT, Claude, Gemini, and more with a single interface for any model using the Vercel AI Gateway or go direct to OpenAI, Anthropic, Google, or any other model provider.",
+  "description": "Ottili and Alran AI SDK fork with a native first-party provider for Ottili AI Platform.",
   "license": "Apache-2.0",
   "sideEffects": false,
   "main": "./dist/index.js",
@@ -57,20 +57,20 @@
     }
   },
   "dependencies": {
-    "@ai-sdk/gateway": "workspace:*",
-    "@ai-sdk/provider": "workspace:*",
-    "@ai-sdk/provider-utils": "workspace:*"
+    "@alran/gateway": "workspace:*",
+    "@alran/provider": "workspace:*",
+    "@alran/provider-utils": "workspace:*"
   },
   "devDependencies": {
-    "@ai-sdk/amazon-bedrock": "workspace:*",
-    "@ai-sdk/deepseek": "workspace:*",
-    "@ai-sdk/google": "workspace:*",
-    "@ai-sdk/groq": "workspace:*",
-    "@ai-sdk/huggingface": "workspace:*",
-    "@ai-sdk/moonshotai": "workspace:*",
-    "@ai-sdk/openai": "workspace:*",
-    "@ai-sdk/test-server": "workspace:*",
-    "@ai-sdk/xai": "workspace:*",
+    "@alran/amazon-bedrock": "workspace:*",
+    "@alran/deepseek": "workspace:*",
+    "@alran/google": "workspace:*",
+    "@alran/groq": "workspace:*",
+    "@alran/huggingface": "workspace:*",
+    "@alran/moonshotai": "workspace:*",
+    "@alran/openai": "workspace:*",
+    "@alran/test-server": "workspace:*",
+    "@alran/xai": "workspace:*",
     "@edge-runtime/vm": "^5.0.0",
     "@smithy/eventstream-codec": "^4.3.3",
     "@smithy/util-utf8": "^4.3.3",
@@ -94,38 +94,23 @@
     "access": "public",
     "provenance": true
   },
-  "homepage": "https://ai-sdk.dev/docs",
+  "homepage": "https://github.com/Alran-AI/sdk#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/vercel/ai",
+    "url": "https://github.com/Alran-AI/sdk.git",
     "directory": "packages/ai"
   },
   "bugs": {
-    "url": "https://github.com/vercel/ai/issues"
+    "url": "https://github.com/Alran-AI/sdk/issues"
   },
   "keywords": [
-    "ai",
-    "vercel",
-    "sdk",
-    "llm",
-    "mcp",
-    "tool-calling",
-    "tools",
-    "structured-output",
-    "agent",
+    "alran",
+    "ottili",
+    "ai-sdk",
     "agentic",
-    "generative",
-    "genai",
-    "chatbot",
-    "prompt",
-    "inference",
-    "language-model",
+    "llm",
     "streaming",
-    "openai",
-    "anthropic",
-    "claude",
-    "gemini",
-    "xai",
-    "grok"
+    "tool-calling",
+    "multimodal"
   ]
 }

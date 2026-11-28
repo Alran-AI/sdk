@@ -2,7 +2,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { ElevenLabsSpeechModelOptions } from './elevenlabs-speech-model-options';
 import type { ElevenLabsTranscriptionModelOptions } from './elevenlabs-transcription-model-options';
 

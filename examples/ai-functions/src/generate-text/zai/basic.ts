@@ -1,5 +1,5 @@
-import { zai } from '@ai-sdk/zai';
-import { generateText } from 'ai';
+import { zai } from '@alran/zai';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

@@ -1,13 +1,13 @@
 import type {
   HarnessV1PermissionMode,
   HarnessV1PromptControl,
-} from '@ai-sdk/harness';
+} from '@alran/harness';
 import {
   convertHarnessToolModelOutput,
   normalizeHarnessToolModelOutput,
-} from '@ai-sdk/harness/utils';
-import { secureJsonParse } from '@ai-sdk/provider-utils';
-import type { JSONValue } from '@ai-sdk/provider';
+} from '@alran/harness/utils';
+import { secureJsonParse } from '@alran/provider-utils';
+import type { JSONValue } from '@alran/provider';
 import type { FxToolResult } from './fx-runtime';
 
 export type FxToolSubmission = Parameters<

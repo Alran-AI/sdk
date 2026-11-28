@@ -8,7 +8,7 @@ import type {
   GenerateObjectStepEndEvent,
   Telemetry,
   ToolSet,
-} from 'ai';
+} from '@alran/sdk';
 import {
   createRun,
   createStep,
@@ -115,8 +115,8 @@ function getOperationType(operationId: string): OperationType {
  *
  * Usage:
  * ```ts
- * import { registerTelemetry } from 'ai';
- * import { DevToolsTelemetry } from '@ai-sdk/devtools';
+ * import { registerTelemetry } from '@alran/sdk';
+ * import { DevToolsTelemetry } from '@alran/devtools';
  *
  * registerTelemetry(DevToolsTelemetry());
  * ```
@@ -129,7 +129,7 @@ export function DevToolsTelemetry(
 ): Telemetry {
   if (process.env.NODE_ENV === 'production') {
     throw new Error(
-      '@ai-sdk/devtools should not be used in production. ' +
+      '@alran/devtools should not be used in production. ' +
         'Remove DevToolsTelemetry from your telemetry configuration for production builds.',
     );
   }

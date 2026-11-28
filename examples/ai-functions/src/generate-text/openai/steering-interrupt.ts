@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { experimental_createSteering, generateText } from 'ai';
+import { openai } from '@alran/openai';
+import { experimental_createSteering, generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

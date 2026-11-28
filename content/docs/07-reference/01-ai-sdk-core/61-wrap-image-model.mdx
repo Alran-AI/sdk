@@ -9,8 +9,8 @@ The `wrapImageModel` function provides a way to enhance the behavior of image mo
 by wrapping them with middleware.
 
 ```ts
-import { generateImage, wrapImageModel } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateImage, wrapImageModel } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 const model = wrapImageModel({
   model: openai.image('gpt-image-2.5-sunburst'),
@@ -25,7 +25,7 @@ const { image } = await generateImage({
 
 ## Import
 
-<Snippet text={`import { wrapImageModel } from "ai"`} prompt={false} />
+<Snippet text={`import { wrapImageModel } from "@alran/sdk"`} prompt={false} />
 
 ## API Signature
 

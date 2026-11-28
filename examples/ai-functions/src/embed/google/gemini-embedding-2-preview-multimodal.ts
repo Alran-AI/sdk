@@ -1,5 +1,5 @@
-import { google, type GoogleEmbeddingModelOptions } from '@ai-sdk/google';
-import { embed } from 'ai';
+import { google, type GoogleEmbeddingModelOptions } from '@alran/google';
+import { embed } from '@alran/sdk';
 import { readFileSync } from 'fs';
 import { run } from '../../lib/run';
 

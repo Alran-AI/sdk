@@ -11,7 +11,7 @@ import type {
   SkillsV4,
   TranscriptionModelV4,
   Experimental_SpeechTranslationModelV4 as SpeechTranslationModelV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   type Resolvable,
   resolveWith,
@@ -22,8 +22,8 @@ import {
   withUserAgentSuffix,
   type FetchFunction,
   type WebSocketConstructor,
-} from '@ai-sdk/provider-utils';
-import { Experimental_ExtractionLanguageModel as ExtractionLanguageModel } from '@ai-sdk/provider-utils/experimental-extraction';
+} from '@alran/provider-utils';
+import { Experimental_ExtractionLanguageModel as ExtractionLanguageModel } from '@alran/provider-utils/experimental-extraction';
 import {
   DecisionOpenAIModel,
   type OpenAIDecisionModelId,

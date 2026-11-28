@@ -2,7 +2,7 @@ import {
   NoSuchModelError,
   type ImageModelV4,
   type ProviderV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolveWith,
   type Resolvable,
@@ -10,7 +10,7 @@ import {
   withoutTrailingSlash,
   withUserAgentSuffix,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { LumaImageModel } from './luma-image-model';
 import type { LumaImageModelId } from './luma-image-settings';
 import { VERSION } from './version';

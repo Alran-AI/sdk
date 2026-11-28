@@ -1,5 +1,5 @@
-import { googleVertex } from '@ai-sdk/google-vertex';
-import type { GoogleLanguageModelOptions } from '@ai-sdk/google';
+import { googleVertex } from '@alran/google-vertex';
+import type { GoogleLanguageModelOptions } from '@alran/google';
 import {
   convertToModelMessages,
   createUIMessageStreamResponse,
@@ -7,7 +7,7 @@ import {
   toUIMessageStream,
   type UIDataTypes,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 import { z } from 'zod';
 
 export const maxDuration = 60;

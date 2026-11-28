@@ -20,7 +20,7 @@ permissions:
 jobs:
   smoke:
     if: >-
-      github.repository == 'vercel/ai' &&
+      github.repository == 'Alran-AI/sdk' &&
       (github.event_name == 'workflow_dispatch' ||
        github.event.client_payload.project.id == 'prj_2gxrowIWLMVUp1IuTbudNy47pUaN')
     runs-on: ubuntu-latest

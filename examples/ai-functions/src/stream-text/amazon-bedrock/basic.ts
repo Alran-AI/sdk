@@ -1,5 +1,5 @@
-import { amazonBedrock } from '@ai-sdk/amazon-bedrock';
-import { streamText } from 'ai';
+import { amazonBedrock } from '@alran/amazon-bedrock';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

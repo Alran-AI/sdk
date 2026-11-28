@@ -29,7 +29,7 @@ import {
 } from './shared.mjs';
 
 const c = {
-  repository: 'vercel/ai',
+  repository: 'Alran-AI/sdk',
   pr: 12345,
   branch: 'Fix/Provider_Options',
   sha: 'c'.repeat(40),
@@ -60,18 +60,18 @@ test('Vercel metadata uses the immutable deployment origin and supports builds b
   ]) {
     assert.throws(() => context({ ...c, origin }));
   }
-  assert.equal(packageUrl(c, 'ai'), c.origin + '/pkg/ai.tgz');
+  assert.equal(packageUrl(c, '@alran/sdk'), c.origin + '/pkg/alran/sdk.tgz');
 });
 
 test('package paths cannot escape static downloads', () => {
-  assert.equal(packagePath('ai'), '/pkg/ai.tgz');
-  assert.equal(packagePath('@ai-sdk/openai'), '/pkg/ai-sdk/openai.tgz');
+  assert.equal(packagePath('@alran/sdk'), '/pkg/alran/sdk.tgz');
+  assert.equal(packagePath('@alran/openai'), '/pkg/alran/openai.tgz');
   for (const name of [
     '../ai',
-    '@ai-sdk/../ai',
+    '@alran/../sdk',
     '@other/ai',
     'ai.tgz',
-    '@ai-sdk/foo/bar',
+    '@alran/foo/bar',
   ]) {
     assert.throws(() => packagePath(name));
   }
@@ -104,23 +104,23 @@ test('smoke checks reject inherited runner credentials before fetching or execut
 
 test('runtime dependencies use preview URLs, peers use semver, external specs stay intact', () => {
   const manifest = {
-    name: '@ai-sdk/tool',
+    name: '@alran/tool',
     version: '1.0.0',
-    dependencies: { '@ai-sdk/provider': 'workspace:*', zod: '^4' },
-    optionalDependencies: { '@ai-sdk/provider-utils': 'workspace:^' },
-    peerDependencies: { ai: 'workspace:^', react: '^19' },
+    dependencies: { '@alran/provider': 'workspace:*', zod: '^4' },
+    optionalDependencies: { '@alran/provider-utils': 'workspace:^' },
+    peerDependencies: { '@alran/sdk': 'workspace:^', react: '^19' },
   };
-  const names = new Set(['ai', '@ai-sdk/provider', '@ai-sdk/provider-utils']);
+  const names = new Set(['@alran/sdk', '@alran/provider', '@alran/provider-utils']);
   const result = rewriteManifest(manifest, names, c);
   assert.equal(
-    result.dependencies['@ai-sdk/provider'],
-    packageUrl(c, '@ai-sdk/provider'),
+    result.dependencies['@alran/provider'],
+    packageUrl(c, '@alran/provider'),
   );
   assert.equal(
-    result.optionalDependencies['@ai-sdk/provider-utils'],
-    packageUrl(c, '@ai-sdk/provider-utils'),
+    result.optionalDependencies['@alran/provider-utils'],
+    packageUrl(c, '@alran/provider-utils'),
   );
-  assert.equal(result.peerDependencies.ai, previewVersion(c));
+  assert.equal(result.peerDependencies['@alran/sdk'], previewVersion(c));
   assert.equal(result.dependencies.zod, '^4');
   assert.equal(result.peerDependencies.react, '^19');
   assert.equal(manifest.version, '1.0.0');
@@ -133,17 +133,17 @@ test('install commands include internal peers reached through runtime dependenci
   const catalog = {
     context: c,
     packages: [
-      { name: 'ai', dependencies: ['@ai-sdk/provider'], peers: [] },
-      { name: '@ai-sdk/provider', dependencies: [], peers: ['@ai-sdk/peer'] },
-      { name: '@ai-sdk/peer', dependencies: ['ai'], peers: [] },
+      { name: '@alran/sdk', dependencies: ['@alran/provider'], peers: [] },
+      { name: '@alran/provider', dependencies: [], peers: ['@alran/peer'] },
+      { name: '@alran/peer', dependencies: ['@alran/sdk'], peers: [] },
     ],
   };
-  assert.deepEqual(installNames(catalog, ['ai']), ['@ai-sdk/peer', 'ai']);
+  assert.deepEqual(installNames(catalog, ['@alran/sdk']), ['@alran/peer', '@alran/sdk']);
   assert.match(
-    installCommand(catalog, ['ai'], 'pnpm'),
+    installCommand(catalog, ['@alran/sdk'], 'pnpm'),
     /^pnpm add --config.blockExoticSubdeps=false /,
   );
-  assert(!installCommand(catalog, ['ai']).includes('blockExoticSubdeps'));
+  assert(!installCommand(catalog, ['@alran/sdk']).includes('blockExoticSubdeps'));
 });
 
 async function fixture() {
@@ -151,7 +151,7 @@ async function fixture() {
   const input = join(root, 'input');
   await mkdir(input);
   const metadata = [];
-  for (const name of ['ai', '@ai-sdk/openai']) {
+  for (const name of ['@alran/sdk', '@alran/openai']) {
     const bytes = gzipSync(`test ${name}`);
     await writeFile(join(input, packageFile(name)), bytes);
     metadata.push({
@@ -183,7 +183,7 @@ test('package browser emits static downloads and escapes branch markup', async (
     assert(!html.includes('<img'));
     assert(html.includes('&lt;img'));
     assert(!html.includes('<script'));
-    assert(html.includes(`href="${c.origin}/pkg/ai.tgz" download`));
+    assert(html.includes(`href="${c.origin}/pkg/alran/sdk.tgz" download`));
     assert.equal(
       await readFile(join(f.output, 'assets', 'site.css'), 'utf8'),
       await readFile(new URL('./site.css', import.meta.url), 'utf8'),
@@ -191,9 +191,9 @@ test('package browser emits static downloads and escapes branch markup', async (
     const catalog = JSON.parse(
       await readFile(join(f.output, 'catalog.json'), 'utf8'),
     );
-    assert.equal(catalog.packages[0].path, '/pkg/ai.tgz');
+    assert.equal(catalog.packages.find(pkg => pkg.name === '@alran/sdk').path, '/pkg/alran/sdk.tgz');
     assert.equal(catalog.origin, c.origin);
-    assert.equal(catalog.packages[1].url, c.origin + '/pkg/ai-sdk/openai.tgz');
+    assert.equal(catalog.packages[1].url, c.origin + '/pkg/alran/openai.tgz');
     assert(!html.includes('Passing CI'));
     await assemble(f.input, f.output, { ...c, pr: undefined });
     assert(
@@ -210,8 +210,8 @@ test('site rejects injected files, symlinks, false versions, and corrupted bytes
   for (const mutate of [
     async f => writeFile(join(f.input, 'vercel.json'), '{}'),
     async f => {
-      await rm(join(f.input, 'ai.tgz'));
-      await symlink('/etc/hosts', join(f.input, 'ai.tgz'));
+      await rm(join(f.input, packageFile('@alran/sdk')));
+      await symlink('/etc/hosts', join(f.input, packageFile('@alran/sdk')));
     },
     async f => {
       f.metadata[0].version = '1.0.0';
@@ -220,7 +220,7 @@ test('site rejects injected files, symlinks, false versions, and corrupted bytes
         JSON.stringify(f.metadata),
       );
     },
-    async f => writeFile(join(f.input, 'ai.tgz'), gzipSync('corrupted')),
+    async f => writeFile(join(f.input, packageFile('@alran/sdk')), gzipSync('corrupted')),
   ]) {
     const f = await fixture();
     try {
@@ -240,17 +240,17 @@ async function checkPackLifecycle(outputParent) {
   try {
     const definitions = [
       {
-        name: 'ai',
+        name: '@alran/sdk',
         dir: 'ai',
-        dependencies: { '@ai-sdk/provider': 'workspace:*' },
+        dependencies: { '@alran/provider': 'workspace:*' },
       },
       {
-        name: '@ai-sdk/openai',
+        name: '@alran/openai',
         dir: 'openai',
-        dependencies: { '@ai-sdk/provider': 'workspace:^' },
-        peerDependencies: { ai: 'workspace:*' },
+        dependencies: { '@alran/provider': 'workspace:^' },
+        peerDependencies: { '@alran/sdk': 'workspace:*' },
       },
-      { name: '@ai-sdk/provider', dir: 'provider' },
+      { name: '@alran/provider', dir: 'provider' },
     ];
     for (const pkg of definitions) {
       await mkdir(join(root, 'packages', pkg.dir), { recursive: true });
@@ -311,11 +311,11 @@ for (const dir of readdirSync('packages')) {
       assert(built.includes(previewVersion(c)));
       if (pkg.dependencies)
         assert.equal(
-          manifest.dependencies['@ai-sdk/provider'],
-          packageUrl(c, '@ai-sdk/provider'),
+          manifest.dependencies['@alran/provider'],
+          packageUrl(c, '@alran/provider'),
         );
       if (pkg.peerDependencies)
-        assert.equal(manifest.peerDependencies.ai, previewVersion(c));
+        assert.equal(manifest.peerDependencies['@alran/sdk'], previewVersion(c));
     }
     await assemble(output, join(root, 'site'), c);
   } finally {
@@ -353,7 +353,7 @@ test('failed builds restore the original package manifests', async () => {
   const root = await mkdtemp(join(tmpdir(), 'ai-tarball-fail-'));
   try {
     await mkdir(join(root, 'packages/ai'), { recursive: true });
-    const original = '{"name":"ai","version":"1.0.0"}\n';
+    const original = '{"name":"@alran/sdk","version":"1.0.0"}\n';
     await writeFile(join(root, 'packages/ai/package.json'), original);
     await writeFile(
       join(root, 'package.json'),

@@ -8,7 +8,7 @@ description: Middleware that extracts reasoning sections from generated text usi
 `extractReasoningMiddleware` is a middleware function that extracts delimited reasoning sections from generated text and exposes them separately from the main text content. This is particularly useful when you want to separate an AI model's reasoning process from its final output.
 
 ```ts
-import { extractReasoningMiddleware } from 'ai';
+import { extractReasoningMiddleware } from '@alran/sdk';
 
 const middleware = extractReasoningMiddleware({
   tagName: 'reasoning',
@@ -35,7 +35,7 @@ separately do not need it.
 ## Import
 
 <Snippet
-  text={`import { extractReasoningMiddleware } from "ai"`}
+  text={`import { extractReasoningMiddleware } from "@alran/sdk"`}
   prompt={false}
 />
 

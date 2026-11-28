@@ -1,5 +1,5 @@
-import { deepgram } from '@ai-sdk/deepgram';
-import { generateSpeech } from 'ai';
+import { deepgram } from '@alran/deepgram';
+import { generateSpeech } from '@alran/sdk';
 import fs from 'node:fs';
 import path from 'node:path';
 import { run } from '../../lib/run';

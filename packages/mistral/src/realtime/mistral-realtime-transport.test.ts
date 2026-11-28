@@ -1,7 +1,7 @@
 import type {
   Experimental_RealtimeModelV4ServerEvent as ServerEvent,
   Experimental_RealtimeModelV4TransportOptions as TransportOptions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { LocalAudioTrack, RpcInvocationData } from 'livekit-client';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import {

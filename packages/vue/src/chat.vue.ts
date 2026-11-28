@@ -4,7 +4,7 @@ import {
   type ChatState,
   type ChatStatus,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 import { ref, type Ref } from 'vue';
 class VueChatState<
   UI_MESSAGE extends UIMessage,

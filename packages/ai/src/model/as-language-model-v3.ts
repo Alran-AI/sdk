@@ -7,7 +7,7 @@ import type {
   LanguageModelV3FinishReason,
   LanguageModelV3StreamPart,
   LanguageModelV3Usage,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { LogWarningsFunction } from '../logger/log-warnings';
 import { logV2CompatibilityWarning } from '../util/log-v2-compatibility-warning';
 

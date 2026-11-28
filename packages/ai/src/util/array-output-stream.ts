@@ -2,7 +2,7 @@ import {
   safeParseJSON,
   safeValidateTypes,
   type Schema,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { Output } from '../generate-text/output';
 
 export type ArrayOutputStreamParser<ELEMENT> = (

@@ -172,7 +172,7 @@ export interface LanguageModelV4FilePart {
    *
    * `*`-subtype wildcards (e.g. `image/*`) are normalized as equivalent to the
    * top-level segment alone (e.g. `image`). Providers can use the helpers in
-   * `@ai-sdk/provider-utils` (`isFullMediaType`, `getTopLevelMediaType`,
+   * `@alran/provider-utils` (`isFullMediaType`, `getTopLevelMediaType`,
    * `detectMediaType`) to resolve the field according to their API
    * requirements.
    *
@@ -376,7 +376,7 @@ export type LanguageModelV4ToolResultOutput =
              *
              * `*`-subtype wildcards (e.g. `image/*`) are normalized as equivalent to the
              * top-level segment alone (e.g. `image`). Providers can use the helpers in
-             * `@ai-sdk/provider-utils` (`isFullMediaType`, `getTopLevelMediaType`,
+             * `@alran/provider-utils` (`isFullMediaType`, `getTopLevelMediaType`,
              * `detectMediaType`) to resolve the field according to their API
              * requirements.
              *

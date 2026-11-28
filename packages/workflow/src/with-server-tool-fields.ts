@@ -1,4 +1,4 @@
-import type { Tool } from '@ai-sdk/provider-utils';
+import type { Tool } from '@alran/provider-utils';
 
 /**
  * Returns the tool call with the fields that are defined by the server-side

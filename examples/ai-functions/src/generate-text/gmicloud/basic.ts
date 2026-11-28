@@ -1,5 +1,5 @@
-import { gmicloud } from '@ai-sdk/gmicloud';
-import { generateText } from 'ai';
+import { gmicloud } from '@alran/gmicloud';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

@@ -1,5 +1,5 @@
-import type { azure } from '@ai-sdk/azure';
-import type { UIToolInvocation } from 'ai';
+import type { azure } from '@alran/azure';
+import type { UIToolInvocation } from '@alran/sdk';
 
 export default function AzureWebSearchView({
   invocation,

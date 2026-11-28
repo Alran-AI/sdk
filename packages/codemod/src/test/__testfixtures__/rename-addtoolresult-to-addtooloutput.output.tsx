@@ -1,6 +1,6 @@
 // @ts-nocheck
-import { useChat } from 'ai';
-import { useChat as useReactChat } from '@ai-sdk/react';
+import { useChat } from '@alran/sdk';
+import { useChat as useReactChat } from '@alran/react';
 
 // Test 1: Destructuring from useChat hook
 function ChatComponent1() {

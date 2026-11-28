@@ -1,6 +1,6 @@
 import { randomUUID } from 'node:crypto';
-import { HarnessError } from '@ai-sdk/harness';
-import type { JSONObject } from '@ai-sdk/provider';
+import { HarnessError } from '@alran/harness';
+import type { JSONObject } from '@alran/provider';
 import { z } from 'zod/v4';
 import {
   fxProviderSchema,

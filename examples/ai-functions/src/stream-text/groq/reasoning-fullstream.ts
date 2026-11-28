@@ -1,5 +1,5 @@
-import { groq, type GroqLanguageModelChatOptions } from '@ai-sdk/groq';
-import { streamText } from 'ai';
+import { groq, type GroqLanguageModelChatOptions } from '@alran/groq';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

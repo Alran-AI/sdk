@@ -1,5 +1,5 @@
-import { amazonBedrock } from '@ai-sdk/amazon-bedrock';
-import { generateText, isStepCount, type ModelMessage } from 'ai';
+import { amazonBedrock } from '@alran/amazon-bedrock';
+import { generateText, isStepCount, type ModelMessage } from '@alran/sdk';
 import * as readline from 'node:readline/promises';
 import { weatherTool } from '../../tools/weather-tool';
 import { run } from '../../lib/run';

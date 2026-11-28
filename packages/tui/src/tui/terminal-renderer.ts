@@ -23,7 +23,7 @@ import {
   type ToolUIPart,
   type UIMessage,
   type UIMessageChunk,
-} from 'ai';
+} from '@alran/sdk';
 
 export type TerminalInput = {
   isTTY?: boolean;

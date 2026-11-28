@@ -1,4 +1,4 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import {
   createUIMessageStreamResponse,
   streamText,
@@ -6,7 +6,7 @@ import {
   convertToModelMessages,
   isStepCount,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 import { processToolCalls } from './utils';
 import { tools } from './tools';
 import type { HumanInTheLoopUIMessage } from './types';

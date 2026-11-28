@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { generateText, pruneMessages, type ModelMessage } from 'ai';
+import { openai } from '@alran/openai';
+import { generateText, pruneMessages, type ModelMessage } from '@alran/sdk';
 import { weatherTool } from '../../tools/weather-tool';
 import { run } from '../../lib/run';
 

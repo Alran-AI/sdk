@@ -3,9 +3,9 @@ import {
   HARNESS_V1_BUILTIN_TOOLS,
   type HarnessV1,
   type HarnessV1BuiltinTool,
-} from '@ai-sdk/harness';
-import { isHarnessAuthenticationEnvironment } from '@ai-sdk/harness/utils';
-import { tool } from '@ai-sdk/provider-utils';
+} from '@alran/harness';
+import { isHarnessAuthenticationEnvironment } from '@alran/harness/utils';
+import { tool } from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import type { ClineAuthenticationMode } from './cline-auth';
 import { resolveClineAuthentication } from './cline-subscription';

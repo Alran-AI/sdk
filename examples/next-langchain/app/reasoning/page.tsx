@@ -1,7 +1,7 @@
 'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 import { useMemo } from 'react';
 import { ChatContainer } from '../../components/chat-container';
 import type { CustomDataMessage } from '../types';
@@ -23,8 +23,8 @@ export default function ReasoningChat() {
         <>
           Uses <code>ChatOpenAI</code> with OpenAI Responses API and reasoning
           enabled. This streams reasoning summaries before the final response,
-          demonstrating the <code>@ai-sdk/langchain</code> adapter&apos;s
-          support for reasoning content.
+          demonstrating the <code>@alran/langchain</code> adapter&apos;s support
+          for reasoning content.
         </>
       }
       messages={messages}

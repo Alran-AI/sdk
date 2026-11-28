@@ -4,7 +4,7 @@ import type {
   OpenAIResponsesLogprobs,
   OpenAIResponsesPromptCacheDiagnostics,
 } from './openai-responses-api';
-import type { InferSchema } from '@ai-sdk/provider-utils';
+import type { InferSchema } from '@alran/provider-utils';
 
 type OpenaiResponsesChunk = InferSchema<typeof openaiResponsesChunkSchema>;
 

@@ -1,11 +1,11 @@
 'use client';
 
 import ChatInput from '@/components/chat-input';
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import {
   DefaultChatTransport,
   lastAssistantMessageIsCompleteWithToolCalls,
-} from 'ai';
+} from '@alran/sdk';
 import type { UseChatToolsMessage } from '@/app/api/chat/tools/route';
 
 export default function Chat() {

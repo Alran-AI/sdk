@@ -1,11 +1,11 @@
-import { createAnthropic } from '@ai-sdk/anthropic';
-import { sanitizeJsonSchema } from '@ai-sdk/anthropic/internal';
+import { createAnthropic } from '@alran/anthropic';
+import { sanitizeJsonSchema } from '@alran/anthropic/internal';
 import type {
   LanguageModelV4,
   LanguageModelV4CallOptions,
-} from '@ai-sdk/provider';
-import { asSchema, type FetchFunction } from '@ai-sdk/provider-utils';
-import { convertReadableStreamToArray } from '@ai-sdk/provider-utils/test';
+} from '@alran/provider';
+import { asSchema, type FetchFunction } from '@alran/provider-utils';
+import { convertReadableStreamToArray } from '@alran/provider-utils/test';
 import { describe, expect, it, vi } from 'vitest';
 import { z } from 'zod/v4';
 import { createGoogleVertexAnthropic } from './google-vertex-anthropic-provider';

@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import type { Telemetry } from 'ai';
+import type { Telemetry } from '@alran/sdk';
 import { DevToolsTelemetry } from './integration.js';
 
 const mockCreateRun = vi.fn();

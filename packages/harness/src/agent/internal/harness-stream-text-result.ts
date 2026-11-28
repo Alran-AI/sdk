@@ -6,7 +6,7 @@ import {
   type ToolModelMessage,
   type ToolResultOutput,
   type ToolSet,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   addLanguageModelUsage,
   asLanguageModelUsage,
@@ -15,11 +15,11 @@ import {
   createToolModelOutput,
   DefaultStepResult,
   toResponseMessages,
-} from 'ai/internal';
+} from '@alran/sdk/internal';
 import type {
   LanguageModelV4FinishReason,
   LanguageModelV4Usage,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   createUIMessageStreamResponse,
   toUIMessageStream as toUIMessageStreamHelper,
@@ -38,7 +38,7 @@ import {
   type TextStreamPart,
   type UIMessage,
   type UIMessageStreamOptions,
-} from 'ai';
+} from '@alran/sdk';
 import type { HarnessV1CallWarning } from '../../v1';
 
 type StreamProp<

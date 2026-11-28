@@ -1,7 +1,7 @@
 'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport, isDataUIPart } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport, isDataUIPart } from '@alran/sdk';
 import { useState, useEffect, useRef } from 'react';
 import {
   ElicitationDataTypes,

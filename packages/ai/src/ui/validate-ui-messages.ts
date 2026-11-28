@@ -3,7 +3,7 @@ import {
   TypeValidationError,
   type JSONObject,
   type JSONValue,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   lazySchema,
   safeValidateTypes,
@@ -12,7 +12,7 @@ import {
   type FlexibleSchema,
   type MaybePromiseLike,
   type Tool,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { InvalidArgumentError } from '../error';
 import type { ProviderMetadata } from '../types/provider-metadata';
 import { getOwn } from '../util/get-own';

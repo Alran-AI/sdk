@@ -1,5 +1,5 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { generateText, Output } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { generateText, Output } from '@alran/sdk';
 import { type } from 'arktype';
 import { run } from '../../lib/run';
 

@@ -8,7 +8,7 @@ contains Sonic 3.5 speech generation, Ink-Whisper batch transcription, and Ink 2
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/cartesia
+npm i ai @alran/cartesia
 ```
 
 ## Skill for Coding Agents
@@ -22,8 +22,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { cartesia } from '@ai-sdk/cartesia';
-import { generateSpeech } from 'ai';
+import { cartesia } from '@alran/cartesia';
+import { generateSpeech } from '@alran/sdk';
 
 const { audio } = await generateSpeech({
   model: cartesia.speech('sonic-3.5'),

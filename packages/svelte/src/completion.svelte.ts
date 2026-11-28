@@ -3,8 +3,8 @@ import {
   generateId,
   type CompletionRequestOptions,
   type UseCompletionOptions,
-} from 'ai';
-import { normalizeHeaders } from '@ai-sdk/provider-utils';
+} from '@alran/sdk';
+import { normalizeHeaders } from '@alran/provider-utils';
 import {
   KeyedCompletionStore,
   getCompletionContext,

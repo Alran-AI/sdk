@@ -1,4 +1,4 @@
-import { OpenTelemetry } from '@ai-sdk/otel';
+import { OpenTelemetry } from '@alran/otel';
 import { metrics, trace } from '@opentelemetry/api';
 import {
   AggregationTemporality,
@@ -11,8 +11,8 @@ import {
   InMemorySpanExporter,
   SimpleSpanProcessor,
 } from '@opentelemetry/sdk-trace-base';
-import { generateText, registerTelemetry } from 'ai';
-import { MockLanguageModelV4 } from 'ai/test';
+import { generateText, registerTelemetry } from '@alran/sdk';
+import { MockLanguageModelV4 } from '@alran/sdk/test';
 import { run } from '../../lib/run';
 
 run(async () => {

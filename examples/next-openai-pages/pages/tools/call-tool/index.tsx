@@ -1,5 +1,5 @@
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport, isStaticToolUIPart } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport, isStaticToolUIPart } from '@alran/sdk';
 import { useState } from 'react';
 
 export default function Page() {

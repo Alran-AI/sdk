@@ -6,14 +6,14 @@ import type {
   LanguageModelV4Usage,
   SharedV4ProviderMetadata,
   SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   createIdGenerator,
   DelayedPromise,
   type InferSchema,
   type FlexibleSchema,
   type ProviderOptions,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { ServerResponse } from 'http';
 import { logWarnings } from '../logger/log-warnings';
 import { resolveLanguageModel } from '../model/resolve-model';

@@ -1,7 +1,7 @@
 import {
   anthropic,
   type AnthropicLanguageModelOptions,
-} from '@ai-sdk/anthropic';
+} from '@alran/anthropic';
 import {
   extractReasoningMiddleware,
   isStepCount,
@@ -9,7 +9,7 @@ import {
   wrapLanguageModel,
   type ToolCallPart,
   type ToolResultPart,
-} from 'ai';
+} from '@alran/sdk';
 import { weatherTool } from '../../tools/weather-tool';
 import { run } from '../../lib/run';
 

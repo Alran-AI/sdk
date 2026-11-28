@@ -22,7 +22,7 @@ import {
   type ToolSet,
   type UIMessage,
   type UIMessageChunk,
-} from 'ai';
+} from '@alran/sdk';
 
 const defaultResponseStatistics: ResponseStatisticsMode =
   'outputTokensPerSecond';

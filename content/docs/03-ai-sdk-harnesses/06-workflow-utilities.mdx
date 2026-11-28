@@ -5,7 +5,7 @@ description: Run HarnessAgent turns as durable Workflow DevKit workflows.
 
 # Workflow Utilities
 
-`@ai-sdk/workflow-harness` provides helpers for running `HarnessAgent` turns
+`@alran/workflow-harness` provides helpers for running `HarnessAgent` turns
 inside a [workflow](https://vercel.com/docs/workflow).
 
 The package provides a serializable state machine and runners for time-sliced
@@ -20,7 +20,7 @@ before following the examples.
 
 ## Installation
 
-<InstallPackages packages="@ai-sdk/workflow-harness workflow" />
+<InstallPackages packages="@alran/workflow-harness workflow" />
 
 In addition to the workflow specific packages, install the core harness package,
 a harness adapter, and a sandbox adapter as shown in
@@ -33,9 +33,9 @@ semantic agent steps, set `stopWhen` to `isStepCount(1)` so one call to
 `stream()` completes one agent step. Omit it when using time slices.
 
 ```ts filename='harness-workflow/agent.ts' highlight="13-17"
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { claudeCode } from '@ai-sdk/harness-claude-code';
-import { isStepCount } from 'ai';
+import { HarnessAgent } from '@alran/harness/agent';
+import { claudeCode } from '@alran/harness-claude-code';
+import { isStepCount } from '@alran/sdk';
 
 export const agent = new HarnessAgent({
   harness: claudeCode,
@@ -64,7 +64,7 @@ dependencies out of the workflow bundle.
 import {
   runHarnessAgentStep,
   type HarnessWorkflowState,
-} from '@ai-sdk/workflow-harness';
+} from '@alran/workflow-harness';
 
 export async function agentStep(
   state: HarnessWorkflowState,
@@ -75,7 +75,7 @@ export async function agentStep(
   const {
     createVercelNetworkSandboxSession,
     resumeVercelNetworkSandboxSession,
-  } = await import('@ai-sdk/sandbox-vercel');
+  } = await import('@alran/sandbox-vercel');
   const sandboxId = `harness-${state.sessionId}`;
   const isFirstStep = state.resumeFrom == null && state.continueFrom == null;
   const sandboxSession = isFirstStep
@@ -106,7 +106,7 @@ import {
   createHarnessWorkflowState,
   finalizeHarnessWorkflow,
   type HarnessWorkflowInput,
-} from '@ai-sdk/workflow-harness';
+} from '@alran/workflow-harness';
 
 export async function agentWorkflow(input: {
   messages: NonNullable<HarnessWorkflowInput['messages']>;
@@ -148,7 +148,7 @@ import {
   createUIMessageStreamResponse,
   type UIMessage,
   type UIMessageChunk,
-} from 'ai';
+} from '@alran/sdk';
 import { start } from 'workflow/api';
 
 export async function POST(request: Request) {
@@ -198,7 +198,7 @@ import the agent dynamically inside the step body.
 import {
   runHarnessAgentTimeSlice,
   type HarnessWorkflowState,
-} from '@ai-sdk/workflow-harness';
+} from '@alran/workflow-harness';
 
 export async function timeSliceStep(
   state: HarnessWorkflowState,
@@ -209,7 +209,7 @@ export async function timeSliceStep(
   const {
     createVercelNetworkSandboxSession,
     resumeVercelNetworkSandboxSession,
-  } = await import('@ai-sdk/sandbox-vercel');
+  } = await import('@alran/sandbox-vercel');
   const sandboxId = `harness-${state.sessionId}`;
   const isFirstStep = state.resumeFrom == null && state.continueFrom == null;
   const sandboxSession = isFirstStep
@@ -240,7 +240,7 @@ import {
   createHarnessWorkflowState,
   finalizeHarnessWorkflow,
   type HarnessWorkflowInput,
-} from '@ai-sdk/workflow-harness';
+} from '@alran/workflow-harness';
 
 export async function timeSliceWorkflow(input: {
   messages: NonNullable<HarnessWorkflowInput['messages']>;
@@ -281,7 +281,7 @@ import {
   createUIMessageStreamResponse,
   type UIMessage,
   type UIMessageChunk,
-} from 'ai';
+} from '@alran/sdk';
 import { start } from 'workflow/api';
 
 export async function POST(request: Request) {
@@ -350,8 +350,8 @@ of the workflow function itself. Use durable storage instead of local files in
 production.
 
 ```ts filename='harness-workflow/resume-store.ts'
-import type { HarnessV1ResumeSessionState } from '@ai-sdk/harness';
-import { safeParseJSON } from '@ai-sdk/provider-utils';
+import type { HarnessV1ResumeSessionState } from '@alran/harness';
+import { safeParseJSON } from '@alran/provider-utils';
 
 const RESUME_DIR = '.harness-sessions';
 
@@ -417,7 +417,7 @@ import {
   createHarnessWorkflowState,
   finalizeHarnessWorkflow,
   type HarnessWorkflowInput,
-} from '@ai-sdk/workflow-harness';
+} from '@alran/workflow-harness';
 
 export async function agentWorkflow(input: {
   messages: NonNullable<HarnessWorkflowInput['messages']>;
@@ -450,7 +450,7 @@ import {
   createHarnessWorkflowState,
   finalizeHarnessWorkflow,
   type HarnessWorkflowInput,
-} from '@ai-sdk/workflow-harness';
+} from '@alran/workflow-harness';
 
 export async function timeSliceWorkflow(input: {
   messages: NonNullable<HarnessWorkflowInput['messages']>;

@@ -2,8 +2,8 @@
 
 import type { OpenAICompactionMessage } from '@/agent/openai/compaction-agent';
 import ChatInput from '@/components/chat-input';
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 import { useMemo } from 'react';
 
 export default function Page() {

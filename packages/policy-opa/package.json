@@ -1,5 +1,5 @@
 {
-  "name": "@ai-sdk/policy-opa",
+  "name": "@alran/policy-opa",
   "version": "1.0.184",
   "type": "module",
   "license": "Apache-2.0",
@@ -34,19 +34,19 @@
     }
   },
   "dependencies": {
-    "@ai-sdk/provider": "workspace:*",
-    "@ai-sdk/provider-utils": "workspace:*"
+    "@alran/provider": "workspace:*",
+    "@alran/provider-utils": "workspace:*"
   },
   "devDependencies": {
     "@types/node": "22.19.19",
     "@vercel/ai-tsconfig": "workspace:*",
     "@vercel/ai-tsdown-config": "workspace:*",
-    "ai": "workspace:*",
+    "@alran/sdk": "workspace:*",
     "tsdown": "^0.23.0",
     "typescript": "6.0.3"
   },
   "peerDependencies": {
-    "ai": "workspace:*",
+    "@alran/sdk": "workspace:*",
     "@open-policy-agent/opa": "^1.0.0",
     "@open-policy-agent/opa-wasm": "^1.0.0"
   },
@@ -65,14 +65,14 @@
     "access": "public",
     "provenance": true
   },
-  "homepage": "https://ai-sdk.dev/docs",
+  "homepage": "https://github.com/Alran-AI/sdk#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/vercel/ai",
+    "url": "https://github.com/Alran-AI/sdk.git",
     "directory": "packages/policy-opa"
   },
   "bugs": {
-    "url": "https://github.com/vercel/ai/issues"
+    "url": "https://github.com/Alran-AI/sdk/issues"
   },
   "keywords": [
     "ai",

@@ -1,4 +1,4 @@
-import type { InferUITools, UIDataTypes, UIMessage } from 'ai';
+import type { InferUITools, UIDataTypes, UIMessage } from '@alran/sdk';
 import type { tools } from './tools';
 
 export type MyTools = InferUITools<typeof tools>;

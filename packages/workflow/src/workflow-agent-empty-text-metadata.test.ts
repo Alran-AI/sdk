@@ -1,5 +1,8 @@
-import { jsonSchema } from 'ai';
-import { MockLanguageModelV4, convertArrayToReadableStream } from 'ai/test';
+import { jsonSchema } from '@alran/sdk';
+import {
+  MockLanguageModelV4,
+  convertArrayToReadableStream,
+} from '@alran/sdk/test';
 import { describe, expect, it } from 'vitest';
 import { WorkflowAgent } from './workflow-agent.js';
 

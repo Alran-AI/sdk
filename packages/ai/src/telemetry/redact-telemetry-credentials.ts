@@ -1,4 +1,4 @@
-import { DownloadError, redactTelemetryValue } from '@ai-sdk/provider-utils';
+import { DownloadError, redactTelemetryValue } from '@alran/provider-utils';
 
 /**
  * Apply provider-owned credential redaction on telemetry-only copies. Only visit SDK

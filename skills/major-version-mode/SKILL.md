@@ -24,15 +24,15 @@ export { newFunctionName as oldFunctionName } from './new-module';
 
 Only do this if it doesn't introduce meaningful technical debt. If it does, skip the alias — but **check with the user first** before making a clean break.
 
-### Modified message types (e.g. in `@ai-sdk/provider-utils`)
+### Modified message types (e.g. in `@alran/provider-utils`)
 
 If modifying model message shapes (e.g. content part types in `packages/provider-utils/src/types/content-part.ts`):
 
-1. **Deprecate in `@ai-sdk/provider-utils`** rather than removing immediately, if feasible. Mark deprecated types/members with a `@deprecated` JSDoc comment and a `TODO` note to remove in the following major version.
+1. **Deprecate in `@alran/provider-utils`** rather than removing immediately, if feasible. Mark deprecated types/members with a `@deprecated` JSDoc comment and a `TODO` note to remove in the following major version.
 2. **Keep deprecated equivalents in `packages/ai/src/prompt/content-part.ts`** — this file is the consumer-facing layer and should retain the old shapes in the Zod schemas so existing consumer code continues to compile with a deprecation warning. Include a similar note about deprecation and removal in the following major version.
 3. If clean deprecation isn't feasible without meaningful technical debt, a hard removal may be preferred — but **check with the user first**.
 
-### Provider spec changes (`@ai-sdk/provider`)
+### Provider spec changes (`@alran/provider`)
 
 The `provider` package defines the spec that provider implementers code against. It should generally not be modified outside of major versions, so keeping the spec clean and consistent is critical.
 

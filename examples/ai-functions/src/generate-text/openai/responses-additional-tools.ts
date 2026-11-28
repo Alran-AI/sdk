@@ -2,8 +2,8 @@ import {
   openai,
   type OpenAIResponsesSystemMessageOptions,
   type OpenAIToolOptions,
-} from '@ai-sdk/openai';
-import { generateText, stepCountIs, tool, type ModelMessage } from 'ai';
+} from '@alran/openai';
+import { generateText, stepCountIs, tool, type ModelMessage } from '@alran/sdk';
 import { z } from 'zod/v4';
 import { run } from '../../lib/run';
 

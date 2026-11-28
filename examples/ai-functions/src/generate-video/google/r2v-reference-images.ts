@@ -1,5 +1,5 @@
-import { google, type GoogleVideoModelOptions } from '@ai-sdk/google';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { google, type GoogleVideoModelOptions } from '@alran/google';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 import fs from 'node:fs';
 import { presentVideos } from '../../lib/present-video';
 import { run } from '../../lib/run';

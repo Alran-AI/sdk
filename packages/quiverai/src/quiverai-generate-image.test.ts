@@ -1,5 +1,5 @@
-import { InvalidArgumentError } from '@ai-sdk/provider';
-import { generateImage, wrapImageModel } from 'ai';
+import { InvalidArgumentError } from '@alran/provider';
+import { generateImage, wrapImageModel } from '@alran/sdk';
 import { describe, expect, it, vi } from 'vitest';
 import { editSvgResponseFixture } from './__fixtures__/quiverai-fixtures';
 import { createQuiverAI } from './quiverai-provider';

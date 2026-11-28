@@ -1,5 +1,5 @@
 import { openaiAdditionalToolsAgent } from '@/agent/openai/additional-tools-agent';
-import { createAgentUIStreamResponse } from 'ai';
+import { createAgentUIStreamResponse } from '@alran/sdk';
 
 export async function POST(req: Request) {
   const { messages } = await req.json();

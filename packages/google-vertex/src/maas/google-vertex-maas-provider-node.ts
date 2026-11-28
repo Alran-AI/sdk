@@ -4,7 +4,7 @@ import {
   isSameOrigin,
   resolve,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { GoogleAuthOptions } from 'google-auth-library';
 import { createAuthTokenGenerator } from '../google-vertex-auth-google-auth-library';
 import {

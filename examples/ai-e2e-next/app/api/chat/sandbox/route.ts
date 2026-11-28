@@ -2,8 +2,8 @@ import {
   sandboxAgent,
   type SandboxAgentUIMessage,
 } from '@/agent/openai/sandbox-agent';
-import { createVercelNetworkSandboxSessionFromNativeSandbox } from '@ai-sdk/sandbox-vercel';
-import { createAgentUIStreamResponse } from 'ai';
+import { createVercelNetworkSandboxSessionFromNativeSandbox } from '@alran/sandbox-vercel';
+import { createAgentUIStreamResponse } from '@alran/sdk';
 import { Sandbox } from '@vercel/sandbox';
 
 async function getSandbox(sandboxName?: string) {

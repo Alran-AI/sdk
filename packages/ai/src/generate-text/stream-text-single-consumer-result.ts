@@ -1,4 +1,4 @@
-import type { Context, ToolSet } from '@ai-sdk/provider-utils';
+import type { Context, ToolSet } from '@alran/provider-utils';
 import type { Output } from './output';
 import type { StreamTextResult } from './stream-text-result';
 

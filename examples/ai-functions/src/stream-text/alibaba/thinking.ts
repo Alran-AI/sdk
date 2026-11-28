@@ -1,5 +1,5 @@
-import { alibaba, type AlibabaLanguageModelChatOptions } from '@ai-sdk/alibaba';
-import { streamText } from 'ai';
+import { alibaba, type AlibabaLanguageModelChatOptions } from '@alran/alibaba';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

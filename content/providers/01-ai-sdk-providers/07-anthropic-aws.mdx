@@ -6,10 +6,10 @@ description: Learn how to use Claude Platform on AWS with AI Gateway and the dir
 # Claude Platform on AWS Provider
 
 The Claude Platform on AWS provider for the [AI SDK](/docs) gives you access to the Anthropic Messages API hosted inside your AWS environment. Anthropic operates the stack, so you get the same API surface and feature set as the first-party [Anthropic provider](/providers/ai-sdk-providers/anthropic) — including streaming, prompt caching, tool use, computer use, Agent Skills, and `anthropic-beta` headers — with AWS-native authentication and AWS Marketplace billing.
-Start with [AI Gateway](/providers/ai-sdk-providers/ai-gateway) for models in its catalog (recommended), or use `@ai-sdk/anthropic-aws` to connect directly to Claude Platform on AWS.
+Start with [AI Gateway](/providers/ai-sdk-providers/ai-gateway) for models in its catalog (recommended), or use `@alran/anthropic-aws` to connect directly to Claude Platform on AWS.
 
 ```ts provider="anthropic-aws" model="anthropic/claude-sonnet-5.5"
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { text } = await generateText({
@@ -42,11 +42,11 @@ The dropdown lists models served by Claude Platform on AWS through Gateway with 
 
 Gateway uses the `claudeaws` route for Claude Platform on AWS. Enable `claudeaws` in your team's Gateway Provider Allowlist if it is disabled; otherwise `order` allows Gateway to fall back to another provider. It authenticates the upstream request using Gateway-managed credentials; your AWS workspace and AWS Marketplace billing are configured separately when using the direct provider.
 
-## Using `@ai-sdk/anthropic-aws`
+## Using `@alran/anthropic-aws`
 
-For direct access to Claude Platform on AWS, install `ai` and `@ai-sdk/anthropic-aws`:
+For direct access to Claude Platform on AWS, install `ai` and `@alran/anthropic-aws`:
 
-<InstallPackages packages="ai @ai-sdk/anthropic-aws" />
+<InstallPackages packages="ai @alran/anthropic-aws" />
 
 Set your Claude Platform on AWS API credential in the `ANTHROPIC_AWS_API_KEY` environment variable:
 
@@ -59,7 +59,7 @@ export ANTHROPIC_AWS_WORKSPACE_ID=your_workspace_id
 Use the direct provider when you need AWS-native authentication, AWS Marketplace billing, or access to your Claude Platform workspace. Gateway requests do not use your workspace configuration.
 
 <Note>
-  The following sections document the direct `@ai-sdk/anthropic-aws` provider,
+  The following sections document the direct `@alran/anthropic-aws` provider,
   including its model factories and settings. Gateway model and feature
   availability can differ.
 </Note>
@@ -107,13 +107,13 @@ AWS_SECRET_ACCESS_KEY=…
 Then use the default provider instance:
 
 ```ts
-import { anthropicAws } from '@ai-sdk/anthropic-aws';
+import { anthropicAws } from '@alran/anthropic-aws';
 ```
 
 Or instantiate explicitly:
 
 ```ts
-import { createAnthropicAws } from '@ai-sdk/anthropic-aws';
+import { createAnthropicAws } from '@alran/anthropic-aws';
 
 const anthropicAws = createAnthropicAws({
   region: 'us-west-2',
@@ -142,7 +142,7 @@ ANTHROPIC_AWS_API_KEY=sk-…
 When `apiKey` is set, it takes precedence over any SigV4 credentials in the environment.
 
 ```ts
-import { createAnthropicAws } from '@ai-sdk/anthropic-aws';
+import { createAnthropicAws } from '@alran/anthropic-aws';
 
 const anthropicAws = createAnthropicAws({
   region: 'us-west-2',
@@ -174,7 +174,7 @@ string. Lookup failures do not switch to SigV4. The caller handles key caching a
 You can create models that call the Anthropic Messages API on AWS using the provider instance:
 
 ```ts
-import { anthropicAws } from '@ai-sdk/anthropic-aws';
+import { anthropicAws } from '@alran/anthropic-aws';
 
 const model = anthropicAws('claude-sonnet-5-5');
 ```
@@ -184,8 +184,8 @@ Model IDs are identical to the first-party Anthropic API. See the [Anthropic pro
 ### Example
 
 ```ts
-import { anthropicAws } from '@ai-sdk/anthropic-aws';
-import { generateText } from 'ai';
+import { anthropicAws } from '@alran/anthropic-aws';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: anthropicAws('claude-sonnet-5-5'),

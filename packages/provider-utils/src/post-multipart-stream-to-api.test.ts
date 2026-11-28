@@ -1,4 +1,4 @@
-import { APICallError } from '@ai-sdk/provider';
+import { APICallError } from '@alran/provider';
 import { describe, expect, it, vi } from 'vitest';
 import { postMultipartStreamToApi } from './post-multipart-stream-to-api';
 import {

@@ -1,4 +1,4 @@
-import type { CompletionRequestOptions } from 'ai';
+import type { CompletionRequestOptions } from '@alran/sdk';
 import { expectTypeOf } from 'vitest';
 import { Completion } from './completion.ng';
 

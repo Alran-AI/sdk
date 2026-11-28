@@ -2,10 +2,10 @@ import {
   HarnessAgent,
   createFileReporter,
   createTraceTreeReporter,
-} from '@ai-sdk/harness/agent';
-import { openCode } from '@ai-sdk/harness-opencode';
+} from '@alran/harness/agent';
+import { openCode } from '@alran/harness-opencode';
 import { getUserNameTool } from '@/lib/tools/get-user-name-tool';
-import { isStepCount } from 'ai';
+import { isStepCount } from '@alran/sdk';
 
 export const openCodeSteppedWorkflowAgent = new HarnessAgent({
   harness: openCode,

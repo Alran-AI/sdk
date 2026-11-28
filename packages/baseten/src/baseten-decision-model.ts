@@ -6,7 +6,7 @@ import {
   type Experimental_DecisionModelV4Answer as DecisionModelV4Answer,
   type Experimental_DecisionModelV4State as DecisionModelV4State,
   type JSONValue,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   combineHeaders,
   convertUint8ArrayToBase64,
@@ -23,7 +23,7 @@ import {
   zodSchema,
   type FetchFunction,
   type Resolvable,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import type { BasetenDecisionModelId } from './baseten-decision-model-options';
 import { basetenFailedResponseHandler } from './baseten-error';

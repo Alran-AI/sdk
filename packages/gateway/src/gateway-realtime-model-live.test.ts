@@ -3,7 +3,7 @@ import {
   UnsupportedFunctionalityError,
   type Experimental_RealtimeModelV4ClientEvent as RealtimeClientEvent,
   type SharedV4ProviderOptions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import { describe, expect, it, vi } from 'vitest';
 import {
   GATEWAY_AUTH_SUBPROTOCOL_PREFIX,

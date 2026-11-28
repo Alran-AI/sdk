@@ -58,7 +58,7 @@ server on a different origin than the MCP server
 
 ```ts
 import { createGuardedFetch } from 'guarded-fetch';
-import { createMCPClient } from '@ai-sdk/mcp';
+import { createMCPClient } from '@alran/mcp';
 
 const fetch = createGuardedFetch();
 const mcpClient = await createMCPClient({
@@ -87,7 +87,7 @@ endpoint configuration, and network egress controls.
 For production deployments, we recommend using the HTTP transport. You can configure it directly on the client:
 
 ```typescript
-import { createMCPClient } from '@ai-sdk/mcp';
+import { createMCPClient } from '@alran/mcp';
 
 const mcpClient = await createMCPClient({
   transport: {
@@ -111,7 +111,7 @@ saved session by restoring both the previous session id and initialize result.
 MCP `2026-07-28` is stateless and does not use these options:
 
 ```typescript
-import { createMCPClient } from '@ai-sdk/mcp';
+import { createMCPClient } from '@alran/mcp';
 
 const savedSession = await loadMcpSession();
 let currentSessionId = savedSession?.sessionId;
@@ -157,7 +157,7 @@ keeping the MCP session available for a later reattach.
 Alternatively, you can use `StreamableHTTPClientTransport` from MCP's official TypeScript SDK:
 
 ```typescript
-import { createMCPClient } from '@ai-sdk/mcp';
+import { createMCPClient } from '@alran/mcp';
 import { StreamableHTTPClientTransport } from '@modelcontextprotocol/sdk/client/streamableHttp.js';
 
 const url = new URL('https://your-server.com/mcp');
@@ -173,7 +173,7 @@ const mcpClient = await createMCPClient({
 SSE provides an alternative HTTP-based transport option. Configure it with a `type` and `url` property. You can also provide an `authProvider` for OAuth:
 
 ```typescript
-import { createMCPClient } from '@ai-sdk/mcp';
+import { createMCPClient } from '@alran/mcp';
 
 const mcpClient = await createMCPClient({
   transport: {
@@ -201,10 +201,10 @@ const mcpClient = await createMCPClient({
 The Stdio transport can be imported from either the MCP SDK or the AI SDK:
 
 ```typescript
-import { createMCPClient } from '@ai-sdk/mcp';
+import { createMCPClient } from '@alran/mcp';
 import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js';
 // Or use the AI SDK's stdio transport:
-// import { StdioMCPTransport as StdioClientTransport } from '@ai-sdk/mcp/mcp-stdio';
+// import { StdioMCPTransport as StdioClientTransport } from '@alran/mcp/mcp-stdio';
 
 const mcpClient = await createMCPClient({
   transport: new StdioClientTransport({
@@ -229,7 +229,7 @@ existing MCP client:
 import {
   createMCPClient,
   Experimental_WebMCPTransport as WebMCPTransport,
-} from '@ai-sdk/mcp';
+} from '@alran/mcp';
 
 // Run in a browser with WebMCP enabled, after checking API availability.
 const client = await createMCPClient({
@@ -260,7 +260,7 @@ tool definitions to your API route, then execute the returned calls in
 converts those definitions into model-facing tools without `execute` functions:
 
 ```ts
-import { createMCPTools } from '@ai-sdk/mcp';
+import { createMCPTools } from '@alran/mcp';
 
 const { messages, tools: definitions } = await request.json();
 const tools = createMCPTools(definitions);
@@ -418,7 +418,7 @@ When completing an OAuth authorization callback, pass the callback's `iss`
 parameter to `auth` as `callbackIssuer`:
 
 ```typescript
-import { auth } from '@ai-sdk/mcp';
+import { auth } from '@alran/mcp';
 
 const callbackUrl = new URL(request.url);
 
@@ -496,7 +496,7 @@ The following example identifies potentially transient HTTP initialization
 failures using the exported `MCPClientError` type guard:
 
 ```typescript
-import { createMCPClient, MCPClientError } from '@ai-sdk/mcp';
+import { createMCPClient, MCPClientError } from '@alran/mcp';
 
 try {
   await createMCPClient({
@@ -565,7 +565,7 @@ const result = await streamText({
 When generating responses without streaming, you can use try/finally or cleanup functions in your framework:
 
 ```typescript
-import { createMCPClient, type MCPClient } from '@ai-sdk/mcp';
+import { createMCPClient, type MCPClient } from '@alran/mcp';
 
 let mcpClient: MCPClient | undefined;
 
@@ -609,7 +609,7 @@ the server explicitly marks them as read-only. Tools with `readOnlyHint: false`
 or no `readOnlyHint` require user approval:
 
 ```typescript
-import { type McpProviderMetadata } from '@ai-sdk/mcp';
+import { type McpProviderMetadata } from '@alran/mcp';
 
 const result = streamText({
   model: __MODEL__,
@@ -854,7 +854,7 @@ const mcpClient = await createMCPClient({
 Use the `onElicitationRequest` method to register a handler that will be called when the server requests input:
 
 ```typescript
-import { ElicitationRequestSchema } from '@ai-sdk/mcp';
+import { ElicitationRequestSchema } from '@alran/mcp';
 
 mcpClient.onElicitationRequest(ElicitationRequestSchema, async request => {
   // request.params.message: A message describing what input is needed
@@ -912,7 +912,7 @@ Your app owns baseline storage and the response to drift (block, force
 re-approval, or alert):
 
 ```typescript
-import { fingerprintTools, detectToolDrift } from 'ai';
+import { fingerprintTools, detectToolDrift } from '@alran/sdk';
 
 // Trust time (first connect, human-reviewed): capture and persist the baseline.
 const baseline = await fingerprintTools(await mcpClient.tools());

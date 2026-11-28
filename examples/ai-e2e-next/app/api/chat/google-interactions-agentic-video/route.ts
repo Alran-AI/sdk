@@ -2,14 +2,14 @@ import {
   google,
   type GoogleLanguageModelInteractionsOptions,
   type GoogleInteractionsVideoOptions,
-} from '@ai-sdk/google';
+} from '@alran/google';
 import {
   convertToModelMessages,
   createUIMessageStreamResponse,
   streamText,
   toUIMessageStream,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 
 export const maxDuration = 300;
 

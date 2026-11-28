@@ -1,5 +1,5 @@
-import { huggingFace } from '@ai-sdk/huggingface';
-import { generateText } from 'ai';
+import { huggingFace } from '@alran/huggingface';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

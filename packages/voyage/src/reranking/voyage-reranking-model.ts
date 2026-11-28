@@ -1,4 +1,4 @@
-import type { RerankingModelV4, SharedV4Warning } from '@ai-sdk/provider';
+import type { RerankingModelV4, SharedV4Warning } from '@alran/provider';
 import {
   resolve,
   type Resolvable,
@@ -9,7 +9,7 @@ import {
   postJsonToApi,
   zodSchema,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import { voyageFailedResponseHandler } from '../voyage-error';
 import {

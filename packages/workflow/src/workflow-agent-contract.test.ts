@@ -1,9 +1,12 @@
 import type {
   LanguageModelV4GenerateResult,
   LanguageModelV4StreamPart,
-} from '@ai-sdk/provider';
-import { ToolLoopAgent, tool, type ModelMessage } from 'ai';
-import { MockLanguageModelV4, convertArrayToReadableStream } from 'ai/test';
+} from '@alran/provider';
+import { ToolLoopAgent, tool, type ModelMessage } from '@alran/sdk';
+import {
+  MockLanguageModelV4,
+  convertArrayToReadableStream,
+} from '@alran/sdk/test';
 import { describe, expect, it } from 'vitest';
 import { z } from 'zod/v4';
 import type { ModelCallStreamPart } from './do-stream-step.js';

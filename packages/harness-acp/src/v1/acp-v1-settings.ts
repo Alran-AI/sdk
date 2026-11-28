@@ -5,11 +5,11 @@ import type {
   HarnessV1PermissionMode,
   HarnessV1RequestTransformation,
   HarnessV1StreamPart,
-} from '@ai-sdk/harness';
+} from '@alran/harness';
 import type {
   Experimental_SandboxSession,
   ToolResultPart,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { ACPResolveHostToolCall, ACPToolCall } from '../acp-tool-call';
 
 export type ACPSerializablePrimitive = string | number | boolean | null;
@@ -41,7 +41,7 @@ export type ACPProfileValue =
 /**
  * Locked NPM installation of the ACP agent. The manifest is the complete
  * bridge installation, so in addition to the agent package it must declare
- * every dependency of the `@ai-sdk/harness-acp` bridge manifest at the same
+ * every dependency of the `@alran/harness-acp` bridge manifest at the same
  * version.
  */
 export type ACPNpmLockedSource = {

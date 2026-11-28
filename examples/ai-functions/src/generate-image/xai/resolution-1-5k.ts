@@ -1,5 +1,5 @@
-import { xai, type XaiImageModelOptions } from '@ai-sdk/xai';
-import { generateImage } from 'ai';
+import { xai, type XaiImageModelOptions } from '@alran/xai';
+import { generateImage } from '@alran/sdk';
 import { presentImages } from '../../lib/present-image';
 import { run } from '../../lib/run';
 

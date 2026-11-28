@@ -1,12 +1,12 @@
 import { sanitizeRequestMetadata } from '../telemetry/get-request-origin';
-import type { JSONValue } from '@ai-sdk/provider';
+import type { JSONValue } from '@alran/provider';
 import {
   createIdGenerator,
   withUserAgentSuffix,
   type FlexibleSchema,
   type InferSchema,
   type ProviderOptions,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { NoObjectGeneratedError } from '../error/no-object-generated-error';
 import { extractReasoningContent } from '../generate-text/extract-reasoning-content';
 import { extractTextContent } from '../generate-text/extract-text-content';

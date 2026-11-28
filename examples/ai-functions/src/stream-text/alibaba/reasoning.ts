@@ -1,5 +1,5 @@
-import { alibaba } from '@ai-sdk/alibaba';
-import { streamText } from 'ai';
+import { alibaba } from '@alran/alibaba';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

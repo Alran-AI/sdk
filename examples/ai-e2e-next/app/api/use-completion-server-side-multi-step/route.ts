@@ -1,11 +1,11 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import {
   createUIMessageStreamResponse,
   isStepCount,
   streamText,
   toUIMessageStream,
   tool,
-} from 'ai';
+} from '@alran/sdk';
 import { z } from 'zod';
 
 // Allow streaming responses up to 60 seconds

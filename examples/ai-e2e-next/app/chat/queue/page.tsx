@@ -3,8 +3,8 @@
 import type { OpenAIQueueMessage } from '@/agent/openai/queue-agent';
 import { Response } from '@/components/ai-elements/response';
 import WeatherView from '@/components/tool/weather-view';
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 import { useState } from 'react';
 
 function getText(message: OpenAIQueueMessage) {

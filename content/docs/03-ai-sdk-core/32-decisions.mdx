@@ -15,7 +15,7 @@ provider registry, or use a string ID. Strings resolve through Vercel AI Gateway
 unless you configure a decision-capable default provider.
 
 ```ts
-import { experimental_decide, type Experimental_DecisionModel } from 'ai';
+import { experimental_decide, type Experimental_DecisionModel } from '@alran/sdk';
 
 async function triage(model: Experimental_DecisionModel, message: string) {
   return experimental_decide({
@@ -49,8 +49,8 @@ async function triage(model: Experimental_DecisionModel, message: string) {
 Combine text, structured data, and images in one state:
 
 ```ts
-import { openai } from '@ai-sdk/openai';
-import { experimental_decide } from 'ai';
+import { openai } from '@alran/openai';
+import { experimental_decide } from '@alran/sdk';
 import { readFile } from 'node:fs/promises';
 
 const result = await experimental_decide({
@@ -137,13 +137,13 @@ Use `customProvider` to give models application-specific names, then register
 providers with `createProviderRegistry`:
 
 ```ts
-import { typeSafeAi } from '@ai-sdk/typesafe-ai';
-import { openai } from '@ai-sdk/openai';
+import { typeSafeAi } from '@alran/typesafe-ai';
+import { openai } from '@alran/openai';
 import {
   customProvider,
   createProviderRegistry,
   experimental_decide,
-} from 'ai';
+} from '@alran/sdk';
 
 const registry = createProviderRegistry({
   triage: customProvider({
@@ -185,7 +185,7 @@ String IDs use Vercel AI Gateway by default. Configure Gateway authentication
 with `AI_GATEWAY_API_KEY` or Vercel OIDC, then pass a Gateway model ID:
 
 ```ts
-import { experimental_decide } from 'ai';
+import { experimental_decide } from '@alran/sdk';
 
 const result = await experimental_decide({
   model: 'typesafe-ai/jev',
@@ -347,7 +347,7 @@ The result includes `usage`, `warnings`, `providerMetadata`, and `response`.
 Unknown token counts stay `undefined`; `totalTokens` is available only when both
 input and output counts are known.
 
-For tests, use `Experimental_DecisionMockModelV4` from `ai/test`.
+For tests, use `Experimental_DecisionMockModelV4` from `@alran/sdk/test`.
 
 ## Scope and examples
 

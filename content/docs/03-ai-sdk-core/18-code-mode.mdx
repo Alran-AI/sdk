@@ -15,7 +15,7 @@ Instead of calling tools one at a time, a model can use code mode to:
 - filter large tool responses before returning them to the model
 - use JavaScript control flow for multi-step operations
 
-Code mode is provided by the `@ai-sdk/code-mode` package.
+Code mode is provided by the `@alran/code-mode` package.
 
 <Note type="warning">
   Code mode is experimental and its APIs may change in future releases. It
@@ -25,7 +25,7 @@ Code mode is provided by the `@ai-sdk/code-mode` package.
 ## Installation
 
 ```bash
-pnpm add ai @ai-sdk/code-mode zod
+pnpm add ai @alran/code-mode zod
 ```
 
 ## Using Code Mode with `generateText`
@@ -37,8 +37,8 @@ which tools code mode can call:
 import {
   DIRECT_TOOL_CALL,
   experimental_codeModeTool as codeModeTool,
-} from '@ai-sdk/code-mode';
-import { generateText, isStepCount, tool } from 'ai';
+} from '@alran/code-mode';
+import { generateText, isStepCount, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const getInventory = tool({
@@ -210,7 +210,7 @@ Use `experimental_runCodeMode` when you want to execute a program directly
 instead of exposing code mode to a model:
 
 ```ts
-import { experimental_runCodeMode as runCodeMode } from '@ai-sdk/code-mode';
+import { experimental_runCodeMode as runCodeMode } from '@alran/code-mode';
 
 const result = await runCodeMode({
   js: `
@@ -278,7 +278,7 @@ Use `experimental_setMaxWorkers` to set a process-wide cap on concurrent code
 mode workers:
 
 ```ts
-import { experimental_setMaxWorkers as setMaxWorkers } from '@ai-sdk/code-mode';
+import { experimental_setMaxWorkers as setMaxWorkers } from '@alran/code-mode';
 
 setMaxWorkers(4);
 ```

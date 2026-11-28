@@ -5,7 +5,7 @@ import {
 import type {
   LanguageModelV4GenerateResult,
   LanguageModelV4ToolCall,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   asArray,
   createIdGenerator,
@@ -19,7 +19,7 @@ import {
   type ProviderOptions,
   type ToolSet,
   type UserModelMessage,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { ToolChoiceViolationError } from '../error';
 import { createLogWarnings } from '../logger/create-log-warnings';
 import type { LogWarningsFunction } from '../logger/log-warnings';

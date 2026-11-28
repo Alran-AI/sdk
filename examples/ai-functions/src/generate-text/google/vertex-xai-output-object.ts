@@ -1,5 +1,5 @@
-import { googleVertexXai } from '@ai-sdk/google-vertex/xai';
-import { generateText, Output } from 'ai';
+import { googleVertexXai } from '@alran/google-vertex/xai';
+import { generateText, Output } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

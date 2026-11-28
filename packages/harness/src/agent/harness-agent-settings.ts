@@ -20,7 +20,7 @@ import type {
   MaybePromiseLike,
   SystemModelMessage,
   ToolSet,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type {
   ActiveTools,
   AgentCallParameters,
@@ -37,8 +37,8 @@ import type {
   StopCondition,
   TelemetryOptions,
   ToolApprovalStatus,
-} from 'ai';
-import type { ToolsContextSettings } from 'ai/internal';
+} from '@alran/sdk';
+import type { ToolsContextSettings } from '@alran/sdk/internal';
 import type { HarnessAllTools } from './harness-agent-tool-types';
 
 export type HarnessAgentToolApprovalConfiguration = Readonly<
@@ -405,7 +405,7 @@ export type HarnessAgentSettings<
    * Telemetry configuration. The harness drives AI SDK's pluggable
    * `Telemetry` integration contract from the turn lifecycle, so a harness turn
    * appears in a consumer's traces with the same span shape as `streamText`.
-   * Register an integration here (e.g. `@ai-sdk/otel`) or globally via
+   * Register an integration here (e.g. `@alran/otel`) or globally via
    * `registerTelemetry`. The harness itself stays OpenTelemetry-agnostic.
    */
   readonly telemetry?: TelemetryOptions;

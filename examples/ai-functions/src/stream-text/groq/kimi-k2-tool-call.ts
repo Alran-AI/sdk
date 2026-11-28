@@ -1,10 +1,10 @@
-import { groq } from '@ai-sdk/groq';
+import { groq } from '@alran/groq';
 import {
   streamText,
   type ModelMessage,
   type ToolCallPart,
   type ToolResultPart,
-} from 'ai';
+} from '@alran/sdk';
 import { weatherTool } from '../../tools/weather-tool';
 import { run } from '../../lib/run';
 

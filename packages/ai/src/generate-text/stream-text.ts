@@ -4,7 +4,7 @@ import {
   UnsupportedFunctionalityError,
   type LanguageModelV4,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   asArray,
   createIdGenerator,
@@ -22,7 +22,7 @@ import {
   type ToolContent,
   type ToolSet,
   type UserModelMessage,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { ServerResponse } from 'node:http';
 import { NoOutputGeneratedError, ToolChoiceViolationError } from '../error';
 import { createLogWarnings } from '../logger/create-log-warnings';

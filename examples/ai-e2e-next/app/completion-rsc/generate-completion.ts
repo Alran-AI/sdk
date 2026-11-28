@@ -1,8 +1,8 @@
 'use server';
 
-import { openai } from '@ai-sdk/openai';
-import { streamText } from 'ai';
-import { createStreamableValue } from '@ai-sdk/rsc';
+import { openai } from '@alran/openai';
+import { streamText } from '@alran/sdk';
+import { createStreamableValue } from '@alran/rsc';
 
 export async function generateCompletion(prompt: string) {
   const result = streamText({

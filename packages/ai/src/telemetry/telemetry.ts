@@ -1,4 +1,4 @@
-import type { ToolSet } from '@ai-sdk/provider-utils';
+import type { ToolSet } from '@alran/provider-utils';
 import type {
   EmbedEndEvent,
   EmbedStartEvent,

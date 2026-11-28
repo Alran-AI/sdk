@@ -1,7 +1,7 @@
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { describe, expect, it, vi } from 'vitest';
 import { GatewayGenerationInfoFetcher } from './gateway-generation-info';
-import type { FetchFunction } from '@ai-sdk/provider-utils';
+import type { FetchFunction } from '@alran/provider-utils';
 import {
   GatewayAuthenticationError,
   GatewayInternalServerError,

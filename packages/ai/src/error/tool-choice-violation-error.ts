@@ -2,7 +2,7 @@ import {
   AISDKError,
   type LanguageModelV4Content,
   type LanguageModelV4ToolChoice,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { FinishReason } from '../types/language-model';
 
 const name = 'AI_ToolChoiceViolationError';

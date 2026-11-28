@@ -5,7 +5,7 @@ import type {
   Experimental_SandboxSpawnOptionsWithStdin as SpawnOptionsWithStdin,
   Experimental_SandboxSpawnOptionsWithoutStdin as SpawnOptionsWithoutStdin,
   Experimental_WritableSandboxProcess as WritableSandboxProcess,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 
 export function delegateSandboxOperations(
   resolve: () => PromiseLike<SandboxSession>,

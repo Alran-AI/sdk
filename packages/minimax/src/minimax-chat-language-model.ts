@@ -1,5 +1,5 @@
 import { getMiniMaxLanguageModelEntry } from './minimax-model-catalog';
-import { AnthropicLanguageModel } from '@ai-sdk/anthropic/internal';
+import { AnthropicLanguageModel } from '@alran/anthropic/internal';
 import type {
   LanguageModelV4,
   LanguageModelV4CallOptions,
@@ -7,14 +7,14 @@ import type {
   LanguageModelV4StreamPart,
   LanguageModelV4StreamResult,
   SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   isCustomReasoning,
   mapReasoningToProviderEffort,
   serializeModelOptions,
   WORKFLOW_DESERIALIZE,
   WORKFLOW_SERIALIZE,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { convertToMiniMaxMediaPart } from './convert-to-minimax-media-part';
 
 type MiniMaxChatConfig = ConstructorParameters<

@@ -1,9 +1,9 @@
-import type { LanguageModelV4File } from '@ai-sdk/provider';
-import { DownloadError } from '@ai-sdk/provider-utils';
+import type { LanguageModelV4File } from '@alran/provider';
+import { DownloadError } from '@alran/provider-utils';
 import {
   convertArrayToReadableStream,
   convertReadableStreamToArray,
-} from '@ai-sdk/provider-utils/test';
+} from '@alran/provider-utils/test';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { MockLanguageModelV4 } from '../test/mock-language-model-v4';
 import { createDownload } from '../util/download/create-download';

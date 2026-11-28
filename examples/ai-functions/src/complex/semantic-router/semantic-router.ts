@@ -4,7 +4,7 @@ import {
   cosineSimilarity,
   type Embedding,
   type EmbeddingModel,
-} from 'ai';
+} from '@alran/sdk';
 export interface Route<NAME extends string> {
   name: NAME;
   values: string[];

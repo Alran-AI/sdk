@@ -2,8 +2,8 @@ import {
   openai,
   type OpenAILanguageModelResponsesOptions,
   type OpenAIResponsesSystemMessageOptions,
-} from '@ai-sdk/openai';
-import { generateText, type ModelMessage } from 'ai';
+} from '@alran/openai';
+import { generateText, type ModelMessage } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 // Four bounded requests test both update carriers with each supported model.

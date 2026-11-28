@@ -1,5 +1,5 @@
-import { mistral } from '@ai-sdk/mistral';
-import { experimental_getRealtimeToolDefinitions } from 'ai';
+import { mistral } from '@alran/mistral';
+import { experimental_getRealtimeToolDefinitions } from '@alran/sdk';
 import { rollDice } from '../../mistral-realtime/tools';
 
 // Local example: authenticate users and authorize session ownership in production.

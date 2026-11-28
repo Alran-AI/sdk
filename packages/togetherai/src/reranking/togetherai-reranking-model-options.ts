@@ -2,7 +2,7 @@ import {
   lazySchema,
   zodSchema,
   type FlexibleSchema,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import type { TogetherAIModelIds } from '../togetherai-model-catalog';
 

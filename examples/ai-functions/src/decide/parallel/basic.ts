@@ -1,6 +1,6 @@
 import 'dotenv/config';
-import { parallel } from '@ai-sdk/parallel';
-import { experimental_decide as decide } from 'ai';
+import { parallel } from '@alran/parallel';
+import { experimental_decide as decide } from '@alran/sdk';
 
 const result = await decide({
   model: parallel.decisionModel('fast'),

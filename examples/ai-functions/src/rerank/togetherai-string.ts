@@ -1,5 +1,5 @@
-import { togetherai } from '@ai-sdk/togetherai';
-import { rerank } from 'ai';
+import { togetherai } from '@alran/togetherai';
+import { rerank } from '@alran/sdk';
 import { print } from '../lib/print';
 import { run } from '../lib/run';
 

@@ -1,7 +1,7 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { google } from '@ai-sdk/google';
-import { openai } from '@ai-sdk/openai';
-import { xai } from '@ai-sdk/xai';
+import { anthropic } from '@alran/anthropic';
+import { google } from '@alran/google';
+import { openai } from '@alran/openai';
+import { xai } from '@alran/xai';
 import {
   consumeStream,
   convertToModelMessages,
@@ -10,7 +10,7 @@ import {
   streamText,
   toUIMessageStream,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 export const maxDuration = 60;
 
 const registry = createProviderRegistry({ anthropic, google, openai, xai });

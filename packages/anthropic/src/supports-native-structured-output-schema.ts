@@ -1,5 +1,5 @@
-import type { JSONSchema7 } from '@ai-sdk/provider';
-import { isRecord } from '@ai-sdk/provider-utils';
+import type { JSONSchema7 } from '@alran/provider';
+import { isRecord } from '@alran/provider-utils';
 import {
   hasCircularSchemaReference,
   resolveSchemaPointer,

@@ -3,7 +3,7 @@ import type {
   LanguageModelV4Prompt,
   LanguageModelV4ToolResultOutput,
   SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   convertToBase64,
   getTopLevelMediaType,
@@ -11,7 +11,7 @@ import {
   resolveFullMediaType,
   resolveProviderReference,
   secureJsonParse,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type {
   GoogleInteractionsContent,
   GoogleInteractionsContentBlock,

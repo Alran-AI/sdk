@@ -8,7 +8,7 @@ import {
   toolSearch,
   webSearch,
   webSearchPreview,
-} from '@ai-sdk/openai/internal';
+} from '@alran/openai/internal';
 
 export const azureOpenaiTools: {
   applyPatch: typeof applyPatch;

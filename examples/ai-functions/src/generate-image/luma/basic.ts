@@ -1,5 +1,5 @@
-import { luma } from '@ai-sdk/luma';
-import { generateImage } from 'ai';
+import { luma } from '@alran/luma';
+import { generateImage } from '@alran/sdk';
 import { presentImages } from '../../lib/present-image';
 import { run } from '../../lib/run';
 

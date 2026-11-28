@@ -2,11 +2,11 @@ import {
   createAzure,
   type AzureOpenAIProviderSettings,
   type AzureTranscriptionModelOptions,
-} from '@ai-sdk/azure';
+} from '@alran/azure';
 import {
   experimental_streamTranscribe as streamTranscribe,
   generateSpeech,
-} from 'ai';
+} from '@alran/sdk';
 import { WebSocket } from 'ws';
 import { run } from '../../lib/run';
 

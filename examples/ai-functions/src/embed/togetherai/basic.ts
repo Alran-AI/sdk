@@ -1,5 +1,5 @@
-import { togetherai } from '@ai-sdk/togetherai';
-import { embed } from 'ai';
+import { togetherai } from '@alran/togetherai';
+import { embed } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

@@ -1,13 +1,13 @@
-import type { HarnessV1NetworkSandboxSession } from '@ai-sdk/harness';
+import type { HarnessV1NetworkSandboxSession } from '@alran/harness';
 import type {
   HarnessAgent,
   HarnessAgentContinueTurnState,
   HarnessAgentResumeSessionState,
-} from '@ai-sdk/harness/agent';
+} from '@alran/harness/agent';
 import {
   createVercelNetworkSandboxSession,
   resumeVercelNetworkSandboxSession,
-} from '@ai-sdk/sandbox-vercel';
+} from '@alran/sandbox-vercel';
 
 export async function acquireHarnessSandboxSession({
   agent,

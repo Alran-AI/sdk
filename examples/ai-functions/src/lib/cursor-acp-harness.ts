@@ -2,8 +2,8 @@ import {
   createACP,
   type ACPResolveHostToolCall,
   type ACPSource,
-} from '@ai-sdk/harness-acp';
-import type { HarnessV1PortEndpoint } from '@ai-sdk/harness';
+} from '@alran/harness-acp';
+import type { HarnessV1PortEndpoint } from '@alran/harness';
 
 const CURSOR_ACP_SOURCE = {
   type: 'install-command',

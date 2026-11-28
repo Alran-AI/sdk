@@ -4,8 +4,8 @@ import type {
   ImageModelV4,
   ImageModelV4CallOptions,
   ImageModelV4Result,
-} from '@ai-sdk/provider';
-import { asArray } from '@ai-sdk/provider-utils';
+} from '@alran/provider';
+import { asArray } from '@alran/provider-utils';
 import { asImageModelV4 } from '../model/as-image-model-v4';
 import type { ImageModelMiddleware } from '../types';
 

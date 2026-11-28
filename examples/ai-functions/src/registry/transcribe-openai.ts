@@ -1,4 +1,4 @@
-import { transcribe } from 'ai';
+import { transcribe } from '@alran/sdk';
 import { readFile } from 'fs/promises';
 import { registry } from './setup-registry';
 import { run } from '../lib/run';

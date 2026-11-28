@@ -35,7 +35,7 @@ and get the chat ID from the database.
 That being said, the function interfaces are designed to be easily replaced with other implementations.
 
 ```tsx filename="util/chat-store.ts"
-import { generateId } from 'ai';
+import { generateId } from '@alran/sdk';
 import { existsSync, mkdirSync } from 'fs';
 import { writeFile } from 'fs/promises';
 import path from 'path';
@@ -78,7 +78,7 @@ When the user navigates to the chat page with a chat ID, we need to load the cha
 The `loadChat` function in our file-based chat store is implemented as follows:
 
 ```tsx filename="util/chat-store.ts"
-import { UIMessage } from 'ai';
+import { UIMessage } from '@alran/sdk';
 import { readFile } from 'fs/promises';
 
 export async function loadChat(id: string): Promise<UIMessage[]> {
@@ -114,7 +114,7 @@ Migrate each legacy part by copying `rawInput` to `input` when `input` is
 backward-compatible conversion behavior:
 
 ```ts
-import { isToolUIPart } from 'ai';
+import { isToolUIPart } from '@alran/sdk';
 
 const migratedParts = message.parts.map(part => {
   if (
@@ -148,7 +148,7 @@ import {
   UIMessage,
   validateUIMessages,
   tool,
-} from 'ai';
+} from '@alran/sdk';
 import { z } from 'zod';
 import { loadChat, saveChat } from '@util/chat-store';
 import { dataSchemas, metadataSchema } from '@util/schemas';
@@ -214,7 +214,7 @@ import {
   streamText,
   validateUIMessages,
   TypeValidationError,
-} from 'ai';
+} from '@alran/sdk';
 import { type MyUIMessage } from '@/types';
 
 export async function POST(req: Request) {
@@ -267,8 +267,8 @@ The chat component uses the `useChat` hook to manage the conversation:
 ```tsx filename="ui/chat.tsx" highlight="10-16"
 'use client';
 
-import { UIMessage, useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { UIMessage, useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 import { useState } from 'react';
 
 export default function Chat({
@@ -337,7 +337,7 @@ Storing messages is done in the `onEnd` callback of the `toUIMessageStream` func
 `onEnd` receives the complete messages including the new AI response as `UIMessage[]`.
 
 ```tsx filename="app/api/chat/route.ts" highlight="12,17-25"
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import { saveChat } from '@util/chat-store';
 import {
   convertToModelMessages,
@@ -345,7 +345,7 @@ import {
   streamText,
   toUIMessageStream,
   UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 
 export async function POST(req: Request) {
   const { messages, chatId }: { messages: UIMessage[]; chatId: string } =
@@ -372,7 +372,7 @@ The actual storage of the messages is done in the `saveChat` function, which in
 our file-based chat store is implemented as follows:
 
 ```tsx filename="util/chat-store.ts"
-import { UIMessage } from 'ai';
+import { UIMessage } from '@alran/sdk';
 import { writeFile } from 'fs/promises';
 
 export async function saveChat({
@@ -431,7 +431,7 @@ import {
   createUIMessageStreamResponse,
   streamText,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 
 export async function POST(req: Request) {
   // ...
@@ -468,7 +468,7 @@ import {
   createUIMessageStream,
   createUIMessageStreamResponse,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 
 export async function POST(req: Request) {
   const { messages, chatId } = await req.json();
@@ -504,8 +504,8 @@ export async function POST(req: Request) {
   For client-side applications that don't require persistence, you can still customize client-side ID generation:
 
 ```tsx filename="ui/chat.tsx"
-import { createIdGenerator } from 'ai';
-import { useChat } from '@ai-sdk/react';
+import { createIdGenerator } from '@alran/sdk';
+import { useChat } from '@alran/react';
 
 const { ... } = useChat({
   generateId: createIdGenerator({
@@ -527,8 +527,8 @@ To achieve this, you can provide a `prepareSendMessagesRequest` function to the 
 This function receives the messages and the chat ID, and returns the request body to be sent to the server.
 
 ```tsx filename="ui/chat.tsx" highlight="7-12"
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 
 const {
   // ...
@@ -553,7 +553,7 @@ import {
   toUIMessageStream,
   UIMessage,
   validateUIMessages,
-} from 'ai';
+} from '@alran/sdk';
 // import your tools and schemas
 
 export async function POST(req: Request) {
@@ -609,7 +609,7 @@ import {
   streamText,
   toUIMessageStream,
   UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 import { saveChat } from '@util/chat-store';
 
 export async function POST(req: Request) {

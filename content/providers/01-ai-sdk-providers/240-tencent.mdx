@@ -14,22 +14,22 @@ The two services use different credentials. TokenHub uses an API key; VOD uses a
 
 ## Setup
 
-The Tencent Cloud provider is available in the `@ai-sdk/tencent` module. You can install it with
+The Tencent Cloud provider is available in the `@alran/tencent` module. You can install it with
 
-<InstallPackages packages="ai @ai-sdk/tencent" />
+<InstallPackages packages="ai @alran/tencent" />
 
 ## Provider Instance
 
-You can import the default provider instance `tencent` from `@ai-sdk/tencent`:
+You can import the default provider instance `tencent` from `@alran/tencent`:
 
 ```ts
-import { tencent } from '@ai-sdk/tencent';
+import { tencent } from '@alran/tencent';
 ```
 
-If you need a customized setup, you can import `createTencent` from `@ai-sdk/tencent` and create a provider instance with your settings:
+If you need a customized setup, you can import `createTencent` from `@alran/tencent` and create a provider instance with your settings:
 
 ```ts
-import { createTencent } from '@ai-sdk/tencent';
+import { createTencent } from '@alran/tencent';
 
 const tencent = createTencent({
   apiKey: process.env.TENCENT_TOKENHUB_API_KEY ?? '',
@@ -88,8 +88,8 @@ You can use the following optional settings to customize the Tencent Cloud provi
 You can create TokenHub language models using a provider instance. The first argument is the model ID, for example `hy4`:
 
 ```ts
-import { tencent } from '@ai-sdk/tencent';
-import { generateText } from 'ai';
+import { tencent } from '@alran/tencent';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: tencent('hy4'),
@@ -108,8 +108,8 @@ You can create video models using the `.video()` factory method:
 - VOD AIGC models use `vod/<ModelName>/<ModelVersion>`, for example `vod/VS/2.0` or `vod/Kling/3.0`.
 
 ```ts
-import { tencent } from '@ai-sdk/tencent';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { tencent } from '@alran/tencent';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { videos } = await generateVideo({
   model: tencent.video('kling-video-v3'),
@@ -132,8 +132,8 @@ TokenHub Kling models pick the endpoint from the inputs:
 - `kling-video-motion-control-*` models: motion control, with the character image from `image` (or the first image reference) and the motion from the first video reference.
 
 ```ts
-import { tencent, type TencentVideoModelOptions } from '@ai-sdk/tencent';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { tencent, type TencentVideoModelOptions } from '@alran/tencent';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { videos } = await generateVideo({
   model: tencent.video('kling-video-motion-control-v3.0'),
@@ -167,8 +167,8 @@ Unsupported options are ignored with a warning.
 For multi-shot output, set `multiShot: true` and describe each shot in the prompt as `shot <n>, <seconds>, <prompt>;`. The shot durations must add up to `duration`:
 
 ```ts
-import { tencent, type TencentVideoModelOptions } from '@ai-sdk/tencent';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { tencent, type TencentVideoModelOptions } from '@alran/tencent';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { videos } = await generateVideo({
   model: tencent.video('kling-video-v3'),
@@ -189,8 +189,8 @@ VOD models use the `CreateAigcVideoTask` API. Seedance is available as `vod/VS/2
 Inputs map to VOD file inputs: `image` or a first frame becomes the first frame, a last frame becomes the last frame, and `inputReferences` become references whose category (image, video, or audio) follows their media type. Inputs are sent as URLs or Base64 data; Base64 inputs must stay under the VOD request size limit.
 
 ```ts
-import { tencent } from '@ai-sdk/tencent';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { tencent } from '@alran/tencent';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { videos } = await generateVideo({
   model: tencent.video('vod/VS/2.0'),

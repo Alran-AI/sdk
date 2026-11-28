@@ -1,10 +1,10 @@
 import {
   createTestServer,
   TestResponseController,
-} from '@ai-sdk/test-server/with-vitest';
+} from '@alran/test-server/with-vitest';
 import { act, renderHook, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import type { UIMessageChunk } from 'ai';
+import type { UIMessageChunk } from '@alran/sdk';
 import { setupTestComponent } from './setup-test-component';
 import { useCompletion } from './use-completion';
 import { describe, it, expect, beforeEach } from 'vitest';

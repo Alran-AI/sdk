@@ -7,10 +7,10 @@ import { fileURLToPath } from 'node:url';
 const limits = {
   // The unchanged main build can reach ~208 ms on slower Vercel CI runners.
   ai: 230,
-  '@ai-sdk/openai': 150,
-  '@ai-sdk/openai-compatible': 135,
-  '@ai-sdk/anthropic': 145,
-  '@ai-sdk/google': 155,
+  '@alran/openai': 150,
+  '@alran/openai-compatible': 135,
+  '@alran/anthropic': 145,
+  '@alran/google': 155,
 };
 const iterations = 50;
 const directory = dirname(fileURLToPath(import.meta.url));

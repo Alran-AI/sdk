@@ -1,5 +1,5 @@
-import { mistral, type MistralEmbeddingModelOptions } from '@ai-sdk/mistral';
-import { embedMany } from 'ai';
+import { mistral, type MistralEmbeddingModelOptions } from '@alran/mistral';
+import { embedMany } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

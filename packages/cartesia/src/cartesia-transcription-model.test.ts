@@ -1,8 +1,8 @@
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import {
   convertArrayToReadableStream,
   convertReadableStreamToArray,
-} from '@ai-sdk/provider-utils/test';
+} from '@alran/provider-utils/test';
 import { CartesiaTranscriptionModel } from './cartesia-transcription-model';
 import { createCartesia } from './cartesia-provider';
 import { readFile } from 'node:fs/promises';

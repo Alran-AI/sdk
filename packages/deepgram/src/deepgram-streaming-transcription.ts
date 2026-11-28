@@ -5,7 +5,7 @@ import {
   type Experimental_TranscriptionModelV4StreamPart as TranscriptionModelV4StreamPart,
   type SharedV4Warning,
   type TranscriptionModelV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   connectToWebSocket,
   convertBase64ToUint8Array,
@@ -20,7 +20,7 @@ import {
   zodSchema,
   type WebSocketConnection,
   type WebSocketLike,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import type { DeepgramConfig } from './deepgram-config';
 import { deepgramTranscriptionModelOptionsSchema } from './deepgram-transcription-model-options';

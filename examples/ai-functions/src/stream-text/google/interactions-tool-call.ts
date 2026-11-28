@@ -1,5 +1,5 @@
-import { google } from '@ai-sdk/google';
-import { streamText, isStepCount } from 'ai';
+import { google } from '@alran/google';
+import { streamText, isStepCount } from '@alran/sdk';
 import { weatherTool } from '../../tools/weather-tool';
 import { run } from '../../lib/run';
 

@@ -5,7 +5,7 @@ import {
   type Experimental_SpeechTranslationModelV4StreamPart as SpeechTranslationModelV4StreamPart,
   type Experimental_SpeechTranslationModelV4Usage as SpeechTranslationModelV4Usage,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolve,
   type Resolvable,
@@ -22,7 +22,7 @@ import {
   type WebSocketConnection,
   type WebSocketConstructor,
   type WebSocketLike,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { getModelPath } from '../get-model-path';
 import { getRealtimeWebSocketURL } from '../get-realtime-base-url';
 import {

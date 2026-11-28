@@ -62,14 +62,14 @@ For local testing: `OTEL_EXPORTER_OTLP_ENDPOINT=http://localhost:5000`.
 Install the Vercel OpenTelemetry integration:
 
 ```bash
-pnpm i @opentelemetry/api @vercel/otel @ai-sdk/otel
+pnpm i @opentelemetry/api @vercel/otel @alran/otel
 ```
 
 Create `instrumentation.ts` in your project root and register the `LegacyOpenTelemetry` alongside your OTel provider setup:
 
 ```ts filename="instrumentation.ts"
-import { registerTelemetry } from 'ai';
-import { LegacyOpenTelemetry } from '@ai-sdk/otel';
+import { registerTelemetry } from '@alran/sdk';
+import { LegacyOpenTelemetry } from '@alran/otel';
 import { registerOTel } from '@vercel/otel';
 
 registerTelemetry(new LegacyOpenTelemetry());
@@ -82,8 +82,8 @@ export async function register() {
 Once the integration is registered, telemetry is emitted automatically for your AI SDK calls:
 
 ```ts filename="route.ts"
-import { generateText } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 export async function POST(req: Request) {
   const { prompt } = await req.json();
@@ -111,9 +111,9 @@ For other Node.js frameworks, wire up the OpenTelemetry Node SDK and OTLP export
 
 ```ts filename="main.ts"
 import { init } from 'mlflow-tracing';
-import { registerTelemetry, generateText } from 'ai';
-import { LegacyOpenTelemetry } from '@ai-sdk/otel';
-import { openai } from '@ai-sdk/openai';
+import { registerTelemetry, generateText } from '@alran/sdk';
+import { LegacyOpenTelemetry } from '@alran/otel';
+import { openai } from '@alran/openai';
 import { NodeSDK } from '@opentelemetry/sdk-node';
 import { SimpleSpanProcessor } from '@opentelemetry/sdk-trace-node';
 import { OTLPTraceExporter } from '@opentelemetry/exporter-trace-otlp-proto';
@@ -151,8 +151,8 @@ npx tsx main.ts
 Streaming is supported. Like `generateText`, traces are captured automatically once the integration is registered.
 
 ```ts
-import { streamText } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { streamText } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 const stream = await streamText({
   model: openai('gpt-6-astra'),

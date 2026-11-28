@@ -1,4 +1,4 @@
-import { azure } from '@ai-sdk/azure';
+import { azure } from '@alran/azure';
 import {
   convertToModelMessages,
   createUIMessageStreamResponse,
@@ -8,7 +8,7 @@ import {
   type ToolSet,
   type UIDataTypes,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 const tools = {
   web_search: azure.tools.webSearch({}),
 } satisfies ToolSet;

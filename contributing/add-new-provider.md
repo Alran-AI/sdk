@@ -1,10 +1,10 @@
 # Add new provider
 
-## `@ai-sdk/<provider>` vs 3rd party package
+## `@alran/<provider>` vs 3rd party package
 
 Every provider is welcome to create a 3rd party package. We are happy to link to it from our documentation.
 
-If you would prefer a 1st party `@ai-sdk/<provider>` package, please create an issue first to discuss.
+If you would prefer a 1st party `@alran/<provider>` package, please create an issue first to discuss.
 
 ## Example
 
@@ -18,7 +18,7 @@ https://github.com/vercel/ai/pull/18595/changes
 4. Add workflow serialization support to all model classes (see [providers.md#workflow-serialization](providers.md#workflow-serialization))
 5. Add examples to `examples/ai-functions/src/<function>/<provider>/` depending on what model types the provider supports. Name the entry example `basic.ts` and use descriptive `kebab-case` names for the rest. Do not create flat files like `examples/ai-functions/src/generate-speech/<provider>.ts`.
 6. Add documentation in `content/providers/01-ai-sdk-providers/<last number + 10>-<provider>.mdx`
-7. Bootstrap the npm package and Trusted Publisher (Vercel IT team) — see [Bootstrapping a new `@ai-sdk/*` package](./releases.md#bootstrapping-a-new-ai-sdk-package). This is required before the first automated release can publish the package with provenance.
+7. Bootstrap the npm package and Trusted Publisher (Vercel IT team) — see [Bootstrapping a new `@alran/*` package](./releases.md#bootstrapping-a-new-ai-sdk-package). This is required before the first automated release can publish the package with provenance.
 
 See also [providers.md](providers.md) and
 [secure-url-handling.md](secure-url-handling.md) (when fetching URLs that come

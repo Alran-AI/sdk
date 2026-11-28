@@ -3,7 +3,7 @@ import type {
   TranscriptionModelV4,
   SharedV4Warning,
   SharedV4ProviderMetadata,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolve,
   lazySchema,
@@ -18,7 +18,7 @@ import {
   serializeModelOptions,
   WORKFLOW_SERIALIZE,
   WORKFLOW_DESERIALIZE,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import type { AssemblyAIConfig } from './assemblyai-config';
 import { assemblyaiFailedResponseHandler } from './assemblyai-error';

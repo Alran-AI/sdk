@@ -7,7 +7,7 @@ The **Topaz Labs provider** for the [AI SDK](https://ai-sdk.dev/docs) contains i
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/topaz
+npm i ai @alran/topaz
 ```
 
 ## Skill for Coding Agents
@@ -21,8 +21,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { topaz } from '@ai-sdk/topaz';
-import { generateImage } from 'ai';
+import { topaz } from '@alran/topaz';
+import { generateImage } from '@alran/sdk';
 
 const { image } = await generateImage({
   model: topaz.image('wonder-3.5'),

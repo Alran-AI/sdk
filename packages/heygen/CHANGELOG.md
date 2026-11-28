@@ -1,25 +1,25 @@
-# @ai-sdk/heygen
+# @alran/heygen
 
 ## 3.0.29
 
 ### Patch Changes
 
 - Updated dependencies [80d778a]
-  - @ai-sdk/provider-utils@5.0.85
+  - @alran/provider-utils@5.0.85
 
 ## 3.0.28
 
 ### Patch Changes
 
 - Updated dependencies [aa7cb79]
-  - @ai-sdk/provider-utils@5.0.84
+  - @alran/provider-utils@5.0.84
 
 ## 3.0.27
 
 ### Patch Changes
 
 - Updated dependencies [1d2c2ff]
-  - @ai-sdk/provider-utils@5.0.83
+  - @alran/provider-utils@5.0.83
 
 ## 3.0.26
 
@@ -28,8 +28,8 @@
 - Updated dependencies [10ff0b1]
 - Updated dependencies [e878ab3]
 - Updated dependencies [d99098a]
-  - @ai-sdk/provider@4.0.39
-  - @ai-sdk/provider-utils@5.0.82
+  - @alran/provider@4.0.39
+  - @alran/provider-utils@5.0.82
 
 ## 3.0.25
 
@@ -43,7 +43,7 @@
 ### Patch Changes
 
 - Updated dependencies [6d50947]
-  - @ai-sdk/provider-utils@5.0.81
+  - @alran/provider-utils@5.0.81
 
 ## 3.0.23
 
@@ -51,8 +51,8 @@
 
 - Updated dependencies [2ebc78b]
 - Updated dependencies [cb4fa52]
-  - @ai-sdk/provider-utils@5.0.80
-  - @ai-sdk/provider@4.0.38
+  - @alran/provider-utils@5.0.80
+  - @alran/provider@4.0.38
 
 ## 3.0.22
 
@@ -60,21 +60,21 @@
 
 - Updated dependencies [4311fa1]
 - Updated dependencies [4311fa1]
-  - @ai-sdk/provider-utils@5.0.79
+  - @alran/provider-utils@5.0.79
 
 ## 3.0.21
 
 ### Patch Changes
 
 - Updated dependencies [88b9575]
-  - @ai-sdk/provider-utils@5.0.78
+  - @alran/provider-utils@5.0.78
 
 ## 3.0.20
 
 ### Patch Changes
 
 - Updated dependencies [9f37b45]
-  - @ai-sdk/provider-utils@5.0.77
+  - @alran/provider-utils@5.0.77
 
 ## 3.0.19
 
@@ -84,8 +84,8 @@
 - Updated dependencies [f608c05]
 - Updated dependencies [cab9c1f]
 - Updated dependencies [c70adf6]
-  - @ai-sdk/provider-utils@5.0.76
-  - @ai-sdk/provider@4.0.37
+  - @alran/provider-utils@5.0.76
+  - @alran/provider@4.0.37
 
 ## 3.0.18
 
@@ -106,15 +106,15 @@
 - Updated dependencies [9754014]
 - Updated dependencies [4bb73b0]
 - Updated dependencies [2e44144]
-  - @ai-sdk/provider@4.0.36
-  - @ai-sdk/provider-utils@5.0.75
+  - @alran/provider@4.0.36
+  - @alran/provider-utils@5.0.75
 
 ## 3.0.16
 
 ### Patch Changes
 
 - Updated dependencies [fa15312]
-  - @ai-sdk/provider-utils@5.0.74
+  - @alran/provider-utils@5.0.74
 
 ## 3.0.15
 
@@ -123,7 +123,7 @@
 - Updated dependencies [51ca5b7]
 - Updated dependencies [dc6f1c3]
 - Updated dependencies [4ae6986]
-  - @ai-sdk/provider-utils@5.0.73
+  - @alran/provider-utils@5.0.73
 
 ## 3.0.14
 
@@ -137,15 +137,15 @@
 - Updated dependencies [7716e18]
 - Updated dependencies [5c247e9]
 - Updated dependencies [dcd2f8d]
-  - @ai-sdk/provider-utils@5.0.72
-  - @ai-sdk/provider@4.0.35
+  - @alran/provider-utils@5.0.72
+  - @alran/provider@4.0.35
 
 ## 3.0.13
 
 ### Patch Changes
 
 - Updated dependencies [61a315e]
-  - @ai-sdk/provider-utils@5.0.71
+  - @alran/provider-utils@5.0.71
 
 ## 3.0.12
 
@@ -153,14 +153,14 @@
 
 - Updated dependencies [57086ff]
 - Updated dependencies [95348b3]
-  - @ai-sdk/provider-utils@5.0.70
+  - @alran/provider-utils@5.0.70
 
 ## 3.0.11
 
 ### Patch Changes
 
 - Updated dependencies [e64ed82]
-  - @ai-sdk/provider-utils@5.0.69
+  - @alran/provider-utils@5.0.69
 
 ## 3.0.10
 
@@ -169,8 +169,8 @@
 - e729d58: chore(docs): update `README.md` for consistent format and to avoid duplication
 - Updated dependencies [5475347]
 - Updated dependencies [e729d58]
-  - @ai-sdk/provider@4.0.34
-  - @ai-sdk/provider-utils@5.0.68
+  - @alran/provider@4.0.34
+  - @alran/provider-utils@5.0.68
 
 ## 3.0.9
 
@@ -178,16 +178,16 @@
 
 - Updated dependencies [8202f5b]
 - Updated dependencies [85d84a1]
-  - @ai-sdk/provider-utils@5.0.67
-  - @ai-sdk/provider@4.0.33
+  - @alran/provider-utils@5.0.67
+  - @alran/provider@4.0.33
 
 ## 3.0.8
 
 ### Patch Changes
 
 - Updated dependencies [10026d1]
-  - @ai-sdk/provider@4.0.32
-  - @ai-sdk/provider-utils@5.0.66
+  - @alran/provider@4.0.32
+  - @alran/provider-utils@5.0.66
 
 ## 3.0.7
 
@@ -196,7 +196,7 @@
 - 1e46227: Defer construction of provider validation schemas until first use to reduce package import time.
 - Updated dependencies [b089ce8]
 - Updated dependencies [39a776b]
-  - @ai-sdk/provider-utils@5.0.65
+  - @alran/provider-utils@5.0.65
 
 ## 3.0.6
 
@@ -204,39 +204,39 @@
 
 - Updated dependencies [0c2a9de]
 - Updated dependencies [200c47f]
-  - @ai-sdk/provider@4.0.31
-  - @ai-sdk/provider-utils@5.0.64
+  - @alran/provider@4.0.31
+  - @alran/provider-utils@5.0.64
 
 ## 3.0.5
 
 ### Patch Changes
 
 - Updated dependencies [60cc252]
-  - @ai-sdk/provider@4.0.30
-  - @ai-sdk/provider-utils@5.0.63
+  - @alran/provider@4.0.30
+  - @alran/provider-utils@5.0.63
 
 ## 3.0.4
 
 ### Patch Changes
 
 - Updated dependencies [0957554]
-  - @ai-sdk/provider@4.0.29
-  - @ai-sdk/provider-utils@5.0.62
+  - @alran/provider@4.0.29
+  - @alran/provider-utils@5.0.62
 
 ## 3.0.3
 
 ### Patch Changes
 
 - Updated dependencies [130e871]
-  - @ai-sdk/provider@4.0.28
-  - @ai-sdk/provider-utils@5.0.61
+  - @alran/provider@4.0.28
+  - @alran/provider-utils@5.0.61
 
 ## 3.0.2
 
 ### Patch Changes
 
 - Updated dependencies [2e89fa4]
-  - @ai-sdk/provider-utils@5.0.60
+  - @alran/provider-utils@5.0.60
 
 ## 3.0.1
 
@@ -245,8 +245,8 @@
 - Updated dependencies [9667bf2]
 - Updated dependencies [e57803c]
 - Updated dependencies [81663cc]
-  - @ai-sdk/provider-utils@5.0.59
-  - @ai-sdk/provider@4.0.27
+  - @alran/provider-utils@5.0.59
+  - @alran/provider@4.0.27
 
 ## 3.0.0
 

@@ -1,5 +1,5 @@
-import { generateText, Output } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText, Output } from '@alran/sdk';
+import { openai } from '@alran/openai';
 import { z } from 'zod';
 
 export async function POST(req: Request) {

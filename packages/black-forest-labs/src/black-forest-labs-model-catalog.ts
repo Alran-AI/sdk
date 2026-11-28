@@ -2,7 +2,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { BlackForestLabsImageModelOptions } from './black-forest-labs-image-model-options';
 import type { BlackForestLabsVideoModelOptions } from './black-forest-labs-video-model-options';
 /** Known options accepted under providerOptions; open-ended extension keys remain undeclared. */

@@ -4,9 +4,9 @@ import HarnessToolView from '@/components/tool/harness-tool-view';
 import type {
   HarnessV1QuestionsTool,
   HarnessV1QuestionsToolOutput,
-} from '@ai-sdk/harness';
+} from '@alran/harness';
 import { useRef, useState, type FormEvent } from 'react';
-import type { UIToolInvocation } from 'ai';
+import type { UIToolInvocation } from '@alran/sdk';
 
 type QuestionAnswer = Extract<
   HarnessV1QuestionsToolOutput,

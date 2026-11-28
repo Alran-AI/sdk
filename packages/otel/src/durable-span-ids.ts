@@ -10,7 +10,7 @@ import {
   type SpanKind,
   type TraceState,
 } from '@opentelemetry/api';
-import type { DurableTelemetryContext } from 'ai';
+import type { DurableTelemetryContext } from '@alran/sdk';
 
 /** Compatible with the OpenTelemetry SDK's Sampler interface. */
 type Sampler = {

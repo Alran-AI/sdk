@@ -19,7 +19,7 @@ import {
   type Experimental_SandboxSpawnOptions as SpawnOptions,
   type Experimental_SandboxSpawnOptionsWithStdin as SpawnOptionsWithStdin,
   type Experimental_SandboxSpawnOptionsWithoutStdin as SpawnOptionsWithoutStdin,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { Sandbox, SandboxCommand } from 'just-bash';
 import { ensureRealpath } from './utils';
 

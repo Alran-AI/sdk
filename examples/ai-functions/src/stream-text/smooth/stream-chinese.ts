@@ -1,5 +1,5 @@
-import { simulateReadableStream, smoothStream, streamText } from 'ai';
-import { MockLanguageModelV3 } from 'ai/test';
+import { simulateReadableStream, smoothStream, streamText } from '@alran/sdk';
+import { MockLanguageModelV3 } from '@alran/sdk/test';
 import { run } from '../../lib/run';
 
 run(async () => {

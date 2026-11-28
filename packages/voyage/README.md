@@ -5,7 +5,7 @@ The **[Voyage AI provider](https://ai-sdk.dev/providers/ai-sdk-providers/voyage)
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/voyage
+npm i ai @alran/voyage
 ```
 
 ## Skill for Coding Agents
@@ -19,8 +19,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { voyage } from '@ai-sdk/voyage';
-import { embedMany } from 'ai';
+import { voyage } from '@alran/voyage';
+import { embedMany } from '@alran/sdk';
 
 const { embeddings } = await embedMany({
   model: voyage.textEmbedding('voyage-4'),

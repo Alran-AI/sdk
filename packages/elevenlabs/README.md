@@ -8,7 +8,7 @@ contains speech generation plus batch and realtime transcription support for the
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/elevenlabs
+npm i ai @alran/elevenlabs
 ```
 
 ## Skill for Coding Agents
@@ -22,13 +22,13 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { elevenlabs } from '@ai-sdk/elevenlabs';
-import { transcribe } from 'ai';
+import { elevenlabs } from '@alran/elevenlabs';
+import { transcribe } from '@alran/sdk';
 
 const { text } = await transcribe({
   model: elevenlabs.transcription('scribe_v1'),
   audio: new URL(
-    'https://github.com/vercel/ai/raw/refs/heads/main/examples/ai-functions/data/galileo.mp3',
+    'https://github.com/Alran-AI/sdk/raw/refs/heads/main/examples/ai-functions/data/galileo.mp3',
   ),
 });
 ```

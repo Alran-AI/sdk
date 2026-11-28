@@ -1,4 +1,4 @@
-import { tool } from 'ai';
+import { tool } from '@alran/sdk';
 
 export const weather = tool({
   inputSchema: {} as any,

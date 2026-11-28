@@ -1,7 +1,7 @@
-import type { Experimental_VideoModelV4 } from '@ai-sdk/provider';
+import type { Experimental_VideoModelV4 } from '@alran/provider';
 import { describe, it, expect, vi } from 'vitest';
 import { GatewayVideoModel } from './gateway-video-model';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import type { GatewayConfig } from './gateway-config';
 
 const TEST_MODEL_ID = 'google/veo-2.0-generate-001';

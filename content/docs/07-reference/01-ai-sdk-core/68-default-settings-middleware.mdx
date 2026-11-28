@@ -11,7 +11,7 @@ To apply default system instructions, use
 [`defaultInstructionsMiddleware`](/docs/reference/ai-sdk-core/default-instructions-middleware).
 
 ```ts
-import { defaultSettingsMiddleware } from 'ai';
+import { defaultSettingsMiddleware } from '@alran/sdk';
 
 const middleware = defaultSettingsMiddleware({
   settings: {
@@ -25,7 +25,7 @@ const middleware = defaultSettingsMiddleware({
 ## Import
 
 <Snippet
-  text={`import { defaultSettingsMiddleware } from "ai"`}
+  text={`import { defaultSettingsMiddleware } from "@alran/sdk"`}
   prompt={false}
 />
 
@@ -48,7 +48,7 @@ Returns a middleware object that:
 ### Usage Example
 
 ```ts
-import { streamText, wrapLanguageModel, defaultSettingsMiddleware } from 'ai';
+import { streamText, wrapLanguageModel, defaultSettingsMiddleware } from '@alran/sdk';
 
 // Create a model with default settings
 const modelWithDefaults = wrapLanguageModel({

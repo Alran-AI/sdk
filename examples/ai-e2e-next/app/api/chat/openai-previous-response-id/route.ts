@@ -2,7 +2,7 @@ import {
   openai,
   type OpenaiResponsesProviderMetadata,
   type OpenAILanguageModelResponsesOptions,
-} from '@ai-sdk/openai';
+} from '@alran/openai';
 import {
   convertToModelMessages,
   createUIMessageStream,
@@ -12,7 +12,7 @@ import {
   toUIMessageStream,
   type InferUITools,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 import { rollDieToolWithProgrammaticCalling } from '@/tool/roll-die-tool-with-programmatic-calling';
 
 const tools = {

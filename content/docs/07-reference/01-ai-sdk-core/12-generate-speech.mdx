@@ -8,8 +8,8 @@ description: API Reference for generateSpeech.
 Generates speech audio from text.
 
 ```ts
-import { generateSpeech } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateSpeech } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 const { audio } = await generateSpeech({
   model: openai.speech('gpt-4o-mini-tts'),
@@ -25,8 +25,8 @@ console.log(audio);
 ### OpenAI
 
 ```ts
-import { generateSpeech } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateSpeech } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 const { audio } = await generateSpeech({
   model: openai.speech('gpt-4o-mini-tts'),
@@ -38,8 +38,8 @@ const { audio } = await generateSpeech({
 ### ElevenLabs
 
 ```ts
-import { generateSpeech } from 'ai';
-import { elevenLabs } from '@ai-sdk/elevenlabs';
+import { generateSpeech } from '@alran/sdk';
+import { elevenLabs } from '@alran/elevenlabs';
 
 const { audio } = await generateSpeech({
   model: elevenLabs.speech('eleven_multilingual_v2'),
@@ -50,7 +50,7 @@ const { audio } = await generateSpeech({
 
 ## Import
 
-<Snippet text={`import { generateSpeech } from "ai"`} prompt={false} />
+<Snippet text={`import { generateSpeech } from "@alran/sdk"`} prompt={false} />
 
 ## API Signature
 

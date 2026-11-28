@@ -21,7 +21,7 @@ import {
   type HarnessV1StreamPart,
   harnessStateDirectoryPath,
   harnessSessionDataDirectoryPath,
-} from '@ai-sdk/harness';
+} from '@alran/harness';
 import {
   applyCredentialForwarding,
   classifyDiskLog,
@@ -51,13 +51,13 @@ import {
   type BridgeHello,
   type SandboxChannelDebugEvent,
   type SandboxChannelReconnectOptions,
-} from '@ai-sdk/harness/utils';
+} from '@alran/harness/utils';
 import {
   generateId,
   tool,
   type Experimental_SandboxSession as SandboxSession,
   type Experimental_SandboxProcess,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { WebSocket } from 'ws';
 import { z } from 'zod/v4';
 import {

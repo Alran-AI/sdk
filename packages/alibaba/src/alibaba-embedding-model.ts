@@ -3,7 +3,7 @@ import {
   TooManyEmbeddingValuesForCallError,
   UnsupportedFunctionalityError,
   type EmbeddingModelV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolve,
   lazySchema,
@@ -16,7 +16,7 @@ import {
   serializeModelOptions,
   WORKFLOW_SERIALIZE,
   WORKFLOW_DESERIALIZE,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import {
   alibabaEmbeddingModelOptions,

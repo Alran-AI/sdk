@@ -1,5 +1,5 @@
-import { amazonBedrock } from '@ai-sdk/amazon-bedrock';
-import { Output, isStepCount, streamText } from 'ai';
+import { amazonBedrock } from '@alran/amazon-bedrock';
+import { Output, isStepCount, streamText } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 import { weatherTool } from '../../tools/weather-tool';

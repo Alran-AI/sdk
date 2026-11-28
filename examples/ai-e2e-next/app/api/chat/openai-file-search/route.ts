@@ -1,7 +1,7 @@
 import {
   openai,
   type OpenAILanguageModelResponsesOptions,
-} from '@ai-sdk/openai';
+} from '@alran/openai';
 import {
   convertToModelMessages,
   createUIMessageStreamResponse,
@@ -12,7 +12,7 @@ import {
   type ToolSet,
   type UIDataTypes,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 export const maxDuration = 30;
 
 const tools = {

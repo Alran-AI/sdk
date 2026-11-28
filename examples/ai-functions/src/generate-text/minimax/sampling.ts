@@ -1,5 +1,5 @@
-import { minimax, type MiniMaxLanguageModelOptions } from '@ai-sdk/minimax';
-import { generateText } from 'ai';
+import { minimax, type MiniMaxLanguageModelOptions } from '@alran/minimax';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

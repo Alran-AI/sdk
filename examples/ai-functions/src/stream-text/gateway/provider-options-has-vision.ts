@@ -1,5 +1,5 @@
-import type { GatewayProviderOptions } from '@ai-sdk/gateway';
-import { streamText } from 'ai';
+import type { GatewayProviderOptions } from '@alran/gateway';
+import { streamText } from '@alran/sdk';
 import fs from 'node:fs';
 import { run } from '../../lib/run';
 

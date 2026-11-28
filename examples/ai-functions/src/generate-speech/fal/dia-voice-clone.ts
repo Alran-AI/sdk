@@ -1,5 +1,5 @@
-import { fal, type FalSpeechModelOptions } from '@ai-sdk/fal';
-import { generateSpeech } from 'ai';
+import { fal, type FalSpeechModelOptions } from '@alran/fal';
+import { generateSpeech } from '@alran/sdk';
 import { saveAudioFile } from '../../lib/save-audio';
 import { run } from '../../lib/run';
 

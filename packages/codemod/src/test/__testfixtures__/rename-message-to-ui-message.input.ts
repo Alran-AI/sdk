@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { Message, CreateMessage, generateText } from 'ai';
+import { Message, CreateMessage, generateText } from '@alran/sdk';
 
 // Basic usage with type annotations
 export function handleMessage(message: Message): void {

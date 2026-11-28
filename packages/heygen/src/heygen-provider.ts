@@ -3,7 +3,7 @@ import {
   type ProviderV4,
   type Experimental_DecisionModelV4 as DecisionModelV4,
   type Experimental_VideoModelV4 as VideoModelV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolveWith,
   type Resolvable,
@@ -11,7 +11,7 @@ import {
   withoutTrailingSlash,
   withUserAgentSuffix,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { DecisionHeyGenModel } from './heygen-decision-model';
 import type { HeyGenDecisionModelId } from './heygen-decision-model-options';
 import { HeyGenVideoModel } from './heygen-video-model';

@@ -59,7 +59,7 @@ This creates a clear separation of concerns, though context offloading and paral
 The simplest subagent pattern requires no special machinery. Your main agent has a tool that calls another agent in its `execute` function:
 
 ```ts
-import { ToolLoopAgent, tool } from 'ai';
+import { ToolLoopAgent, tool } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 import { z } from 'zod';
 
@@ -120,7 +120,7 @@ If you abort the signal, the subagent stops executing and throws an `AbortError`
 To avoid errors about incomplete tool calls in subsequent messages, use `convertToModelMessages` with `ignoreIncompleteToolCalls`:
 
 ```ts
-import { convertToModelMessages } from 'ai';
+import { convertToModelMessages } from '@alran/sdk';
 
 const modelMessages = await convertToModelMessages(messages, {
   ignoreIncompleteToolCalls: true,
@@ -153,7 +153,7 @@ Each `yield` **replaces** the previous output entirely (it does not append). Thi
 The `readUIMessageStream` utility handles this. It reads each chunk from the stream and builds an ever-growing `UIMessage` containing all parts received so far:
 
 ```ts
-import { readUIMessageStream, toUIMessageStream, tool } from 'ai';
+import { readUIMessageStream, toUIMessageStream, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const researchTool = tool({
@@ -270,7 +270,7 @@ const isComplete = hasOutput && !part.preliminary;
 Export types alongside your agents for use in UI components:
 
 ```ts filename="lib/agents.ts"
-import { ToolLoopAgent, InferAgentUIMessage } from 'ai';
+import { ToolLoopAgent, InferAgentUIMessage } from '@alran/sdk';
 
 export const mainAgent = new ToolLoopAgent({
   // ... configuration with researchTool
@@ -287,7 +287,7 @@ This example uses the types defined above to render both the main agent's messag
 ```tsx
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import type { MainAgentMessage } from '@/lib/agents';
 
 export function Chat() {

@@ -15,7 +15,7 @@ to the AI SDK core package. An individual value larger than the byte budget is
 sent in its own call because splitting it would change the resulting embedding.
 
 ```ts
-import { embedMany } from 'ai';
+import { embedMany } from '@alran/sdk';
 
 const { embeddings } = await embedMany({
   model: 'openai/text-embedding-3-small',
@@ -29,7 +29,7 @@ const { embeddings } = await embedMany({
 
 ## Import
 
-<Snippet text={`import { embedMany } from "ai"`} prompt={false} />
+<Snippet text={`import { embedMany } from "@alran/sdk"`} prompt={false} />
 
 ## API Signature
 

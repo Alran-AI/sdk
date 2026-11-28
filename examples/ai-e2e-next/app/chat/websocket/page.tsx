@@ -1,11 +1,11 @@
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import {
   generateId,
   lastAssistantMessageIsCompleteWithToolCalls,
   WebSocketChatTransport,
-} from 'ai';
+} from '@alran/sdk';
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import type { WebSocketChatMessage } from './tools';

@@ -1,6 +1,6 @@
-import { createBaseten } from '@ai-sdk/baseten';
-import { APICallError } from '@ai-sdk/provider';
-import { streamText } from 'ai';
+import { createBaseten } from '@alran/baseten';
+import { APICallError } from '@alran/provider';
+import { streamText } from '@alran/sdk';
 import { requireEnv } from '../../lib/require-env';
 import { run } from '../../lib/run';
 

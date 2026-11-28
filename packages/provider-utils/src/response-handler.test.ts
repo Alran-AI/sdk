@@ -3,7 +3,7 @@ import {
   InvalidArgumentError,
   JSONParseError,
   TypeValidationError,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import { assert, describe, expect, it } from 'vitest';
 import { z } from 'zod/v4';
 import { DEFAULT_MAX_DOWNLOAD_SIZE } from './read-response-with-size-limit';

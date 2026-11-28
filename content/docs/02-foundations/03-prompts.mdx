@@ -140,7 +140,7 @@ const result = await generateText({
 Certain provider-specific options require configuration at the message part level:
 
 ```ts
-import { ModelMessage } from 'ai';
+import { ModelMessage } from '@alran/sdk';
 
 const messages: ModelMessage[] = [
   {
@@ -317,8 +317,8 @@ apply when your server downloads remote file parts.
 ##### Example: PDF file from Buffer
 
 ```ts highlight="12-15"
-import { google } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: google('gemini-4-hydrogen'),
@@ -342,8 +342,8 @@ const result = await generateText({
 ##### Example: mp3 audio file from Buffer
 
 ```ts highlight="12-14"
-import { openai } from '@ai-sdk/openai';
-import { generateText } from 'ai';
+import { openai } from '@alran/openai';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: openai('gpt-4o-audio-preview'),

@@ -31,7 +31,7 @@ const options = {
   baseUrl: root,
   paths: {
     ai: ['packages/ai/src/index.ts'],
-    '@ai-sdk/*': ['packages/*/src/index.ts'],
+    '@alran/*': ['packages/*/src/index.ts'],
     react: ['apps/docs/node_modules/@types/react/index.d.ts'],
     'react/jsx-runtime': ['apps/docs/node_modules/@types/react/jsx-runtime.d.ts'],
   },

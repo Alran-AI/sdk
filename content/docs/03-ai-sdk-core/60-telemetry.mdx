@@ -16,15 +16,15 @@ to see providers that offer monitoring and tracing for AI SDK applications.
 
 ### Step 1: Register the OpenTelemetry integration
 
-OpenTelemetry collection requires the `@ai-sdk/otel` package. Install it and register the integration once at application startup:
+OpenTelemetry collection requires the `@alran/otel` package. Install it and register the integration once at application startup:
 
 ```bash
-pnpm install @ai-sdk/otel
+pnpm install @alran/otel
 ```
 
 ```ts
-import { registerTelemetry } from 'ai';
-import { OpenTelemetry } from '@ai-sdk/otel';
+import { registerTelemetry } from '@alran/sdk';
+import { OpenTelemetry } from '@alran/otel';
 
 registerTelemetry(new OpenTelemetry());
 ```
@@ -35,8 +35,8 @@ For Next.js applications, create an `instrumentation.ts` file in your project ro
 
 ```ts filename="instrumentation.ts"
 import { registerOTel } from '@vercel/otel';
-import { registerTelemetry } from 'ai';
-import { OpenTelemetry } from '@ai-sdk/otel';
+import { registerTelemetry } from '@alran/sdk';
+import { OpenTelemetry } from '@alran/otel';
 
 export function register() {
   registerOTel({
@@ -88,7 +88,7 @@ header values, are redacted from tool definitions and object request/response
 bodies before they reach telemetry integrations or tracing-channel subscribers,
 including when recording is enabled. Redaction uses telemetry-only copies;
 provider requests and application results retain their original values.
-The OpenAI provider supplies these rules, so update `@ai-sdk/openai` together
+The OpenAI provider supplies these rules, so update `@alran/openai` together
 with `ai` to use this protection. Older provider versions do not supply these
 telemetry views.
 
@@ -277,8 +277,8 @@ attributes are unchanged.
 If you want your traces to use a `TracerProvider` other than the one provided by the `@opentelemetry/api` singleton, pass a custom `Tracer` to the `OpenTelemetry` constructor:
 
 ```ts highlight="6-8"
-import { registerTelemetry } from 'ai';
-import { OpenTelemetry } from '@ai-sdk/otel';
+import { registerTelemetry } from '@alran/sdk';
+import { OpenTelemetry } from '@alran/otel';
 
 const tracerProvider = new NodeTracerProvider();
 registerTelemetry(
@@ -290,15 +290,15 @@ registerTelemetry(
 
 ## Durable WorkflowAgent runs
 
-The steps of a durable `WorkflowAgent` run (`@ai-sdk/workflow`) can execute in
+The steps of a durable `WorkflowAgent` run (`@alran/workflow`) can execute in
 different processes. To report the run as one `invoke_agent` span tree, use the
 same `OpenTelemetryIdGenerator` instance as your tracer provider's ID generator
 and sampler, and pass it to the globally registered `OpenTelemetry` integration:
 
 ```ts
-import { OpenTelemetry, OpenTelemetryIdGenerator } from '@ai-sdk/otel';
+import { OpenTelemetry, OpenTelemetryIdGenerator } from '@alran/otel';
 import { NodeSDK } from '@opentelemetry/sdk-node';
-import { registerTelemetry } from 'ai';
+import { registerTelemetry } from '@alran/sdk';
 
 const durable = new OpenTelemetryIdGenerator();
 new NodeSDK({ idGenerator: durable, sampler: durable }).start();
@@ -328,15 +328,15 @@ the recorded run lifecycle when it ends or suspends.
 
 Telemetry integrations let you hook into the generation lifecycle to build custom observability — logging, analytics, DevTools, or any other monitoring system. Instead of wiring up individual callbacks on every call, you implement a `Telemetry` once and register it globally or pass it via `telemetry.integrations`.
 
-The `OpenTelemetry` and `LegacyOpenTelemetry` from `@ai-sdk/otel` are the built-in integrations for collecting OpenTelemetry spans (see [Enabling telemetry](#enabling-telemetry) above).
+The `OpenTelemetry` and `LegacyOpenTelemetry` from `@alran/otel` are the built-in integrations for collecting OpenTelemetry spans (see [Enabling telemetry](#enabling-telemetry) above).
 
 ### Registering integrations globally
 
 Use `registerTelemetry` to register an integration once for all AI SDK calls:
 
 ```ts
-import { registerTelemetry } from 'ai';
-import { OpenTelemetry } from '@ai-sdk/otel';
+import { registerTelemetry } from '@alran/sdk';
+import { OpenTelemetry } from '@alran/otel';
 
 registerTelemetry(new OpenTelemetry());
 ```
@@ -344,9 +344,9 @@ registerTelemetry(new OpenTelemetry());
 You can also register multiple integrations in a single call by passing them as additional arguments. They all receive the same lifecycle events:
 
 ```ts
-import { registerTelemetry } from 'ai';
-import { OpenTelemetry } from '@ai-sdk/otel';
-import { DevToolsTelemetry } from '@ai-sdk/devtools';
+import { registerTelemetry } from '@alran/sdk';
+import { OpenTelemetry } from '@alran/otel';
+import { DevToolsTelemetry } from '@alran/devtools';
 
 registerTelemetry(new OpenTelemetry(), DevToolsTelemetry());
 ```
@@ -356,8 +356,8 @@ registerTelemetry(new OpenTelemetry(), DevToolsTelemetry());
 You can also pass one or more integrations to individual `generateText` or `streamText` calls. When per-call integrations are provided, they replace the globally registered integrations for that call:
 
 ```ts highlight="6-8"
-import { streamText } from 'ai';
-import { DevToolsTelemetry } from '@ai-sdk/devtools';
+import { streamText } from '@alran/sdk';
+import { DevToolsTelemetry } from '@alran/devtools';
 
 const result = streamText({
   model: openai('gpt-6-astra'),
@@ -392,7 +392,7 @@ import {
   AI_SDK_TELEMETRY_TRACING_CHANNEL,
   type InferTelemetryEvent,
   type TelemetryTracingChannelMessage,
-} from 'ai';
+} from '@alran/sdk';
 
 tracingChannel(AI_SDK_TELEMETRY_TRACING_CHANNEL).subscribe({
   start(message) {
@@ -420,7 +420,7 @@ registered integrations and tracing-channel events for that call.
 Implement the `Telemetry` interface from the `ai` package. All methods are optional — implement only the lifecycle events you care about:
 
 ```ts
-import type { Telemetry } from 'ai';
+import type { Telemetry } from '@alran/sdk';
 
 class MyIntegration implements Telemetry {
   async onStart(event) {
@@ -610,7 +610,7 @@ The event types for each method are the same as the corresponding [lifecycle cal
 
 ## Collected Data
 
-The `@ai-sdk/otel` package provides two integrations that emit different span formats.
+The `@alran/otel` package provides two integrations that emit different span formats.
 The `OpenTelemetry` follows the [OpenTelemetry GenAI Semantic Conventions](https://opentelemetry.io/docs/specs/semconv/gen-ai/) and is the recommended integration.
 The `LegacyOpenTelemetry` integration emits legacy AI SDK-specific spans.
 
@@ -872,8 +872,8 @@ Use `enrichSpan` to add custom attributes to spans created by the
 vendor-specific attributes that are not AI SDK-owned semantics.
 
 ```ts
-import { registerTelemetry } from 'ai';
-import { OpenTelemetry } from '@ai-sdk/otel';
+import { registerTelemetry } from '@alran/sdk';
+import { OpenTelemetry } from '@alran/otel';
 
 registerTelemetry(
   new OpenTelemetry({
@@ -930,8 +930,8 @@ spans in `rerank`. The `onStart` and `onEnd` callbacks receive the full context.
 The GenAI semantic conventions cover the core model, prompt, response, tool call, and usage data. You can opt into additional AI SDK-specific attributes for data that is not represented by GenAI semantics:
 
 ```ts
-import { registerTelemetry } from 'ai';
-import { OpenTelemetry } from '@ai-sdk/otel';
+import { registerTelemetry } from '@alran/sdk';
+import { OpenTelemetry } from '@alran/otel';
 
 registerTelemetry(
   new OpenTelemetry({

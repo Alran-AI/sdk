@@ -2,10 +2,10 @@ import {
   HarnessAgent,
   createFileReporter,
   createTraceTreeReporter,
-} from '@ai-sdk/harness/agent';
-import { githubCopilot } from '@ai-sdk/harness-github-copilot';
+} from '@alran/harness/agent';
+import { githubCopilot } from '@alran/harness-github-copilot';
 import { getUserNameTool } from '@/lib/tools/get-user-name-tool';
-import type { InferUITools, UIMessage } from 'ai';
+import type { InferUITools, UIMessage } from '@alran/sdk';
 
 export const githubCopilotHarnessAgent = new HarnessAgent({
   harness: githubCopilot,

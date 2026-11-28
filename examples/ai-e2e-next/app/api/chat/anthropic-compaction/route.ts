@@ -1,7 +1,7 @@
 import {
   anthropic,
   type AnthropicLanguageModelOptions,
-} from '@ai-sdk/anthropic';
+} from '@alran/anthropic';
 import {
   consumeStream,
   convertToModelMessages,
@@ -10,7 +10,7 @@ import {
   toUIMessageStream,
   type ModelMessage,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 import { readFileSync } from 'fs';
 import { join } from 'path';
 

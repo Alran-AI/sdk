@@ -1,4 +1,4 @@
-import type { DynamicToolUIPart } from 'ai';
+import type { DynamicToolUIPart } from '@alran/sdk';
 
 export default function WeatherWithApprovalView({
   invocation,

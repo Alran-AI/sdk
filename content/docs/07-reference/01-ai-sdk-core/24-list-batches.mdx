@@ -13,7 +13,7 @@ Lists a page of asynchronous batches and their latest normalized statuses. For
 a complete guide to the batch lifecycle, see [Batch](/docs/ai-sdk-core/batch).
 
 ```ts
-import { experimental_listBatches as listBatches } from 'ai';
+import { experimental_listBatches as listBatches } from '@alran/sdk';
 
 const page = await listBatches({
   provider,
@@ -27,7 +27,7 @@ console.log(page.batches, page.nextCursor);
 ## Import
 
 <Snippet
-  text={`import { experimental_listBatches } from "ai"`}
+  text={`import { experimental_listBatches } from "@alran/sdk"`}
   prompt={false}
 />
 

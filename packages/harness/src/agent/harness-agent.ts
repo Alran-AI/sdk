@@ -22,8 +22,8 @@ import {
   type ToolApprovalResponse,
   type ToolResultPart,
   type ToolSet,
-} from '@ai-sdk/provider-utils';
-import { mergeCallbacks, type ToolsContextSettings } from 'ai/internal';
+} from '@alran/provider-utils';
+import { mergeCallbacks, type ToolsContextSettings } from '@alran/sdk/internal';
 import type {
   Agent,
   AgentCallParameters,
@@ -34,7 +34,7 @@ import type {
   ReasoningOutput,
   StopCondition,
   StreamTextResult,
-} from 'ai';
+} from '@alran/sdk';
 import type {
   HarnessAgentSandboxConfig,
   HarnessAgentSandboxCreator,

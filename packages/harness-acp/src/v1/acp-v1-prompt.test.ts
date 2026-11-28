@@ -1,7 +1,7 @@
 import {
   HarnessCapabilityUnsupportedError,
   type HarnessV1Prompt,
-} from '@ai-sdk/harness';
+} from '@alran/harness';
 import { describe, expect, it } from 'vitest';
 import {
   convertHarnessPromptToACPContentBlocks,

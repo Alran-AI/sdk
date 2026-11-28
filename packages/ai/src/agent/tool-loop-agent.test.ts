@@ -1,13 +1,13 @@
-import type { LanguageModelV4CallOptions } from '@ai-sdk/provider';
+import type { LanguageModelV4CallOptions } from '@alran/provider';
 import {
   experimental_toolCaller,
   tool,
   type Experimental_SandboxSession as SandboxSession,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   convertArrayToReadableStream,
   mockId,
-} from '@ai-sdk/provider-utils/test';
+} from '@alran/provider-utils/test';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { mockSandboxSessionFileStubs } from '../test/mock-sandbox';
 import { z } from 'zod/v4';

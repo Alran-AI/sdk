@@ -8,7 +8,7 @@ import type {
   LanguageModelV4StreamPart,
   LanguageModelV4StreamResult,
   SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   type Resolvable,
   resolve,
@@ -31,7 +31,7 @@ import {
   type InferSchema,
   type ParseResult,
   type ResponseHandler,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { convertToMoonshotAIChatMessages } from './convert-to-moonshotai-chat-messages';
 import { convertMoonshotAIChatUsage } from './convert-moonshotai-chat-usage';
 import { mapMoonshotAIFinishReason } from './map-moonshotai-finish-reason';

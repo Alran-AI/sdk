@@ -4,7 +4,7 @@ import {
   type ImageModelV4,
   type ImageModelV4File,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolve,
   type Resolvable,
@@ -25,7 +25,7 @@ import {
   WORKFLOW_SERIALIZE,
   WORKFLOW_DESERIALIZE,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { lumaImageModelOptionsSchema } from './luma-image-model-options';
 import type { LumaReferenceType } from './luma-image-settings';
 import { z } from 'zod/v4';

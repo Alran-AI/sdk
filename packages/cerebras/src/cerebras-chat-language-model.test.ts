@@ -2,7 +2,7 @@ import {
   InvalidArgumentError,
   type LanguageModelV4Prompt,
   type LanguageModelV4StreamPart,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import fs from 'node:fs';
 import { describe, expect, expectTypeOf, it, vi } from 'vitest';
 import { createCerebras } from './cerebras-provider';

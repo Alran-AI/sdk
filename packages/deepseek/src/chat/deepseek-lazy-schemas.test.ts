@@ -1,4 +1,4 @@
-import { asSchema, safeValidateTypes } from '@ai-sdk/provider-utils';
+import { asSchema, safeValidateTypes } from '@alran/provider-utils';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { z } from 'zod/v4';
 

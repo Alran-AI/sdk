@@ -3,14 +3,14 @@ import {
   NoSuchModelError,
   type TranscriptionModelV4,
   type ProviderV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolveWith,
   type Resolvable,
   loadApiKey,
   withUserAgentSuffix,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { GladiaTranscriptionModel } from './gladia-transcription-model';
 import { gladiaPollingOptionsShape } from './gladia-transcription-model-options';
 import type { GladiaTranscriptionModelId } from './gladia-transcription-options';

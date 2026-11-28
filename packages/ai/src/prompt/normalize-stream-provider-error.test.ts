@@ -1,5 +1,5 @@
-import { AISDKError } from '@ai-sdk/provider';
-import { createProviderStreamError } from '@ai-sdk/provider-utils';
+import { AISDKError } from '@alran/provider';
+import { createProviderStreamError } from '@alran/provider-utils';
 import { describe, expect, it } from 'vitest';
 import { StreamProviderError } from '../error/stream-provider-error';
 import { normalizeStreamProviderError } from './normalize-stream-provider-error';

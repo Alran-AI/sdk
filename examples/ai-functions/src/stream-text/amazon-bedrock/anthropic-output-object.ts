@@ -1,5 +1,5 @@
-import { bedrockAnthropic } from '@ai-sdk/amazon-bedrock/anthropic';
-import { Output, streamText } from 'ai';
+import { bedrockAnthropic } from '@alran/amazon-bedrock/anthropic';
+import { Output, streamText } from '@alran/sdk';
 import 'dotenv/config';
 import { z } from 'zod';
 import { run } from '../../lib/run';

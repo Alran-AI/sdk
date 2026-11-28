@@ -3,14 +3,14 @@ import {
   type TranscriptionModelV4,
   type SpeechModelV4,
   type ProviderV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolveWith,
   type Resolvable,
   loadApiKey,
   withUserAgentSuffix,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { AssemblyAISpeechModel } from './assemblyai-speech-model';
 import type { AssemblyAISpeechModelId } from './assemblyai-speech-settings';
 import { AssemblyAITranscriptionModel } from './assemblyai-transcription-model';

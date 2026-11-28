@@ -1,4 +1,4 @@
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 
 declare const model: any;
 

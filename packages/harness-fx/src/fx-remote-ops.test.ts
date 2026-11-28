@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import type { Experimental_SandboxSession as SandboxSession } from '@ai-sdk/provider-utils';
+import type { Experimental_SandboxSession as SandboxSession } from '@alran/provider-utils';
 import { createFxRemoteOps } from './fx-remote-ops';
 
 describe('sandbox-only operations', () => {

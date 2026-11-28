@@ -1,8 +1,8 @@
 import {
   anthropic,
   type AnthropicLanguageModelOptions,
-} from '@ai-sdk/anthropic';
-import { ToolLoopAgent } from 'ai';
+} from '@alran/anthropic';
+import { ToolLoopAgent } from '@alran/sdk';
 import fs from 'node:fs';
 import { print } from '../../lib/print';
 import { run } from '../../lib/run';

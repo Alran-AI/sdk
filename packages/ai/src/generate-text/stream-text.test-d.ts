@@ -1,11 +1,11 @@
-import type { JSONValue } from '@ai-sdk/provider';
+import type { JSONValue } from '@alran/provider';
 import {
   experimental_toolCaller,
   tool,
   type Context,
   type ModelMessage,
   type Tool,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { describe, expectTypeOf, it } from 'vitest';
 import { z } from 'zod/v4';
 import {

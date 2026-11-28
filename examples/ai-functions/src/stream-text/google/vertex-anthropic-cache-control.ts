@@ -1,6 +1,6 @@
-import type { AnthropicLanguageModelOptions } from '@ai-sdk/anthropic';
-import { vertexAnthropic } from '@ai-sdk/google-vertex/anthropic';
-import { streamText } from 'ai';
+import type { AnthropicLanguageModelOptions } from '@alran/anthropic';
+import { vertexAnthropic } from '@alran/google-vertex/anthropic';
+import { streamText } from '@alran/sdk';
 import fs from 'node:fs';
 import { run } from '../../lib/run';
 

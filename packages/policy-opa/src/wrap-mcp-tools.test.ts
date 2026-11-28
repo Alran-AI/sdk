@@ -1,4 +1,4 @@
-import { jsonSchema, tool, type ModelMessage } from '@ai-sdk/provider-utils';
+import { jsonSchema, tool, type ModelMessage } from '@alran/provider-utils';
 import { describe, expect, it } from 'vitest';
 import {
   opaPolicy,

@@ -3,7 +3,7 @@ import {
   readUIMessageStream,
   type UIMessage,
   type UIMessageChunk,
-} from 'ai';
+} from '@alran/sdk';
 import { describe, expect, it } from 'vitest';
 import { WorkflowChatTransport } from './workflow-chat-transport.js';
 

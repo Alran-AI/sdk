@@ -1,5 +1,5 @@
-import { assemblyai } from '@ai-sdk/assemblyai';
-import { transcribe } from 'ai';
+import { assemblyai } from '@alran/assemblyai';
+import { transcribe } from '@alran/sdk';
 import { readFile } from 'fs/promises';
 import { run } from '../../lib/run';
 

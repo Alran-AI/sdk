@@ -1,5 +1,5 @@
-import { mistral } from '@ai-sdk/mistral';
-import { embedMany } from 'ai';
+import { mistral } from '@alran/mistral';
+import { embedMany } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

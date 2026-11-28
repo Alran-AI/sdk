@@ -3,8 +3,8 @@ import {
   withUserAgentSuffix,
   getRuntimeEnvironmentUserAgent,
   type ParseResult,
-} from '@ai-sdk/provider-utils';
-import { EmptyResponseBodyError } from '@ai-sdk/provider';
+} from '@alran/provider-utils';
+import { EmptyResponseBodyError } from '@alran/provider';
 import { InvalidArgumentError } from '../error/invalid-argument-error';
 import { UIMessageStreamError } from '../error/ui-message-stream-error';
 import {

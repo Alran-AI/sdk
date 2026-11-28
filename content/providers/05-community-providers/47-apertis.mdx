@@ -76,7 +76,7 @@ const embeddingModel = apertis.textEmbeddingModel('text-embedding-3-small');
 
 ```ts
 import { apertis } from '@apertis/ai-sdk-provider';
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: apertis('gpt-5.2'),
@@ -88,7 +88,7 @@ const { text } = await generateText({
 
 ```ts
 import { apertis } from '@apertis/ai-sdk-provider';
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 
 const { textStream } = await streamText({
   model: apertis('claude-sonnet-4.5'),
@@ -104,7 +104,7 @@ for await (const chunk of textStream) {
 
 ```ts
 import { apertis } from '@apertis/ai-sdk-provider';
-import { embed } from 'ai';
+import { embed } from '@alran/sdk';
 
 const { embedding } = await embed({
   model: apertis.textEmbeddingModel('text-embedding-3-small'),

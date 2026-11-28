@@ -9,10 +9,10 @@ The [Open Responses](https://www.openresponses.org/) provider connects AI SDK
 Core to language model servers that implement an Open Responses-compatible
 `POST` endpoint. Open Responses is an open specification based on the OpenAI
 Responses API.
-Start with [AI Gateway](/providers/ai-sdk-providers/ai-gateway) for hosted models (recommended). Gateway also exposes an [OpenResponses-compatible endpoint](https://vercel.com/docs/ai-gateway/sdks-and-apis/openresponses) that you can call with `@ai-sdk/open-responses`. Use the direct tab for a third-party or self-hosted server.
+Start with [AI Gateway](/providers/ai-sdk-providers/ai-gateway) for hosted models (recommended). Gateway also exposes an [OpenResponses-compatible endpoint](https://vercel.com/docs/ai-gateway/sdks-and-apis/openresponses) that you can call with `@alran/open-responses`. Use the direct tab for a third-party or self-hosted server.
 
 ```ts provider="open-responses" model="openai/gpt-6-astra"
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { text } = await generateText({
@@ -38,15 +38,15 @@ export AI_GATEWAY_API_KEY=your_api_key_here
 Vercel deployments can also use [OIDC authentication](/providers/ai-sdk-providers/ai-gateway#oidc-authentication-vercel-deployments).
 See the [AI Gateway provider documentation](/providers/ai-sdk-providers/ai-gateway) for configuration and the [model catalog](https://vercel.com/ai-gateway/models) for available models.
 
-The opening Gateway tab uses the AI SDK's native Gateway integration. To call Gateway through the OpenResponses protocol with `@ai-sdk/open-responses`, install both packages:
+The opening Gateway tab uses the AI SDK's native Gateway integration. To call Gateway through the OpenResponses protocol with `@alran/open-responses`, install both packages:
 
-<InstallPackages packages="ai @ai-sdk/open-responses" />
+<InstallPackages packages="ai @alran/open-responses" />
 
 Use the same `AI_GATEWAY_API_KEY` with Gateway's full `POST` endpoint URL:
 
 ```ts
-import { generateText } from 'ai';
-import { createOpenResponses } from '@ai-sdk/open-responses';
+import { generateText } from '@alran/sdk';
+import { createOpenResponses } from '@alran/open-responses';
 
 const gatewayResponses = createOpenResponses({
   name: 'gateway',
@@ -64,11 +64,11 @@ console.log(text);
 
 This calls Gateway's hosted endpoint using a catalog model ID. Gateway does not proxy an arbitrary `OPEN_RESPONSES_URL` or connect to your local LM Studio server.
 
-## Using `@ai-sdk/open-responses`
+## Using `@alran/open-responses`
 
-For direct access to Open Responses, install `ai` and `@ai-sdk/open-responses`:
+For direct access to Open Responses, install `ai` and `@alran/open-responses`:
 
-<InstallPackages packages="ai @ai-sdk/open-responses" />
+<InstallPackages packages="ai @alran/open-responses" />
 
 Set the URL of your Open Responses endpoint:
 
@@ -81,22 +81,22 @@ If your endpoint requires authentication, also set `OPEN_RESPONSES_API_KEY`; the
 Use the direct provider for a self-hosted or third-party Open Responses endpoint. The Gateway example uses a hosted OpenAI model; the direct example needs a model ID available on your endpoint.
 
 <Note>
-  The following sections document the direct `@ai-sdk/open-responses` provider,
+  The following sections document the direct `@alran/open-responses` provider,
   including its model factories and settings. Gateway model and feature
   availability can differ.
 </Note>
 
-Use `@ai-sdk/open-responses` for third-party or self-hosted endpoints that
+Use `@alran/open-responses` for third-party or self-hosted endpoints that
 implement this protocol, such as LM Studio. If you call OpenAI directly and
 need OpenAI-specific provider options or built-in tools, use the
-[`@ai-sdk/openai` provider](/providers/ai-sdk-providers/openai) instead.
+[`@alran/openai` provider](/providers/ai-sdk-providers/openai) instead.
 
 ## Provider Instance
 
 Create an Open Responses provider instance using `createOpenResponses`:
 
 ```ts
-import { createOpenResponses } from '@ai-sdk/open-responses';
+import { createOpenResponses } from '@alran/open-responses';
 
 const openResponses = createOpenResponses({
   name: 'lmstudio',
@@ -177,7 +177,7 @@ You can use the following optional settings to customize the Open Responses prov
 For a local LM Studio server that does not require authentication:
 
 ```ts
-import { createOpenResponses } from '@ai-sdk/open-responses';
+import { createOpenResponses } from '@alran/open-responses';
 
 const lmstudio = createOpenResponses({
   name: 'lmstudio',
@@ -188,7 +188,7 @@ const lmstudio = createOpenResponses({
 For the OpenAI Responses API:
 
 ```ts
-import { createOpenResponses } from '@ai-sdk/open-responses';
+import { createOpenResponses } from '@alran/open-responses';
 
 const openAIResponses = createOpenResponses({
   name: 'openai',
@@ -217,8 +217,8 @@ and they support structured data generation with [`Output`](/docs/reference/ai-s
 ### Generate Text
 
 ```ts
-import { createOpenResponses } from '@ai-sdk/open-responses';
-import { generateText } from 'ai';
+import { createOpenResponses } from '@alran/open-responses';
+import { generateText } from '@alran/sdk';
 
 const openResponses = createOpenResponses({
   name: 'lmstudio',
@@ -236,8 +236,8 @@ console.log(text);
 ### Stream Text
 
 ```ts
-import { createOpenResponses } from '@ai-sdk/open-responses';
-import { streamText } from 'ai';
+import { createOpenResponses } from '@alran/open-responses';
+import { streamText } from '@alran/sdk';
 
 const openResponses = createOpenResponses({
   name: 'lmstudio',
@@ -268,8 +268,8 @@ The provider also supports `reasoningEffort` and `reasoningSummary` through
 import {
   createOpenResponses,
   type OpenResponsesLanguageModelOptions,
-} from '@ai-sdk/open-responses';
-import { generateText } from 'ai';
+} from '@alran/open-responses';
+import { generateText } from '@alran/sdk';
 
 const lmstudio = createOpenResponses({
   name: 'lmstudio',
@@ -310,7 +310,7 @@ string inputs, optionally constrained by a regex or Lark grammar. These tools
 execute in your application:
 
 ```ts
-import { generateText, isStepCount } from 'ai';
+import { generateText, isStepCount } from '@alran/sdk';
 
 const result = await generateText({
   model: openResponses('your-model-id'),
@@ -345,9 +345,9 @@ sent as `input_file` parts.
 You can provide a file as inline data:
 
 ```ts
-import { createOpenResponses } from '@ai-sdk/open-responses';
+import { createOpenResponses } from '@alran/open-responses';
 import { readFileSync } from 'node:fs';
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const openResponses = createOpenResponses({
   name: 'lmstudio',
@@ -400,8 +400,8 @@ namespace in `id` must match the namespace in every registered wire type.
 import {
   createOpenResponses,
   type Experimental_OpenResponsesExtension,
-} from '@ai-sdk/open-responses';
-import { generateText, tool } from 'ai';
+} from '@alran/open-responses';
+import { generateText, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const documentSearchExtension: Experimental_OpenResponsesExtension = {
@@ -465,7 +465,7 @@ discriminators, such as `web_search`, `web_search_call`, or
 types. Register each exact value through the dedicated bare fields to opt in:
 
 ```ts
-import type { Experimental_OpenResponsesBareExtension } from '@ai-sdk/open-responses';
+import type { Experimental_OpenResponsesBareExtension } from '@alran/open-responses';
 
 const webSearchExtension: Experimental_OpenResponsesBareExtension = {
   id: 'acme.web_search',

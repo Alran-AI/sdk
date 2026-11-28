@@ -10,7 +10,7 @@ import {
   type FilesV4UploadFileCallOptions,
   type FilesV4UploadFileResult,
   type SharedV4ProviderReference,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   type Resolvable,
   resolve,
@@ -27,7 +27,7 @@ import {
   type FetchFunction,
   type InferSchema,
   type MultipartStreamPart,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { openaiFailedResponseHandler } from '../openai-error';
 import {
   openaiFileDeleteResponseSchema,

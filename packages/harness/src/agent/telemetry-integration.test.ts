@@ -1,11 +1,11 @@
-import { OpenTelemetry } from '@ai-sdk/otel';
+import { OpenTelemetry } from '@alran/otel';
 import {
   BasicTracerProvider,
   InMemorySpanExporter,
   SimpleSpanProcessor,
 } from '@opentelemetry/sdk-trace-base';
-import { tool } from '@ai-sdk/provider-utils';
-import { registerTelemetry, type Telemetry } from 'ai';
+import { tool } from '@alran/provider-utils';
+import { registerTelemetry, type Telemetry } from '@alran/sdk';
 import { describe, expect, test } from 'vitest';
 import { z } from 'zod/v4';
 import type {

@@ -5,7 +5,7 @@
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/react
+npm i ai @alran/react
 ```
 
 ## Usage
@@ -13,8 +13,8 @@ npm i ai @ai-sdk/react
 ```tsx
 'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 import { useState } from 'react';
 
 export default function Page() {

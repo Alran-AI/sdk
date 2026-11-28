@@ -15,7 +15,7 @@ You can use the `onEnd` callback to record token usage.
 It is called when the stream is finished.
 
 ```ts file='index.ts' highlight={"16-18"}
-import { streamText, Output } from 'ai';
+import { streamText, Output } from '@alran/sdk';
 import { z } from 'zod';
 
 const result = streamText({
@@ -49,7 +49,7 @@ called.
 The `streamText` result contains a `usage` promise that resolves to the total token usage.
 
 ```ts file='index.ts' highlight={"29,32"}
-import { streamText, Output, LanguageModelUsage } from 'ai';
+import { streamText, Output, LanguageModelUsage } from '@alran/sdk';
 import { z } from 'zod';
 
 const result = streamText({

@@ -5,8 +5,8 @@ import type {
   LanguageModelV4StreamPart,
   LanguageModelV4ToolCallPart,
   LanguageModelV4ToolResultPart,
-} from '@ai-sdk/provider';
-import type { MaybePromiseLike } from '@ai-sdk/provider-utils';
+} from '@alran/provider';
+import type { MaybePromiseLike } from '@alran/provider-utils';
 
 export type OpenResponsesNamespacedType = `${string}:${string}`;
 

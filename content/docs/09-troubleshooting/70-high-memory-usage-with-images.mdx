@@ -26,8 +26,8 @@ For example, processing 100 images of 500KB each would include ~50MB+ of request
 Use the `include` option to disable inclusion of request messages and/or request and response bodies:
 
 ```ts
-import { generateText } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 const result = await generateText({
   model: openai('gpt-6-astra'),
@@ -75,8 +75,8 @@ When you disable body inclusion:
 ## Example: Processing multiple images
 
 ```ts
-import { generateText } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 const imageUrls = [
   /* array of image URLs */

@@ -6,7 +6,7 @@ description: Identify a decision question type that a model does not support.
 # AI_DecisionUnsupportedQuestionTypeError
 
 This experimental error identifies a question whose type is unsupported by a
-decision model. It is exported from `ai` and `@ai-sdk/provider` as
+decision model. It is exported from `ai` and `@alran/provider` as
 `Experimental_DecisionUnsupportedQuestionTypeError`.
 
 ## Properties
@@ -23,7 +23,7 @@ decision model. It is exported from `ai` and `@ai-sdk/provider` as
 Use the marker-based `isInstance` check, which works across package copies:
 
 ```typescript
-import { Experimental_DecisionUnsupportedQuestionTypeError as DecisionUnsupportedQuestionTypeError } from 'ai';
+import { Experimental_DecisionUnsupportedQuestionTypeError as DecisionUnsupportedQuestionTypeError } from '@alran/sdk';
 
 if (DecisionUnsupportedQuestionTypeError.isInstance(error)) {
   console.log(error.questionId, error.questionType, error.modelId);

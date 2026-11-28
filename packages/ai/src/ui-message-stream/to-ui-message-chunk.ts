@@ -2,7 +2,7 @@ import {
   convertUint8ArrayToBase64,
   type ToolSet,
   type UserModelMessage,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { TextStreamPart } from '../generate-text/stream-text-result';
 import { getToolCallInputSchemaInput } from '../generate-text/tool-call';
 import { convertDataContentToBase64String } from '../prompt/data-content';

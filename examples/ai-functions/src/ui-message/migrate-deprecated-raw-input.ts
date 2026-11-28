@@ -1,4 +1,8 @@
-import { convertToModelMessages, isToolUIPart, type UIMessage } from 'ai';
+import {
+  convertToModelMessages,
+  isToolUIPart,
+  type UIMessage,
+} from '@alran/sdk';
 
 type MessagePart = UIMessage['parts'][number];
 

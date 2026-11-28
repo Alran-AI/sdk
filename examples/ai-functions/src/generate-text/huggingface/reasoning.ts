@@ -1,9 +1,9 @@
-import { huggingFace } from '@ai-sdk/huggingface';
+import { huggingFace } from '@alran/huggingface';
 import {
   extractReasoningMiddleware,
   generateText,
   wrapLanguageModel,
-} from 'ai';
+} from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

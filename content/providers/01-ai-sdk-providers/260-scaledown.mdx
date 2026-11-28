@@ -15,13 +15,13 @@ text fields and lists through its [Extract API](https://docs.scaledown.ai/api-re
 Install the provider:
 
 ```sh
-pnpm add @ai-sdk/scaledown
+pnpm add @alran/scaledown
 ```
 
 Set the `SCALEDOWN_API_KEY` environment variable, or configure an instance:
 
 ```ts
-import { createScaleDown } from '@ai-sdk/scaledown';
+import { createScaleDown } from '@alran/scaledown';
 
 const scaledown = createScaleDown({ apiKey: 'your-api-key' });
 ```
@@ -32,8 +32,8 @@ const scaledown = createScaleDown({ apiKey: 'your-api-key' });
 ## Decision Models
 
 ```ts
-import { scaledown } from '@ai-sdk/scaledown';
-import { experimental_decide } from 'ai';
+import { scaledown } from '@alran/scaledown';
+import { experimental_decide } from '@alran/sdk';
 
 const result = await experimental_decide({
   model: scaledown.decisionModel('classify-1'),
@@ -108,8 +108,8 @@ available through ScaleDown's separate `/classify` API.
 Use `experimental_extract` with `scaledown.extractionModel`:
 
 ```ts
-import { scaledown } from '@ai-sdk/scaledown';
-import { experimental_extract } from 'ai';
+import { scaledown } from '@alran/scaledown';
+import { experimental_extract } from '@alran/sdk';
 
 const result = await experimental_extract({
   model: scaledown.extractionModel('extract-1'),

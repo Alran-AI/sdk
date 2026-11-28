@@ -1,5 +1,5 @@
-import { deepSeek } from '@ai-sdk/deepseek';
-import { generateText } from 'ai';
+import { deepSeek } from '@alran/deepseek';
+import { generateText } from '@alran/sdk';
 import { print } from '../../lib/print';
 import { run } from '../../lib/run';
 

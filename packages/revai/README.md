@@ -8,7 +8,7 @@ contains language model support for the Rev.ai transcription API.
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/revai
+npm i ai @alran/revai
 ```
 
 ## Skill for Coding Agents
@@ -22,13 +22,13 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { revai } from '@ai-sdk/revai';
-import { transcribe } from 'ai';
+import { revai } from '@alran/revai';
+import { transcribe } from '@alran/sdk';
 
 const { text } = await transcribe({
   model: revai.transcription('machine'),
   audio: new URL(
-    'https://github.com/vercel/ai/raw/refs/heads/main/examples/ai-functions/data/galileo.mp3',
+    'https://github.com/Alran-AI/sdk/raw/refs/heads/main/examples/ai-functions/data/galileo.mp3',
   ),
 });
 ```

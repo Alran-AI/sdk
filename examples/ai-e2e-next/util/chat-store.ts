@@ -1,4 +1,4 @@
-import { generateId, type UIMessage } from 'ai';
+import { generateId, type UIMessage } from '@alran/sdk';
 import { existsSync, mkdirSync, writeFileSync } from 'fs';
 import { readFile, writeFile } from 'fs/promises';
 import path from 'path';

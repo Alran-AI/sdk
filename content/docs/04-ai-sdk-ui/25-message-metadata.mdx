@@ -20,7 +20,7 @@ Here's a simple example of using message metadata to track timestamps and model 
 First, define your metadata type for type safety:
 
 ```tsx filename="app/types.ts"
-import { UIMessage } from 'ai';
+import { UIMessage } from '@alran/sdk';
 import { z } from 'zod';
 
 // Define your metadata schema
@@ -46,7 +46,7 @@ import {
   createUIMessageStreamResponse,
   streamText,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 __PROVIDER_IMPORT__;
 import type { MyUIMessage } from '@/types';
 
@@ -95,8 +95,8 @@ Access metadata through the `message.metadata` property:
 ```tsx filename="app/page.tsx" highlight="8,20-23,33-36"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 import type { MyUIMessage } from '@/types';
 
 export default function Chat() {

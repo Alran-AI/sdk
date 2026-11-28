@@ -1,8 +1,8 @@
 import {
   deepSeek,
   type DeepSeekLanguageModelChatOptions,
-} from '@ai-sdk/deepseek';
-import { generateText } from 'ai';
+} from '@alran/deepseek';
+import { generateText } from '@alran/sdk';
 import { print } from '../../lib/print';
 import { run } from '../../lib/run';
 

@@ -2,8 +2,8 @@ import {
   createProviderDefinedToolFactoryWithOutputSchema,
   lazySchema,
   zodSchema,
-} from '@ai-sdk/provider-utils';
-import type { SharedV4ProviderReference } from '@ai-sdk/provider';
+} from '@alran/provider-utils';
+import type { SharedV4ProviderReference } from '@alran/provider';
 import { z } from 'zod/v4';
 import { redactOpenAIToolArgs } from '../redact-openai-tool-credentials';
 

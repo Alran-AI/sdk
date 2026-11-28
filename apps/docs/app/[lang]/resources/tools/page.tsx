@@ -88,7 +88,7 @@ const ToolsPage = () => (
           </Link>
           <Link
             className="inline-flex items-center justify-center gap-2 rounded-lg border border-gray-alpha-400 bg-background-100 px-4 py-2 font-medium text-gray-1000 transition-colors hover:border-gray-500"
-            href="https://github.com/vercel/ai/blob/main/content/tools-registry/registry.ts"
+            href="https://github.com/Alran-AI/sdk/blob/main/content/tools-registry/registry.ts"
             rel="noopener noreferrer"
             target="_blank"
           >

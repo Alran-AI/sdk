@@ -7,7 +7,7 @@
 #### text prompt
 
 ```ts
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: 'openai/gpt-5',
@@ -20,7 +20,7 @@ const text = result.text; // access generated text
 #### Specifying the maximum number of tokens to generate
 
 ```ts
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: 'openai/gpt-5',
@@ -34,7 +34,7 @@ const result = await generateText({
 #### text prompt and text stream
 
 ```ts
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 
 const result = streamText({
   model: 'openai/gpt-5',
@@ -47,7 +47,7 @@ const textStream = result.textStream; // access text stream
 #### Specifying the maximum number of tokens to generate
 
 ```ts
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 
 const result = await streamText({
   model: 'openai/gpt-5',

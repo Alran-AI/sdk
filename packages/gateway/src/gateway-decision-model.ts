@@ -1,7 +1,7 @@
 import type {
   Experimental_DecisionModelV4 as DecisionModelV4,
   SharedV4ProviderMetadata,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   combineHeaders,
   createJsonErrorResponseHandler,
@@ -13,7 +13,7 @@ import {
   resolve,
   zodSchema,
   type Resolvable,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from './zod';
 import { asGatewayError } from './errors';
 import { parseAuthMethod } from './errors/parse-auth-method';

@@ -1,4 +1,4 @@
-import { DelayedPromise } from '@ai-sdk/provider-utils';
+import { DelayedPromise } from '@alran/provider-utils';
 import { describe, expect, it, vi } from 'vitest';
 import { InvalidArgumentError } from '../error/invalid-argument-error';
 import {

@@ -1,4 +1,4 @@
-import { createJustBashSandbox } from '@ai-sdk/sandbox-just-bash';
+import { createJustBashSandbox } from '@alran/sandbox-just-bash';
 import { describe, expect, it, vi } from 'vitest';
 import { createPiPathMapper } from './pi-paths';
 import { executePiSandboxRead } from './pi-read-operations';

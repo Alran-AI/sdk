@@ -4,7 +4,7 @@
 
 A failed tool call produces an error text in two places:
 
-1. **The model.** In a multi-step `generateText` or `streamText` call, the SDK sends the model a tool result that contains `getErrorMessage(error)` from `@ai-sdk/provider` (`createToolModelOutput` with `errorMode: 'text'` in `packages/ai/src/prompt/create-tool-model-output.ts`). For an `Error`, this is `error.toString()`, for example `Error: weather backend timeout`. Invalid tool calls get a tool result with the same kind of text (`packages/ai/src/generate-text/stream-language-model-call.ts`).
+1. **The model.** In a multi-step `generateText` or `streamText` call, the SDK sends the model a tool result that contains `getErrorMessage(error)` from `@alran/provider` (`createToolModelOutput` with `errorMode: 'text'` in `packages/ai/src/prompt/create-tool-model-output.ts`). For an `Error`, this is `error.toString()`, for example `Error: weather backend timeout`. Invalid tool calls get a tool result with the same kind of text (`packages/ai/src/generate-text/stream-language-model-call.ts`).
 2. **The UI message.** `toUIMessageStream` and `toUIMessageChunk` (`packages/ai/src/ui-message-stream/`) convert the failure into a `tool-output-error` or `tool-input-error` chunk. Its `errorText` becomes the `errorText` of the tool part in the UI message.
 
 UI messages are the display state of a chat and also the source of the next request: `convertToModelMessages` (`packages/ai/src/ui/convert-to-model-messages.ts`) turns `errorText` back into the tool result that is sent to the model.
@@ -44,7 +44,7 @@ The decision in detail:
 - Stream errors (`error` chunks) never reach the model. They keep going through `onError` and stay masked by default.
 - Tool execution errors with `providerExecuted: true` are unchanged: they bypass `onError`. Invalid tool calls of provider-executed tools are unchanged as well: they always use `onError`, because the SDK does not send the model a tool result for them.
 - When `getErrorMessage` cannot serialize the error, the model did not receive an error text either. `errorText` is then the result of `onError`.
-- The `error` of a `tool-error` stream part is the error that the model received. A package that sends the model a different error than the one it reports to the application puts the model's error into the stream part. `@ai-sdk/harness` does this for a failed tool context validation of a host tool: the runtime receives a fixed message, the stream part carries an error with that message, and the detailed validation error, which includes the context value, stays in host-only callbacks such as `onToolExecutionEnd`. It also does this when a host tool throws a value that is not an `Error` or a string: the runtime receives `String(value)`, and the stream part carries that text, not the value.
+- The `error` of a `tool-error` stream part is the error that the model received. A package that sends the model a different error than the one it reports to the application puts the model's error into the stream part. `@alran/harness` does this for a failed tool context validation of a host tool: the runtime receives a fixed message, the stream part carries an error with that message, and the detailed validation error, which includes the context value, stays in host-only callbacks such as `onToolExecutionEnd`. It also does this when a host tool throws a value that is not an `Error` or a string: the runtime receives `String(value)`, and the stream part carries that text, not the value.
 - Redaction belongs before the model receives the error. An application that must keep details away from the model and the client catches the error in the tool's `execute` function and throws an error with a safe message.
 
 Non-goals:
@@ -53,7 +53,7 @@ Non-goals:
 - No new hook that maps a tool error before the model receives it.
 - No default `drop_block` and no other provider-specific recovery.
 - No repair of chats that were stored with a redacted error text.
-- No change to `@ai-sdk/workflow`, which builds its UI chunks in `packages/workflow/src/to-ui-message-chunk.ts`.
+- No change to `@alran/workflow`, which builds its UI chunks in `packages/workflow/src/to-ui-message-chunk.ts`.
 
 ## Alternatives Considered
 

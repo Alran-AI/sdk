@@ -1,4 +1,4 @@
-import type { GeneratedFile } from 'ai';
+import type { GeneratedFile } from '@alran/sdk';
 import fs from 'node:fs';
 import imageType from 'image-type';
 import path from 'node:path';

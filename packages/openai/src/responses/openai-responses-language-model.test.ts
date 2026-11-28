@@ -6,15 +6,15 @@ import {
   type LanguageModelV4ProviderTool,
   type LanguageModelV4Prompt,
   type LanguageModelV4StreamPart,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   convertReadableStreamToArray,
   mockId,
-} from '@ai-sdk/provider-utils/test';
+} from '@alran/provider-utils/test';
 import {
   createTestServer,
   TestResponseController,
-} from '@ai-sdk/test-server/with-vitest';
+} from '@alran/test-server/with-vitest';
 import fs from 'node:fs';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { OpenAIResponsesLanguageModel } from './openai-responses-language-model';
@@ -8498,7 +8498,7 @@ describe('OpenAIResponsesLanguageModel', () => {
         message:
           'Received a Chat Completions stream while using the OpenAI Responses API. ' +
           "The default OpenAI provider model uses the Responses API. If your custom baseURL targets a Chat Completions-compatible endpoint, use openai.chat('model-id') or createOpenAI(...).chat('model-id') instead. " +
-          'You can also use @ai-sdk/openai-compatible for OpenAI-compatible providers.',
+          'You can also use @alran/openai-compatible for OpenAI-compatible providers.',
         responseBody:
           '{"choices":[],"created":0,"id":"","model":"","object":"","prompt_filter_results":[{"prompt_index":0,"content_filter_results":{}}]}',
       });

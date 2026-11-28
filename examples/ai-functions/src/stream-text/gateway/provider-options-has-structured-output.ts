@@ -1,5 +1,5 @@
-import type { GatewayProviderOptions } from '@ai-sdk/gateway';
-import { Output, streamText } from 'ai';
+import type { GatewayProviderOptions } from '@alran/gateway';
+import { Output, streamText } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

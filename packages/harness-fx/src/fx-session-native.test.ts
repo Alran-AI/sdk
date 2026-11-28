@@ -3,9 +3,9 @@ import { describe, expect, it, vi } from 'vitest';
 import {
   secureJsonParse,
   type Experimental_SandboxSession as SandboxSession,
-} from '@ai-sdk/provider-utils';
-import type { HarnessV1StreamPart } from '@ai-sdk/harness';
-import { HarnessAgent } from '@ai-sdk/harness/agent';
+} from '@alran/provider-utils';
+import type { HarnessV1StreamPart } from '@alran/harness';
+import { HarnessAgent } from '@alran/harness/agent';
 import { z } from 'zod/v4';
 import { createFx } from './fx-harness';
 import { createFxRuntime } from './fx-runtime';

@@ -1,6 +1,6 @@
-import { createXai } from '@ai-sdk/xai';
-import { APICallError } from '@ai-sdk/provider';
-import { generateSpeech } from 'ai';
+import { createXai } from '@alran/xai';
+import { APICallError } from '@alran/provider';
+import { generateSpeech } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 /**

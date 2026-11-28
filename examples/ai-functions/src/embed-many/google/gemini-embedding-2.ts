@@ -1,5 +1,5 @@
-import { google } from '@ai-sdk/google';
-import { embedMany } from 'ai';
+import { google } from '@alran/google';
+import { embedMany } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

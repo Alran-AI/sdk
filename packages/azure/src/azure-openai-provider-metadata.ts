@@ -3,7 +3,7 @@ import type {
   ResponsesReasoningProviderMetadata,
   ResponsesSourceDocumentProviderMetadata,
   ResponsesTextProviderMetadata,
-} from '@ai-sdk/openai/internal';
+} from '@alran/openai/internal';
 
 export type AzureResponsesProviderMetadata = {
   azure: ResponsesProviderMetadata;

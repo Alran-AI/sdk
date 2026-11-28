@@ -1,6 +1,6 @@
 import type { OpenTelemetryIdGenerator } from './durable-span-ids';
 import type { Attributes, Tracer } from '@opentelemetry/api';
-import type { TelemetryOptions } from 'ai';
+import type { TelemetryOptions } from '@alran/sdk';
 import {
   selectAttributes,
   type AttributeSpec,

@@ -3,8 +3,8 @@ import {
   type OpenaiResponsesProviderMetadata,
   type OpenAILanguageModelResponsesOptions,
   type OpenAIToolOptions,
-} from '@ai-sdk/openai';
-import { generateText, tool } from 'ai';
+} from '@alran/openai';
+import { generateText, tool } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

@@ -1,7 +1,7 @@
 // @ts-nocheck
-import { generateText } from 'ai';
-import { createCohere } from '@ai-sdk/cohere';
-import { generateId } from 'ai';
+import { generateText } from '@alran/sdk';
+import { createCohere } from '@alran/cohere';
+import { generateId } from '@alran/sdk';
 import 'dotenv/config';
 
 async function main() {

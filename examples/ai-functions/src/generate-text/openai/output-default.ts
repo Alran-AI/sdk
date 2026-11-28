@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { generateText, isStepCount } from 'ai';
+import { openai } from '@alran/openai';
+import { generateText, isStepCount } from '@alran/sdk';
 import { print } from '../../lib/print';
 import { run } from '../../lib/run';
 import { weatherTool } from '../../tools/weather-tool';

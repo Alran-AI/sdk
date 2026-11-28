@@ -3,7 +3,7 @@ import {
   callCompletionApi,
   DefaultChatTransport,
   UIMessageStreamError,
-} from 'ai';
+} from '@alran/sdk';
 import { run } from '../../lib/run';
 
 async function main() {

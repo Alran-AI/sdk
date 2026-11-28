@@ -1,10 +1,10 @@
 import { readFileSync } from 'node:fs';
-import { APICallError, InvalidArgumentError } from '@ai-sdk/provider';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import { APICallError, InvalidArgumentError } from '@alran/provider';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import {
   WORKFLOW_SERIALIZE,
   WORKFLOW_DESERIALIZE,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { createTypeSafeAi } from './typesafe-ai-provider';
 import { DecisionTypeSafeAiModel } from './typesafe-ai-decision-model';

@@ -1,16 +1,16 @@
-import { openai } from '@ai-sdk/openai';
-import { generateText, isStepCount } from 'ai';
+import { openai } from '@alran/openai';
+import { generateText, isStepCount } from '@alran/sdk';
 
 /**
- * @deprecated Use the `@ai-sdk/mcp` package instead.
+ * @deprecated Use the `@alran/mcp` package instead.
  *
-import { experimental_createMCPClient, auth } from 'ai';
+import { experimental_createMCPClient, auth } from '@alran/sdk';
 import type {
   OAuthClientProvider,
   OAuthClientInformation,
   OAuthClientMetadata,
   OAuthTokens,
-} from 'ai';
+} from '@alran/sdk';
 */
 
 import {
@@ -20,7 +20,7 @@ import {
   type OAuthClientInformation,
   type OAuthClientMetadata,
   type OAuthTokens,
-} from '@ai-sdk/mcp';
+} from '@alran/mcp';
 import 'dotenv/config';
 import { createGuardedFetch } from 'guarded-fetch';
 import { createServer } from 'node:http';

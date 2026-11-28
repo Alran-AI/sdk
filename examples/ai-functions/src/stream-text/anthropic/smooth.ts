@@ -1,5 +1,5 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { smoothStream, streamText } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { smoothStream, streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

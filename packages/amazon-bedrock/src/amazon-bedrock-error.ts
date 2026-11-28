@@ -2,7 +2,7 @@ import {
   lazySchema,
   zodSchema,
   createJsonErrorResponseHandler,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 
 export const AmazonBedrockErrorSchema = lazySchema(() =>

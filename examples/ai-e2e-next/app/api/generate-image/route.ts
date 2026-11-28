@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { generateImage } from 'ai';
+import { openai } from '@alran/openai';
+import { generateImage } from '@alran/sdk';
 
 // Allow responses up to 60 seconds
 export const maxDuration = 60;

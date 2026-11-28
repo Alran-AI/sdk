@@ -4,11 +4,11 @@ import {
   type ImageModelV4,
   type LanguageModelV4,
   type ProviderV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   createOpenResponses,
   type OpenResponsesProviderSettings,
-} from '@ai-sdk/open-responses';
+} from '@alran/open-responses';
 import {
   resolveWith,
   type Resolvable,
@@ -17,7 +17,7 @@ import {
   withoutTrailingSlash,
   withUserAgentSuffix,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   getQuiverAIResponseErrorMetadata,
   quiveraiFailedResponseHandler,

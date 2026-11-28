@@ -1,5 +1,5 @@
-import { gladia, type GladiaTranscriptionModelOptions } from '@ai-sdk/gladia';
-import { transcribe } from 'ai';
+import { gladia, type GladiaTranscriptionModelOptions } from '@alran/gladia';
+import { transcribe } from '@alran/sdk';
 import { readFile } from 'node:fs/promises';
 import { run } from '../../lib/run';
 

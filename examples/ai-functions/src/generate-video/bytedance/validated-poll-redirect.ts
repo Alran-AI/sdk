@@ -1,5 +1,8 @@
-import { createByteDance } from '@ai-sdk/bytedance';
-import { DownloadError, experimental_generateVideo as generateVideo } from 'ai';
+import { createByteDance } from '@alran/bytedance';
+import {
+  DownloadError,
+  experimental_generateVideo as generateVideo,
+} from '@alran/sdk';
 import { run } from '../../lib/run';
 
 const baseURL = 'http://localhost:3000/api/v3';

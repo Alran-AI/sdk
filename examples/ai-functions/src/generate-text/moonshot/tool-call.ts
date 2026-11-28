@@ -1,5 +1,5 @@
-import { moonshotai } from '@ai-sdk/moonshotai';
-import { generateText, isStepCount } from 'ai';
+import { moonshotai } from '@alran/moonshotai';
+import { generateText, isStepCount } from '@alran/sdk';
 import { run } from '../../lib/run';
 import { weatherTool } from '../../tools/weather-tool';
 

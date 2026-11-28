@@ -1,9 +1,9 @@
 import {
   createTestServer,
   TestResponseController,
-} from '@ai-sdk/test-server/with-vitest';
+} from '@alran/test-server/with-vitest';
 import { render } from '@testing-library/svelte';
-import type { UIMessageChunk } from 'ai';
+import type { UIMessageChunk } from '@alran/sdk';
 import { Completion } from './completion.svelte.js';
 import CompletionSynchronization from './tests/completion-synchronization.svelte';
 import { describe, it, expect, vi } from 'vitest';

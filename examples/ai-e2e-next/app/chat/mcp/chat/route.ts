@@ -1,4 +1,4 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import { StreamableHTTPClientTransport } from '@modelcontextprotocol/sdk/client/streamableHttp.js';
 import {
   convertToModelMessages,
@@ -6,8 +6,8 @@ import {
   isStepCount,
   streamText,
   toUIMessageStream,
-} from 'ai';
-import { createMCPClient } from '@ai-sdk/mcp';
+} from '@alran/sdk';
+import { createMCPClient } from '@alran/mcp';
 
 export async function POST(req: Request) {
   const requestUrl = new URL(req.url);

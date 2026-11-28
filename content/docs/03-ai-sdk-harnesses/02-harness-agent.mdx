@@ -13,17 +13,17 @@ results while a preconfigured harness powers these results.
 
 Install the core harness package, a harness adapter, and a sandbox adapter:
 
-<InstallPackages packages="@ai-sdk/harness @ai-sdk/harness-claude-code @ai-sdk/sandbox-vercel" />
+<InstallPackages packages="@alran/harness @alran/harness-claude-code @alran/sandbox-vercel" />
 
 Bridge-backed harnesses such as Claude Code and Codex require using a real network sandbox
-like `@ai-sdk/sandbox-vercel`. Host-runtime harnesses such as Pi can also run with
-`@ai-sdk/sandbox-just-bash` because they do not need a sandbox-exposed port.
+like `@alran/sandbox-vercel`. Host-runtime harnesses such as Pi can also run with
+`@alran/sandbox-just-bash` because they do not need a sandbox-exposed port.
 
 ## Create an Agent
 
 ```ts
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { claudeCode } from '@ai-sdk/harness-claude-code';
+import { HarnessAgent } from '@alran/harness/agent';
+import { claudeCode } from '@alran/harness-claude-code';
 
 export const agent = new HarnessAgent({
   harness: claudeCode,
@@ -38,7 +38,7 @@ Live state belongs to `HarnessAgentSession`.
 Create a sandbox session separately and pass it to `agent.createSession()`:
 
 ```ts
-import { createVercelNetworkSandboxSession } from '@ai-sdk/sandbox-vercel';
+import { createVercelNetworkSandboxSession } from '@alran/sandbox-vercel';
 
 const sandboxSession = await createVercelNetworkSandboxSession({
   runtime: 'node24',
@@ -211,8 +211,8 @@ the harness adapter, validates the completed response, and returns the parsed
 value through `result.output`.
 
 ```ts
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { Output } from 'ai';
+import { HarnessAgent } from '@alran/harness/agent';
+import { Output } from '@alran/sdk';
 import { z } from 'zod';
 
 const agent = new HarnessAgent({
@@ -320,8 +320,8 @@ Use `callOptionsSchema` and `prepareCall` to derive `model`, `skills`,
 call-options pattern as `ToolLoopAgent`:
 
 ```ts
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { tool } from 'ai';
+import { HarnessAgent } from '@alran/harness/agent';
+import { tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const getPolicy = tool({
@@ -510,7 +510,7 @@ terminal text-only step instead consumes the turn's `finish` event and finishes
 naturally.
 
 ```ts
-import { isStepCount } from 'ai';
+import { isStepCount } from '@alran/sdk';
 
 const steppedAgent = new HarnessAgent({
   harness: claudeCode,
@@ -608,9 +608,9 @@ spawn operation calls it, so a turn that only chats never starts the sandbox.
 For any other harness, `createSession()` calls it right away.
 
 ```ts
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { pi } from '@ai-sdk/harness-pi';
-import { createVercelNetworkSandboxSessionFromNativeSandbox } from '@ai-sdk/sandbox-vercel';
+import { HarnessAgent } from '@alran/harness/agent';
+import { pi } from '@alran/harness-pi';
+import { createVercelNetworkSandboxSessionFromNativeSandbox } from '@alran/sandbox-vercel';
 import { Sandbox } from '@vercel/sandbox';
 
 const agent = new HarnessAgent({ harness: pi });
@@ -667,7 +667,7 @@ recipe identities are sorted before hashing. `onSession` is not part of the
 template and runs separately on every acquired session.
 
 ```ts
-import { createHarnessSandboxTemplate } from '@ai-sdk/harness/agent';
+import { createHarnessSandboxTemplate } from '@alran/harness/agent';
 
 const template = await createHarnessSandboxTemplate({
   harnesses: [claudeCode, codex],
@@ -759,9 +759,9 @@ The agent does not create the sandbox and does not stop or destroy the
 caller-owned sandbox.
 
 ```ts
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { claudeCode } from '@ai-sdk/harness-claude-code';
-import { createVercelNetworkSandboxSessionFromNativeSandbox } from '@ai-sdk/sandbox-vercel';
+import { HarnessAgent } from '@alran/harness/agent';
+import { claudeCode } from '@alran/harness-claude-code';
+import { createVercelNetworkSandboxSessionFromNativeSandbox } from '@alran/sandbox-vercel';
 import { Sandbox } from '@vercel/sandbox';
 
 const sandbox = await Sandbox.create({
@@ -804,12 +804,12 @@ configure the bridge port and its externally reachable endpoint on the adapter
 because the basic session cannot resolve them.
 
 ```ts
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { createClaudeCode } from '@ai-sdk/harness-claude-code';
+import { HarnessAgent } from '@alran/harness/agent';
+import { createClaudeCode } from '@alran/harness-claude-code';
 import {
   createVercelNetworkSandboxSessionFromNativeSandbox,
   createVercelSandboxSessionFromNativeSandbox,
-} from '@ai-sdk/sandbox-vercel';
+} from '@alran/sandbox-vercel';
 import { Sandbox } from '@vercel/sandbox';
 
 const sandbox = await Sandbox.create({

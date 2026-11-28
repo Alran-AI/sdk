@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { createAgentUIStream, tool, ToolLoopAgent } from 'ai';
+import { openai } from '@alran/openai';
+import { createAgentUIStream, tool, ToolLoopAgent } from '@alran/sdk';
 import { z } from 'zod/v4';
 import { run } from '../../lib/run';
 

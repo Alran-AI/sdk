@@ -1,5 +1,5 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { isStepCount, streamText } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { isStepCount, streamText } from '@alran/sdk';
 import { weatherTool } from '../../tools/weather-tool';
 import { printFullStream } from '../../lib/print-full-stream';
 import { run } from '../../lib/run';

@@ -12,9 +12,9 @@ import {
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { promisify } from 'node:util';
-import { shellQuote } from '@ai-sdk/harness/utils';
-import type { Experimental_SandboxSession } from '@ai-sdk/provider-utils';
-import { createJustBashNetworkSandboxSession } from '@ai-sdk/sandbox-just-bash';
+import { shellQuote } from '@alran/harness/utils';
+import type { Experimental_SandboxSession } from '@alran/provider-utils';
+import { createJustBashNetworkSandboxSession } from '@alran/sandbox-just-bash';
 import { describe, expect, it, vi } from 'vitest';
 import { createPiPathMapper, type PiFileToolPathPolicy } from './pi-paths';
 import {

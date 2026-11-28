@@ -1,6 +1,6 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import { Sandbox } from '@vercel/sandbox';
-import { ToolLoopAgent, type InferAgentUIMessage } from 'ai';
+import { ToolLoopAgent, type InferAgentUIMessage } from '@alran/sdk';
 import { readFileSync } from 'fs';
 import { join } from 'path';
 

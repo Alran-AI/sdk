@@ -8,7 +8,7 @@ contains transcription model support for the Gladia transcription API.
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/gladia
+npm i ai @alran/gladia
 ```
 
 ## Skill for Coding Agents
@@ -22,13 +22,13 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { gladia } from '@ai-sdk/gladia';
-import { transcribe } from 'ai';
+import { gladia } from '@alran/gladia';
+import { transcribe } from '@alran/sdk';
 
 const { text } = await transcribe({
   model: gladia.transcription(),
   audio: new URL(
-    'https://github.com/vercel/ai/raw/refs/heads/main/examples/ai-functions/data/galileo.mp3',
+    'https://github.com/Alran-AI/sdk/raw/refs/heads/main/examples/ai-functions/data/galileo.mp3',
   ),
 });
 ```

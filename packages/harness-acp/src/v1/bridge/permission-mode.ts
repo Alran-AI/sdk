@@ -1,5 +1,5 @@
-import type { HarnessV1PermissionMode } from '@ai-sdk/harness';
-import { HarnessBridgeCapabilityUnsupportedError } from '@ai-sdk/harness/bridge';
+import type { HarnessV1PermissionMode } from '@alran/harness';
+import { HarnessBridgeCapabilityUnsupportedError } from '@alran/harness/bridge';
 import * as acp from '@agentclientprotocol/sdk';
 import type {
   ACPPermissionModeMapping,

@@ -1,10 +1,10 @@
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 import {
   openai,
   type OpenAILanguageModelResponsesOptions,
   type OpenaiResponsesReasoningProviderMetadata,
-} from '@ai-sdk/openai';
+} from '@alran/openai';
 run(async () => {
   const result = streamText({
     model: openai('gpt-6-astra'),

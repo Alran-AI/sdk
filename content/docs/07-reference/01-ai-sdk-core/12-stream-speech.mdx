@@ -13,8 +13,8 @@ Streams speech audio from text, or from an array or stream of text deltas and
 text parts, using a speech model with streaming support.
 
 ```ts
-import { experimental_streamSpeech as streamSpeech } from 'ai';
-import { elevenLabs } from '@ai-sdk/elevenlabs';
+import { experimental_streamSpeech as streamSpeech } from '@alran/sdk';
+import { elevenLabs } from '@alran/elevenlabs';
 
 const result = streamSpeech({
   model: elevenLabs.speech('eleven_flash_v2_5'),
@@ -29,7 +29,7 @@ for await (const chunk of result.audioStream) {
 ## Import
 
 <Snippet
-  text={`import { experimental_streamSpeech as streamSpeech } from "ai"`}
+  text={`import { experimental_streamSpeech as streamSpeech } from "@alran/sdk"`}
   prompt={false}
 />
 
@@ -186,7 +186,7 @@ for await (const chunk of result.audioStream) {
 ## Wire format (experimental)
 
 Streaming speech over WebSocket is serialized with the experimental
-speech-stream envelope defined in `@ai-sdk/provider-utils`
+speech-stream envelope defined in `@alran/provider-utils`
 (`experimental_parseSpeechStreamClientFrame`,
 `experimental_serializeSpeechStreamPart`, `experimental_parseSpeechStreamPart`):
 the client sends one `speech-stream.start` TEXT frame, input text as

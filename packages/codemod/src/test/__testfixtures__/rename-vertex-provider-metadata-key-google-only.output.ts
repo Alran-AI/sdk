@@ -1,7 +1,7 @@
 // @ts-nocheck
-// This file uses @ai-sdk/google (NOT vertex) - should NOT be transformed
-import { google } from '@ai-sdk/google';
-import { generateText } from 'ai';
+// This file uses @alran/google (NOT vertex) - should NOT be transformed
+import { google } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: google('gemini-2.5-flash'),
@@ -13,7 +13,7 @@ const result = await generateText({
   prompt: 'Hello',
 });
 
-// These should stay as 'google' since we're using @ai-sdk/google
+// These should stay as 'google' since we're using @alran/google
 console.log(result.providerMetadata?.google?.safetyRatings);
 const { google: metadata } = result.providerMetadata ?? {};
 

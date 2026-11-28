@@ -1,5 +1,5 @@
-import { typeSafeAi } from '@ai-sdk/typesafe-ai';
-import { experimental_decide, registerTelemetry } from 'ai';
+import { typeSafeAi } from '@alran/typesafe-ai';
+import { experimental_decide, registerTelemetry } from '@alran/sdk';
 import { run } from '../../lib/run';
 import { consoleTelemetry } from './console-telemetry';
 

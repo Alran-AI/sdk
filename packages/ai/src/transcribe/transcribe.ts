@@ -1,7 +1,7 @@
 import type {
   JSONObject,
   TranscriptionModelV4TimestampGranularity,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   createIdGenerator,
   detectMediaType,
@@ -9,7 +9,7 @@ import {
   isFullMediaType,
   withUserAgentSuffix,
   type ProviderOptions,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { NoTranscriptGeneratedError } from '../error/no-transcript-generated-error';
 import { logWarnings } from '../logger/log-warnings';
 import { resolveTranscriptionModel } from '../model/resolve-model';

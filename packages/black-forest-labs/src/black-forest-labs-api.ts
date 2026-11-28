@@ -1,7 +1,7 @@
 import {
   createJsonErrorResponseHandler,
   isSameOrigin,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 
 /**

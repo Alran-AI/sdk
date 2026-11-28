@@ -5,13 +5,13 @@ import type {
   ToolApprovalResponse,
   ToolResultPart,
   ToolSet,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type {
   OutputInterface as Output,
   StopCondition,
   StreamTextResult,
   TelemetryOptions,
-} from 'ai';
+} from '@alran/sdk';
 import type { HarnessAgentToolApprovalConfiguration } from './harness-agent-settings';
 import type {
   HarnessV1BuiltinToolFiltering,

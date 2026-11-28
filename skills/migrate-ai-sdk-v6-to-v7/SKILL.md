@@ -10,8 +10,8 @@ Use `content/docs/08-migration-guides/23-migration-guide-7-0.mdx` from the AI SD
 ## Migration Workflow
 
 1. Ensure the user has a clean backup or committed baseline before editing.
-2. Inspect `package.json` and lockfiles to identify installed `ai`, `@ai-sdk/*`, provider, UI, MCP, and telemetry packages.
-3. Upgrade AI SDK packages to latest versions, and add `@ai-sdk/otel` only if the project uses OpenTelemetry spans.
+2. Inspect `package.json` and lockfiles to identify installed `ai`, `@alran/*`, provider, UI, MCP, and telemetry packages.
+3. Upgrade AI SDK packages to latest versions, and add `@alran/otel` only if the project uses OpenTelemetry spans.
 4. Update runtime and module assumptions: Node.js must be `>=22`, and AI SDK packages are ESM-only. Replace `require()` imports with ESM imports and add `"type": "module"` or use `.mjs` where needed.
 5. Search for the v6 patterns below, migrate only the code that exists, then run typecheck and targeted tests.
 
@@ -49,7 +49,7 @@ Prefer behavior-preserving changes. When v7 changes semantics, decide whether th
 
 - `usage.cachedInputTokens` -> `usage.inputTokenDetails.cacheReadTokens`.
 - `usage.reasoningTokens` -> `usage.outputTokenDetails.reasoningTokens`.
-- OpenTelemetry moved out of `ai`; install `@ai-sdk/otel` and call `registerTelemetry(new OpenTelemetry(...))` at app startup.
+- OpenTelemetry moved out of `ai`; install `@alran/otel` and call `registerTelemetry(new OpenTelemetry(...))` at app startup.
 - Telemetry is enabled by default once an integration is registered. Remove redundant `isEnabled: true`; use `isEnabled: false` to opt out per call.
 - Move `experimental_telemetry.tracer` into the `OpenTelemetry` constructor.
 - `experimental_telemetry` -> `telemetry`.
@@ -99,8 +99,8 @@ The `streamText` result helper methods are deprecated. Replace result methods wi
 ## Package-Specific Checks
 
 - MCP: `MCPTransportConfig.redirect` now defaults to `'error'`. Only set `redirect: 'follow'` for trusted MCP servers that rely on redirects.
-- Vue: `@ai-sdk/vue` `Chat` class is deprecated. Prefer `useChat`, including getter/ref init for reactive chat inputs.
-- Anthropic and `@ai-sdk/google-vertex/anthropic`: `providerMetadata.anthropic.cacheCreationInputTokens` was removed. Use `usage.inputTokenDetails.cacheWriteTokens`; raw Anthropic usage remains at `finalStep.providerMetadata?.anthropic?.usage`.
+- Vue: `@alran/vue` `Chat` class is deprecated. Prefer `useChat`, including getter/ref init for reactive chat inputs.
+- Anthropic and `@alran/google-vertex/anthropic`: `providerMetadata.anthropic.cacheCreationInputTokens` was removed. Use `usage.inputTokenDetails.cacheWriteTokens`; raw Anthropic usage remains at `finalStep.providerMetadata?.anthropic?.usage`.
 - Google: rename `GoogleGenerativeAI*` types, classes, and functions to `Google*`, e.g. `createGoogleGenerativeAI` -> `createGoogle`. The `google` entry point is unchanged.
 
 ## Validation

@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { Provider, experimental_createProviderRegistry } from 'ai';
+import { Provider, experimental_createProviderRegistry } from '@alran/sdk';
 
 function createProvider(): Provider {
   return {

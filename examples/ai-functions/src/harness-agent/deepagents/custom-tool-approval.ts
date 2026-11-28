@@ -1,7 +1,7 @@
-import { HarnessAgent, type HarnessAgentSession } from '@ai-sdk/harness/agent';
+import { HarnessAgent, type HarnessAgentSession } from '@alran/harness/agent';
 import { createDeepAgents } from './_create';
-import { createVercelNetworkSandboxSession } from '@ai-sdk/sandbox-vercel';
-import { tool, type ToolApprovalRequestOutput } from 'ai';
+import { createVercelNetworkSandboxSession } from '@alran/sandbox-vercel';
+import { tool, type ToolApprovalRequestOutput } from '@alran/sdk';
 import { z } from 'zod';
 import { createToolApprovalResponseMessages } from '../../lib/harness-tool-approval';
 import { printFullStream } from '../../lib/print-full-stream';

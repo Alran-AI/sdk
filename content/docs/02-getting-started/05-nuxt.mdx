@@ -32,7 +32,7 @@ Navigate to the newly created directory:
 
 ### Install dependencies
 
-Install `ai` and `@ai-sdk/vue`. The Vercel AI Gateway provider ships with the `ai` package.
+Install `ai` and `@alran/vue`. The Vercel AI Gateway provider ships with the `ai` package.
 
 <Note>
   The AI SDK is designed to be a unified interface to interact with any large
@@ -41,7 +41,7 @@ Install `ai` and `@ai-sdk/vue`. The Vercel AI Gateway provider ships with the `a
   [building custom providers](/providers/community-providers/custom-providers)
   in the [providers](/providers) section.
 </Note>
-<InstallPackages packages="ai @ai-sdk/vue zod" />
+<InstallPackages packages="ai @alran/vue zod" />
 
 ### Configure Vercel AI Gateway API key
 
@@ -86,7 +86,7 @@ import {
   createGateway,
   createUIMessageStreamResponse,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 
 export default defineLazyEventHandler(async () => {
   const apiKey = useRuntimeConfig().aiGatewayApiKey;
@@ -131,12 +131,12 @@ model: __MODEL__;
 You can also explicitly import and use the gateway provider in two other equivalent ways:
 
 ```ts
-// Option 1: Import from 'ai' package (included by default)
-import { gateway } from 'ai';
+// Option 1: Import from '@alran/sdk' package (included by default)
+import { gateway } from '@alran/sdk';
 model: gateway('anthropic/claude-sonnet-5.5');
 
-// Option 2: Install and import from '@ai-sdk/gateway' package
-import { gateway } from '@ai-sdk/gateway';
+// Option 2: Install and import from '@alran/gateway' package
+import { gateway } from '@alran/gateway';
 model: gateway('anthropic/claude-sonnet-5.5');
 ```
 
@@ -144,10 +144,10 @@ model: gateway('anthropic/claude-sonnet-5.5');
 
 To use a different provider, install its package and create a provider instance. For example, to use OpenAI directly:
 
-<InstallPackages packages="@ai-sdk/openai" />
+<InstallPackages packages="@alran/openai" />
 
 ```ts
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 
 model: openai('gpt-6-astra');
 ```
@@ -160,7 +160,7 @@ Update your root page (`pages/index.vue`) with the following code to show a list
 
 ```typescript filename="pages/index.vue"
 <script setup lang="ts">
-import { useChat } from "@ai-sdk/vue";
+import { useChat } from "@alran/vue";
 import { ref } from "vue";
 
 const input = ref("");
@@ -237,7 +237,7 @@ import {
   tool,
   createUIMessageStreamResponse,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 import { z } from 'zod';
 
 export default defineLazyEventHandler(async () => {
@@ -305,7 +305,7 @@ To display the tool invocation in your UI, update your `pages/index.vue` file:
 
 ```typescript filename="pages/index.vue" highlight="24"
 <script setup lang="ts">
-import { useChat } from "@ai-sdk/vue";
+import { useChat } from "@alran/vue";
 import { ref } from "vue";
 
 const input = ref("");
@@ -362,7 +362,7 @@ import {
   isStepCount,
   createUIMessageStreamResponse,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 import { z } from 'zod';
 
 export default defineLazyEventHandler(async () => {
@@ -423,7 +423,7 @@ import {
   isStepCount,
   createUIMessageStreamResponse,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 import { z } from 'zod';
 
 export default defineLazyEventHandler(async () => {
@@ -486,7 +486,7 @@ Update your UI to handle the new temperature conversion tool by modifying the to
 
 ```typescript filename="pages/index.vue" highlight="24-29"
 <script setup lang="ts">
-import { useChat } from "@ai-sdk/vue";
+import { useChat } from "@alran/vue";
 import { ref } from "vue";
 
 const input = ref("");

@@ -1,12 +1,12 @@
 import {
   InvalidArgumentError,
   type ImageModelV4CallOptions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   WORKFLOW_DESERIALIZE,
   WORKFLOW_SERIALIZE,
-} from '@ai-sdk/provider-utils';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+} from '@alran/provider-utils';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { describe, expect, it } from 'vitest';
 import { TopazImageModel } from './topaz-image-model';
 

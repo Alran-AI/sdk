@@ -1,5 +1,5 @@
-import { createAnthropic } from '@ai-sdk/anthropic';
-import { generateText, isStepCount, type ModelMessage } from 'ai';
+import { createAnthropic } from '@alran/anthropic';
+import { generateText, isStepCount, type ModelMessage } from '@alran/sdk';
 import * as readline from 'node:readline/promises';
 import { run } from '../../lib/run';
 

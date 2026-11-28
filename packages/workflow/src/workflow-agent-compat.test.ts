@@ -10,7 +10,7 @@
  * - WorkflowAgent.stream() accepts `prompt` or `messages` and an optional writable.
  * - WorkflowAgent returns WorkflowAgentStreamResult (not StreamTextResult with consumeStream())
  */
-import type { LanguageModelV4StreamPart } from '@ai-sdk/provider';
+import type { LanguageModelV4StreamPart } from '@alran/provider';
 import {
   dynamicTool,
   tool,
@@ -18,8 +18,11 @@ import {
   type Experimental_LanguageModelStreamPart,
   type ToolSet,
   type UIMessageChunk,
-} from 'ai';
-import { MockLanguageModelV4, convertArrayToReadableStream } from 'ai/test';
+} from '@alran/sdk';
+import {
+  MockLanguageModelV4,
+  convertArrayToReadableStream,
+} from '@alran/sdk/test';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { z } from 'zod/v4';
 import { WorkflowAgent } from './workflow-agent.js';

@@ -1,9 +1,9 @@
-import { APICallError } from '@ai-sdk/provider';
+import { APICallError } from '@alran/provider';
 import {
   createProviderStreamError,
   type ParseResult,
   type ProviderStreamError,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 
 type StreamError = {
   message: string;

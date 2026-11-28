@@ -5,7 +5,7 @@ import { tsdownBaseConfig } from '@vercel/ai-tsdown-config';
 export default defineConfig(
   mergeConfig(tsdownBaseConfig, {
     // One graph keeps the public, internal, and test entrypoints on the same
-    // type declarations, so types from `ai` and `ai/internal` stay compatible.
+    // type declarations, so types from `@alran/sdk` and `@alran/sdk/internal` stay compatible.
     entry: {
       index: 'src/index.ts',
       'internal/index': 'internal/index.ts',

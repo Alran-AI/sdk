@@ -23,14 +23,14 @@ Next.js has built-in support for OpenTelemetry instrumentation via the [instrume
 **Step 1.** Install dependencies
 
 ```bash
-npm install @posthog/ai @opentelemetry/sdk-node @opentelemetry/resources @ai-sdk/otel
+npm install @posthog/ai @opentelemetry/sdk-node @opentelemetry/resources @alran/otel
 ```
 
 **Step 2.** Create an `instrumentation.ts` file in your project root and register the AI SDK telemetry integration alongside your OTel setup:
 
 ```ts filename="instrumentation.ts"
-import { registerTelemetry } from 'ai';
-import { LegacyOpenTelemetry } from '@ai-sdk/otel';
+import { registerTelemetry } from '@alran/sdk';
+import { LegacyOpenTelemetry } from '@alran/otel';
 import { NodeSDK } from '@opentelemetry/sdk-node';
 import { resourceFromAttributes } from '@opentelemetry/resources';
 import { PostHogTraceExporter } from '@posthog/ai/otel';
@@ -54,8 +54,8 @@ export function register() {
 **Step 3.** Use the AI SDK with telemetry enabled in your route handlers or server actions
 
 ```ts highlight="6-11"
-import { generateText } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 const result = await generateText({
   model: openai('gpt-6-astra'),
@@ -75,7 +75,7 @@ const result = await generateText({
 **Step 1.** Install dependencies
 
 ```bash
-npm install @posthog/ai @opentelemetry/sdk-node @opentelemetry/resources @ai-sdk/otel
+npm install @posthog/ai @opentelemetry/sdk-node @opentelemetry/resources @alran/otel
 ```
 
 **Step 2.** Initialize the OpenTelemetry SDK with PostHog's trace exporter
@@ -84,8 +84,8 @@ npm install @posthog/ai @opentelemetry/sdk-node @opentelemetry/resources @ai-sdk
 import { NodeSDK } from '@opentelemetry/sdk-node';
 import { resourceFromAttributes } from '@opentelemetry/resources';
 import { PostHogTraceExporter } from '@posthog/ai/otel';
-import { registerTelemetry } from 'ai';
-import { LegacyOpenTelemetry } from '@ai-sdk/otel';
+import { registerTelemetry } from '@alran/sdk';
+import { LegacyOpenTelemetry } from '@alran/otel';
 
 const sdk = new NodeSDK({
   resource: resourceFromAttributes({
@@ -103,8 +103,8 @@ registerTelemetry(new LegacyOpenTelemetry());
 **Step 3.** Use the AI SDK. Telemetry is captured automatically once the integration is registered:
 
 ```ts highlight="6-12"
-import { generateText } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 const result = await generateText({
   model: openai('gpt-6-astra'),

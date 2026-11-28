@@ -1,8 +1,8 @@
-import { mockId } from '@ai-sdk/provider-utils/test';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import { mockId } from '@alran/provider-utils/test';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { render, screen, waitFor } from '@testing-library/vue';
 import userEvent from '@testing-library/user-event';
-import type { ChatTransport, UIMessage, UIMessageChunk } from 'ai';
+import type { ChatTransport, UIMessage, UIMessageChunk } from '@alran/sdk';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import {
   defineComponent,

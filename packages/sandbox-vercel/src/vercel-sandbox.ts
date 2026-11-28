@@ -2,8 +2,8 @@ import {
   type HarnessV1NetworkSandboxSession,
   type HarnessV1SandboxSessionCreateOptions,
   type HarnessV1SandboxSessionResumeOptions,
-} from '@ai-sdk/harness';
-import type { Experimental_SandboxSession as SandboxSession } from '@ai-sdk/provider-utils';
+} from '@alran/harness';
+import type { Experimental_SandboxSession as SandboxSession } from '@alran/provider-utils';
 import { Sandbox } from '@vercel/sandbox';
 import { VercelNetworkSandboxSession } from './vercel-network-sandbox-session';
 import { VercelSandboxSession } from './vercel-sandbox-session';

@@ -1,10 +1,10 @@
-import type { LanguageModelV4Prompt } from '@ai-sdk/provider';
-import { safeParseJSON } from '@ai-sdk/provider-utils';
+import type { LanguageModelV4Prompt } from '@alran/provider';
+import { safeParseJSON } from '@alran/provider-utils';
 import {
   convertReadableStreamToArray,
   mockId,
-} from '@ai-sdk/provider-utils/test';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+} from '@alran/provider-utils/test';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { beforeEach, describe, expect, it } from 'vitest';
 import fs from 'node:fs';
 import { mcpServer } from '../tool/mcp-server';

@@ -1,5 +1,5 @@
-import { prodia, type ProdiaVideoModelOptions } from '@ai-sdk/prodia';
-import { experimental_generateVideo } from 'ai';
+import { prodia, type ProdiaVideoModelOptions } from '@alran/prodia';
+import { experimental_generateVideo } from '@alran/sdk';
 import { presentVideos } from '../../lib/present-video';
 import { run } from '../../lib/run';
 import { withSpinner } from '../../lib/spinner';

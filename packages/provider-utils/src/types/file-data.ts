@@ -2,7 +2,7 @@ import type {
   SharedV4FileDataReference,
   SharedV4FileDataText,
   SharedV4FileDataUrl,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { DataContent } from './data-content';
 
 /**

@@ -1,4 +1,4 @@
-import { createAgentUIStreamResponse, type UIMessage } from 'ai';
+import { createAgentUIStreamResponse, type UIMessage } from '@alran/sdk';
 import {
   openaiMetadataAgent,
   type ExampleMetadata,

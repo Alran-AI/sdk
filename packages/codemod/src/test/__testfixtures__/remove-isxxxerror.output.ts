@@ -1,6 +1,6 @@
 // @ts-nocheck
-import { APICallError, TypeValidationError } from 'ai';
-import { NoSuchModelError } from '@ai-sdk/provider';
+import { APICallError, TypeValidationError } from '@alran/sdk';
+import { NoSuchModelError } from '@alran/provider';
 import { CustomError } from 'other-pkg';
 
 if (APICallError.isInstance(error)) {

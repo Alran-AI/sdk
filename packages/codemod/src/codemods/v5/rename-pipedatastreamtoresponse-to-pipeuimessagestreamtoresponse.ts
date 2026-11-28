@@ -23,7 +23,7 @@ export default createTransformer((fileInfo, api, options, context) => {
       }
     });
 
-  // Replace import specifiers from 'ai' package
+  // Replace import specifiers from '@alran/sdk' package
   root
     .find(j.ImportDeclaration)
     .filter(path => {

@@ -1,4 +1,4 @@
-import { gateway, generateText } from 'ai';
+import { gateway, generateText } from '@alran/sdk';
 import 'dotenv/config';
 
 async function main() {

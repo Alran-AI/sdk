@@ -15,8 +15,8 @@ The AI SDK provides the [`rerank`](/docs/reference/ai-sdk-core/rerank) function 
 You can use it with reranking models, e.g. `cohere.reranking('rerank-v4.0-pro')` or `bedrock.reranking('cohere.rerank-v3-5:0')`.
 
 ```tsx
-import { rerank } from 'ai';
-import { cohere } from '@ai-sdk/cohere';
+import { rerank } from '@alran/sdk';
+import { cohere } from '@alran/cohere';
 
 const documents = [
   'sunny day at the beach',
@@ -43,8 +43,8 @@ console.log(ranking);
 Reranking also supports structured documents (JSON objects), making it ideal for searching through databases, emails, or other structured content:
 
 ```tsx
-import { rerank } from 'ai';
-import { cohere } from '@ai-sdk/cohere';
+import { rerank } from '@alran/sdk';
+import { cohere } from '@alran/cohere';
 
 const documents = [
   {
@@ -75,8 +75,8 @@ console.log(rerankedDocuments[0]);
 The `rerank` function returns a comprehensive result object:
 
 ```ts
-import { cohere } from '@ai-sdk/cohere';
-import { rerank } from 'ai';
+import { cohere } from '@alran/cohere';
+import { rerank } from '@alran/sdk';
 
 const { ranking, rerankedDocuments, originalDocuments } = await rerank({
   model: cohere.reranking('rerank-v4.0-pro'),
@@ -102,8 +102,8 @@ Each item in the `ranking` array contains:
 Use `topN` to limit the number of results returned. This is useful for retrieving only the most relevant documents:
 
 ```ts highlight={"8"}
-import { cohere } from '@ai-sdk/cohere';
-import { rerank } from 'ai';
+import { cohere } from '@alran/cohere';
+import { rerank } from '@alran/sdk';
 
 const { ranking } = await rerank({
   model: cohere.reranking('rerank-v4.0-pro'),
@@ -118,8 +118,8 @@ const { ranking } = await rerank({
 Reranking model settings can be configured using `providerOptions` for provider-specific parameters:
 
 ```ts highlight={"8-12"}
-import { cohere } from '@ai-sdk/cohere';
-import { rerank } from 'ai';
+import { cohere } from '@alran/cohere';
+import { rerank } from '@alran/sdk';
 
 const { ranking } = await rerank({
   model: cohere.reranking('rerank-v4.0-pro'),
@@ -140,8 +140,8 @@ that you can use to set the maximum number of retries for the reranking process.
 It defaults to `2` retries (3 attempts in total). You can set it to `0` to disable retries.
 
 ```ts highlight={"8"}
-import { cohere } from '@ai-sdk/cohere';
-import { rerank } from 'ai';
+import { cohere } from '@alran/cohere';
+import { rerank } from '@alran/sdk';
 
 const { ranking } = await rerank({
   model: cohere.reranking('rerank-v4.0-pro'),
@@ -158,8 +158,8 @@ type [`AbortSignal`](https://developer.mozilla.org/en-US/docs/Web/API/AbortSigna
 that you can use to abort the reranking process or set a timeout.
 
 ```ts highlight={"8"}
-import { cohere } from '@ai-sdk/cohere';
-import { rerank } from 'ai';
+import { cohere } from '@alran/cohere';
+import { rerank } from '@alran/sdk';
 
 const { ranking } = await rerank({
   model: cohere.reranking('rerank-v4.0-pro'),
@@ -175,8 +175,8 @@ The `rerank` function accepts an optional `headers` parameter of type `Record<st
 that you can use to add custom headers to the reranking request.
 
 ```ts highlight={"8"}
-import { cohere } from '@ai-sdk/cohere';
-import { rerank } from 'ai';
+import { cohere } from '@alran/cohere';
+import { rerank } from '@alran/sdk';
 
 const { ranking } = await rerank({
   model: cohere.reranking('rerank-v4.0-pro'),
@@ -191,8 +191,8 @@ const { ranking } = await rerank({
 The `rerank` function returns response information that includes the raw provider response:
 
 ```ts highlight={"4,10"}
-import { cohere } from '@ai-sdk/cohere';
-import { rerank } from 'ai';
+import { cohere } from '@alran/cohere';
+import { rerank } from '@alran/sdk';
 
 const { ranking, response } = await rerank({
   model: cohere.reranking('rerank-v4.0-pro'),

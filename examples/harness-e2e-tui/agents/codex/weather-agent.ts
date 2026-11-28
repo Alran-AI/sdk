@@ -9,10 +9,10 @@ import {
   HarnessAgent,
   createFileReporter,
   createTraceTreeReporter,
-} from '@ai-sdk/harness/agent';
-import { codex } from '@ai-sdk/harness-codex';
-import { createVercelSandbox } from '@ai-sdk/sandbox-vercel';
-import type { InferUITools, UIMessage } from 'ai';
+} from '@alran/harness/agent';
+import { codex } from '@alran/harness-codex';
+import { createVercelSandbox } from '@alran/sandbox-vercel';
+import type { InferUITools, UIMessage } from '@alran/sdk';
 
 export const weatherCodexHarnessAgent = new HarnessAgent({
   harness: codex,

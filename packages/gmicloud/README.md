@@ -7,14 +7,14 @@ The **GMI Cloud provider** for the [AI SDK](https://ai-sdk.dev/docs) contains la
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/gmicloud
+npm i ai @alran/gmicloud
 ```
 
 ## Usage
 
 ```ts
-import { gmicloud } from '@ai-sdk/gmicloud';
-import { generateText } from 'ai';
+import { gmicloud } from '@alran/gmicloud';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: gmicloud('deepseek-ai/DeepSeek-V4-Flash-0731'),

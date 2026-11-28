@@ -1,6 +1,6 @@
 // @ts-nocheck
 import { z } from 'zod';
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const schema = z.object({
   name: z.string(),

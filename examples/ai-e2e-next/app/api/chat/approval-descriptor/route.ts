@@ -1,5 +1,8 @@
-import { delay } from '@ai-sdk/provider-utils';
-import { createUIMessageStream, createUIMessageStreamResponse } from 'ai';
+import { delay } from '@alran/provider-utils';
+import {
+  createUIMessageStream,
+  createUIMessageStreamResponse,
+} from '@alran/sdk';
 
 const approvalDescriptor = {
   action: 'delete-account',

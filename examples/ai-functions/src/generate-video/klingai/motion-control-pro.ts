@@ -1,5 +1,5 @@
-import { klingai, type KlingAIVideoModelOptions } from '@ai-sdk/klingai';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { klingai, type KlingAIVideoModelOptions } from '@alran/klingai';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 import { presentVideos } from '../../lib/present-video';
 import { run } from '../../lib/run';
 import { withSpinner } from '../../lib/spinner';

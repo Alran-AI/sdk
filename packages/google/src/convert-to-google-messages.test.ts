@@ -1,7 +1,7 @@
 import type {
   LanguageModelV4FilePart,
   LanguageModelV4ToolResultOutput,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import { describe, expect, it, vi } from 'vitest';
 import {
   convertToGoogleMessages,

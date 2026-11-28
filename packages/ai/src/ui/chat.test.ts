@@ -1,13 +1,13 @@
-import { APICallError } from '@ai-sdk/provider';
-import type { FetchFunction } from '@ai-sdk/provider-utils';
+import { APICallError } from '@alran/provider';
+import type { FetchFunction } from '@alran/provider-utils';
 import {
   convertArrayToReadableStream,
   mockId,
-} from '@ai-sdk/provider-utils/test';
+} from '@alran/provider-utils/test';
 import {
   createTestServer,
   TestResponseController,
-} from '@ai-sdk/test-server/with-vitest';
+} from '@alran/test-server/with-vitest';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { InvalidArgumentError } from '../error/invalid-argument-error';
 import type { UIMessageChunk } from '../ui-message-stream/ui-message-chunks';

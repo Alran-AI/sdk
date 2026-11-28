@@ -4,7 +4,7 @@ import {
   generateText,
   gateway,
   type TelemetryTracingChannelMessage,
-} from 'ai';
+} from '@alran/sdk';
 import { run } from '../../lib/run';
 
 tracingChannel(AI_SDK_TELEMETRY_TRACING_CHANNEL).subscribe({

@@ -1,5 +1,5 @@
-import { deepSeek } from '@ai-sdk/deepseek';
-import { InvalidArgumentError, uploadFile } from 'ai';
+import { deepSeek } from '@alran/deepseek';
+import { InvalidArgumentError, uploadFile } from '@alran/sdk';
 import { readFile } from 'node:fs/promises';
 import { run } from '../../lib/run';
 

@@ -4,7 +4,7 @@ import {
   type Tool,
   type ToolExecuteFunction,
   type Experimental_SandboxSession as SandboxSession,
-} from 'ai';
+} from '@alran/sdk';
 import { posix } from 'node:path';
 import { z } from 'zod/v4';
 

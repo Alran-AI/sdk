@@ -18,7 +18,7 @@ jobs:
     # Only consume the release producer on explicitly trusted branches. A
     # successful PR run (including one from a fork) must never get write access.
     if: >-
-      github.repository == 'vercel/ai' &&
+      github.repository == 'Alran-AI/sdk' &&
       github.event.workflow_run.conclusion == 'success' &&
       github.event.workflow_run.path == '.github/workflows/release.yml' &&
       github.event.workflow_run.head_repository.full_name == github.repository &&

@@ -1,6 +1,6 @@
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import ChatInput from '@/components/chat-input';
 import Link from 'next/link';
 

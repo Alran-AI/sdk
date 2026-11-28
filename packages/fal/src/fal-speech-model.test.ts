@@ -1,4 +1,4 @@
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { createFal } from './fal-provider';
 import { FalSpeechModel } from './fal-speech-model';
 import { describe, it, expect } from 'vitest';

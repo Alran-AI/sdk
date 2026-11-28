@@ -1,5 +1,5 @@
-import { minimax } from '@ai-sdk/minimax';
-import { generateText } from 'ai';
+import { minimax } from '@alran/minimax';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

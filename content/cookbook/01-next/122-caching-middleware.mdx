@@ -12,12 +12,12 @@ Let's create a simple chat interface that uses [`LanguageModelMiddleware`](/docs
 
 ## Client
 
-Let's create a simple chat interface that allows users to send messages to the assistant and receive responses. You will integrate the `useChat` hook from `@ai-sdk/react` to stream responses.
+Let's create a simple chat interface that allows users to send messages to the assistant and receive responses. You will integrate the `useChat` hook from `@alran/react` to stream responses.
 
 ```tsx filename='app/page.tsx'
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 
 export default function Chat() {
   const { messages, input, handleInputChange, handleSubmit, error } = useChat();
@@ -72,7 +72,7 @@ import {
   type LanguageModelV4Middleware,
   type LanguageModelV4StreamPart,
   simulateReadableStream,
-} from 'ai';
+} from '@alran/sdk';
 
 const redis = new Redis({
   url: process.env.KV_URL,
@@ -180,7 +180,7 @@ import {
   tool,
   createUIMessageStreamResponse,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 import { z } from 'zod';
 
 const wrappedModel = wrapLanguageModel({

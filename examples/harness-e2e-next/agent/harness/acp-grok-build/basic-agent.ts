@@ -2,10 +2,10 @@ import {
   HarnessAgent,
   createFileReporter,
   createTraceTreeReporter,
-} from '@ai-sdk/harness/agent';
+} from '@alran/harness/agent';
 import { grokBuildACPHarness } from './harness';
 import { getUserNameTool } from '@/lib/tools/get-user-name-tool';
-import type { InferUITools, UIMessage } from 'ai';
+import type { InferUITools, UIMessage } from '@alran/sdk';
 
 export const grokBuildACPHarnessAgent = new HarnessAgent({
   harness: grokBuildACPHarness,

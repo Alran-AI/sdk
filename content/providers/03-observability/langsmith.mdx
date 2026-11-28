@@ -24,7 +24,7 @@ Use of LangChain's open-source frameworks is not necessary.
 Install an [AI SDK model provider](/providers/ai-sdk-providers) and the [LangSmith client SDK](https://npmjs.com/package/langsmith).
 The code snippets below will use the [AI SDK's OpenAI provider](/providers/ai-sdk-providers/openai), but you can use any [other supported provider](/providers/ai-sdk-providers) as well.
 
-<InstallPackages packages="@ai-sdk/openai langsmith" />
+<InstallPackages packages="@alran/openai langsmith" />
 
 Next, set required environment variables.
 
@@ -40,8 +40,8 @@ export OPENAI_API_KEY=<your-openai-api-key> # The examples use OpenAI (replace w
 To start tracing, you will need to import and call the `wrapAISDK` method at the start of your code:
 
 ```ts highlight="6"
-import { openai } from '@ai-sdk/openai';
-import * as ai from 'ai';
+import { openai } from '@alran/openai';
+import * as ai from '@alran/sdk';
 
 import { wrapAISDK } from 'langsmith/experimental/vercel';
 
@@ -58,9 +58,9 @@ You should see a trace in your LangSmith dashboard [like this one](https://smith
 You can also trace runs with tool calls:
 
 ```ts
-import * as ai from 'ai';
-import { tool, isStepCount } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import * as ai from '@alran/sdk';
+import { tool, isStepCount } from '@alran/sdk';
+import { openai } from '@alran/openai';
 import { z } from 'zod';
 
 import { wrapAISDK } from 'langsmith/experimental/vercel';
@@ -103,9 +103,9 @@ You can wrap `traceable` calls around AI SDK calls or within AI SDK tool calls. 
 want to group runs together in LangSmith:
 
 ```ts
-import * as ai from 'ai';
-import { tool, isStepCount } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import * as ai from '@alran/sdk';
+import { tool, isStepCount } from '@alran/sdk';
+import { openai } from '@alran/openai';
 import { z } from 'zod';
 
 import { traceable } from 'langsmith/traceable';

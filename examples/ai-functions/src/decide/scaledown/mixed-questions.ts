@@ -1,5 +1,5 @@
-import { scaledown } from '@ai-sdk/scaledown';
-import { experimental_decide } from 'ai';
+import { scaledown } from '@alran/scaledown';
+import { experimental_decide } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

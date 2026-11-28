@@ -1,4 +1,4 @@
-import type { SharedV4Warning } from '@ai-sdk/provider';
+import type { SharedV4Warning } from '@alran/provider';
 import { describe, it, expect } from 'vitest';
 import {
   toCamelCase,

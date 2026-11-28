@@ -1,4 +1,4 @@
-import type { SkillsV4, SharedV4Warning } from '@ai-sdk/provider';
+import type { SkillsV4, SharedV4Warning } from '@alran/provider';
 import {
   type Resolvable,
   resolve,
@@ -7,7 +7,7 @@ import {
   createJsonResponseHandler,
   postFormDataToApi,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { openaiFailedResponseHandler } from '../openai-error';
 import { openaiSkillResponseSchema } from './openai-skills-api';
 

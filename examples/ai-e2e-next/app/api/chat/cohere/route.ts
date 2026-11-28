@@ -1,11 +1,11 @@
-import { cohere } from '@ai-sdk/cohere';
+import { cohere } from '@alran/cohere';
 import {
   convertToModelMessages,
   createUIMessageStreamResponse,
   streamText,
   toUIMessageStream,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 export const maxDuration = 30;
 
 export async function POST(req: Request) {

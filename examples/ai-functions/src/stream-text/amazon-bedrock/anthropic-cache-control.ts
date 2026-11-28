@@ -1,6 +1,6 @@
-import { bedrockAnthropic } from '@ai-sdk/amazon-bedrock/anthropic';
-import type { AnthropicLanguageModelOptions } from '@ai-sdk/anthropic';
-import { streamText } from 'ai';
+import { bedrockAnthropic } from '@alran/amazon-bedrock/anthropic';
+import type { AnthropicLanguageModelOptions } from '@alran/anthropic';
+import { streamText } from '@alran/sdk';
 import 'dotenv/config';
 import { run } from '../../lib/run';
 

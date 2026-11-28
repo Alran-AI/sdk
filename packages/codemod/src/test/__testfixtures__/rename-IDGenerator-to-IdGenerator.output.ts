@@ -1,6 +1,6 @@
 // @ts-nocheck
-import { IdGenerator } from 'ai';
-import { type IdGenerator as GeneratorType, someFunction, otherFunction } from 'ai';
+import { IdGenerator } from '@alran/sdk';
+import { type IdGenerator as GeneratorType, someFunction, otherFunction } from '@alran/sdk';
 
 // Variable declarations with type annotations
 const generator1: IdGenerator = createGenerator();

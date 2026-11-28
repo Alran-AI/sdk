@@ -1,7 +1,7 @@
-import { createGateway } from '@ai-sdk/gateway';
-import { createGoogle } from '@ai-sdk/google';
-import { createOpenAI } from '@ai-sdk/openai';
-import { Experimental_DecisionUnsupportedQuestionTypeError } from '@ai-sdk/provider';
+import { createGateway } from '@alran/gateway';
+import { createGoogle } from '@alran/google';
+import { createOpenAI } from '@alran/openai';
+import { Experimental_DecisionUnsupportedQuestionTypeError } from '@alran/provider';
 import { afterEach, expect, it, vi } from 'vitest';
 import { decide } from './decide';
 

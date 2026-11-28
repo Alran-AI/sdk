@@ -1,4 +1,4 @@
-import { convertArrayToReadableStream } from '@ai-sdk/provider-utils/test';
+import { convertArrayToReadableStream } from '@alran/provider-utils/test';
 import { processTextStream } from './process-text-stream';
 import { describe, it, expect, vi } from 'vitest';
 

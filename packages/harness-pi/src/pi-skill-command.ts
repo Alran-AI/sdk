@@ -1,5 +1,5 @@
 import { stripFrontmatter, type Skill } from '@earendil-works/pi-coding-agent';
-import type { Experimental_SandboxSession as SandboxSession } from '@ai-sdk/provider-utils';
+import type { Experimental_SandboxSession as SandboxSession } from '@alran/provider-utils';
 
 const SKILL_COMMAND_PREFIX = '/skill:';
 

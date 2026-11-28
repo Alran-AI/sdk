@@ -7,15 +7,15 @@ description: Learn how to use Mistral AI with AI Gateway and the direct provider
 
 The [Mistral AI](https://mistral.ai/) provider supports language models,
 embeddings, speech, transcription, and realtime voice agents.
-You can use Mistral AI language models through [AI Gateway](/providers/ai-sdk-providers/ai-gateway) (recommended) or connect directly with `@ai-sdk/mistral`.
+You can use Mistral AI language models through [AI Gateway](/providers/ai-sdk-providers/ai-gateway) (recommended) or connect directly with `@alran/mistral`.
 
 <Note>
-  Realtime voice agents require the direct `@ai-sdk/mistral` provider and are
+  Realtime voice agents require the direct `@alran/mistral` provider and are
   not available through AI Gateway.
 </Note>
 
 ```ts provider="mistral" model="mistral/mistral-medium-3.5"
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { text } = await generateText({
@@ -43,11 +43,11 @@ See the [AI Gateway provider documentation](/providers/ai-sdk-providers/ai-gatew
 
 Gateway feature and provider-option support depends on the model and the provider serving the request. See [Gateway provider options](https://vercel.com/docs/ai-gateway/models-and-providers/provider-options).
 
-## Using `@ai-sdk/mistral`
+## Using `@alran/mistral`
 
-For direct access to Mistral AI, install `ai` and `@ai-sdk/mistral`:
+For direct access to Mistral AI, install `ai` and `@alran/mistral`:
 
-<InstallPackages packages="ai @ai-sdk/mistral" />
+<InstallPackages packages="ai @alran/mistral" />
 
 Set your Mistral AI API credential in the `MISTRAL_API_KEY` environment variable:
 
@@ -55,27 +55,27 @@ Set your Mistral AI API credential in the `MISTRAL_API_KEY` environment variable
 export MISTRAL_API_KEY=your_api_key_here
 ```
 
-AI Gateway does not expose every API in `@ai-sdk/mistral`. Use the direct provider for provider-specific APIs or custom connection settings.
+AI Gateway does not expose every API in `@alran/mistral`. Use the direct provider for provider-specific APIs or custom connection settings.
 
 <Note>
-  The following sections document the direct `@ai-sdk/mistral` provider,
+  The following sections document the direct `@alran/mistral` provider,
   including its model factories and settings. Gateway model and feature
   availability can differ.
 </Note>
 
 ## Provider Instance
 
-You can import the default provider instance `mistral` from `@ai-sdk/mistral`:
+You can import the default provider instance `mistral` from `@alran/mistral`:
 
 ```ts
-import { mistral } from '@ai-sdk/mistral';
+import { mistral } from '@alran/mistral';
 ```
 
-If you need a customized setup, you can import `createMistral` from `@ai-sdk/mistral`
+If you need a customized setup, you can import `createMistral` from `@alran/mistral`
 and create a provider instance with your settings:
 
 ```ts
-import { createMistral } from '@ai-sdk/mistral';
+import { createMistral } from '@alran/mistral';
 
 const mistral = createMistral({
   // custom settings
@@ -137,7 +137,7 @@ Mistral chat models also support additional model settings that are not part of 
 You can pass them as an options argument and utilize `MistralLanguageModelChatOptions` for typing:
 
 ```ts
-import { mistral, type MistralLanguageModelChatOptions } from '@ai-sdk/mistral';
+import { mistral, type MistralLanguageModelChatOptions } from '@alran/mistral';
 const model = mistral('mistral-large-latest');
 
 await generateText({
@@ -197,8 +197,8 @@ session, or conversation identifier to improve cache affinity. The provider
 sends it as Mistral's `prompt_cache_key` request field:
 
 ```ts
-import { mistral, type MistralLanguageModelChatOptions } from '@ai-sdk/mistral';
-import { generateText } from 'ai';
+import { mistral, type MistralLanguageModelChatOptions } from '@alran/mistral';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: mistral('mistral-medium-3.5'),
@@ -228,8 +228,8 @@ Mistral chat models support document OCR for PDF files.
 You can optionally set image and page limits using the provider options.
 
 ```ts
-import { mistral, type MistralLanguageModelChatOptions } from '@ai-sdk/mistral';
-import { generateText } from 'ai';
+import { mistral, type MistralLanguageModelChatOptions } from '@alran/mistral';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: mistral('mistral-small-latest'),
@@ -271,8 +271,8 @@ Mistral offers reasoning models that provide step-by-step thinking capabilities:
 These models return structured reasoning content that the AI SDK extracts automatically. The reasoning is available via the `reasoningText` property in the result:
 
 ```ts
-import { mistral } from '@ai-sdk/mistral';
-import { generateText } from 'ai';
+import { mistral } from '@alran/mistral';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: mistral('magistral-small-latest'),
@@ -294,8 +294,8 @@ Some Mistral models support configurable reasoning, which you can control via th
 You can use the AI SDK's top-level `reasoning` setting to control reasoning effort:
 
 ```ts
-import { mistral } from '@ai-sdk/mistral';
-import { generateText } from 'ai';
+import { mistral } from '@alran/mistral';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: mistral('mistral-small-latest'),
@@ -316,8 +316,8 @@ GLM-5.3 models (`zai-glm-5-3`, `zai-glm-5-3-flash`, `zai-glm-5`, `zai-glm-latest
 You can use Mistral language models to generate text with the `generateText` function:
 
 ```ts
-import { mistral } from '@ai-sdk/mistral';
-import { generateText } from 'ai';
+import { mistral } from '@alran/mistral';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: mistral('mistral-large-latest'),
@@ -335,8 +335,8 @@ Mistral chat models support structured outputs using JSON Schema. You can use `g
 and Zod, Valibot, or raw JSON Schema. The SDK sends your schema via Mistral's `response_format: { type: 'json_schema' }`.
 
 ```ts
-import { mistral } from '@ai-sdk/mistral';
-import { generateText, Output } from 'ai';
+import { mistral } from '@alran/mistral';
+import { generateText, Output } from '@alran/sdk';
 import { z } from 'zod';
 
 const result = await generateText({
@@ -359,8 +359,8 @@ console.log(JSON.stringify(result.output, null, 2));
 You can enable strict JSON Schema validation using a provider option:
 
 ```ts highlight="7-11"
-import { mistral, type MistralLanguageModelChatOptions } from '@ai-sdk/mistral';
-import { generateText, Output } from 'ai';
+import { mistral, type MistralLanguageModelChatOptions } from '@alran/mistral';
+import { generateText, Output } from '@alran/sdk';
 import { z } from 'zod';
 
 const result = await generateText({
@@ -408,8 +408,8 @@ Search calls and results are available in `result.toolCalls` and
 `result.toolResults`, and URL citations are available in `result.sources`.
 
 ```ts
-import { mistral } from '@ai-sdk/mistral';
-import { generateText } from 'ai';
+import { mistral } from '@alran/mistral';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: mistral.conversation('mistral-medium-latest'),
@@ -437,8 +437,8 @@ premium search.
 You can also stream the answer and access citations after the stream completes:
 
 ```ts
-import { mistral } from '@ai-sdk/mistral';
-import { streamText } from 'ai';
+import { mistral } from '@alran/mistral';
+import { streamText } from '@alran/sdk';
 
 const result = streamText({
   model: mistral.conversation('mistral-medium-latest'),
@@ -464,8 +464,8 @@ follow-up questions can use the retrieved information. The model does not
 retain conversation history between calls.
 
 ```ts
-import { mistral } from '@ai-sdk/mistral';
-import { generateText, type ModelMessage } from 'ai';
+import { mistral } from '@alran/mistral';
+import { generateText, type ModelMessage } from '@alran/sdk';
 
 const model = mistral.conversation('mistral-medium-latest');
 const tools = { web_search: mistral.tools.webSearch() };
@@ -530,8 +530,8 @@ const model = mistral.transcription('voxtral-mini-transcribe-3-0');
 Use Mistral transcription models with [`transcribe`](/docs/reference/ai-sdk-core/transcribe):
 
 ```ts
-import { mistral } from '@ai-sdk/mistral';
-import { transcribe } from 'ai';
+import { mistral } from '@alran/mistral';
+import { transcribe } from '@alran/sdk';
 import { readFile } from 'node:fs/promises';
 
 const result = await transcribe({
@@ -548,8 +548,8 @@ through `providerOptions.mistral` and use
 import {
   mistral,
   type MistralTranscriptionModelOptions,
-} from '@ai-sdk/mistral';
-import { transcribe } from 'ai';
+} from '@alran/mistral';
+import { transcribe } from '@alran/sdk';
 import { readFile } from 'node:fs/promises';
 
 const result = await transcribe({
@@ -620,8 +620,8 @@ import {
   createMistral,
   type MistralProviderSettings,
   type MistralTranscriptionModelOptions,
-} from '@ai-sdk/mistral';
-import { experimental_streamTranscribe as streamTranscribe } from 'ai';
+} from '@alran/mistral';
+import { experimental_streamTranscribe as streamTranscribe } from '@alran/sdk';
 import { WebSocket } from 'ws';
 
 const mistral = createMistral({
@@ -745,8 +745,8 @@ const model = mistral.speech('voxtral-mini-tts-3-0');
 Use a preset or saved voice ID with [`generateSpeech`](/docs/reference/ai-sdk-core/generate-speech):
 
 ```ts
-import { mistral } from '@ai-sdk/mistral';
-import { generateSpeech } from 'ai';
+import { mistral } from '@alran/mistral';
+import { generateSpeech } from '@alran/sdk';
 
 const result = await generateSpeech({
   model: mistral.speech('voxtral-mini-tts-3-0'),
@@ -778,8 +778,8 @@ Voxtral 3 supports additional delivery controls through `providerOptions.mistral
   phoneme inventory. See [custom pronunciation](https://docs.mistral.ai/studio/audio/text-to-speech/custom-pronunciation).
 
 ```ts
-import { mistral, type MistralSpeechModelOptions } from '@ai-sdk/mistral';
-import { generateSpeech } from 'ai';
+import { mistral, type MistralSpeechModelOptions } from '@alran/mistral';
+import { generateSpeech } from '@alran/sdk';
 
 const result = await generateSpeech({
   model: mistral.speech('voxtral-mini-tts-3-0'),
@@ -800,8 +800,8 @@ audio. Pass it through `providerOptions.mistral.refAudio` and use
 
 ```ts highlight="9-13"
 import { readFile } from 'node:fs/promises';
-import { mistral, type MistralSpeechModelOptions } from '@ai-sdk/mistral';
-import { generateSpeech } from 'ai';
+import { mistral, type MistralSpeechModelOptions } from '@alran/mistral';
+import { generateSpeech } from '@alran/sdk';
 
 const referenceAudio = await readFile('./reference.mp3');
 
@@ -839,7 +839,7 @@ is redacted from request metadata and API call errors returned by the provider.
 
 ## Realtime Voice Agents
 
-Realtime voice agents require the direct `@ai-sdk/mistral` provider. AI Gateway
+Realtime voice agents require the direct `@alran/mistral` provider. AI Gateway
 does not currently support Mistral voice agents.
 
 `mistral.experimental_realtime()` connects to Mistral's
@@ -853,7 +853,7 @@ existing realtime hook to send microphone audio and play the response.
 Install the provider, React hook, and optional `livekit-client` peer dependency
 required for browser voice connections:
 
-<InstallPackages packages="ai @ai-sdk/mistral @ai-sdk/react livekit-client" />
+<InstallPackages packages="ai @alran/mistral @alran/react livekit-client" />
 
 Server-side consumers that only create and close sessions or use other Mistral
 models do not need `livekit-client`.
@@ -862,7 +862,7 @@ Keep `MISTRAL_API_KEY` on your server. Create a route that starts and closes
 sessions with server-owned configuration:
 
 ```ts filename="app/api/mistral-realtime/route.ts"
-import { mistral } from '@ai-sdk/mistral';
+import { mistral } from '@alran/mistral';
 
 export async function POST() {
   const session = await mistral.experimental_realtime.createSession({
@@ -901,8 +901,8 @@ Use `api.provider` with the same route in the browser:
 ```tsx filename="app/mistral-realtime/page.tsx"
 'use client';
 
-import { mistral } from '@ai-sdk/mistral';
-import { experimental_useRealtime as useRealtime } from '@ai-sdk/react';
+import { mistral } from '@alran/mistral';
+import { experimental_useRealtime as useRealtime } from '@alran/react';
 import { useState } from 'react';
 
 const model = mistral.experimental_realtime('mistral-small-latest');
@@ -975,8 +975,8 @@ const model = mistral.embedding('mistral-embed');
 You can use Mistral embedding models to generate embeddings with the `embed` function:
 
 ```ts
-import { mistral } from '@ai-sdk/mistral';
-import { embed } from 'ai';
+import { mistral } from '@alran/mistral';
+import { embed } from '@alran/sdk';
 
 const { embedding } = await embed({
   model: mistral.embedding('codestral-embed-2505'),
@@ -989,8 +989,8 @@ Mistral embedding models support additional provider options through
 `MistralEmbeddingModelOptions`:
 
 ```ts
-import { mistral, type MistralEmbeddingModelOptions } from '@ai-sdk/mistral';
-import { embed } from 'ai';
+import { mistral, type MistralEmbeddingModelOptions } from '@alran/mistral';
+import { embed } from '@alran/sdk';
 
 const { embedding } = await embed({
   model: mistral.embedding('mistral-embed'),

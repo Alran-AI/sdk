@@ -3,14 +3,14 @@ import {
   harnessV1BridgeOutboundMessageSchema,
   harnessV1BridgeReadySchema,
   harnessV1BridgeStartBaseSchema,
-} from '@ai-sdk/harness';
-import { harnessPromptContentSchema } from '@ai-sdk/harness/utils';
+} from '@alran/harness';
+import { harnessPromptContentSchema } from '@alran/harness/utils';
 import { z } from 'zod/v4';
 
 /*
  * Claude Code's bridge wire protocol. The outbound events, transport frames,
  * shared inbound commands, and `bridge-ready` line all come from the shared
- * `@ai-sdk/harness` protocol — the only Claude-specific piece is the `start`
+ * `@alran/harness` protocol — the only Claude-specific piece is the `start`
  * payload, which carries Claude SDK configuration.
  */
 

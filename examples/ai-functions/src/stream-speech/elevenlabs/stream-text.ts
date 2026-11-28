@@ -1,6 +1,9 @@
-import { elevenLabs } from '@ai-sdk/elevenlabs';
-import { openai } from '@ai-sdk/openai';
-import { experimental_streamSpeech as streamSpeech, streamText } from 'ai';
+import { elevenLabs } from '@alran/elevenlabs';
+import { openai } from '@alran/openai';
+import {
+  experimental_streamSpeech as streamSpeech,
+  streamText,
+} from '@alran/sdk';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { run } from '../../lib/run';
 

@@ -2,12 +2,12 @@ import type {
   Experimental_DecisionModelV4State as DecisionModelV4State,
   JSONObject,
   JSONValue,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   DownloadError,
   type FilePart,
   type TextPart,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { convertToLanguageModelPrompt } from '../prompt/convert-to-language-model-prompt';
 import type { DownloadFunction } from '../util/download/download-function';
 

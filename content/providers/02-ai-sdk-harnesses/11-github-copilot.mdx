@@ -9,7 +9,7 @@ The GitHub Copilot harness adapter connects `HarnessAgent` to
 [GitHub Copilot CLI](https://github.com/github/copilot-cli) through the Agent
 Client Protocol (ACP). The adapter delegates ACP installation, sessions,
 streaming, tools, approvals, and lifecycle management to
-`@ai-sdk/harness-acp`.
+`@alran/harness-acp`.
 
 <Note>
   Harness packages are **experimental**. Expect breaking changes between
@@ -18,7 +18,7 @@ streaming, tools, approvals, and lifecycle management to
 
 ## Setup
 
-<InstallPackages packages="@ai-sdk/harness @ai-sdk/harness-github-copilot @ai-sdk/sandbox-vercel" />
+<InstallPackages packages="@alran/harness @alran/harness-github-copilot @alran/sandbox-vercel" />
 
 The ACP harness installs the pinned GitHub Copilot CLI inside the sandbox when
 the first session starts. It never uses a host or globally installed Copilot
@@ -31,7 +31,7 @@ installed version remains fixed for that bootstrap.
 import {
   createGitHubCopilot,
   githubCopilot,
-} from '@ai-sdk/harness-github-copilot';
+} from '@alran/harness-github-copilot';
 ```
 
 `githubCopilot` is equivalent to `createGitHubCopilot()` with its default
@@ -40,9 +40,9 @@ configuration.
 ## Basic Usage
 
 ```ts
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { githubCopilot } from '@ai-sdk/harness-github-copilot';
-import { createVercelNetworkSandboxSession } from '@ai-sdk/sandbox-vercel';
+import { HarnessAgent } from '@alran/harness/agent';
+import { githubCopilot } from '@alran/harness-github-copilot';
+import { createVercelNetworkSandboxSession } from '@alran/sandbox-vercel';
 
 const agent = new HarnessAgent({
   harness: githubCopilot,
@@ -204,7 +204,7 @@ GitHub MCP capabilities do.
 
 ## Sandbox
 
-GitHub Copilot runs inside the sandbox through `@ai-sdk/harness-acp`. It
+GitHub Copilot runs inside the sandbox through `@alran/harness-acp`. It
 requires a network sandbox with at least one exposed port:
 
 ```ts

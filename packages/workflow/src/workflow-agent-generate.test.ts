@@ -1,6 +1,6 @@
-import type { LanguageModelV4GenerateResult } from '@ai-sdk/provider';
-import { Output, ToolLoopAgent, isStepCount, tool } from 'ai';
-import { MockLanguageModelV4 } from 'ai/test';
+import type { LanguageModelV4GenerateResult } from '@alran/provider';
+import { Output, ToolLoopAgent, isStepCount, tool } from '@alran/sdk';
+import { MockLanguageModelV4 } from '@alran/sdk/test';
 import { describe, expect, it, vi } from 'vitest';
 import { z } from 'zod/v4';
 import { WorkflowAgent } from './workflow-agent.js';

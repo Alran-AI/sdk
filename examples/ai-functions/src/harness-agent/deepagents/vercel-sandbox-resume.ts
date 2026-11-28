@@ -6,12 +6,12 @@
 import {
   HarnessAgent,
   type HarnessAgentResumeSessionState,
-} from '@ai-sdk/harness/agent';
+} from '@alran/harness/agent';
 import { createDeepAgents } from './_create';
 import {
   createVercelNetworkSandboxSession,
   resumeVercelNetworkSandboxSession,
-} from '@ai-sdk/sandbox-vercel';
+} from '@alran/sandbox-vercel';
 import { run } from '../../lib/run';
 
 const deepAgents = createDeepAgents();

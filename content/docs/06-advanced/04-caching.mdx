@@ -23,7 +23,7 @@ import {
   type LanguageModelV4Middleware,
   type LanguageModelV4StreamPart,
   simulateReadableStream,
-} from 'ai';
+} from '@alran/sdk';
 
 const redis = new Redis({
   url: process.env.KV_URL,
@@ -146,7 +146,7 @@ import {
   streamText,
   toTextStream,
   UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 __PROVIDER_IMPORT__;
 import { Redis } from '@upstash/redis';
 

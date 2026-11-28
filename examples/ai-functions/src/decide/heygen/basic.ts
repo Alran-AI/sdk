@@ -1,5 +1,5 @@
-import { heygen } from '@ai-sdk/heygen';
-import { experimental_decide } from 'ai';
+import { heygen } from '@alran/heygen';
+import { experimental_decide } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

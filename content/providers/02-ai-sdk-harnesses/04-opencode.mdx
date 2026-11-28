@@ -17,7 +17,7 @@ the host over a sandbox-exposed WebSocket.
 
 ## Setup
 
-<InstallPackages packages="@ai-sdk/harness @ai-sdk/harness-opencode @ai-sdk/sandbox-vercel" />
+<InstallPackages packages="@alran/harness @alran/harness-opencode @alran/sandbox-vercel" />
 
 The adapter bootstraps the OpenCode bridge dependencies inside the sandbox when
 the first session starts. The bridge package depends on `@opencode-ai/sdk` and
@@ -26,7 +26,7 @@ the first session starts. The bridge package depends on `@opencode-ai/sdk` and
 ## Import
 
 ```ts
-import { openCode, createOpenCode } from '@ai-sdk/harness-opencode';
+import { openCode, createOpenCode } from '@alran/harness-opencode';
 ```
 
 `openCode` is equivalent to `createOpenCode()` with its default configuration.
@@ -34,9 +34,9 @@ import { openCode, createOpenCode } from '@ai-sdk/harness-opencode';
 ## Basic Usage
 
 ```ts
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { openCode } from '@ai-sdk/harness-opencode';
-import { createVercelNetworkSandboxSession } from '@ai-sdk/sandbox-vercel';
+import { HarnessAgent } from '@alran/harness/agent';
+import { openCode } from '@alran/harness-opencode';
+import { createVercelNetworkSandboxSession } from '@alran/sandbox-vercel';
 
 const agent = new HarnessAgent({
   harness: openCode,
@@ -202,7 +202,7 @@ For OpenAI-compatible endpoints, select `openai` and set `OPENAI_BASE_URL`.
 ## Sandbox
 
 OpenCode requires a network sandbox with at least one exposed port,
-e.g. `@ai-sdk/sandbox-vercel`:
+e.g. `@alran/sandbox-vercel`:
 
 ```ts
 const sandboxSession = await createVercelNetworkSandboxSession({

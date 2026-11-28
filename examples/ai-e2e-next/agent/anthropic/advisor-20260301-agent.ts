@@ -1,5 +1,5 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { ToolLoopAgent, type InferAgentUIMessage } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { ToolLoopAgent, type InferAgentUIMessage } from '@alran/sdk';
 
 export const anthropicAdvisor20260301Agent = new ToolLoopAgent({
   model: anthropic('claude-sonnet-4-6'),

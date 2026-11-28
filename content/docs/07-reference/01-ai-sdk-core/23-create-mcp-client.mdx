@@ -22,7 +22,7 @@ experimental webhook delivery, see the [MCP Events guide](/docs/ai-sdk-core/mcp-
 ## Import
 
 <Snippet
-  text={`import { createMCPClient } from "@ai-sdk/mcp"`}
+  text={`import { createMCPClient } from "@alran/mcp"`}
   prompt={false}
 />
 
@@ -663,9 +663,9 @@ Returns a Promise that resolves to an `MCPClient` with the following properties 
 ## Example
 
 ```typescript
-import { createMCPClient } from '@ai-sdk/mcp';
-import { generateText } from 'ai';
-import { StdioMCPTransport } from '@ai-sdk/mcp/mcp-stdio';
+import { createMCPClient } from '@alran/mcp';
+import { generateText } from '@alran/sdk';
+import { StdioMCPTransport } from '@alran/mcp/mcp-stdio';
 
 let client;
 
@@ -704,11 +704,11 @@ The client throws `MCPClientError` for:
 - Missing server capabilities
 - Connection failures
 
-Import `MCPClientError` from `@ai-sdk/mcp` and use its `isInstance` method to
+Import `MCPClientError` from `@alran/mcp` and use its `isInstance` method to
 safely narrow unknown errors:
 
 ```typescript
-import { createMCPClient, MCPClientError } from '@ai-sdk/mcp';
+import { createMCPClient, MCPClientError } from '@alran/mcp';
 
 try {
   await createMCPClient({

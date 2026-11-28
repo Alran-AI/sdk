@@ -2,8 +2,8 @@
  * Integration test workflows for WorkflowAgent telemetry.
  */
 import { getWritable } from 'workflow';
-import { jsonSchema, withTelemetryRedaction } from '@ai-sdk/provider-utils';
-import { tool } from 'ai';
+import { jsonSchema, withTelemetryRedaction } from '@alran/provider-utils';
+import { tool } from '@alran/sdk';
 import { z } from 'zod/v4';
 import { mockSequenceModel, mockTextModel } from '../providers/mock.js';
 import { WorkflowAgent } from '../workflow-agent.js';

@@ -1,5 +1,5 @@
-import type { UIMessageChunk } from 'ai';
-import { convertAsyncIteratorToReadableStream } from 'ai/internal';
+import type { UIMessageChunk } from '@alran/sdk';
+import { convertAsyncIteratorToReadableStream } from '@alran/sdk/internal';
 import {
   createCallbacksTransformer,
   type StreamCallbacks,

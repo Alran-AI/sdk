@@ -1,5 +1,5 @@
-import { azure } from '@ai-sdk/azure';
-import { streamText, isStepCount } from 'ai';
+import { azure } from '@alran/azure';
+import { streamText, isStepCount } from '@alran/sdk';
 import * as fs from 'node:fs/promises';
 import * as path from 'node:path';
 import { tmpdir } from 'node:os';

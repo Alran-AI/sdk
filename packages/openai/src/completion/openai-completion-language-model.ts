@@ -7,7 +7,7 @@ import type {
   LanguageModelV4StreamResult,
   SharedV4ProviderMetadata,
   SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   type Resolvable,
   resolve,
@@ -21,7 +21,7 @@ import {
   WORKFLOW_SERIALIZE,
   type FetchFunction,
   type ParseResult,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { openaiFailedResponseHandler } from '../openai-error';
 import {
   createOpenAIProviderStreamError,

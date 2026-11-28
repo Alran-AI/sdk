@@ -1,5 +1,5 @@
-import { fireworks } from '@ai-sdk/fireworks';
-import { generateText, Output } from 'ai';
+import { fireworks } from '@alran/fireworks';
+import { generateText, Output } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

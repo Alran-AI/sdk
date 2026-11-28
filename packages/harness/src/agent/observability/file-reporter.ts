@@ -1,5 +1,5 @@
 import { appendFileSync, mkdirSync } from 'node:fs';
-import type { Telemetry } from 'ai';
+import type { Telemetry } from '@alran/sdk';
 import type { HarnessDiagnostic, HarnessDiagnosticConsumer } from './types';
 
 /**

@@ -1,7 +1,7 @@
 // @ts-nocheck
-import { convertToModelMessages, streamText } from 'ai';
-import { openai } from '@ai-sdk/openai';
-import { azure } from '@ai-sdk/azure';
+import { convertToModelMessages, streamText } from '@alran/sdk';
+import { openai } from '@alran/openai';
+import { azure } from '@alran/azure';
 
 // Case 1: Inline usage in streamText
 export async function POST(req: Request) {

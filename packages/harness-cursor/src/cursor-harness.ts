@@ -5,14 +5,14 @@ import {
   type HarnessV1CredentialForwarding,
   type HarnessV1MintBridgeTokenCallback,
   type HarnessV1PortEndpoint,
-} from '@ai-sdk/harness';
-import type { SandboxChannelReconnectOptions } from '@ai-sdk/harness/utils';
+} from '@alran/harness';
+import type { SandboxChannelReconnectOptions } from '@alran/harness/utils';
 import {
   createACP,
   type ACPAuthenticationMode,
   type ACPResolveHostToolCall,
-} from '@ai-sdk/harness-acp';
-import { tool } from '@ai-sdk/provider-utils';
+} from '@alran/harness-acp';
+import { tool } from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import { VERSION } from './version';
 import { resolveCursorSubscriptionEnvironment } from './cursor-subscription';

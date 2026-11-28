@@ -1,5 +1,5 @@
-import type * as ProviderUtilsModule from '@ai-sdk/provider-utils';
-import { isUrlSupported } from '@ai-sdk/provider-utils';
+import type * as ProviderUtilsModule from '@alran/provider-utils';
+import { isUrlSupported } from '@alran/provider-utils';
 import { describe, it, expect, beforeEach, vi } from 'vitest';
 import { createGoogle } from './google-provider';
 import { GoogleLanguageModel } from './google-language-model';
@@ -9,7 +9,7 @@ import { GoogleVideoModel } from './google-video-model';
 import { GoogleSpeechModel } from './google-speech-model';
 
 // Mock the imported modules using a partial mock to preserve original exports
-vi.mock('@ai-sdk/provider-utils', async importOriginal => {
+vi.mock('@alran/provider-utils', async importOriginal => {
   const mod = await importOriginal<typeof ProviderUtilsModule>();
   return {
     ...mod,

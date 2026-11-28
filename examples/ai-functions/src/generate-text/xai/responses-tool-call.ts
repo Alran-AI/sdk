@@ -1,5 +1,5 @@
-import { xai } from '@ai-sdk/xai';
-import { generateText, tool } from 'ai';
+import { xai } from '@alran/xai';
+import { generateText, tool } from '@alran/sdk';
 import { z } from 'zod';
 import { weatherTool } from '../../tools/weather-tool';
 import { run } from '../../lib/run';

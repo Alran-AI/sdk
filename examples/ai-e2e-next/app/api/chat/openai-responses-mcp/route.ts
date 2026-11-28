@@ -1,4 +1,4 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import {
   convertToModelMessages,
   createUIMessageStreamResponse,
@@ -6,7 +6,7 @@ import {
   toUIMessageStream,
   type UIMessage,
   type InferUITools,
-} from 'ai';
+} from '@alran/sdk';
 export const maxDuration = 30;
 
 const tools = {

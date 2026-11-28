@@ -1,4 +1,4 @@
-import type { JSONSchema7, JSONSchema7Definition } from '@ai-sdk/provider';
+import type { JSONSchema7, JSONSchema7Definition } from '@alran/provider';
 
 /**
  * Recursively adds additionalProperties: false to object schemas that do not

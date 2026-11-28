@@ -1,5 +1,5 @@
-import { cohere } from '@ai-sdk/cohere';
-import { streamText } from 'ai';
+import { cohere } from '@alran/cohere';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

@@ -41,18 +41,18 @@ import {
   type HarnessV1Skill,
   type HarnessV1StreamPart,
   type HarnessV1ToolSpec,
-} from '@ai-sdk/harness';
+} from '@alran/harness';
 import {
   getRestrictedSandboxSession,
   convertHarnessToolModelOutput,
   isSandboxWriteProtectedPath,
   resolveSandboxHomeDir,
   writeSkills,
-} from '@ai-sdk/harness/utils';
+} from '@alran/harness/utils';
 import {
   secureJsonParse,
   type Experimental_SandboxSession as SandboxSession,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   createPiModelRuntime,
   registerPiProviders,

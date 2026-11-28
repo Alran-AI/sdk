@@ -1,9 +1,5 @@
-import {
-  lazySchema,
-  zodSchema,
-  type InferSchema,
-} from '@ai-sdk/provider-utils';
-import { openaiSpeechModelOptionsShape } from '@ai-sdk/openai/internal';
+import { lazySchema, zodSchema, type InferSchema } from '@alran/provider-utils';
+import { openaiSpeechModelOptionsShape } from '@alran/openai/internal';
 import { z } from 'zod/v4';
 import { getAzureModelEntry } from './azure-model-catalog';
 import { azureSpeechSpeechModelOptionsShape } from './azure-speech-speech-model-options';

@@ -1,6 +1,6 @@
 import { run } from '../../lib/run';
-import { vertexMaas } from '@ai-sdk/google-vertex/maas';
-import { generateText, tool } from 'ai';
+import { vertexMaas } from '@alran/google-vertex/maas';
+import { generateText, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 run(async () => {

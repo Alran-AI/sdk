@@ -1,5 +1,5 @@
-import { google, type GoogleProviderMetadata } from '@ai-sdk/google';
-import { streamText } from 'ai';
+import { google, type GoogleProviderMetadata } from '@alran/google';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

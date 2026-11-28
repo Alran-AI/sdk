@@ -1,5 +1,5 @@
-import { elevenLabs } from '@ai-sdk/elevenlabs';
-import { transcribe } from 'ai';
+import { elevenLabs } from '@alran/elevenlabs';
+import { transcribe } from '@alran/sdk';
 import { readFile } from 'node:fs/promises';
 import { run } from '../../lib/run';
 

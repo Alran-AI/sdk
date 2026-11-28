@@ -7,13 +7,13 @@ Sandbox session implementation for [`just-bash`](https://github.com/vercel-labs/
 ## Setup
 
 ```bash
-npm i @ai-sdk/sandbox-just-bash
+npm i @alran/sandbox-just-bash
 ```
 
 ## Usage
 
 ```ts
-import { createJustBashNetworkSandboxSession } from '@ai-sdk/sandbox-just-bash';
+import { createJustBashNetworkSandboxSession } from '@alran/sandbox-just-bash';
 
 const networkSandboxSession = await createJustBashNetworkSandboxSession({
   cwd: '/work',

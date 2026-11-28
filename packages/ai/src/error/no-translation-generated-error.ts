@@ -1,4 +1,4 @@
-import { AISDKError } from '@ai-sdk/provider';
+import { AISDKError } from '@alran/provider';
 import type { SpeechTranslationModelResponseMetadata } from '../types/speech-translation-model-response-metadata';
 
 const name = 'AI_NoTranslationGeneratedError';

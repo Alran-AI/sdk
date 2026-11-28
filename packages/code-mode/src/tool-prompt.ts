@@ -1,4 +1,4 @@
-import { asSchema } from 'ai';
+import { asSchema } from '@alran/sdk';
 import type { CodeModeToolSet } from './types.js';
 
 type JsonSchema = Record<string, unknown>;

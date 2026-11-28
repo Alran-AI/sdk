@@ -1,10 +1,10 @@
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 import {
   azure,
   type AzureResponsesReasoningProviderMetadata,
   type OpenAILanguageModelResponsesOptions,
-} from '@ai-sdk/azure';
+} from '@alran/azure';
 run(async () => {
   const result = await generateText({
     model: azure('gpt-5'),

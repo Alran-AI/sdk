@@ -57,7 +57,7 @@ On the server side, we need to implement the `getAnswer` function, which will ca
 ```typescript filename='app/actions.ts'
 'use server';
 
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 export async function getAnswer(question: string) {
   const { text, finishReason, usage } = await generateText({

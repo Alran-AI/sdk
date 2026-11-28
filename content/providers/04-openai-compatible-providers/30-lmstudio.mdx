@@ -12,17 +12,17 @@ You can start the local server under the [Local Server tab](https://lmstudio.ai/
 
 ## Setup
 
-The LM Studio provider is available via the `@ai-sdk/openai-compatible` module as it is compatible with the OpenAI API.
+The LM Studio provider is available via the `@alran/openai-compatible` module as it is compatible with the OpenAI API.
 You can install it with
 
-<InstallPackages packages="@ai-sdk/openai-compatible" />
+<InstallPackages packages="@alran/openai-compatible" />
 
 ## Provider Instance
 
-To use LM Studio, you can create a custom provider instance with the `createOpenAICompatible` function from `@ai-sdk/openai-compatible`:
+To use LM Studio, you can create a custom provider instance with the `createOpenAICompatible` function from `@alran/openai-compatible`:
 
 ```ts
-import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
+import { createOpenAICompatible } from '@alran/openai-compatible';
 
 const lmstudio = createOpenAICompatible({
   name: 'lmstudio',
@@ -51,8 +51,8 @@ const model = lmstudio('llama-3.2-1b');
 You can use LM Studio language models to generate text with the `generateText` function:
 
 ```ts
-import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
-import { generateText } from 'ai';
+import { createOpenAICompatible } from '@alran/openai-compatible';
+import { generateText } from '@alran/sdk';
 
 const lmstudio = createOpenAICompatible({
   name: 'lmstudio',
@@ -80,8 +80,8 @@ const model = lmstudio.embeddingModel('text-embedding-nomic-embed-text-v1.5');
 ### Example - Embedding a Single Value
 
 ```tsx
-import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
-import { embed } from 'ai';
+import { createOpenAICompatible } from '@alran/openai-compatible';
+import { embed } from '@alran/sdk';
 
 const lmstudio = createOpenAICompatible({
   name: 'lmstudio',
@@ -105,8 +105,8 @@ Similar to `embed`, you can use it with embeddings models,
 e.g. `lmstudio.embeddingModel('text-embedding-nomic-embed-text-v1.5')` or `lmstudio.embeddingModel('text-embedding-bge-small-en-v1.5')`.
 
 ```tsx
-import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
-import { embedMany } from 'ai';
+import { createOpenAICompatible } from '@alran/openai-compatible';
+import { embedMany } from '@alran/sdk';
 
 const lmstudio = createOpenAICompatible({
   name: 'lmstudio',

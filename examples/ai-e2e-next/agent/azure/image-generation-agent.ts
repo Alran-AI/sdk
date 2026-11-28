@@ -1,5 +1,5 @@
-import { createAzure, azure } from '@ai-sdk/azure';
-import { ToolLoopAgent, type InferAgentUIMessage } from 'ai';
+import { createAzure, azure } from '@alran/azure';
+import { ToolLoopAgent, type InferAgentUIMessage } from '@alran/sdk';
 export const azureImageGenerationAgent = new ToolLoopAgent({
   model: createAzure({
     headers: {

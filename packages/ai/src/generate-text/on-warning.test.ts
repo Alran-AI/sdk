@@ -6,9 +6,9 @@ import {
   type LanguageModelV4StreamPart,
   type LanguageModelV4Usage,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
-import { tool, type ModelMessage, type ToolSet } from '@ai-sdk/provider-utils';
-import { convertArrayToReadableStream } from '@ai-sdk/provider-utils/test';
+} from '@alran/provider';
+import { tool, type ModelMessage, type ToolSet } from '@alran/provider-utils';
+import { convertArrayToReadableStream } from '@alran/provider-utils/test';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { z } from 'zod/v4';
 import { ToolLoopAgent } from '../agent/tool-loop-agent';

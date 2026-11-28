@@ -1,6 +1,6 @@
-import { azure } from '@ai-sdk/azure';
-import type { OpenAILanguageModelResponsesOptions } from '@ai-sdk/openai';
-import { generateText } from 'ai';
+import { azure } from '@alran/azure';
+import type { OpenAILanguageModelResponsesOptions } from '@alran/openai';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

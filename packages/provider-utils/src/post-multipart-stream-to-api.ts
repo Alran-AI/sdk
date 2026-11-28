@@ -1,4 +1,4 @@
-import { APICallError } from '@ai-sdk/provider';
+import { APICallError } from '@alran/provider';
 import { convertAsyncIteratorToReadableStream } from './convert-async-iterator-to-readable-stream';
 import { extractResponseHeaders } from './extract-response-headers';
 import type { FetchFunction } from './fetch-function';

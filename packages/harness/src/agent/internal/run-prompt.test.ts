@@ -4,14 +4,14 @@ import {
   type ToolApprovalResponse,
   type ToolResultOutput,
   type ToolSet,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   hasToolCall,
   isStepCount,
   type CallWarning,
   type Telemetry,
   type TextStreamPart,
-} from 'ai';
+} from '@alran/sdk';
 import { describe, expect, test, vi } from 'vitest';
 import { z } from 'zod/v4';
 import type {

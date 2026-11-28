@@ -6,7 +6,7 @@ description: Use Meta Muse models with the AI SDK through the Responses and Chat
 # Meta (Muse)
 
 [Meta Model API](https://dev.meta.ai/docs/quickstart) provides access to Muse models, including [Muse Ember](https://dev.meta.ai/docs/muse-ember).
-You can connect directly using `@ai-sdk/openai` for the Responses API or `@ai-sdk/openai-compatible` for Chat Completions.
+You can connect directly using `@alran/openai` for the Responses API or `@alran/openai-compatible` for Chat Completions.
 
 ## Setup
 
@@ -23,13 +23,13 @@ The base URL is `https://api.meta.ai/v1`. Direct requests use Meta's model IDs, 
 Meta recommends the [Responses API](https://dev.meta.ai/docs/protocols/responses) for workflows that preserve reasoning across turns, such as agents that call tools.
 Install the OpenAI provider:
 
-<InstallPackages packages="@ai-sdk/openai" />
+<InstallPackages packages="@alran/openai" />
 
 Create a provider with Meta's base URL and API key, and select the Responses API explicitly:
 
 ```ts
-import { createOpenAI } from '@ai-sdk/openai';
-import { generateText } from 'ai';
+import { createOpenAI } from '@alran/openai';
+import { generateText } from '@alran/sdk';
 
 const meta = createOpenAI({
   baseURL: 'https://api.meta.ai/v1',
@@ -55,15 +55,15 @@ console.log(text);
 The provider does not recognize Muse model IDs as reasoning models automatically.
 Set `forceReasoning: true` to enable reasoning options. With `store: false`, the provider also requests `reasoning.encrypted_content` for stateless reasoning replay.
 When continuing a conversation, retain the complete `response.messages`, including their provider metadata, so encrypted reasoning can be sent with the next turn.
-These options use the `openai` key because the request is handled by `@ai-sdk/openai`.
+These options use the `openai` key because the request is handled by `@alran/openai`.
 
 ### Streaming
 
 Use the same provider and reasoning options with `streamText`:
 
 ```ts
-import { createOpenAI } from '@ai-sdk/openai';
-import { streamText } from 'ai';
+import { createOpenAI } from '@alran/openai';
+import { streamText } from '@alran/sdk';
 
 const meta = createOpenAI({
   baseURL: 'https://api.meta.ai/v1',
@@ -92,11 +92,11 @@ for await (const textPart of result.textStream) {
 
 For applications using Chat Completions, install the OpenAI Compatible provider:
 
-<InstallPackages packages="@ai-sdk/openai-compatible" />
+<InstallPackages packages="@alran/openai-compatible" />
 
 ```ts
-import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
-import { generateText } from 'ai';
+import { createOpenAICompatible } from '@alran/openai-compatible';
+import { generateText } from '@alran/sdk';
 
 const meta = createOpenAICompatible({
   name: 'meta',
@@ -125,7 +125,7 @@ Meta's Chat Completions endpoint supports function calling, but does not preserv
 You can also access Muse Ember through [Vercel AI Gateway](/providers/ai-sdk-providers/ai-gateway) using a Gateway API key in `AI_GATEWAY_API_KEY`:
 
 ```ts
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: 'meta/muse-ember',

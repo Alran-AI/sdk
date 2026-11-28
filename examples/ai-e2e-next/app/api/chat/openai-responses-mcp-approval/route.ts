@@ -2,7 +2,7 @@ import {
   openaiMCPApprovalAgent,
   type OpenAIMCPApprovalAgentUIMessage,
 } from '@/agent/openai/mcp-approval-agent';
-import { createAgentUIStreamResponse } from 'ai';
+import { createAgentUIStreamResponse } from '@alran/sdk';
 
 export const maxDuration = 60;
 

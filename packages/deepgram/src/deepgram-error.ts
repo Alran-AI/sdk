@@ -4,7 +4,7 @@ import {
   zodSchema,
   type InferSchema,
   createJsonErrorResponseHandler,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 
 // Error shape returned by the Deepgram APIs, e.g.
 // {"err_code":"INVALID_QUERY_PARAMETER","err_msg":"Invalid 'model' value of ...","request_id":"..."}

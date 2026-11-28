@@ -6,10 +6,10 @@ description: Learn how to use Fal with AI Gateway and the direct provider.
 # Fal Provider
 
 [Fal AI](https://fal.ai/) provides a generative media platform for developers with lightning-fast inference capabilities. Their platform offers optimized performance for running diffusion models, with speeds up to 4x faster than alternatives.
-Use [AI Gateway](/providers/ai-sdk-providers/ai-gateway) for the shared models shown below, served by Gateway's supported providers, or use `@ai-sdk/fal` to send requests directly to Fal. Gateway does not currently route requests to Fal.
+Use [AI Gateway](/providers/ai-sdk-providers/ai-gateway) for the shared models shown below, served by Gateway's supported providers, or use `@alran/fal` to send requests directly to Fal. Gateway does not currently route requests to Fal.
 
 ```ts provider="fal" model="bfl/flux-pro-1.1"
-import { generateImage } from 'ai';
+import { generateImage } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { image } = await generateImage({
@@ -37,11 +37,11 @@ See the [AI Gateway provider documentation](/providers/ai-sdk-providers/ai-gatew
 
 The current [Gateway provider list](https://vercel.com/docs/ai-gateway/models-and-providers/provider-options#available-providers) does not include Fal as an inference provider. The Gateway tab calls models also available from Fal, but Gateway routes them through its supported inference providers. It does not send the request to Fal. Use the direct tab to call Fal; do not set `providerOptions.gateway.order` to an unsupported provider slug.
 
-## Using `@ai-sdk/fal`
+## Using `@alran/fal`
 
-For direct access to Fal, install `ai` and `@ai-sdk/fal`:
+For direct access to Fal, install `ai` and `@alran/fal`:
 
-<InstallPackages packages="ai @ai-sdk/fal" />
+<InstallPackages packages="ai @alran/fal" />
 
 Set your Fal API credential in the `FAL_API_KEY` environment variable:
 
@@ -49,26 +49,26 @@ Set your Fal API credential in the `FAL_API_KEY` environment variable:
 export FAL_API_KEY=your_api_key_here
 ```
 
-Use `@ai-sdk/fal` to authenticate with your Fal account and call its platform APIs directly. The Gateway alternative above uses a supported inference provider instead.
+Use `@alran/fal` to authenticate with your Fal account and call its platform APIs directly. The Gateway alternative above uses a supported inference provider instead.
 
 <Note>
-  The following sections document the direct `@ai-sdk/fal` provider, including
+  The following sections document the direct `@alran/fal` provider, including
   its model factories and settings. Gateway model and feature availability can
   differ.
 </Note>
 
 ## Provider Instance
 
-You can import the default provider instance `fal` from `@ai-sdk/fal`:
+You can import the default provider instance `fal` from `@alran/fal`:
 
 ```ts
-import { fal } from '@ai-sdk/fal';
+import { fal } from '@alran/fal';
 ```
 
 If you need a customized setup, you can import `createFal` and create a provider instance with your settings:
 
 ```ts
-import { createFal } from '@ai-sdk/fal';
+import { createFal } from '@alran/fal';
 
 const fal = createFal({
   apiKey: 'your-api-key', // optional, defaults to FAL_API_KEY environment variable, falling back to FAL_KEY
@@ -120,8 +120,8 @@ For more on image generation with the AI SDK see [generateImage()](/docs/referen
 ### Basic Usage
 
 ```ts
-import { fal } from '@ai-sdk/fal';
-import { generateImage } from 'ai';
+import { fal } from '@alran/fal';
+import { generateImage } from '@alran/sdk';
 import fs from 'fs';
 
 const { image, providerMetadata } = await generateImage({
@@ -273,8 +273,8 @@ const model = fal.transcription('wizper');
 You can also pass additional provider-specific options using the `providerOptions` argument. For example, supplying the `batchSize` option will increase the number of audio chunks processed in parallel.
 
 ```ts highlight="6"
-import { transcribe } from 'ai';
-import { fal, type FalTranscriptionModelOptions } from '@ai-sdk/fal';
+import { transcribe } from '@alran/sdk';
+import { fal, type FalTranscriptionModelOptions } from '@alran/fal';
 import { readFile } from 'fs/promises';
 
 const result = await transcribe({
@@ -335,8 +335,8 @@ You can create models that call Fal text-to-speech endpoints using the `.speech(
 ### Basic Usage
 
 ```ts
-import { generateSpeech } from 'ai';
-import { fal } from '@ai-sdk/fal';
+import { generateSpeech } from '@alran/sdk';
+import { fal } from '@alran/fal';
 
 const result = await generateSpeech({
   model: fal.speech('fal-ai/minimax/speech-02-hd'),

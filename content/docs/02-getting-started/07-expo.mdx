@@ -32,7 +32,7 @@ Navigate to the newly created directory:
 
 ### Install dependencies
 
-Install `ai` and `@ai-sdk/react`, the AI package and AI SDK's React hooks. The AI SDK's [Vercel AI Gateway provider](/providers/ai-sdk-providers/ai-gateway) ships with the `ai` package. You'll also install `zod`, a schema validation library used for defining tool inputs.
+Install `ai` and `@alran/react`, the AI package and AI SDK's React hooks. The AI SDK's [Vercel AI Gateway provider](/providers/ai-sdk-providers/ai-gateway) ships with the `ai` package. You'll also install `zod`, a schema validation library used for defining tool inputs.
 
 <Note>
   This guide uses the Vercel AI Gateway provider so you can access hundreds of
@@ -41,7 +41,7 @@ Install `ai` and `@ai-sdk/react`, the AI package and AI SDK's React hooks. The A
   providers](/providers/ai-sdk-providers) for more information.
 </Note>
 
-<InstallPackages packages="ai @ai-sdk/react zod" />
+<InstallPackages packages="ai @alran/react zod" />
 
 ### Configure your AI Gateway API key
 
@@ -73,7 +73,7 @@ import {
   convertToModelMessages,
   createUIMessageStreamResponse,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 export async function POST(req: Request) {
@@ -123,12 +123,12 @@ model: __MODEL__;
 You can also explicitly import and use the gateway provider in two other equivalent ways:
 
 ```ts
-// Option 1: Import from 'ai' package (included by default)
-import { gateway } from 'ai';
+// Option 1: Import from '@alran/sdk' package (included by default)
+import { gateway } from '@alran/sdk';
 model: gateway('anthropic/claude-sonnet-5.5');
 
-// Option 2: Install and import from '@ai-sdk/gateway' package
-import { gateway } from '@ai-sdk/gateway';
+// Option 2: Install and import from '@alran/gateway' package
+import { gateway } from '@alran/gateway';
 model: gateway('anthropic/claude-sonnet-5.5');
 ```
 
@@ -136,10 +136,10 @@ model: gateway('anthropic/claude-sonnet-5.5');
 
 To use a different provider, install its package and create a provider instance. For example, to use OpenAI directly:
 
-<InstallPackages packages="@ai-sdk/openai" />
+<InstallPackages packages="@alran/openai" />
 
 ```ts
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 
 model: openai('gpt-6-astra');
 ```
@@ -158,8 +158,8 @@ Update your root page (`app/(tabs)/index.tsx`) with the following code to show a
 
 ```tsx filename="app/(tabs)/index.tsx"
 import { generateAPIUrl } from '@/utils';
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 import { fetch as expoFetch } from 'expo/fetch';
 import { useState } from 'react';
 import { View, TextInput, ScrollView, Text, SafeAreaView } from 'react-native';
@@ -305,7 +305,7 @@ import {
   tool,
   createUIMessageStreamResponse,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 __PROVIDER_IMPORT__;
 import { z } from 'zod';
 
@@ -373,8 +373,8 @@ To display the weather tool invocation in your UI, update your `app/(tabs)/index
 
 ```tsx filename="app/(tabs)/index.tsx" highlight="31-35"
 import { generateAPIUrl } from '@/utils';
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 import { fetch as expoFetch } from 'expo/fetch';
 import { useState } from 'react';
 import { View, TextInput, ScrollView, Text, SafeAreaView } from 'react-native';
@@ -471,7 +471,7 @@ import {
   isStepCount,
   createUIMessageStreamResponse,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 __PROVIDER_IMPORT__;
 import { z } from 'zod';
 
@@ -531,7 +531,7 @@ import {
   isStepCount,
   createUIMessageStreamResponse,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 __PROVIDER_IMPORT__;
 import { z } from 'zod';
 
@@ -594,8 +594,8 @@ To display the temperature conversion tool invocation in your UI, update your `a
 
 ```tsx filename="app/(tabs)/index.tsx" highlight="39-45"
 import { generateAPIUrl } from '@/utils';
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 import { fetch as expoFetch } from 'expo/fetch';
 import { useState } from 'react';
 import { View, TextInput, ScrollView, Text, SafeAreaView } from 'react-native';

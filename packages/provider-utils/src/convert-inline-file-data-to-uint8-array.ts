@@ -1,4 +1,4 @@
-import { UnsupportedFunctionalityError } from '@ai-sdk/provider';
+import { UnsupportedFunctionalityError } from '@alran/provider';
 import type { FilePart } from './types/content-part';
 import {
   convertBase64ToUint8Array,

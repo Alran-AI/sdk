@@ -318,7 +318,7 @@ function parseModels(data: GatewayResponse | null): ModelOption[] {
       continue;
     }
 
-    // Gateway lists xAI models under spacexai; the SDK package is @ai-sdk/xai.
+    // Gateway lists xAI models under spacexai; the SDK package is @alran/xai.
     const provider = model.owned_by === 'spacexai' ? 'xai' : model.owned_by;
     const code = model.id.split('/')[1] || model.id;
     models.push({

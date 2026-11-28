@@ -1,5 +1,5 @@
-import { gladia } from '@ai-sdk/gladia';
-import { transcribe } from 'ai';
+import { gladia } from '@alran/gladia';
+import { transcribe } from '@alran/sdk';
 import { readFile } from 'fs/promises';
 import { run } from '../../lib/run';
 

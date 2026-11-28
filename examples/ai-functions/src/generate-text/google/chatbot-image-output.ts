@@ -1,5 +1,5 @@
-import { google, type GoogleLanguageModelOptions } from '@ai-sdk/google';
-import { generateText, type ModelMessage } from 'ai';
+import { google, type GoogleLanguageModelOptions } from '@alran/google';
+import { generateText, type ModelMessage } from '@alran/sdk';
 import * as readline from 'node:readline/promises';
 import { presentImages } from '../../lib/present-image';
 import { run } from '../../lib/run';

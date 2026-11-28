@@ -46,7 +46,7 @@ Navigate to the newly created directory:
 
 ### Install dependencies
 
-Install `ai` and `@ai-sdk/react`, the AI SDK package and the AI SDK's React package respectively.
+Install `ai` and `@alran/react`, the AI SDK package and the AI SDK's React package respectively.
 
 <Note>
   The AI SDK is designed to be a unified interface to interact with any large
@@ -55,7 +55,7 @@ Install `ai` and `@ai-sdk/react`, the AI SDK package and the AI SDK's React pack
   [building custom providers](/providers/community-providers/custom-providers)
   in the [providers](/providers) section.
 </Note>
-<InstallPackages packages="ai @ai-sdk/react" />
+<InstallPackages packages="ai @alran/react" />
 
 ### Configure your Vercel AI Gateway API key
 
@@ -97,7 +97,7 @@ import {
   createUIMessageStreamResponse,
   toUIMessageStream,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 
 // Allow streaming responses up to 30 seconds
 export const maxDuration = 30;
@@ -135,8 +135,8 @@ Update your root page (`app/page.tsx`) with the following code to show a list of
 ```tsx filename="app/page.tsx"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 import { useState } from 'react';
 
 export default function Chat() {
@@ -206,8 +206,8 @@ Update your root page (`app/page.tsx`) with the following code:
 ```tsx filename="app/page.tsx" highlight="4-5,10-12,15-39,46-81,87-97"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 import { useRef, useState } from 'react';
 import Image from 'next/image';
 
@@ -366,7 +366,7 @@ const result = streamText({
 });
 ```
 
-Install the provider package (`@ai-sdk/anthropic` or `@ai-sdk/google`) and update your API keys in `.env.local`. The rest of your code remains the same.
+Install the provider package (`@alran/anthropic` or `@alran/google`) and update your API keys in `.env.local`. The rest of your code remains the same.
 
 <Note>
   Different providers may have varying file size limits and performance

@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 
 export async function POST(req: Request) {
   const { messages } = await req.json();

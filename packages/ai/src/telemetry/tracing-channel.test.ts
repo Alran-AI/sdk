@@ -3,12 +3,12 @@ import * as diagnosticsChannel from 'node:diagnostics_channel';
 import type {
   LanguageModelV4GenerateResult,
   LanguageModelV4StreamPart,
-} from '@ai-sdk/provider';
-import { createOpenAI, openai } from '@ai-sdk/openai';
+} from '@alran/provider';
+import { createOpenAI, openai } from '@alran/openai';
 import { wrapLanguageModel } from '../middleware/wrap-language-model';
 import { RetryError } from '../util/retry-error';
-import { DownloadError, tool } from '@ai-sdk/provider-utils';
-import { convertArrayToReadableStream } from '@ai-sdk/provider-utils/test';
+import { DownloadError, tool } from '@alran/provider-utils';
+import { convertArrayToReadableStream } from '@alran/provider-utils/test';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { z } from 'zod/v4';
 import { embed } from '../embed/embed';

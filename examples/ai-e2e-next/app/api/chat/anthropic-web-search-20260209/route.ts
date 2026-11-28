@@ -1,5 +1,5 @@
 import { anthropicWebSearch20260209Agent } from '@/agent/anthropic/web-search-20260209-agent';
-import { createAgentUIStreamResponse } from 'ai';
+import { createAgentUIStreamResponse } from '@alran/sdk';
 
 export async function POST(request: Request) {
   const body = await request.json();

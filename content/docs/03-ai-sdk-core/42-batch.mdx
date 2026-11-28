@@ -41,7 +41,7 @@ import {
   experimental_getBatchStatus as getBatchStatus,
   experimental_listBatches as listBatches,
   experimental_startBatch as startBatch,
-} from 'ai';
+} from '@alran/sdk';
 ```
 
 Cancellation and listing are optional provider capabilities. Calling either
@@ -81,8 +81,8 @@ Tool definitions and tool settings are provided on individual requests. A tool
 with the same name must have the same definition in every request that uses it.
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
-import { experimental_startBatch as startBatch } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { experimental_startBatch as startBatch } from '@alran/sdk';
 
 const provider = anthropic;
 
@@ -133,8 +133,8 @@ editing. Provider batch endpoints may support only a subset of these options;
 unsupported options produce warnings or errors.
 
 ```ts
-import { google } from '@ai-sdk/google';
-import { experimental_startBatch as startBatch } from 'ai';
+import { google } from '@alran/google';
+import { experimental_startBatch as startBatch } from '@alran/sdk';
 
 const batch = await startBatch({
   provider: google,
@@ -175,12 +175,12 @@ follow-up generation after retrieving a tool call. Pass the same tool set to
 `getBatchResults` to validate and normalize returned tool calls:
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
+import { anthropic } from '@alran/anthropic';
 import {
   experimental_getBatchResults as getBatchResults,
   experimental_startBatch as startBatch,
   tool,
-} from 'ai';
+} from '@alran/sdk';
 import { z } from 'zod';
 
 const tools = {
@@ -234,7 +234,7 @@ import {
   experimental_getBatchResults as getBatchResults,
   experimental_startBatch as startBatch,
   Output,
-} from 'ai';
+} from '@alran/sdk';
 import { z } from 'zod';
 
 const output = Output.object({

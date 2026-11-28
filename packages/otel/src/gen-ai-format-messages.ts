@@ -10,13 +10,13 @@ import {
   type LanguageModelV4ToolApprovalResponsePart,
   type LanguageModelV4ToolCallPart,
   type LanguageModelV4ToolResultPart,
-} from '@ai-sdk/provider';
-import type { ModelMessage } from '@ai-sdk/provider-utils';
+} from '@alran/provider';
+import type { ModelMessage } from '@alran/provider-utils';
 import {
   convertDataContentToBase64String,
   type ContentPart,
   type ToolSet,
-} from 'ai';
+} from '@alran/sdk';
 
 type LanguageModelV4ContentPart =
   | LanguageModelV4TextPart

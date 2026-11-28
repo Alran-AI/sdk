@@ -2,7 +2,7 @@ import { expectTypeOf, it } from 'vitest';
 import type {
   Experimental_DecisionModelV4 as DecisionModelV4,
   ProviderV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import { decide } from '../decide/decide';
 import type { Provider } from '../types/provider';
 import type { DecisionModel } from '../decide/decision-result';

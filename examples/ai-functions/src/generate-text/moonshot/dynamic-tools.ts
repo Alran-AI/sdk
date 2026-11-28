@@ -1,8 +1,8 @@
 import {
   moonshotai,
   type MoonshotAISystemMessageProviderOptions,
-} from '@ai-sdk/moonshotai';
-import { generateText } from 'ai';
+} from '@alran/moonshotai';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

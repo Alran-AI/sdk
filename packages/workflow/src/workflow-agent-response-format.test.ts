@@ -1,4 +1,7 @@
-import { MockLanguageModelV4, convertArrayToReadableStream } from 'ai/test';
+import {
+  MockLanguageModelV4,
+  convertArrayToReadableStream,
+} from '@alran/sdk/test';
 import { describe, expect, it } from 'vitest';
 import { z } from 'zod/v4';
 import { Output, WorkflowAgent } from './workflow-agent.js';

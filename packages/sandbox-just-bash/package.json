@@ -1,5 +1,5 @@
 {
-  "name": "@ai-sdk/sandbox-just-bash",
+  "name": "@alran/sandbox-just-bash",
   "version": "1.0.196",
   "type": "module",
   "license": "Apache-2.0",
@@ -34,8 +34,8 @@
     }
   },
   "dependencies": {
-    "@ai-sdk/harness": "workspace:*",
-    "@ai-sdk/provider-utils": "workspace:*",
+    "@alran/harness": "workspace:*",
+    "@alran/provider-utils": "workspace:*",
     "just-bash": "^2.14.5"
   },
   "devDependencies": {
@@ -52,14 +52,14 @@
     "access": "public",
     "provenance": true
   },
-  "homepage": "https://ai-sdk.dev/docs",
+  "homepage": "https://github.com/Alran-AI/sdk#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/vercel/ai",
+    "url": "https://github.com/Alran-AI/sdk.git",
     "directory": "packages/sandbox-just-bash"
   },
   "bugs": {
-    "url": "https://github.com/vercel/ai/issues"
+    "url": "https://github.com/Alran-AI/sdk/issues"
   },
   "keywords": [
     "ai",

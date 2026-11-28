@@ -1,5 +1,5 @@
 {
-  "name": "@ai-sdk/harness-deepagents",
+  "name": "@alran/harness-deepagents",
   "version": "1.0.196",
   "type": "module",
   "license": "Apache-2.0",
@@ -35,8 +35,8 @@
     }
   },
   "dependencies": {
-    "@ai-sdk/harness": "workspace:*",
-    "@ai-sdk/provider-utils": "workspace:*",
+    "@alran/harness": "workspace:*",
+    "@alran/provider-utils": "workspace:*",
     "ws": "8.21.0"
   },
   "peerDependencies": {
@@ -66,14 +66,14 @@
     "access": "public",
     "provenance": true
   },
-  "homepage": "https://ai-sdk.dev/docs",
+  "homepage": "https://github.com/Alran-AI/sdk#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/vercel/ai",
+    "url": "https://github.com/Alran-AI/sdk.git",
     "directory": "packages/harness-deepagents"
   },
   "bugs": {
-    "url": "https://github.com/vercel/ai/issues"
+    "url": "https://github.com/Alran-AI/sdk/issues"
   },
   "keywords": [
     "ai",

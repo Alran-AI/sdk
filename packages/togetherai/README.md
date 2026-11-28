@@ -7,7 +7,7 @@ The **[Together.ai provider](https://ai-sdk.dev/providers/ai-sdk-providers/toget
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/togetherai
+npm i ai @alran/togetherai
 ```
 
 ## Skill for Coding Agents
@@ -21,8 +21,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { togetherai } from '@ai-sdk/togetherai';
-import { generateText } from 'ai';
+import { togetherai } from '@alran/togetherai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: togetherai('meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo'),

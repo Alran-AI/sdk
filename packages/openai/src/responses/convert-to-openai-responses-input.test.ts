@@ -4,8 +4,8 @@ import {
   type LanguageModelV4ToolResultOutput,
   type LanguageModelV4ToolResultPart,
   type JSONValue,
-} from '@ai-sdk/provider';
-import type { ToolNameMapping } from '@ai-sdk/provider-utils';
+} from '@alran/provider';
+import type { ToolNameMapping } from '@alran/provider-utils';
 import { describe, it, expect } from 'vitest';
 import { convertToOpenAIResponsesInput as convertToOpenAIResponsesInputBase } from './convert-to-openai-responses-input';
 import { findAdditionalToolDefinition } from './openai-responses-prepare-tools';

@@ -5,11 +5,11 @@ import type {
   LanguageModelV4StreamPart,
   SharedV4ProviderMetadata,
   SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   createProviderStreamError,
   type ParseResult,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type {
   GoogleInteractionsEvent,
   GoogleInteractionsUsage,

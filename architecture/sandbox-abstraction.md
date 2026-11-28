@@ -30,7 +30,7 @@ Implement this layer when consumers only need filesystem and process APIs.
     for the caller to truncate. Omitting the option returns full output.
 
 ```ts
-import type { Experimental_SandboxSession } from 'ai';
+import type { Experimental_SandboxSession } from '@alran/sdk';
 
 async function inspectPackageJson({
   sandbox,
@@ -89,7 +89,7 @@ import type {
   HarnessV1NetworkSandboxSession,
   HarnessV1SandboxSessionCreateOptions,
   HarnessV1SandboxSessionResumeOptions,
-} from '@ai-sdk/harness';
+} from '@alran/harness';
 
 type DockerCreateOptions = HarnessV1SandboxSessionCreateOptions<{
   image?: string;

@@ -7,7 +7,7 @@ The **Cerebras provider** for the [AI SDK](https://ai-sdk.dev/docs) contains lan
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/cerebras
+npm i ai @alran/cerebras
 ```
 
 ## Skill for Coding Agents
@@ -21,8 +21,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { cerebras } from '@ai-sdk/cerebras';
-import { generateText } from 'ai';
+import { cerebras } from '@alran/cerebras';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: cerebras('gpt-oss-120b'),

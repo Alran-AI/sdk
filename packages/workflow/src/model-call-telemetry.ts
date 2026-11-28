@@ -1,5 +1,5 @@
-import { createIdGenerator } from '@ai-sdk/provider-utils';
-import { createTelemetryDispatcher } from 'ai/internal';
+import { createIdGenerator } from '@alran/provider-utils';
+import { createTelemetryDispatcher } from '@alran/sdk/internal';
 import { buildModelStepResult } from './build-model-step-result.js';
 import type { ModelCallResult, ModelCallTelemetry } from './model-call.js';
 import {

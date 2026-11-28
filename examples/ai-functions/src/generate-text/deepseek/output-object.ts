@@ -1,5 +1,5 @@
-import { deepSeek } from '@ai-sdk/deepseek';
-import { generateText, Output, isStepCount } from 'ai';
+import { deepSeek } from '@alran/deepseek';
+import { generateText, Output, isStepCount } from '@alran/sdk';
 import { z } from 'zod';
 import { print } from '../../lib/print';
 import { run } from '../../lib/run';

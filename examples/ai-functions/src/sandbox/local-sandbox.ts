@@ -22,8 +22,8 @@ import {
   type Experimental_SandboxSpawnOptions as SpawnOptions,
   type Experimental_SandboxSpawnOptionsWithStdin as SpawnOptionsWithStdin,
   type Experimental_SandboxSpawnOptionsWithoutStdin as SpawnOptionsWithoutStdin,
-} from '@ai-sdk/provider-utils';
-import { type Experimental_SandboxSession as SandboxSession } from 'ai';
+} from '@alran/provider-utils';
+import { type Experimental_SandboxSession as SandboxSession } from '@alran/sdk';
 import {
   bytesToStream,
   collectStream,

@@ -60,8 +60,8 @@ The AI SDK abstracts away the differences between model providers, eliminates bo
 At the center of the AI SDK is [AI SDK Core](/docs/ai-sdk-core/overview), which provides a unified API to call any LLM. The code snippet below is all you need to call OpenAI o3-mini with the AI SDK:
 
 ```ts
-import { generateText } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 const { text } = await generateText({
   model: openai('o3-mini'),
@@ -70,7 +70,7 @@ const { text } = await generateText({
 ```
 
 <Note>
-  To use o3-mini, you must be using @ai-sdk/openai version 1.1.9 or greater.
+  To use o3-mini, you must be using @alran/openai version 1.1.9 or greater.
 </Note>
 
 <Note>
@@ -83,8 +83,8 @@ You can control the amount of reasoning effort expended by o3-mini through the `
 This parameter can be set to `low`, `medium`, or `high` to adjust how much time and computation the model spends on internal reasoning before producing a response.
 
 ```ts highlight="9"
-import { generateText } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 // Reduce reasoning effort for faster responses
 const { text } = await generateText({
@@ -101,8 +101,8 @@ const { text } = await generateText({
 While text generation can be useful, you might want to generate structured JSON data. For example, you might want to extract information from text, classify data, or generate synthetic data. AI SDK Core provides [`generateText`](/docs/reference/ai-sdk-core/generate-text) and [`streamText`](/docs/reference/ai-sdk-core/stream-text) with `Output` to generate structured data, allowing you to constrain model outputs to a specific schema.
 
 ```ts
-import { generateText, Output } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText, Output } from '@alran/sdk';
+import { openai } from '@alran/openai';
 import { z } from 'zod';
 
 const { output } = await generateText({
@@ -129,8 +129,8 @@ This code snippet will generate a type-safe recipe that conforms to the specifie
 o3-mini supports tool calling out of the box, allowing it to interact with external systems and perform discrete tasks. Here's an example of using tool calling with the AI SDK:
 
 ```ts
-import { generateText, tool } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText, tool } from '@alran/sdk';
+import { openai } from '@alran/openai';
 import { z } from 'zod';
 
 const { text } = await generateText({
@@ -165,19 +165,19 @@ Let's explore building a chatbot with [Next.js](https://nextjs.org), the AI SDK,
 
 In a new Next.js application, first install the AI SDK and the OpenAI provider:
 
-<Snippet text="pnpm install ai @ai-sdk/openai @ai-sdk/react" />
+<Snippet text="pnpm install ai @alran/openai @alran/react" />
 
 Then, create a route handler for the chat endpoint:
 
 ```tsx filename="app/api/chat/route.ts"
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import {
   convertToModelMessages,
   createUIMessageStreamResponse,
   streamText,
   toUIMessageStream,
   UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 
 // Allow responses up to 5 minutes
 export const maxDuration = 300;
@@ -201,7 +201,7 @@ Finally, update the root page (`app/page.tsx`) to use the `useChat` hook:
 ```tsx filename="app/page.tsx"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import { type FormEvent, useState } from 'react';
 
 export default function Page() {

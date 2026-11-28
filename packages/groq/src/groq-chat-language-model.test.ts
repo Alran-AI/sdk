@@ -1,9 +1,9 @@
 import {
   InvalidResponseDataError,
   type LanguageModelV4Prompt,
-} from '@ai-sdk/provider';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
-import { convertReadableStreamToArray } from '@ai-sdk/provider-utils/test';
+} from '@alran/provider';
+import { createTestServer } from '@alran/test-server/with-vitest';
+import { convertReadableStreamToArray } from '@alran/provider-utils/test';
 import fs from 'node:fs';
 import { createGroq } from './groq-provider';
 import { beforeEach, describe, it, expect, vi } from 'vitest';

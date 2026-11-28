@@ -1,6 +1,6 @@
-import { openai as provider } from '@ai-sdk/openai';
-import type { LanguageModelV3, LanguageModelV4 } from '@ai-sdk/provider';
-import type { APICallError } from 'ai';
+import { openai as provider } from '@alran/openai';
+import type { LanguageModelV3, LanguageModelV4 } from '@alran/provider';
+import type { APICallError } from '@alran/sdk';
 import 'dotenv/config';
 import { expect } from 'vitest';
 import {

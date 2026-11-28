@@ -1,6 +1,6 @@
-import { JSONParseError } from '@ai-sdk/provider';
-import { convertReadableStreamToArray } from '@ai-sdk/provider-utils/test';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import { JSONParseError } from '@alran/provider';
+import { convertReadableStreamToArray } from '@alran/provider-utils/test';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { describe, expect, it, vi } from 'vitest';
 import { createOpenAI } from './openai-provider';
 

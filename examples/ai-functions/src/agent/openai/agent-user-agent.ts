@@ -1,5 +1,5 @@
-import { createOpenAI } from '@ai-sdk/openai';
-import { ToolLoopAgent } from 'ai';
+import { createOpenAI } from '@alran/openai';
+import { ToolLoopAgent } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

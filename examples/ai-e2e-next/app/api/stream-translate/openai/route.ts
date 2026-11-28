@@ -1,9 +1,9 @@
-import { openai } from '@ai-sdk/openai';
-import { getErrorMessage } from '@ai-sdk/provider-utils';
+import { openai } from '@alran/openai';
+import { getErrorMessage } from '@alran/provider-utils';
 import {
   experimental_streamTranslate as streamTranslate,
   generateSpeech,
-} from 'ai';
+} from '@alran/sdk';
 import type { TranslationEvent } from '@/app/stream-translate/openai/translation-event';
 
 export const maxDuration = 120;

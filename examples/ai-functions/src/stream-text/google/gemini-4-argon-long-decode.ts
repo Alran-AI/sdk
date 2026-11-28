@@ -1,5 +1,5 @@
-import { google } from '@ai-sdk/google';
-import { streamText } from 'ai';
+import { google } from '@alran/google';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 // Long decode: a single streaming request generates at most 64K tokens. With

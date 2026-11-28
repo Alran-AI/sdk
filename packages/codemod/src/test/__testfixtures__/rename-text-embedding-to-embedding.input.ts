@@ -1,7 +1,7 @@
 // @ts-nocheck
-import { openai } from '@ai-sdk/openai';
-import { anthropic } from '@ai-sdk/anthropic';
-import { embed, embedMany } from 'ai';
+import { openai } from '@alran/openai';
+import { anthropic } from '@alran/anthropic';
+import { embed, embedMany } from '@alran/sdk';
 
 // Using the full method name
 const model1 = openai.textEmbeddingModel('text-embedding-3-small');

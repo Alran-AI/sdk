@@ -1,5 +1,5 @@
-import { azure } from '@ai-sdk/azure';
-import { smoothStream, streamText } from 'ai';
+import { azure } from '@alran/azure';
+import { smoothStream, streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

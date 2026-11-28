@@ -1,10 +1,10 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import {
   addToolInputExamplesMiddleware,
   generateText,
   tool,
   wrapLanguageModel,
-} from 'ai';
+} from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../lib/run';
 

@@ -1,5 +1,5 @@
-import { togetherai } from '@ai-sdk/togetherai';
-import { generateText, Output } from 'ai';
+import { togetherai } from '@alran/togetherai';
+import { generateText, Output } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

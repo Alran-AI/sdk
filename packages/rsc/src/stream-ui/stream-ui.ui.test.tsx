@@ -1,8 +1,8 @@
-import type { LanguageModelV4Usage } from '@ai-sdk/provider';
-import { delay } from '@ai-sdk/provider-utils';
-import { convertArrayToReadableStream } from '@ai-sdk/provider-utils/test';
-import { asLanguageModelUsage } from 'ai/internal';
-import { MockLanguageModelV4 } from 'ai/test';
+import type { LanguageModelV4Usage } from '@alran/provider';
+import { delay } from '@alran/provider-utils';
+import { convertArrayToReadableStream } from '@alran/provider-utils/test';
+import { asLanguageModelUsage } from '@alran/sdk/internal';
+import { MockLanguageModelV4 } from '@alran/sdk/test';
 import React from 'react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { z } from 'zod/v4';

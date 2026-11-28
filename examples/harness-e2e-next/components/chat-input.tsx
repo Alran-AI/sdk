@@ -2,7 +2,7 @@ import {
   convertFileListToFileUIParts,
   type FileUIPart,
   type TextUIPart,
-} from 'ai';
+} from '@alran/sdk';
 import { useRef, useState, type ChangeEvent } from 'react';
 
 export default function ChatInput({

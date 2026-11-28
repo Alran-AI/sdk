@@ -2,7 +2,7 @@ import type {
   ChatAddToolApproveResponseFunction,
   ChatRequestOptions,
   DynamicToolUIPart,
-} from 'ai';
+} from '@alran/sdk';
 
 export default function WeatherWithApprovalView({
   invocation,

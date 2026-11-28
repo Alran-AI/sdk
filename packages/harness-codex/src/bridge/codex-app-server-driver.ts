@@ -1,7 +1,7 @@
 import {
   convertHarnessToolModelOutput,
   type BridgeTurn,
-} from '@ai-sdk/harness/bridge';
+} from '@alran/harness/bridge';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import type { StartMessage } from '../codex-bridge-protocol';

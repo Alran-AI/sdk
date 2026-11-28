@@ -53,7 +53,7 @@ const allBuiltinToolNames = [
   'agent',
 ];
 
-vi.mock('@ai-sdk/harness/bridge', () => ({
+vi.mock('@alran/harness/bridge', () => ({
   runBridge: vi.fn(async (options: unknown) => {
     const bridge = options as {
       onStart(start: unknown, turn: unknown): Promise<void>;
@@ -151,7 +151,7 @@ describe('OpenCode bridge turn settlement', () => {
   ])(
     'passes the host disconnect timeout argument to the bridge (%j)',
     async (extraArgs, expected) => {
-      const { runBridge } = await import('@ai-sdk/harness/bridge');
+      const { runBridge } = await import('@alran/harness/bridge');
       vi.mocked(runBridge).mockImplementationOnce(async () => ({}) as never);
       setBridgeArgv();
       process.argv.push(...extraArgs);
@@ -1200,14 +1200,14 @@ describe('OpenCode bridge turn settlement', () => {
       model: 'google/gemini-3.8-flash',
       providerID: 'google',
       modelID: 'gemini-3.8-flash',
-      expectedNpm: '@ai-sdk/openai-compatible',
+      expectedNpm: '@alran/openai-compatible',
     },
     {
       name: 'Mistral models',
       model: 'mistral/mistral-large-latest',
       providerID: 'mistral',
       modelID: 'mistral-large-latest',
-      expectedNpm: '@ai-sdk/openai-compatible',
+      expectedNpm: '@alran/openai-compatible',
     },
     {
       name: 'non-Google models',

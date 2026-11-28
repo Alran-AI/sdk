@@ -52,8 +52,8 @@ Use the `resume` option in the `useChat` hook to enable stream resumption. When 
 ```tsx filename="app/chat/[chatId]/chat.tsx"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport, type UIMessage } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport, type UIMessage } from '@alran/sdk';
 
 export function Chat({
   chatData,
@@ -123,7 +123,7 @@ Let's start by creating the POST handler to create the resumable stream.
 The POST handler creates resumable streams using the `consumeSseStream` callback:
 
 ```ts filename="app/api/chat/route.ts"
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import { readChat, saveChat } from '@util/chat-store';
 import {
   convertToModelMessages,
@@ -132,7 +132,7 @@ import {
   streamText,
   toUIMessageStream,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 import { after } from 'next/server';
 import { createResumableStreamContext } from 'resumable-stream';
 
@@ -193,7 +193,7 @@ Create a GET handler at `/api/chat/[id]/stream` that:
 
 ```ts filename="app/api/chat/[id]/stream/route.ts"
 import { readChat } from '@util/chat-store';
-import { UI_MESSAGE_STREAM_HEADERS } from 'ai';
+import { UI_MESSAGE_STREAM_HEADERS } from '@alran/sdk';
 import { after } from 'next/server';
 import { createResumableStreamContext } from 'resumable-stream';
 
@@ -250,8 +250,8 @@ The callback receives the original, unencoded ID. Its returned `api` URL is used
 verbatim, so encode and validate any ID you include in a custom URL yourself.
 
 ```tsx filename="app/chat/[chatId]/chat.tsx"
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 
 export function Chat({ chatData, resume }) {
   const { messages, sendMessage } = useChat({
@@ -307,8 +307,8 @@ When the client knows the active stream ID, include it in the request. This lets
 ```tsx filename="app/chat/[chatId]/chat.tsx"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { type UIMessage } from 'ai';
+import { useChat } from '@alran/react';
+import { type UIMessage } from '@alran/sdk';
 
 export function Chat({
   chatData,
@@ -365,7 +365,7 @@ The stop endpoint should:
 
 ```ts filename="app/api/chat/[id]/stop/route.ts"
 import { readChat, saveChat } from '@util/chat-store';
-import { type UIMessage } from 'ai';
+import { type UIMessage } from '@alran/sdk';
 
 type StopRequest = {
   activeStreamId?: string | null;

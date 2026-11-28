@@ -1,6 +1,6 @@
 import { fetchPdfTool } from '@/tool/fetch-pdf-tool';
-import { openai } from '@ai-sdk/openai';
-import { ToolLoopAgent, type InferAgentUIMessage } from 'ai';
+import { openai } from '@alran/openai';
+import { ToolLoopAgent, type InferAgentUIMessage } from '@alran/sdk';
 export const openaiFetchPdfCustomToolAgent = new ToolLoopAgent({
   model: openai('gpt-6-luna'),
   tools: {

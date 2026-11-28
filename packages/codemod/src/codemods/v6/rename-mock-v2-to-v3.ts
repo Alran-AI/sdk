@@ -12,13 +12,13 @@ const mockRenames: Record<string, string> = {
 export default createTransformer((fileInfo, api, options, context) => {
   const { j, root } = context;
 
-  // Replace import specifiers from 'ai/test' package
+  // Replace import specifiers from '@alran/sdk/test' package
   root
     .find(j.ImportDeclaration)
     .filter(path => {
       return (
         path.node.source.type === 'StringLiteral' &&
-        path.node.source.value === 'ai/test'
+        path.node.source.value === '@alran/sdk/test'
       );
     })
     .forEach(path => {

@@ -1,7 +1,7 @@
 import {
   createTestServer,
   TestResponseController,
-} from '@ai-sdk/test-server/with-vitest';
+} from '@alran/test-server/with-vitest';
 import { describe, expect, it, vi } from 'vitest';
 import { Completion } from './completion.ng';
 

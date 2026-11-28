@@ -1,6 +1,6 @@
-import { streamText, simulateReadableStream } from 'ai';
-import { MockLanguageModelV3 } from 'ai/test';
-import type { LanguageModelV3StreamPart } from '@ai-sdk/provider';
+import { streamText, simulateReadableStream } from '@alran/sdk';
+import { MockLanguageModelV3 } from '@alran/sdk/test';
+import type { LanguageModelV3StreamPart } from '@alran/provider';
 import { run } from '../lib/run';
 
 const generateLongContent = (tokens: number, includeTools = false) => {

@@ -9,7 +9,7 @@ import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js'
 import {
   convertHarnessToolModelOutput,
   type BridgeTurn,
-} from '@ai-sdk/harness/bridge';
+} from '@alran/harness/bridge';
 import { readHostToolSchemasFromEnvironment } from './host-tool-schemas';
 import { jsonSchemaToZodShape } from './json-schema-to-zod';
 

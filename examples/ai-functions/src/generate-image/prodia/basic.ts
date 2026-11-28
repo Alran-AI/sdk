@@ -1,5 +1,5 @@
-import { prodia, type ProdiaImageModelOptions } from '@ai-sdk/prodia';
-import { generateImage } from 'ai';
+import { prodia, type ProdiaImageModelOptions } from '@alran/prodia';
+import { generateImage } from '@alran/sdk';
 import { presentImages } from '../../lib/present-image';
 import { run } from '../../lib/run';
 

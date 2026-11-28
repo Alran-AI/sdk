@@ -4,12 +4,12 @@ import {
   type Experimental_BatchV4OperationOptions as BatchV4OperationOptions,
   type LanguageModelV4GenerateResult,
   type LanguageModelV4Usage,
-} from '@ai-sdk/provider';
-import { jsonSchema } from '@ai-sdk/provider-utils';
+} from '@alran/provider';
+import { jsonSchema } from '@alran/provider-utils';
 import {
   convertArrayToReadableStream,
   convertReadableStreamToArray,
-} from '@ai-sdk/provider-utils/test';
+} from '@alran/provider-utils/test';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { z } from 'zod/v4';
 import { InvalidArgumentError } from '../error/invalid-argument-error';

@@ -1,5 +1,5 @@
-import { google } from '@ai-sdk/google';
-import { generateSpeech } from 'ai';
+import { google } from '@alran/google';
+import { generateSpeech } from '@alran/sdk';
 import { run } from '../../lib/run';
 import { saveAudioFile } from '../../lib/save-audio';
 

@@ -36,8 +36,8 @@ The `streamUI` function executes as part of a server action as illustrated below
 #### Before: Handle generation and rendering in a single server action
 
 ```tsx filename="@/app/actions.tsx"
-import { openai } from '@ai-sdk/openai';
-import { getMutableAIState, streamUI } from '@ai-sdk/rsc';
+import { openai } from '@alran/openai';
+import { getMutableAIState, streamUI } from '@alran/rsc';
 
 export async function sendMessage(message: string) {
   'use server';
@@ -70,7 +70,7 @@ The chat interface calls the server action. The response is then saved using the
 'use client';
 
 import { useState, ReactNode } from 'react';
-import { useActions, useUIState } from '@ai-sdk/rsc';
+import { useActions, useUIState } from '@alran/rsc';
 
 export default function Page() {
   const { sendMessage } = useActions();
@@ -107,8 +107,8 @@ import {
   createUIMessageStreamResponse,
   streamText,
   toUIMessageStream,
-} from 'ai';
-import { openai } from '@ai-sdk/openai';
+} from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 export async function POST(request) {
   const { messages } = await request.json();
@@ -133,7 +133,7 @@ export async function POST(request) {
 ```tsx filename="@/app/page.tsx"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 
 export default function Page() {
   const { messages, input, setInput, handleSubmit } = useChat();
@@ -182,8 +182,8 @@ The `streamUI` function uses `tools` as a way to execute functions based on user
 
 ```tsx filename="@/app/actions.tsx"
 import { z } from 'zod';
-import { streamUI } from '@ai-sdk/rsc';
-import { openai } from '@ai-sdk/openai';
+import { streamUI } from '@alran/rsc';
+import { openai } from '@alran/openai';
 import { getWeather } from '@/utils/queries';
 import { Weather } from '@/components/weather';
 
@@ -221,13 +221,13 @@ The `streamText` function streams the props data as response to the client, whil
 
 ```ts filename="@/app/api/chat/route.ts"
 import { z } from 'zod';
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import { getWeather } from '@/utils/queries';
 import {
   createUIMessageStreamResponse,
   streamText,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 
 export async function POST(request) {
   const { messages } = await request.json();
@@ -262,7 +262,7 @@ export async function POST(request) {
 ```tsx filename="@/app/page.tsx"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import { Weather } from '@/components/weather';
 
 export default function Page() {
@@ -327,7 +327,7 @@ With AI SDK RSC, components streamed to the client can trigger subsequent genera
 ```tsx filename="@/app/components/list-flights.tsx"
 'use client';
 
-import { useActions, useUIState } from '@ai-sdk/rsc';
+import { useActions, useUIState } from '@alran/rsc';
 
 export function ListFlights({ flights }) {
   const { sendMessage } = useActions();
@@ -361,7 +361,7 @@ After switching to AI SDK UI, these messages are synced by initializing the `use
 ```tsx filename="@/app/components/list-flights.tsx"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 
 export function ListFlights({ chatId, flights }) {
   const { append } = useChat({
@@ -396,8 +396,8 @@ In AI SDK RSC, you can use the `initial` parameter of `streamUI` to define the c
 #### Before: Use `loading` to show loading indicator
 
 ```tsx filename="@/app/actions.tsx"
-import { openai } from '@ai-sdk/openai';
-import { streamUI } from '@ai-sdk/rsc';
+import { openai } from '@alran/openai';
+import { streamUI } from '@alran/rsc';
 
 const { value: stream } = await streamUI({
   model: openai('gpt-6-astra'),
@@ -469,7 +469,7 @@ Before implementing `streamUI` as a server action, you should create an `<AI/>` 
 #### Before: Save chats using callback function of context provider
 
 ```ts filename="@/app/actions.ts"
-import { createAI } from '@ai-sdk/rsc';
+import { createAI } from '@alran/rsc';
 import { saveChat } from '@/utils/queries';
 
 export const AI = createAI({
@@ -493,14 +493,14 @@ export const AI = createAI({
 With AI SDK UI, you will save chats using the `onEnd` callback function of `streamText` in your route handler.
 
 ```ts filename="@/app/api/chat/route.ts"
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import { saveChat } from '@/utils/queries';
 import {
   createUIMessageStreamResponse,
   streamText,
   toUIMessageStream,
   convertToModelMessages,
-} from 'ai';
+} from '@alran/sdk';
 
 export async function POST(request) {
   const { id, messages } = await request.json();
@@ -538,7 +538,7 @@ Similar to how you typically save chats in AI SDK RSC, you should use the `onGet
 #### Before: Load chat from database using callback function of context provider
 
 ```ts filename="@/app/actions.ts"
-import { createAI } from '@ai-sdk/rsc';
+import { createAI } from '@alran/rsc';
 import { loadChatFromDB, convertToUIState } from '@/utils/queries';
 
 export const AI = createAI({
@@ -587,8 +587,8 @@ export default async function Page({ params }: { params: any }) {
 ```tsx filename="@/app/components/chat.tsx"
 'use client';
 
-import { Message } from 'ai';
-import { useChat } from '@ai-sdk/react';
+import { Message } from '@alran/sdk';
+import { useChat } from '@alran/react';
 
 export function Chat({
   id,
@@ -622,9 +622,9 @@ The `createStreamableValue` function streams any serializable data from the serv
 #### Before: Use streamable value to stream object generations
 
 ```ts filename="@/app/actions.ts"
-import { Output, streamText } from 'ai';
-import { openai } from '@ai-sdk/openai';
-import { createStreamableValue } from '@ai-sdk/rsc';
+import { Output, streamText } from '@alran/sdk';
+import { openai } from '@alran/openai';
+import { createStreamableValue } from '@alran/rsc';
 import { notificationsSchema } from '@/utils/schemas';
 
 export async function generateSampleNotifications() {
@@ -657,7 +657,7 @@ export async function generateSampleNotifications() {
 'use client';
 
 import { useState } from 'react';
-import { readStreamableValue } from '@ai-sdk/rsc';
+import { readStreamableValue } from '@alran/rsc';
 import { generateSampleNotifications } from '@/app/actions';
 
 export default function Page() {
@@ -691,8 +691,8 @@ To migrate to AI SDK UI, you should use the `useObject` hook and implement `stre
 #### After: Replace with route handler and stream text response
 
 ```ts filename="@/app/api/object/route.ts"
-import { Output, createTextStreamResponse, streamText, toTextStream } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { Output, createTextStreamResponse, streamText, toTextStream } from '@alran/sdk';
+import { openai } from '@alran/openai';
 import { notificationSchema } from '@/utils/schemas';
 
 export async function POST(req: Request) {
@@ -716,7 +716,7 @@ export async function POST(req: Request) {
 ```tsx filename="@/app/page.tsx"
 'use client';
 
-import { useObject } from '@ai-sdk/react';
+import { useObject } from '@alran/react';
 import { notificationSchema } from '@/utils/schemas';
 
 export default function Page() {

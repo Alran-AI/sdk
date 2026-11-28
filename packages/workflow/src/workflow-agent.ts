@@ -3,7 +3,7 @@ import type {
   LanguageModelV4Prompt,
   LanguageModelV4ToolResultPart,
   SharedV4ProviderOptions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   getErrorMessage,
   isAbortError,
@@ -14,7 +14,7 @@ import {
   type InferToolInput,
   type InferToolOutput,
   type InferToolSetContext,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   Output,
   NoOutputGeneratedError,
@@ -45,7 +45,7 @@ import {
   type ToolApprovalConfiguration,
   type ToolApprovalRequestOutput,
   type ToolApprovalResponseOutput,
-} from 'ai';
+} from '@alran/sdk';
 import {
   createRestrictedTelemetryDispatcher,
   DefaultGenerateTextResult,
@@ -62,7 +62,7 @@ import {
   standardizePrompt,
   validateApprovedToolApprovals,
   verifyToolApprovalSignature,
-} from 'ai/internal';
+} from '@alran/sdk/internal';
 import { getWorkflowMetadata } from 'workflow';
 import { addToolResultsToConversation } from './add-tool-results-to-conversation.js';
 import { createLanguageModelToolResultOutput } from './create-language-model-tool-result-output.js';
@@ -167,7 +167,7 @@ export interface OutputSpecification<OUTPUT, PARTIAL> {
 type DefaultWorkflowAgentOutput<OUTPUT> = 0 extends 1 & OUTPUT ? never : OUTPUT;
 
 /**
- * Provider-specific options type. This is equivalent to SharedV4ProviderOptions from @ai-sdk/provider.
+ * Provider-specific options type. This is equivalent to SharedV4ProviderOptions from @alran/provider.
  */
 export type ProviderOptions = SharedV4ProviderOptions;
 
@@ -195,7 +195,7 @@ export type TelemetryOptions<
  * Function to repair a tool call that failed to parse.
  * Re-exported from the AI SDK core.
  */
-export type { ToolCallRepairFunction } from 'ai';
+export type { ToolCallRepairFunction } from '@alran/sdk';
 
 /**
  * Custom download function for URLs.
@@ -1357,7 +1357,7 @@ export type WorkflowAgentStreamOptions<
    * coupling WorkflowAgent to UIMessageChunk format.
    *
    * Convert to UIMessageChunks at the response boundary using
-   * `createUIMessageChunkTransform()` from `@ai-sdk/workflow`.
+   * `createUIMessageChunkTransform()` from `@alran/workflow`.
    *
    * @example
    * ```typescript

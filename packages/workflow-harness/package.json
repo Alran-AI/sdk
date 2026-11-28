@@ -1,5 +1,5 @@
 {
-  "name": "@ai-sdk/workflow-harness",
+  "name": "@alran/workflow-harness",
   "version": "1.0.196",
   "type": "module",
   "license": "Apache-2.0",
@@ -35,7 +35,7 @@
     }
   },
   "dependencies": {
-    "@ai-sdk/harness": "workspace:*"
+    "@alran/harness": "workspace:*"
   },
   "peerDependencies": {
     "workflow": "^5.1.0"
@@ -44,7 +44,7 @@
     "@types/node": "22.19.19",
     "@vercel/ai-tsconfig": "workspace:*",
     "@vercel/ai-tsdown-config": "workspace:*",
-    "ai": "workspace:*",
+    "@alran/sdk": "workspace:*",
     "tsdown": "^0.23.0",
     "typescript": "6.0.3",
     "workflow": "5.1.0"
@@ -56,14 +56,14 @@
     "access": "public",
     "provenance": true
   },
-  "homepage": "https://ai-sdk.dev/docs",
+  "homepage": "https://github.com/Alran-AI/sdk#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/vercel/ai",
+    "url": "https://github.com/Alran-AI/sdk.git",
     "directory": "packages/workflow-harness"
   },
   "bugs": {
-    "url": "https://github.com/vercel/ai/issues"
+    "url": "https://github.com/Alran-AI/sdk/issues"
   },
   "keywords": [
     "ai",

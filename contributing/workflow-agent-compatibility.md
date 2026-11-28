@@ -198,7 +198,7 @@ tool/step timing, and ToolLoopAgent's call-options schema are not promised.
 
 **Status:** proposed for the [WorkflowAgent.generate stack](https://github.com/vercel/ai/issues/20813), pending review. This assessment describes the Phase 5 implementation, not an already released API. It does not add exports.
 
-Recommend shipping `WorkflowAgent.generate()` before exposing standalone `generateText` or `streamText` from `@ai-sdk/workflow`. One-off summarization, structured extraction, or a single durable model step can use a locally constructed agent. Callers that want a one-step limit can set `stopWhen: isStepCount(1)`; that limit is explicit because the new agent generation default is 20 steps. Streaming jobs can already supply a writable to `agent.stream()`.
+Recommend shipping `WorkflowAgent.generate()` before exposing standalone `generateText` or `streamText` from `@alran/workflow`. One-off summarization, structured extraction, or a single durable model step can use a locally constructed agent. Callers that want a one-step limit can set `stopWhen: isStepCount(1)`; that limit is explicit because the new agent generation default is 20 steps. Streaming jobs can already supply a writable to `agent.stream()`.
 
 Standalone functions would make those one-off calls shorter and allow function-oriented APIs without agent configuration. That benefit is real, but it does not yet justify another public contract for defaults, inference, lifecycle callbacks, approval continuation, errors, and streaming delivery. Reusable instructions, tools and preparation still fit the agent API naturally.
 

@@ -10,17 +10,17 @@ host over a WebSocket on a sandbox-proxied loopback port.
 ## Setup
 
 ```bash
-npm i @ai-sdk/harness-acp @ai-sdk/harness @ai-sdk/sandbox-vercel
+npm i @alran/harness-acp @alran/harness @alran/sandbox-vercel
 ```
 
 ## Usage
 
 ```ts
 import { readFileSync } from 'node:fs';
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { createACP } from '@ai-sdk/harness-acp';
-import { createCredentialRequestTransformation } from '@ai-sdk/harness/utils';
-import { createVercelNetworkSandboxSession } from '@ai-sdk/sandbox-vercel';
+import { HarnessAgent } from '@alran/harness/agent';
+import { createACP } from '@alran/harness-acp';
+import { createCredentialRequestTransformation } from '@alran/harness/utils';
+import { createVercelNetworkSandboxSession } from '@alran/sandbox-vercel';
 
 const codexACP = createACP({
   harnessId: 'acp-codex',

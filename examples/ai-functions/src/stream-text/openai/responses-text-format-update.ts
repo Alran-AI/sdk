@@ -1,9 +1,9 @@
 import {
   openai,
   type OpenAIResponsesSystemMessageOptions,
-} from '@ai-sdk/openai';
-import type { JSONValue } from '@ai-sdk/provider';
-import { asSchema, streamText, Output, type ModelMessage } from 'ai';
+} from '@alran/openai';
+import type { JSONValue } from '@alran/provider';
+import { asSchema, streamText, Output, type ModelMessage } from '@alran/sdk';
 import { z } from 'zod/v4';
 import { run } from '../../lib/run';
 

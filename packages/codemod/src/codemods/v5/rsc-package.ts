@@ -1,22 +1,22 @@
 import { createTransformer } from '../lib/create-transformer';
 
 /*
-The `ai/rsc` export has been extracted to a separate package `@ai-sdk/rsc`
+The `@alran/rsc` export has been extracted to a separate package `@alran/rsc`
 
 Before:
 
 ```jsx
-import { createStreamableValue } from 'ai/rsc';
+import { createStreamableValue } from '@alran/rsc';
 ```
 
 After:
 
 ```bash
-pnpm add @ai-sdk/rsc
+pnpm add @alran/rsc
 ```
 
 ```jsx
-import { createStreamableValue } from '@ai-sdk/rsc';
+import { createStreamableValue } from '@alran/rsc';
 ```
 
 Commit: https://github.com/vercel/ai/pull/5542
@@ -27,9 +27,9 @@ export default createTransformer((fileInfo, api, options, context) => {
 
   root
     .find(j.ImportDeclaration)
-    .filter(path => path.node.source.value === 'ai/rsc')
+    .filter(path => path.node.source.value === '@alran/rsc')
     .forEach(path => {
-      path.node.source.value = '@ai-sdk/rsc';
+      path.node.source.value = '@alran/rsc';
       context.hasChanges = true;
     });
 });

@@ -5,7 +5,7 @@ import {
   type CreateUIMessage,
   type UIMessage,
   DefaultChatTransport,
-} from 'ai';
+} from '@alran/sdk';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Chat } from './chat.react';
 

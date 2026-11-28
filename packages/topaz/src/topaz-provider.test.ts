@@ -1,5 +1,5 @@
-import { NoSuchModelError } from '@ai-sdk/provider';
-import type { FetchFunction } from '@ai-sdk/provider-utils';
+import { NoSuchModelError } from '@alran/provider';
+import type { FetchFunction } from '@alran/provider-utils';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { createTopaz } from './topaz-provider';
 import { VERSION } from './version';

@@ -1,4 +1,4 @@
-import type { InferToolInput, InferToolOutput } from '@ai-sdk/provider-utils';
+import type { InferToolInput, InferToolOutput } from '@alran/provider-utils';
 import { expectTypeOf } from 'vitest';
 import { gatewayTools } from '../gateway-tools';
 import type {

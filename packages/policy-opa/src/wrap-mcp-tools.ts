@@ -1,5 +1,5 @@
-import type { Context, Tool } from '@ai-sdk/provider-utils';
-import type { ToolApprovalConfiguration } from 'ai';
+import type { Context, Tool } from '@alran/provider-utils';
+import type { ToolApprovalConfiguration } from '@alran/sdk';
 import {
   type ApprovalFallbackStatus,
   getApprovalFallbackHook,
@@ -41,8 +41,8 @@ export interface WrappedMcpTools<
  *
  * @example
  * ```ts
- * import { wrapMcpTools } from '@ai-sdk/policy-opa';
- * import { opaPolicy, wasmPolicyClient } from '@ai-sdk/policy-opa';
+ * import { wrapMcpTools } from '@alran/policy-opa';
+ * import { opaPolicy, wasmPolicyClient } from '@alran/policy-opa';
  *
  * const discovered = await mcpClient.tools();
  * const client = await wasmPolicyClient({ wasm });

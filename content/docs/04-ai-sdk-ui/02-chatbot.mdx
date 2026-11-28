@@ -22,8 +22,8 @@ Let's start with the following example first.
 ```tsx filename='app/page.tsx'
 'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 import { useState } from 'react';
 
 export default function Page() {
@@ -76,7 +76,7 @@ import {
   streamText,
   toUIMessageStream,
   UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 // Allow streaming responses up to 30 seconds
@@ -133,8 +133,8 @@ You can use `status` for e.g. the following purposes:
 ```tsx filename='app/page.tsx' highlight="8,26-33,47,50"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 import { useState } from 'react';
 
 export default function Page() {
@@ -203,8 +203,8 @@ It can be used to display an error message, disable the submit button, or show a
 ```tsx file="app/page.tsx" highlight="8,26-33,47"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 import { useState } from 'react';
 
 export default function Chat() {
@@ -340,7 +340,7 @@ Stream processing and event callbacks remain immediate, and the latest messages 
   <Tab>
     ```vue filename="pages/index.vue" highlight="4-6"
     <script setup lang="ts">
-    import { useChat } from '@ai-sdk/vue';
+    import { useChat } from '@alran/vue';
 
     const { messages } = useChat({
       throttle: 50,
@@ -420,7 +420,7 @@ To add a message to the response that is in progress instead of waiting for it t
 These callbacks can be used to trigger additional actions, such as logging, analytics, or custom UI updates.
 
 ```tsx
-import { UIMessage } from 'ai';
+import { UIMessage } from '@alran/sdk';
 
 const {
   /* ... */
@@ -450,8 +450,8 @@ By default, the `useChat` hook sends an HTTP POST request to the `/api/chat` end
 You can configure transport-level options that will be applied to all requests made by the hook:
 
 ```tsx
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 
 const { messages, sendMessage } = useChat({
   transport: new DefaultChatTransport({
@@ -472,8 +472,8 @@ const { messages, sendMessage } = useChat({
 You can also provide functions that return configuration values. This is useful for authentication tokens that need to be refreshed, or for configuration that depends on runtime conditions:
 
 ```tsx
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 
 const { messages, sendMessage } = useChat({
   transport: new DefaultChatTransport({
@@ -537,7 +537,7 @@ This is useful if you want to pass in additional information to your backend tha
 ```tsx filename="app/page.tsx" highlight="25-32"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import { useState } from 'react';
 
 export default function Chat() {
@@ -644,8 +644,8 @@ For complete examples with type safety and advanced use cases, see the [Message 
 You can configure custom transport behavior using the `transport` option to customize how messages are sent to your API:
 
 ```tsx filename="app/page.tsx"
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 
 export default function Chat() {
   const { messages, sendMessage } = useChat({
@@ -692,8 +692,8 @@ export async function POST(req: Request) {
 For more complex scenarios like message regeneration, you can use trigger-based routing:
 
 ```tsx filename="app/page.tsx"
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 
 export default function Chat() {
   const { messages, sendMessage, regenerate } = useChat({
@@ -769,8 +769,8 @@ For scenarios where you want to communicate directly with an Agent without going
 - Single-process applications
 
 ```tsx filename="app/page.tsx"
-import { useChat } from '@ai-sdk/react';
-import { DirectChatTransport, ToolLoopAgent } from 'ai';
+import { useChat } from '@alran/react';
+import { DirectChatTransport, ToolLoopAgent } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const agent = new ToolLoopAgent({
@@ -840,7 +840,7 @@ import {
   streamText,
   toUIMessageStream,
   UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 export async function POST(req: Request) {
@@ -890,7 +890,7 @@ Track token consumption and resource usage with [message metadata](/docs/ai-sdk-
 Usage data is attached as metadata to messages and becomes available once the model completes its response generation.
 
 ```ts
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import {
   convertToModelMessages,
   createUIMessageStreamResponse,
@@ -898,7 +898,7 @@ import {
   toUIMessageStream,
   UIMessage,
   type LanguageModelUsage,
-} from 'ai';
+} from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 // Create a new metadata type (optional for type-safety)
@@ -937,9 +937,9 @@ Then, on the client, you can access the message-level metadata.
 ```tsx
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import type { MyUIMessage } from './api/chat/route';
-import { DefaultChatTransport } from 'ai';
+import { DefaultChatTransport } from '@alran/sdk';
 
 export default function Chat() {
   // Use custom message type defined on the server (optional for type-safety)
@@ -975,9 +975,9 @@ You can also access your metadata from the `onFinish` callback of `useChat`:
 ```tsx
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import type { MyUIMessage } from './api/chat/route';
-import { DefaultChatTransport } from 'ai';
+import { DefaultChatTransport } from '@alran/sdk';
 
 export default function Chat() {
   // Use custom message type defined on the server (optional for type-safety)
@@ -1000,8 +1000,8 @@ export default function Chat() {
 ```tsx filename="app/page.tsx" highlight="7"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { TextStreamChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { TextStreamChatTransport } from '@alran/sdk';
 
 export default function Chat() {
   const { messages } = useChat({
@@ -1036,7 +1036,7 @@ import {
   streamText,
   toUIMessageStream,
   UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 
 export async function POST(req: Request) {
   const { messages }: { messages: UIMessage[] } = await req.json();
@@ -1087,19 +1087,19 @@ These are available as `reasoning-file` parts (`ReasoningFileUIPart`) with
 Some providers such as [Perplexity](/providers/ai-sdk-providers/perplexity#sources) and
 [Google](/providers/ai-sdk-providers/google#sources) include sources in the response.
 
-You can forward sources to the client with the `sendSources` option. This example uses the Perplexity Agent API's `fast` preset to search the web. Install `@ai-sdk/perplexity` and set `PERPLEXITY_API_KEY` in your environment:
+You can forward sources to the client with the `sendSources` option. This example uses the Perplexity Agent API's `fast` preset to search the web. Install `@alran/perplexity` and set `PERPLEXITY_API_KEY` in your environment:
 
-<InstallPackages packages="@ai-sdk/perplexity" />
+<InstallPackages packages="@alran/perplexity" />
 
 ```ts filename="app/api/chat/route.ts" highlight="21"
-import { perplexity } from '@ai-sdk/perplexity';
+import { perplexity } from '@alran/perplexity';
 import {
   convertToModelMessages,
   createUIMessageStreamResponse,
   streamText,
   toUIMessageStream,
   UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 
 export async function POST(req: Request) {
   const { messages }: { messages: UIMessage[] } = await req.json();
@@ -1194,7 +1194,7 @@ By using `FileList`, you can send multiple files as attachments along with a mes
 ```tsx filename="app/page.tsx"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import { useRef, useState } from 'react';
 
 export default function Page() {
@@ -1285,9 +1285,9 @@ You can also send files as objects along with a message. This can be useful for 
 ```tsx filename="app/page.tsx"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import { useState } from 'react';
-import { FileUIPart } from 'ai';
+import { FileUIPart } from '@alran/sdk';
 
 export default function Page() {
   const { messages, sendMessage, status } = useChat();
@@ -1371,7 +1371,7 @@ When working with tools in TypeScript, AI SDK UI provides type inference helpers
 The `InferUITool` type helper infers the input and output types of a single tool for use in UI messages:
 
 ```tsx
-import { InferUITool } from 'ai';
+import { InferUITool } from '@alran/sdk';
 import { z } from 'zod';
 
 const weatherTool = {
@@ -1398,7 +1398,7 @@ type WeatherUITool = InferUITool<typeof weatherTool>;
 The `InferUITools` type helper infers the input and output types of a `ToolSet`:
 
 ```tsx
-import { InferUITools, ToolSet } from 'ai';
+import { InferUITools, ToolSet } from '@alran/sdk';
 import { z } from 'zod';
 
 const tools = {
@@ -1447,7 +1447,7 @@ type MyUITools = InferUITools<typeof tools>;
 You can use these inferred types to create a custom UIMessage type and pass it to various AI SDK UI functions:
 
 ```tsx
-import { InferUITools, UIMessage, UIDataTypes } from 'ai';
+import { InferUITools, UIMessage, UIDataTypes } from '@alran/sdk';
 
 type MyUITools = InferUITools<typeof tools>;
 type MyUIMessage = UIMessage<never, UIDataTypes, MyUITools>;
@@ -1456,8 +1456,8 @@ type MyUIMessage = UIMessage<never, UIDataTypes, MyUITools>;
 Pass the custom type to `useChat` or `createUIMessageStream`:
 
 ```tsx
-import { useChat } from '@ai-sdk/react';
-import { createUIMessageStream } from 'ai';
+import { useChat } from '@alran/react';
+import { createUIMessageStream } from '@alran/sdk';
 import type { MyUIMessage } from './types';
 
 // With useChat

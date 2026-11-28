@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { generateId } from 'ai';
-import { mockId } from 'ai/test';
+import { generateId } from '@alran/sdk';
+import { mockId } from '@alran/sdk/test';
 import { computed, ref } from 'vue';
 import { Chat } from './chat.vue';
 

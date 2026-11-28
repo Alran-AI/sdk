@@ -13,8 +13,8 @@ Retrieves the latest status of an asynchronous batch. For a complete guide to
 the batch lifecycle, see [Batch](/docs/ai-sdk-core/batch).
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
-import { experimental_getBatchStatus as getBatchStatus } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { experimental_getBatchStatus as getBatchStatus } from '@alran/sdk';
 
 const status = await getBatchStatus({
   provider: anthropic,
@@ -27,7 +27,7 @@ console.log(status.status, status.requestCounts);
 ## Import
 
 <Snippet
-  text={`import { experimental_getBatchStatus } from "ai"`}
+  text={`import { experimental_getBatchStatus } from "@alran/sdk"`}
   prompt={false}
 />
 

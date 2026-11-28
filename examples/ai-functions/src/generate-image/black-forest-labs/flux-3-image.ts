@@ -1,8 +1,8 @@
 import {
   blackForestLabs,
   type BlackForestLabsImageModelOptions,
-} from '@ai-sdk/black-forest-labs';
-import { generateImage } from 'ai';
+} from '@alran/black-forest-labs';
+import { generateImage } from '@alran/sdk';
 import { presentImages } from '../../lib/present-image';
 import { run } from '../../lib/run';
 

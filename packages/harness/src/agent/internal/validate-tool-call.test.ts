@@ -1,5 +1,5 @@
-import { tool } from '@ai-sdk/provider-utils';
-import type { TextStreamPart, ToolSet } from 'ai';
+import { tool } from '@alran/provider-utils';
+import type { TextStreamPart, ToolSet } from '@alran/sdk';
 import { describe, expect, it } from 'vitest';
 import { z } from 'zod/v4';
 import { validateToolCall } from './run-prompt';

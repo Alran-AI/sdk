@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { generateText, uploadSkill } from 'ai';
+import { openai } from '@alran/openai';
+import { generateText, uploadSkill } from '@alran/sdk';
 import { readFileSync } from 'fs';
 import { deleteUploadedOpenAISkill } from '../../lib/delete-uploaded-skill';
 import { run } from '../../lib/run';

@@ -1,6 +1,6 @@
-import { createGoogleVertex } from '@ai-sdk/google-vertex/edge';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
-import { generateText, type ModelMessage, streamText } from 'ai';
+import { createGoogleVertex } from '@alran/google-vertex/edge';
+import { createTestServer } from '@alran/test-server/with-vitest';
+import { generateText, type ModelMessage, streamText } from '@alran/sdk';
 import { describe, expect, it } from 'vitest';
 
 describe('Google Vertex tool result files', () => {

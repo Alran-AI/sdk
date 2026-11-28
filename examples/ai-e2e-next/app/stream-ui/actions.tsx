@@ -1,11 +1,11 @@
-import { openai } from '@ai-sdk/openai';
-import { generateId, type ModelMessage } from 'ai';
+import { openai } from '@alran/openai';
+import { generateId, type ModelMessage } from '@alran/sdk';
 import {
   createStreamableValue,
   getMutableAIState as $getMutableAIState,
   streamUI,
   type createAI,
-} from '@ai-sdk/rsc';
+} from '@alran/rsc';
 import { Message, BotMessage } from './message';
 import { z } from 'zod';
 

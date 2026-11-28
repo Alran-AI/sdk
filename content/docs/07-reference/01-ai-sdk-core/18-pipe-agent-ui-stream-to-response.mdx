@@ -10,14 +10,14 @@ The `pipeAgentUIStreamToResponse` function runs an [Agent](/docs/reference/ai-sd
 ## Import
 
 <Snippet
-  text={`import { pipeAgentUIStreamToResponse } from "ai"`}
+  text={`import { pipeAgentUIStreamToResponse } from "@alran/sdk"`}
   prompt={false}
 />
 
 ## Usage
 
 ```ts
-import { pipeAgentUIStreamToResponse } from 'ai';
+import { pipeAgentUIStreamToResponse } from '@alran/sdk';
 import { MyAgent } from './agent';
 
 export async function handler(req, res) {
@@ -143,7 +143,7 @@ Use `onUIMessageStepEnd` to persist the accumulated UI response after every agen
 ## Example: Express Route Handler
 
 ```ts
-import { pipeAgentUIStreamToResponse } from 'ai';
+import { pipeAgentUIStreamToResponse } from '@alran/sdk';
 import { openaiWebSearchAgent } from './openai-web-search-agent';
 
 app.post('/chat', async (req, res) => {

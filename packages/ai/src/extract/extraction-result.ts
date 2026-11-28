@@ -3,7 +3,7 @@ import type {
   Experimental_ExtractionModelV4Field as ExtractionField,
   Experimental_ExtractionModelV4Result as ExtractionModelV4Result,
   Experimental_ExtractionModelV4Source as ExtractionSource,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 
 export type ExtractionModel = string | ExtractionModelV4;
 

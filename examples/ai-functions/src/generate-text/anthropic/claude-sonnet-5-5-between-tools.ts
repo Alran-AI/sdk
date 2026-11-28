@@ -1,8 +1,8 @@
 import {
   anthropic,
   type AnthropicLanguageModelOptions,
-} from '@ai-sdk/anthropic';
-import { generateText, isStepCount } from 'ai';
+} from '@alran/anthropic';
+import { generateText, isStepCount } from '@alran/sdk';
 import { print } from '../../lib/print';
 import { run } from '../../lib/run';
 import { weatherTool } from '../../tools/weather-tool';

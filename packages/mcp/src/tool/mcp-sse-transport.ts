@@ -3,7 +3,7 @@ import {
   withUserAgentSuffix,
   getRuntimeEnvironmentUserAgent,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { MCPClientError } from '../error/mcp-client-error';
 import { parseJSONRPCMessage, type JSONRPCMessage } from './json-rpc-message';
 import type { MCPTransport } from './mcp-transport';

@@ -27,11 +27,11 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   getGoogleLanguageModelEntry,
   googleProviderOptions,
-} from '@ai-sdk/google/internal';
+} from '@alran/google/internal';
 import type { GoogleVertexEmbeddingModelOptions } from './google-vertex-embedding-model-options';
 import type { GoogleVertexTranscriptionModelOptions } from './google-vertex-transcription-model-options';
 import type { GoogleVertexTranscriptionModelGeminiOptions } from './gemini-transcription/google-vertex-gemini-transcription-model-options';

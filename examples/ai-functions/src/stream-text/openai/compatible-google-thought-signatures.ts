@@ -1,5 +1,5 @@
-import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
-import { streamText, tool, type ModelMessage } from 'ai';
+import { createOpenAICompatible } from '@alran/openai-compatible';
+import { streamText, tool, type ModelMessage } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

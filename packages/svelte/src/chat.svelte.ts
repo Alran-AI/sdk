@@ -5,7 +5,7 @@ import {
   type ChatStatus,
   type CreateUIMessage,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 export type { CreateUIMessage, UIMessage };
 
 export class Chat<

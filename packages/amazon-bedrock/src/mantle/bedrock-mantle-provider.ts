@@ -2,13 +2,13 @@ import { getAmazonBedrockMantleRoute } from '../amazon-bedrock-model-catalog';
 import {
   OpenAIChatLanguageModel,
   OpenAIResponsesLanguageModel,
-} from '@ai-sdk/openai/internal';
+} from '@alran/openai/internal';
 import {
   InvalidArgumentError,
   NoSuchModelError,
   type LanguageModelV4,
   type ProviderV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   isValidHostnamePart,
   loadOptionalSetting,
@@ -17,7 +17,7 @@ import {
   withUserAgentSuffix,
   type FetchFunction,
   type Resolvable,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   createApiKeyFetchFunction,
   createSigV4FetchFunction,

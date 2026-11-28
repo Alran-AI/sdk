@@ -1,4 +1,4 @@
-import { DownloadError } from '@ai-sdk/provider-utils';
+import { DownloadError } from '@alran/provider-utils';
 import { expect, it, vi } from 'vitest';
 import { createDownload } from './create-download';
 

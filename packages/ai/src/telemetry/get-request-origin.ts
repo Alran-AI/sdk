@@ -1,4 +1,4 @@
-import type { LanguageModelV4GenerateResult } from '@ai-sdk/provider';
+import type { LanguageModelV4GenerateResult } from '@alran/provider';
 
 /** Remove credentials, paths, queries, and fragments before emitting telemetry. */
 export function getRequestOrigin(url: string | undefined): string | undefined {

@@ -6,7 +6,7 @@ description: Identify an extraction field type that a model does not support.
 # AI_ExtractionUnsupportedFieldTypeError
 
 This experimental error identifies a field whose type is unsupported by an
-extraction model. It is exported from `ai` and `@ai-sdk/provider` as
+extraction model. It is exported from `ai` and `@alran/provider` as
 `Experimental_ExtractionUnsupportedFieldTypeError`.
 
 `experimental_extract` throws it before any provider request when the field type
@@ -28,7 +28,7 @@ gateway rejects the field.
 Use the marker-based `isInstance` check, which works across package copies:
 
 ```typescript
-import { Experimental_ExtractionUnsupportedFieldTypeError as ExtractionUnsupportedFieldTypeError } from 'ai';
+import { Experimental_ExtractionUnsupportedFieldTypeError as ExtractionUnsupportedFieldTypeError } from '@alran/sdk';
 
 if (ExtractionUnsupportedFieldTypeError.isInstance(error)) {
   console.log(error.fieldId, error.fieldType, error.modelId);

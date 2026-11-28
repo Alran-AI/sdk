@@ -2,8 +2,8 @@ import {
   HarnessCapabilityUnsupportedError,
   type HarnessV1NetworkSandboxSession,
   type HarnessV1PromptControl,
-} from '@ai-sdk/harness';
-import type * as HarnessUtils from '@ai-sdk/harness/utils';
+} from '@alran/harness';
+import type * as HarnessUtils from '@alran/harness/utils';
 import { mkdir, mkdtemp, writeFile } from 'node:fs/promises';
 import type * as NodeFsPromises from 'node:fs/promises';
 import { tmpdir } from 'node:os';
@@ -219,7 +219,7 @@ const harnessUtilsMocks = vi.hoisted(() => {
   };
 });
 
-vi.mock('@ai-sdk/harness/utils', async importOriginal => {
+vi.mock('@alran/harness/utils', async importOriginal => {
   const actual = await importOriginal<typeof HarnessUtils>();
   return {
     ...actual,

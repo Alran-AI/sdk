@@ -1,7 +1,7 @@
 import 'dotenv/config';
 import { expect } from 'vitest';
-import { baseten as provider } from '@ai-sdk/baseten';
-import type { APICallError } from 'ai';
+import { baseten as provider } from '@alran/baseten';
+import type { APICallError } from '@alran/sdk';
 import {
   createFeatureTestSuite,
   createLanguageModelWithCapabilities,

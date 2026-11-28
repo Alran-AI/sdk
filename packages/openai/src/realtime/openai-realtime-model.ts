@@ -4,7 +4,7 @@ import {
   resolveWith,
   removeUndefinedEntries,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type {
   Experimental_RealtimeModelV4 as RealtimeModelV4,
   Experimental_RealtimeModelV4ClientEvent as RealtimeModelV4ClientEvent,
@@ -14,7 +14,7 @@ import type {
   Experimental_RealtimeModelV4ServerEvent as RealtimeModelV4ServerEvent,
   Experimental_RealtimeModelV4SessionConfig as RealtimeModelV4SessionConfig,
   Experimental_RealtimeModelV4SessionIntent as RealtimeModelV4SessionIntent,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   buildOpenAISessionConfig,
   parseOpenAIRealtimeServerEvent,

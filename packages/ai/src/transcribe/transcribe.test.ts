@@ -2,7 +2,7 @@ import {
   APICallError,
   type JSONObject,
   type TranscriptionModelV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   afterEach,
   beforeEach,

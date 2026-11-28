@@ -1,7 +1,7 @@
 import type {
   LanguageModelV4GenerateResult,
   LanguageModelV4StreamPart,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   readUIMessageStream,
   safeValidateUIMessages,
@@ -9,9 +9,12 @@ import {
   type ModelMessage,
   type ToolSet,
   type UIMessage,
-} from 'ai';
-import { verifyToolApprovalSignature } from 'ai/internal';
-import { MockLanguageModelV4, convertArrayToReadableStream } from 'ai/test';
+} from '@alran/sdk';
+import { verifyToolApprovalSignature } from '@alran/sdk/internal';
+import {
+  MockLanguageModelV4,
+  convertArrayToReadableStream,
+} from '@alran/sdk/test';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { z } from 'zod/v4';
 import { createModelCallToUIChunkTransform } from './to-ui-message-chunk.js';

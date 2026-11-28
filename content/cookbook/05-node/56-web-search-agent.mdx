@@ -24,8 +24,8 @@ There are several models that offer native web-searching capabilities (Perplexit
 OpenAI's Responses API has a built-in web search tool that can be used to search the web and return search results. This tool is called `web_search` and is accessed via the `openai` provider.
 
 ```ts
-import { openai } from '@ai-sdk/openai';
-import { generateText } from 'ai';
+import { openai } from '@alran/openai';
+import { generateText } from '@alran/sdk';
 
 const { text, sources } = await generateText({
   model: 'openai/gpt-6-luna',
@@ -42,8 +42,8 @@ console.log(sources);
 You can also use the `ToolLoopAgent` to build a web search agent with OpenAI. This following example shows how to extract query and sources from tool calls:
 
 ```ts
-import { openai } from '@ai-sdk/openai';
-import { ToolLoopAgent } from 'ai';
+import { openai } from '@alran/openai';
+import { ToolLoopAgent } from '@alran/sdk';
 
 const agent = new ToolLoopAgent({
   model: 'openai/gpt-6-luna',
@@ -75,13 +75,13 @@ for (const toolResult of toolResults) {
 
 Perplexity's Agent API offers presets that combine models with native tools such as web search. The `fast` preset can search the web and return citations through the `sources` property.
 
-Install `@ai-sdk/perplexity` and set `PERPLEXITY_API_KEY` in your environment to use the provider directly:
+Install `@alran/perplexity` and set `PERPLEXITY_API_KEY` in your environment to use the provider directly:
 
-<InstallPackages packages="@ai-sdk/perplexity" />
+<InstallPackages packages="@alran/perplexity" />
 
 ```ts
-import { perplexity } from '@ai-sdk/perplexity';
-import { generateText } from 'ai';
+import { perplexity } from '@alran/perplexity';
+import { generateText } from '@alran/sdk';
 
 const { text, sources } = await generateText({
   model: perplexity('fast'),
@@ -99,8 +99,8 @@ See the [Perplexity provider documentation](/providers/ai-sdk-providers/perplexi
 With compatible Gemini models, you can enable search grounding to give the model access to the latest information using Google search.
 
 ```ts
-import { google } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const { text, sources, providerMetadata } = await generateText({
   model: 'google/gemini-4-hydrogen',
@@ -154,7 +154,7 @@ pnpm install @exalabs/ai-sdk
 Then, you can import and pass it into `generateText`, `streamText`, or your agent:
 
 ```ts
-import { generateText, isStepCount } from 'ai';
+import { generateText, isStepCount } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 import { webSearch } from '@exalabs/ai-sdk';
 
@@ -185,7 +185,7 @@ pnpm install @parallel-web/ai-sdk-tools
 Then, you can import and pass the tools into `generateText`, `streamText`, or your agent. Parallel Web provides two tools: `searchTool` for web search and `extractTool` for extracting web page content:
 
 ```ts
-import { generateText, isStepCount } from 'ai';
+import { generateText, isStepCount } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 import { searchTool, extractTool } from '@parallel-web/ai-sdk-tools';
 
@@ -218,7 +218,7 @@ pnpm install @perplexity-ai/ai-sdk
 Then, you can import and pass it into `generateText`, `streamText`, or your agent. Perplexity Search provides real-time web search with advanced filtering options including domain, language, date range, and recency filters:
 
 ```ts
-import { generateText, isStepCount } from 'ai';
+import { generateText, isStepCount } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 import { perplexitySearch } from '@perplexity-ai/ai-sdk';
 
@@ -252,7 +252,7 @@ pnpm install @tavily/ai-sdk
 Then, you can import and pass it into `generateText`, `streamText`, or your agent:
 
 ```ts
-import { generateText, isStepCount } from 'ai';
+import { generateText, isStepCount } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 import { tavilySearch, tavilyExtract } from '@tavily/ai-sdk';
 
@@ -287,7 +287,7 @@ pnpm install @youdotcom-oss/ai-sdk-plugin
 Then, you can import and pass the tools into `generateText`, `streamText`, or your agent. You.com provides three tools: `youSearch` for real-time web search with advanced filtering, `youResearch` for deep research with cited sources and configurable effort (lite to exhaustive), and `youContents` for extracting webpage content in markdown or HTML:
 
 ```ts
-import { generateText, isStepCount } from 'ai';
+import { generateText, isStepCount } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 import {
   youSearch,
@@ -324,7 +324,7 @@ pnpm install exa-js
 ```
 
 ```ts
-import { generateText, tool, isStepCount } from 'ai';
+import { generateText, tool, isStepCount } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 import { z } from 'zod';
 import Exa from 'exa-js';
@@ -369,7 +369,7 @@ pnpm install @mendable/firecrawl-js
 ```
 
 ```ts
-import { generateText, tool, isStepCount } from 'ai';
+import { generateText, tool, isStepCount } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 import { z } from 'zod';
 import FirecrawlApp from '@mendable/firecrawl-js';

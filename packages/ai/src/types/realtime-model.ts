@@ -10,7 +10,7 @@ import type {
   Experimental_RealtimeModelV4SessionIntent as RealtimeModelV4SessionIntent,
   Experimental_RealtimeModelV4ToolDefinition as RealtimeModelV4ToolDefinition,
   Experimental_RealtimeModelV4Usage as RealtimeModelV4Usage,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 
 export type RealtimeFactory = RealtimeFactoryV4;
 

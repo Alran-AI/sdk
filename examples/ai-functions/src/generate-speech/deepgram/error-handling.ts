@@ -1,6 +1,6 @@
-import { createDeepgram } from '@ai-sdk/deepgram';
-import { APICallError } from '@ai-sdk/provider';
-import { generateSpeech } from 'ai';
+import { createDeepgram } from '@alran/deepgram';
+import { APICallError } from '@alran/provider';
+import { generateSpeech } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 /**

@@ -1,10 +1,10 @@
-import type { JSONObject, JSONSchema7, JSONValue } from '@ai-sdk/provider';
+import type { JSONObject, JSONSchema7, JSONValue } from '@alran/provider';
 import {
   isRecord,
   lazySchema,
   zodSchema,
   type InferSchema,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import type { OpenAIResponsesToolResultOptions } from './openai-responses-language-model-options';
 import type { OpenAIResponsesTextFormat } from './openai-responses-text-format';

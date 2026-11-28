@@ -1,4 +1,4 @@
-import { getErrorMessage } from '@ai-sdk/provider';
+import { getErrorMessage } from '@alran/provider';
 
 /**
  * Returns the error text that the model receives for a failed tool call (see

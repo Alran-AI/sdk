@@ -1,4 +1,4 @@
-import type { UIMessage } from 'ai';
+import type { UIMessage } from '@alran/sdk';
 import { ref } from 'vue';
 import { expectTypeOf } from 'vitest';
 import { useChat, type UseChatOptions } from './use-chat';

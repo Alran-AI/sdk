@@ -1,4 +1,4 @@
-import { safeParseJSON } from '@ai-sdk/provider-utils';
+import { safeParseJSON } from '@alran/provider-utils';
 import type { KeyObject } from 'node:crypto';
 import type { WebSocket } from 'ws';
 import type { z } from 'zod/v4';
@@ -26,7 +26,7 @@ export interface CreateBridgeWebSocketConnectOptions {
 
   /**
    * `WebSocket` class from the `ws` package. Passed in by the adapter because
-   * `ws` is an optional peer dependency of `@ai-sdk/harness`.
+   * `ws` is an optional peer dependency of `@alran/harness`.
    */
   webSocketConstructor: typeof WebSocket;
 

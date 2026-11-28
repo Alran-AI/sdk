@@ -4,7 +4,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { GoogleLanguageModelOptions } from './google-language-model-options';
 
 const gemini1ModelPattern = /(^|[/.])gemini-1(?:[.-]|$)/i;

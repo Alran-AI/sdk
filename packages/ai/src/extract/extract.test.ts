@@ -6,8 +6,8 @@ import {
   type Experimental_ExtractionModelV4Answer as ExtractionAnswer,
   type Experimental_ExtractionModelV4Field as ExtractionField,
   type Experimental_ExtractionModelV4Result as ExtractionModelV4Result,
-} from '@ai-sdk/provider';
-import { DownloadError } from '@ai-sdk/provider-utils';
+} from '@alran/provider';
+import { DownloadError } from '@alran/provider-utils';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { InvalidArgumentError } from '../error/invalid-argument-error';
 import { UnsupportedModelVersionError } from '../error/unsupported-model-version-error';

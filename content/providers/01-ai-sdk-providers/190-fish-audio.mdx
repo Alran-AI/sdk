@@ -7,10 +7,10 @@ description: Learn how to use Fish Audio with AI Gateway and the direct provider
 
 The [Fish Audio](https://fish.audio/) provider contains speech generation (S1 and
 S2 models) and speech-to-text transcription support.
-You can use Fish Audio models through [AI Gateway](/providers/ai-sdk-providers/ai-gateway) (recommended) or connect directly with `@ai-sdk/fish-audio`.
+You can use Fish Audio models through [AI Gateway](/providers/ai-sdk-providers/ai-gateway) (recommended) or connect directly with `@alran/fish-audio`.
 
 ```ts provider="fish-audio" model="fish-audio/s2.1-pro"
-import { generateSpeech } from 'ai';
+import { generateSpeech } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 import { writeFile } from 'node:fs/promises';
 
@@ -40,11 +40,11 @@ See the [AI Gateway provider documentation](/providers/ai-sdk-providers/ai-gatew
 
 Gateway feature and provider-option support depends on the model and the provider serving the request. See [Gateway provider options](https://vercel.com/docs/ai-gateway/models-and-providers/provider-options).
 
-## Using `@ai-sdk/fish-audio`
+## Using `@alran/fish-audio`
 
-For direct access to Fish Audio, install `ai` and `@ai-sdk/fish-audio`:
+For direct access to Fish Audio, install `ai` and `@alran/fish-audio`:
 
-<InstallPackages packages="ai @ai-sdk/fish-audio" />
+<InstallPackages packages="ai @alran/fish-audio" />
 
 Set your Fish Audio API credential in the `FISH_AUDIO_API_KEY` environment variable:
 
@@ -52,26 +52,26 @@ Set your Fish Audio API credential in the `FISH_AUDIO_API_KEY` environment varia
 export FISH_AUDIO_API_KEY=your_api_key_here
 ```
 
-AI Gateway does not expose every API in `@ai-sdk/fish-audio`. Use the direct provider for provider-specific APIs or custom connection settings.
+AI Gateway does not expose every API in `@alran/fish-audio`. Use the direct provider for provider-specific APIs or custom connection settings.
 
 <Note>
-  The following sections document the direct `@ai-sdk/fish-audio` provider,
+  The following sections document the direct `@alran/fish-audio` provider,
   including its model factories and settings. Gateway model and feature
   availability can differ.
 </Note>
 
 ## Provider Instance
 
-You can import the default provider instance `fishAudio` from `@ai-sdk/fish-audio`:
+You can import the default provider instance `fishAudio` from `@alran/fish-audio`:
 
 ```ts
-import { fishAudio } from '@ai-sdk/fish-audio';
+import { fishAudio } from '@alran/fish-audio';
 ```
 
-If you need a customized setup, you can import `createFishAudio` from `@ai-sdk/fish-audio` and create a provider instance with your settings:
+If you need a customized setup, you can import `createFishAudio` from `@alran/fish-audio` and create a provider instance with your settings:
 
 ```ts
-import { createFishAudio } from '@ai-sdk/fish-audio';
+import { createFishAudio } from '@alran/fish-audio';
 
 const fishAudio = createFishAudio({
   // custom settings, e.g.
@@ -111,8 +111,8 @@ You can create models that call the [Fish Audio text-to-speech API](https://docs
 using the `.speech()` factory method.
 
 ```ts
-import { fishAudio } from '@ai-sdk/fish-audio';
-import { generateSpeech } from 'ai';
+import { fishAudio } from '@alran/fish-audio';
+import { generateSpeech } from '@alran/sdk';
 
 const { audio } = await generateSpeech({
   model: fishAudio.speech('s1'),
@@ -307,8 +307,8 @@ You can create models that call the [Fish Audio speech-to-text API](https://docs
 using the `.transcription()` factory method.
 
 ```ts
-import { fishAudio } from '@ai-sdk/fish-audio';
-import { transcribe } from 'ai';
+import { fishAudio } from '@alran/fish-audio';
+import { transcribe } from '@alran/sdk';
 import { readFile } from 'node:fs/promises';
 
 const result = await transcribe({

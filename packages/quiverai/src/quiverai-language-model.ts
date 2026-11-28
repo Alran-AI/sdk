@@ -6,18 +6,18 @@ import {
   type LanguageModelV4StreamPart,
   type SharedV4ProviderMetadata,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   createOpenResponses,
   type OpenResponsesProviderSettings,
-} from '@ai-sdk/open-responses';
+} from '@alran/open-responses';
 import {
   isCustomReasoning,
   mapReasoningToProviderEffort,
   serializeModelOptions,
   WORKFLOW_DESERIALIZE,
   WORKFLOW_SERIALIZE,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   getQuiverAIResponseErrorMetadata,
   quiveraiFailedResponseHandler,

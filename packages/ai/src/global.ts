@@ -1,4 +1,4 @@
-import type { ProviderV2, ProviderV3, ProviderV4 } from '@ai-sdk/provider';
+import type { ProviderV2, ProviderV3, ProviderV4 } from '@alran/provider';
 import type { LogWarningsFunction } from './logger/log-warnings';
 import type { Telemetry } from './telemetry/telemetry';
 

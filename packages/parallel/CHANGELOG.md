@@ -1,25 +1,25 @@
-# @ai-sdk/parallel
+# @alran/parallel
 
 ## 3.0.13
 
 ### Patch Changes
 
 - Updated dependencies [80d778a]
-  - @ai-sdk/provider-utils@5.0.85
+  - @alran/provider-utils@5.0.85
 
 ## 3.0.12
 
 ### Patch Changes
 
 - Updated dependencies [aa7cb79]
-  - @ai-sdk/provider-utils@5.0.84
+  - @alran/provider-utils@5.0.84
 
 ## 3.0.11
 
 ### Patch Changes
 
 - Updated dependencies [1d2c2ff]
-  - @ai-sdk/provider-utils@5.0.83
+  - @alran/provider-utils@5.0.83
 
 ## 3.0.10
 
@@ -28,15 +28,15 @@
 - Updated dependencies [10ff0b1]
 - Updated dependencies [e878ab3]
 - Updated dependencies [d99098a]
-  - @ai-sdk/provider@4.0.39
-  - @ai-sdk/provider-utils@5.0.82
+  - @alran/provider@4.0.39
+  - @alran/provider-utils@5.0.82
 
 ## 3.0.9
 
 ### Patch Changes
 
 - Updated dependencies [6d50947]
-  - @ai-sdk/provider-utils@5.0.81
+  - @alran/provider-utils@5.0.81
 
 ## 3.0.8
 
@@ -45,8 +45,8 @@
 - 5700d12: Centralize Parallel decision model IDs, supported question types, capabilities, and provider option metadata in a model catalog.
 - Updated dependencies [2ebc78b]
 - Updated dependencies [cb4fa52]
-  - @ai-sdk/provider-utils@5.0.80
-  - @ai-sdk/provider@4.0.38
+  - @alran/provider-utils@5.0.80
+  - @alran/provider@4.0.38
 
 ## 3.0.7
 
@@ -54,21 +54,21 @@
 
 - Updated dependencies [4311fa1]
 - Updated dependencies [4311fa1]
-  - @ai-sdk/provider-utils@5.0.79
+  - @alran/provider-utils@5.0.79
 
 ## 3.0.6
 
 ### Patch Changes
 
 - Updated dependencies [88b9575]
-  - @ai-sdk/provider-utils@5.0.78
+  - @alran/provider-utils@5.0.78
 
 ## 3.0.5
 
 ### Patch Changes
 
 - Updated dependencies [9f37b45]
-  - @ai-sdk/provider-utils@5.0.77
+  - @alran/provider-utils@5.0.77
 
 ## 3.0.4
 
@@ -78,8 +78,8 @@
 - Updated dependencies [f608c05]
 - Updated dependencies [cab9c1f]
 - Updated dependencies [c70adf6]
-  - @ai-sdk/provider-utils@5.0.76
-  - @ai-sdk/provider@4.0.37
+  - @alran/provider-utils@5.0.76
+  - @alran/provider@4.0.37
 
 ## 3.0.3
 
@@ -94,15 +94,15 @@
 - Updated dependencies [9754014]
 - Updated dependencies [4bb73b0]
 - Updated dependencies [2e44144]
-  - @ai-sdk/provider@4.0.36
-  - @ai-sdk/provider-utils@5.0.75
+  - @alran/provider@4.0.36
+  - @alran/provider-utils@5.0.75
 
 ## 3.0.2
 
 ### Patch Changes
 
 - Updated dependencies [fa15312]
-  - @ai-sdk/provider-utils@5.0.74
+  - @alran/provider-utils@5.0.74
 
 ## 3.0.1
 
@@ -111,7 +111,7 @@
 - Updated dependencies [51ca5b7]
 - Updated dependencies [dc6f1c3]
 - Updated dependencies [4ae6986]
-  - @ai-sdk/provider-utils@5.0.73
+  - @alran/provider-utils@5.0.73
 
 ## 3.0.0
 

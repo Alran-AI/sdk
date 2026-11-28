@@ -7,11 +7,11 @@ import {
   Experimental_DecisionUnsupportedQuestionTypeError as DecisionUnsupportedQuestionTypeError,
   type Experimental_DecisionModelV4CallOptions as DecisionModelV4CallOptions,
   type Experimental_DecisionModelV4StatePart as DecisionModelV4StatePart,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   WORKFLOW_DESERIALIZE,
   WORKFLOW_SERIALIZE,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { DecisionHeyGenModel } from './heygen-decision-model';
 import { createHeyGen } from './heygen-provider';

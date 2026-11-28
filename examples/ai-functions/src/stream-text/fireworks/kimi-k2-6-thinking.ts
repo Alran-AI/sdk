@@ -1,8 +1,8 @@
 import {
   fireworks,
   type FireworksLanguageModelOptions,
-} from '@ai-sdk/fireworks';
-import { streamText } from 'ai';
+} from '@alran/fireworks';
+import { streamText } from '@alran/sdk';
 import { printFullStream } from '../../lib/print-full-stream';
 import { run } from '../../lib/run';
 

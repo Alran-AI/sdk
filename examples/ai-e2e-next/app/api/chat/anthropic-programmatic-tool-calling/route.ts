@@ -1,10 +1,10 @@
 import { anthropicProgrammaticToolCallingAgent } from '@/agent/anthropic/programmatic-tool-calling-agent';
-import { AnthropicMessageMetadata } from '@ai-sdk/anthropic';
+import { AnthropicMessageMetadata } from '@alran/anthropic';
 import {
   createAgentUIStreamResponse,
   validateUIMessages,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 export async function POST(request: Request) {
   const { messages } = await request.json();
 

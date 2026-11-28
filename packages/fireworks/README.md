@@ -7,7 +7,7 @@ The **[Fireworks provider](https://ai-sdk.dev/providers/ai-sdk-providers/firewor
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/fireworks
+npm i ai @alran/fireworks
 ```
 
 ## Skill for Coding Agents
@@ -21,8 +21,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { fireworks } from '@ai-sdk/fireworks';
-import { generateText } from 'ai';
+import { fireworks } from '@alran/fireworks';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: fireworks('accounts/fireworks/models/deepseek-v3'),

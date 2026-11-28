@@ -1,11 +1,11 @@
-import { perplexity } from '@ai-sdk/perplexity';
+import { perplexity } from '@alran/perplexity';
 import {
   convertToModelMessages,
   createUIMessageStreamResponse,
   streamText,
   toUIMessageStream,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 export const maxDuration = 30;
 
 export async function POST(req: Request) {

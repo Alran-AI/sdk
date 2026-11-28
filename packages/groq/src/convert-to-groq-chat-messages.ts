@@ -1,7 +1,7 @@
 import {
   UnsupportedFunctionalityError,
   type LanguageModelV4Prompt,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { GroqChatPrompt } from './groq-api-types';
 import {
   secureJsonParse,
@@ -9,7 +9,7 @@ import {
   convertToBase64,
   getTopLevelMediaType,
   resolveFullMediaType,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 
 function serializeGroqToolCallArguments(input: unknown): string {
   if (typeof input === 'string') {

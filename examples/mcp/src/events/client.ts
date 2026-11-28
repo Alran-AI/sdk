@@ -1,7 +1,7 @@
 import {
   createMCPClient,
   experimental_createMCPEventWebhook,
-} from '@ai-sdk/mcp';
+} from '@alran/mcp';
 import { EventEmitter, once } from 'node:events';
 import { eventStore } from './event-store';
 import { startWebhookServer } from './webhook-server';

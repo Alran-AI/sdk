@@ -1,8 +1,8 @@
 import { randomBytes, randomUUID, timingSafeEqual } from 'node:crypto';
 import { createServer, type IncomingMessage, type Server } from 'node:http';
 import type { AddressInfo } from 'node:net';
-import type { HarnessV1BridgeToolWire } from '@ai-sdk/harness';
-import type { BridgeTurn } from '@ai-sdk/harness/bridge';
+import type { HarnessV1BridgeToolWire } from '@alran/harness';
+import type { BridgeTurn } from '@alran/harness/bridge';
 import type {
   ACPHostToolMCPTransport,
   ACPV1Settings,

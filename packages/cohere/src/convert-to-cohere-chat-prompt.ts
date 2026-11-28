@@ -3,7 +3,7 @@ import {
   type LanguageModelV4FilePart,
   type LanguageModelV4Prompt,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   secureJsonParse,
   stringifyWithBigIntAndCycles,
@@ -12,7 +12,7 @@ import {
   getTopLevelMediaType,
   parseProviderOptions,
   resolveFullMediaType,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { cohereImagePartProviderOptions } from './cohere-chat-language-model-options';
 import type {
   CohereAssistantMessage,

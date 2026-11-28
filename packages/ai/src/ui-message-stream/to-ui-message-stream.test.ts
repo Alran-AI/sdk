@@ -1,9 +1,9 @@
-import { getErrorMessage } from '@ai-sdk/provider';
-import { DelayedPromise } from '@ai-sdk/provider-utils';
+import { getErrorMessage } from '@alran/provider';
+import { DelayedPromise } from '@alran/provider-utils';
 import {
   convertArrayToReadableStream,
   convertReadableStreamToArray,
-} from '@ai-sdk/provider-utils/test';
+} from '@alran/provider-utils/test';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import type { TextStreamPart } from '../generate-text/stream-text-result';
 import { createToolModelOutput } from '../prompt/create-tool-model-output';

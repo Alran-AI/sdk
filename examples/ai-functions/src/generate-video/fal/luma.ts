@@ -1,5 +1,5 @@
-import { fal, type FalVideoModelOptions } from '@ai-sdk/fal';
-import { experimental_generateVideo } from 'ai';
+import { fal, type FalVideoModelOptions } from '@alran/fal';
+import { experimental_generateVideo } from '@alran/sdk';
 import { presentVideos } from '../../lib/present-video';
 import { run } from '../../lib/run';
 import { withSpinner } from '../../lib/spinner';

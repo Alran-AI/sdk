@@ -7,7 +7,7 @@ import {
   isProviderReference,
   type FilePart,
   type TextPart,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import { HarnessCapabilityUnsupportedError } from '../errors/harness-capability-unsupported-error';
 import type { HarnessV1Prompt } from '../v1/harness-v1-prompt';

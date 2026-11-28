@@ -53,7 +53,7 @@ import type {
   Telemetry,
   TelemetryOptions,
   ToolSet,
-} from 'ai';
+} from '@alran/sdk';
 import {
   formatInputMessages,
   formatModelMessages,

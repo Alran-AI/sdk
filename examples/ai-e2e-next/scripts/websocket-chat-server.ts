@@ -1,6 +1,6 @@
 import { createServer } from 'node:http';
-import { openai } from '@ai-sdk/openai';
-import { safeParseJSON } from '@ai-sdk/provider-utils';
+import { openai } from '@alran/openai';
+import { safeParseJSON } from '@alran/provider-utils';
 import {
   convertToModelMessages,
   generateId,
@@ -11,7 +11,7 @@ import {
   type UIMessageChunk,
   type WebSocketChatTransportRequest,
   type WebSocketChatTransportResponse,
-} from 'ai';
+} from '@alran/sdk';
 import { WebSocket, WebSocketServer } from 'ws';
 import { tools, type WebSocketChatMessage } from '../app/chat/websocket/tools';
 import { mockModel } from './websocket-chat-mock-model';

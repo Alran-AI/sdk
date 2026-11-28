@@ -9,10 +9,10 @@ import {
   HarnessAgent,
   createFileReporter,
   createTraceTreeReporter,
-} from '@ai-sdk/harness/agent';
-import { pi } from '@ai-sdk/harness-pi';
-import { createVercelSandbox } from '@ai-sdk/sandbox-vercel';
-import type { InferUITools, UIMessage } from 'ai';
+} from '@alran/harness/agent';
+import { pi } from '@alran/harness-pi';
+import { createVercelSandbox } from '@alran/sandbox-vercel';
+import type { InferUITools, UIMessage } from '@alran/sdk';
 
 export const weatherPiHarnessAgent = new HarnessAgent({
   harness: pi,

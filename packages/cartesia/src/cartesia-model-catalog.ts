@@ -2,7 +2,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { CartesiaSpeechModelOptions } from './cartesia-speech-model-options';
 import type { CartesiaTranscriptionModelOptions } from './cartesia-transcription-model-options';
 import type { CartesiaRealtimeModelOptions } from './cartesia-realtime-model-options';

@@ -1,5 +1,5 @@
-import type { ACPHarnessSettings } from '@ai-sdk/harness-acp';
-import { asSchema } from '@ai-sdk/provider-utils';
+import type { ACPHarnessSettings } from '@alran/harness-acp';
+import { asSchema } from '@alran/provider-utils';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { createCursor } from './cursor-harness';
 
@@ -7,7 +7,7 @@ const mocks = vi.hoisted(() => ({
   createACP: vi.fn(),
 }));
 
-vi.mock('@ai-sdk/harness-acp', () => ({
+vi.mock('@alran/harness-acp', () => ({
   createACP: mocks.createACP,
 }));
 

@@ -1,5 +1,5 @@
-import { createAmazonBedrock } from '@ai-sdk/amazon-bedrock';
-import { isStepCount, streamText, tool, type ModelMessage } from 'ai';
+import { createAmazonBedrock } from '@alran/amazon-bedrock';
+import { isStepCount, streamText, tool, type ModelMessage } from '@alran/sdk';
 import * as readline from 'node:readline/promises';
 import { z } from 'zod';
 import { run } from '../../lib/run';

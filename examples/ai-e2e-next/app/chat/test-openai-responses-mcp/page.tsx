@@ -3,8 +3,8 @@
 import ChatInput from '@/components/chat-input';
 import DynamicToolView from '@/components/tool/dynamic-tool-view';
 import OpenAIMCPView from '@/components/tool/openai-mcp-view';
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 import type { OpenAIResponsesMCPMessage } from '@/app/api/chat/openai-responses-mcp/route';
 
 export default function TestOpenAIResponsesMCP() {

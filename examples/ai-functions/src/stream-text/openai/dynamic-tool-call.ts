@@ -1,6 +1,6 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import { weatherTool } from '../../tools/weather-tool';
-import { isStepCount, streamText, dynamicTool, type ToolSet } from 'ai';
+import { isStepCount, streamText, dynamicTool, type ToolSet } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

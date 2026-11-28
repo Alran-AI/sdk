@@ -1,5 +1,5 @@
-import { alibaba, type AlibabaUsage } from '@ai-sdk/alibaba';
-import { generateText } from 'ai';
+import { alibaba, type AlibabaUsage } from '@alran/alibaba';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 /**

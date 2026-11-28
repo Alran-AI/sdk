@@ -1,8 +1,8 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import {
   experimental_streamTranscribe as streamTranscribe,
   generateSpeech,
-} from 'ai';
+} from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

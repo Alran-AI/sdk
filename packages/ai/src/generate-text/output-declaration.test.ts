@@ -25,7 +25,7 @@ describe.skipIf(isEdgeRuntime)('Output declaration emit', () => {
       };
       const fileName = path.resolve('test/exported-output.ts');
       const sourceText = `
-import { Output, type Prompt } from 'ai';
+import { Output, type Prompt } from '@alran/sdk';
 
 export const aiUtils = {
   acceptPrompt: (prompt: Prompt) => prompt,

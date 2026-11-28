@@ -1,7 +1,7 @@
 import type {
   LanguageModelV4CallOptions,
   LanguageModelV4Middleware,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { PolicyClient } from '../policy-client';
 import { evaluatePolicy } from './evaluate-policy';
 
@@ -38,8 +38,8 @@ export interface DefaultOpaCapabilityInput {
  *
  * @example
  * ```ts
- * import { wrapLanguageModel } from 'ai';
- * import { wasmPolicyClient, opaCapabilityMiddleware } from '@ai-sdk/policy-opa';
+ * import { wrapLanguageModel } from '@alran/sdk';
+ * import { wasmPolicyClient, opaCapabilityMiddleware } from '@alran/policy-opa';
  *
  * const client = await wasmPolicyClient({ wasm });
  *

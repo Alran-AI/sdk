@@ -1,10 +1,10 @@
-import { google } from '@ai-sdk/google';
+import { google } from '@alran/google';
 import {
   customProvider,
   defaultEmbeddingSettingsMiddleware,
   embed,
   wrapEmbeddingModel,
-} from 'ai';
+} from '@alran/sdk';
 import { print } from '../../lib/print';
 import { run } from '../../lib/run';
 

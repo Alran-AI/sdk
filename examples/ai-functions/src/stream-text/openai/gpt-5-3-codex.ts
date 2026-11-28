@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { streamText } from 'ai';
+import { openai } from '@alran/openai';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 import { print } from '../../lib/print';
 

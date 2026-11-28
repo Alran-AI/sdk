@@ -1,4 +1,4 @@
-import type { RerankingModelV4, SharedV4Warning } from '@ai-sdk/provider';
+import type { RerankingModelV4, SharedV4Warning } from '@alran/provider';
 import {
   resolve,
   type Resolvable,
@@ -7,7 +7,7 @@ import {
   parseProviderOptions,
   postJsonToApi,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { cohereFailedResponseHandler } from '../cohere-error';
 import {
   cohereRerankingResponseSchema,

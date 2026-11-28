@@ -21,9 +21,9 @@ description: Evaluate & Observe LLM applications with Maxim
 
 ```
 "ai"
-"@ai-sdk/openai"
-"@ai-sdk/anthropic"
-"@ai-sdk/google"
+"@alran/openai"
+"@alran/anthropic"
+"@alran/google"
 "@maximai/maxim-js"
 ```
 
@@ -65,7 +65,7 @@ async function initializeMaxim() {
 ## Wrap AI SDK Models with Maxim
 
 ```javascript
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import { wrapMaximAISDKModel } from '@maximai/maxim-js/vercel-ai-sdk';
 
 const model = wrapMaximAISDKModel(openai('gpt-6-astra'), logger);
@@ -74,8 +74,8 @@ const model = wrapMaximAISDKModel(openai('gpt-6-astra'), logger);
 ## Make LLM calls using wrapped models
 
 ```javascript
-import { generateText } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText } from '@alran/sdk';
+import { openai } from '@alran/openai';
 import { wrapMaximAISDKModel } from '@maximai/maxim-js/vercel-ai-sdk';
 
 const model = wrapMaximAISDKModel(openai('gpt-5'), logger);
@@ -98,7 +98,7 @@ The wrapped model works seamlessly with all Vercel AI SDK functions:
 ### **Structured Output**
 
 ```javascript
-import { generateText, Output } from 'ai';
+import { generateText, Output } from '@alran/sdk';
 import { z } from 'zod';
 
 const response = await generateText({
@@ -120,7 +120,7 @@ console.log(response.output);
 ### **Stream Text**
 
 ```javascript
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 
 const { textStream } = await streamText({
   model: model,
@@ -182,8 +182,8 @@ const response = await generateText({
 ## Streaming Support
 
 ```ts
-import { streamText } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { streamText } from '@alran/sdk';
+import { openai } from '@alran/openai';
 import {
   wrapMaximAISDKModel,
   MaximVercelProviderMetadata,
@@ -214,9 +214,9 @@ for await (const textPart of textStream) {
 ## Multiple Provider Support
 
 ```javascript
-import { openai } from '@ai-sdk/openai';
-import { anthropic } from '@ai-sdk/anthropic';
-import { google } from '@ai-sdk/google';
+import { openai } from '@alran/openai';
+import { anthropic } from '@alran/anthropic';
+import { google } from '@alran/google';
 import { wrapMaximAISDKModel } from '@maximai/maxim-js/vercel-ai-sdk';
 
 // Wrap different provider models
@@ -241,8 +241,8 @@ const responses = await Promise.all([
 
 ```ts
 // app/api/chat/route.ts
-import { streamText } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { streamText } from '@alran/sdk';
+import { openai } from '@alran/openai';
 import {
   wrapMaximAISDKModel,
   MaximVercelProviderMetadata,
@@ -279,7 +279,7 @@ export async function POST(req: Request) {
 
 ```javascript
 // components/Chat.jsx
-import { useChat } from 'ai/react';
+import { useChat } from '@alran/react';
 
 export default function Chat() {
   const { messages, input, handleInputChange, handleSubmit } = useChat({

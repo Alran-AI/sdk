@@ -7,7 +7,7 @@ The **Luma provider** for the [AI SDK](https://ai-sdk.dev/docs) contains support
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/luma
+npm i ai @alran/luma
 ```
 
 ## Skill for Coding Agents
@@ -21,8 +21,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { luma } from '@ai-sdk/luma';
-import { generateImage } from 'ai';
+import { luma } from '@alran/luma';
+import { generateImage } from '@alran/sdk';
 import fs from 'fs';
 
 const { image } = await generateImage({

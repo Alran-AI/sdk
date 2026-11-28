@@ -5,7 +5,7 @@
  *
  * Run with: pnpm test:integration
  */
-import { OpenTelemetry, OpenTelemetryIdGenerator } from '@ai-sdk/otel';
+import { OpenTelemetry, OpenTelemetryIdGenerator } from '@alran/otel';
 import { trace } from '@opentelemetry/api';
 import {
   BasicTracerProvider,
@@ -18,7 +18,7 @@ import {
   registerTelemetry,
   stepCountIs,
   streamText,
-} from 'ai';
+} from '@alran/sdk';
 import { tracingChannel } from 'node:diagnostics_channel';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { start } from 'workflow/api';

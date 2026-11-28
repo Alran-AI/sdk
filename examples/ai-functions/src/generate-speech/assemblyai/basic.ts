@@ -1,5 +1,5 @@
-import { assemblyai } from '@ai-sdk/assemblyai';
-import { generateSpeech } from 'ai';
+import { assemblyai } from '@alran/assemblyai';
+import { generateSpeech } from '@alran/sdk';
 import { saveAudioFile } from '../../lib/save-audio';
 import { run } from '../../lib/run';
 

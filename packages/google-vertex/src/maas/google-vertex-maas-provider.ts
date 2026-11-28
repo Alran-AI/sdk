@@ -1,9 +1,9 @@
 import { getGoogleVertexRequestConfig } from '../google-vertex-model-matrix';
-import { InvalidArgumentError } from '@ai-sdk/provider';
+import { InvalidArgumentError } from '@alran/provider';
 import {
   createOpenAICompatible,
   type OpenAICompatibleProvider,
-} from '@ai-sdk/openai-compatible';
+} from '@alran/openai-compatible';
 import {
   isValidHostnamePart,
   loadOptionalSetting,
@@ -11,7 +11,7 @@ import {
   withoutTrailingSlash,
   type FetchFunction,
   type Resolvable,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { GoogleVertexMaasModelId } from './google-vertex-maas-options';
 
 function transformGoogleVertexMaasRequestBody(args: Record<string, any>) {

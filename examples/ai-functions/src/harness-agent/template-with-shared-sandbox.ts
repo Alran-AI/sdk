@@ -4,8 +4,8 @@ import {
   createHarnessSandboxTemplate,
   type HarnessAgentAdapter,
   type HarnessAgentSandboxConfig,
-} from '@ai-sdk/harness/agent';
-import { createVercelNetworkSandboxSession } from '@ai-sdk/sandbox-vercel';
+} from '@alran/harness/agent';
+import { createVercelNetworkSandboxSession } from '@alran/sandbox-vercel';
 import { createClaudeCode } from './claude-code/_create';
 import { createCline } from './cline/_create';
 import { createCodex } from './codex/_create';

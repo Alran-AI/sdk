@@ -20,9 +20,9 @@ When a provider exposes literal model ID types, editors can suggest the combined
 You can create a registry with multiple providers and models using `createProviderRegistry`.
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
-import { createOpenAI } from '@ai-sdk/openai';
-import { createProviderRegistry } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { createOpenAI } from '@alran/openai';
+import { createProviderRegistry } from '@alran/sdk';
 
 export const registry = createProviderRegistry({
   // register provider with prefix and default setup:
@@ -58,7 +58,7 @@ You can access language models by using the `languageModel` method on the regist
 The provider id will become the prefix of the model id: `providerId:modelId`.
 
 ```ts highlight={"5"}
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 import { registry } from './registry';
 
 const { text } = await generateText({
@@ -73,7 +73,7 @@ You can access text embedding models by using the `.embeddingModel` method on th
 The provider id will become the prefix of the model id: `providerId:modelId`.
 
 ```ts highlight={"5"}
-import { embed } from 'ai';
+import { embed } from '@alran/sdk';
 import { registry } from './registry';
 
 const { embedding } = await embed({
@@ -88,7 +88,7 @@ You can access image models by using the `imageModel` method on the registry.
 The provider id will become the prefix of the model id: `providerId:modelId`.
 
 ```ts highlight={"5"}
-import { generateImage } from 'ai';
+import { generateImage } from '@alran/sdk';
 import { registry } from './registry';
 
 const { image } = await generateImage({
@@ -103,8 +103,8 @@ You can access video models by using the `videoModel` method on the registry.
 The provider id will become the prefix of the model id: `providerId:modelId`.
 
 ```ts highlight={"7"}
-import { fal } from '@ai-sdk/fal';
-import { createProviderRegistry, experimental_generateVideo } from 'ai';
+import { fal } from '@alran/fal';
+import { createProviderRegistry, experimental_generateVideo } from '@alran/sdk';
 
 const registry = createProviderRegistry({ fal });
 
@@ -121,7 +121,7 @@ You can access a provider's files and skills interfaces by calling
 
 ## Import
 
-<Snippet text={`import { createProviderRegistry } from "ai"`} prompt={false} />
+<Snippet text={`import { createProviderRegistry } from "@alran/sdk"`} prompt={false} />
 
 ## API Signature
 

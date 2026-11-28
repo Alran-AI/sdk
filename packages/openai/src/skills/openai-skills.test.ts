@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
-import { convertUint8ArrayToBase64 } from '@ai-sdk/provider-utils';
+import { createTestServer } from '@alran/test-server/with-vitest';
+import { convertUint8ArrayToBase64 } from '@alran/provider-utils';
 import { describe, it, expect, vi } from 'vitest';
 import { createOpenAI } from '../openai-provider';
 

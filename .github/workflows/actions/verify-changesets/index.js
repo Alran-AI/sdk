@@ -55,7 +55,7 @@ async function readChangeset(path, readFile, lstat) {
   //
   // ```yaml
   // 'ai': patch
-  // '@ai-sdk/provider': patch
+  // '@alran/provider': patch
   // ```
   const lines = frontmatter.split('\n').slice(1, -1);
   const versionBumps = {};

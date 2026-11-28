@@ -1,12 +1,12 @@
 import { OPENAI_API_KEY } from '$app/env/private';
-import { createOpenAI } from '@ai-sdk/openai';
+import { createOpenAI } from '@alran/openai';
 import {
   convertToModelMessages,
   createUIMessageStreamResponse,
   streamText,
   isStepCount,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 import { z } from 'zod';
 
 const openai = createOpenAI({

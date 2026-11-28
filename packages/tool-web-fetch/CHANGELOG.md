@@ -1,4 +1,4 @@
-# @ai-sdk/tool-web-fetch
+# @alran/tool-web-fetch
 
 ## 1.0.34
 
@@ -11,7 +11,7 @@
 ### Patch Changes
 
 - Updated dependencies [80d778a]
-  - @ai-sdk/provider-utils@5.0.85
+  - @alran/provider-utils@5.0.85
   - ai@7.0.183
 
 ## 1.0.32
@@ -20,7 +20,7 @@
 
 - Updated dependencies [aa7cb79]
 - Updated dependencies [ac22e59]
-  - @ai-sdk/provider-utils@5.0.84
+  - @alran/provider-utils@5.0.84
   - ai@7.0.182
 
 ## 1.0.31
@@ -58,7 +58,7 @@
 - Updated dependencies [2613bb4]
 - Updated dependencies [63593a7]
   - ai@7.0.178
-  - @ai-sdk/provider-utils@5.0.83
+  - @alran/provider-utils@5.0.83
 
 ## 1.0.27
 
@@ -93,7 +93,7 @@
 - Updated dependencies [e878ab3]
 - Updated dependencies [d99098a]
   - ai@7.0.174
-  - @ai-sdk/provider-utils@5.0.82
+  - @alran/provider-utils@5.0.82
 
 ## 1.0.23
 
@@ -113,7 +113,7 @@
 
 - Updated dependencies [6d50947]
 - Updated dependencies [79d2004]
-  - @ai-sdk/provider-utils@5.0.81
+  - @alran/provider-utils@5.0.81
   - ai@7.0.172
 
 ## 1.0.21
@@ -133,7 +133,7 @@
 - Updated dependencies [ceeee29]
 - Updated dependencies [1a94af3]
   - ai@7.0.171
-  - @ai-sdk/provider-utils@5.0.80
+  - @alran/provider-utils@5.0.80
 
 ## 1.0.20
 
@@ -150,7 +150,7 @@
 - Updated dependencies [4311fa1]
 - Updated dependencies [4311fa1]
 - Updated dependencies [d9dd2b7]
-  - @ai-sdk/provider-utils@5.0.79
+  - @alran/provider-utils@5.0.79
   - ai@7.0.169
 
 ## 1.0.18
@@ -161,7 +161,7 @@
 - Updated dependencies [8585d7e]
 - Updated dependencies [88b9575]
   - ai@7.0.168
-  - @ai-sdk/provider-utils@5.0.78
+  - @alran/provider-utils@5.0.78
 
 ## 1.0.17
 
@@ -169,7 +169,7 @@
 
 - Updated dependencies [9f37b45]
 - Updated dependencies [404ce3b]
-  - @ai-sdk/provider-utils@5.0.77
+  - @alran/provider-utils@5.0.77
   - ai@7.0.167
 
 ## 1.0.16
@@ -187,7 +187,7 @@
 - Updated dependencies [883fcde]
 - Updated dependencies [cab9c1f]
 - Updated dependencies [6d21e8e]
-  - @ai-sdk/provider-utils@5.0.76
+  - @alran/provider-utils@5.0.76
   - ai@7.0.165
 
 ## 1.0.14
@@ -215,7 +215,7 @@
 - Updated dependencies [9754014]
 - Updated dependencies [2e44144]
   - ai@7.0.163
-  - @ai-sdk/provider-utils@5.0.75
+  - @alran/provider-utils@5.0.75
 
 ## 1.0.12
 
@@ -224,7 +224,7 @@
 - Updated dependencies [fa15312]
 - Updated dependencies [857ca45]
 - Updated dependencies [4d6d830]
-  - @ai-sdk/provider-utils@5.0.74
+  - @alran/provider-utils@5.0.74
   - ai@7.0.162
 
 ## 1.0.11
@@ -238,7 +238,7 @@
 - Updated dependencies [dc6f1c3]
 - Updated dependencies [4ae6986]
   - ai@7.0.161
-  - @ai-sdk/provider-utils@5.0.73
+  - @alran/provider-utils@5.0.73
 
 ## 1.0.10
 
@@ -263,7 +263,7 @@
 - Updated dependencies [7716e18]
 - Updated dependencies [8ba3a5c]
 - Updated dependencies [5c247e9]
-  - @ai-sdk/provider-utils@5.0.72
+  - @alran/provider-utils@5.0.72
   - ai@7.0.158
 
 ## 1.0.7
@@ -275,7 +275,7 @@
 - Updated dependencies [077cfb3]
 - Updated dependencies [eb768e2]
   - ai@7.0.157
-  - @ai-sdk/provider-utils@5.0.71
+  - @alran/provider-utils@5.0.71
 
 ## 1.0.6
 
@@ -290,7 +290,7 @@
 - Updated dependencies [57086ff]
 - Updated dependencies [b6b9dca]
 - Updated dependencies [95348b3]
-  - @ai-sdk/provider-utils@5.0.70
+  - @alran/provider-utils@5.0.70
   - ai@7.0.155
 
 ## 1.0.4
@@ -302,7 +302,7 @@
 - Updated dependencies [e64ed82]
 - Updated dependencies [1cf95c6]
   - ai@7.0.154
-  - @ai-sdk/provider-utils@5.0.69
+  - @alran/provider-utils@5.0.69
 
 ## 1.0.3
 
@@ -312,7 +312,7 @@
 - Updated dependencies [5475347]
 - Updated dependencies [e729d58]
   - ai@7.0.153
-  - @ai-sdk/provider-utils@5.0.68
+  - @alran/provider-utils@5.0.68
 
 ## 1.0.2
 

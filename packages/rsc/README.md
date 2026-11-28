@@ -5,7 +5,7 @@
 ## Setup
 
 ```bash
-npm i @ai-sdk/rsc
+npm i @alran/rsc
 ```
 
 ## Usage
@@ -13,7 +13,7 @@ npm i @ai-sdk/rsc
 ```tsx
 'use server';
 
-import { createStreamableUI } from '@ai-sdk/rsc';
+import { createStreamableUI } from '@alran/rsc';
 
 export async function getWeather() {
   const weatherUI = createStreamableUI();

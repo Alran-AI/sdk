@@ -2,8 +2,8 @@ import type {
   Resolvable,
   FetchFunction,
   ResponseHandler,
-} from '@ai-sdk/provider-utils';
-import type { APICallError } from '@ai-sdk/provider';
+} from '@alran/provider-utils';
+import type { APICallError } from '@alran/provider';
 import type { OpenResponsesExtensionRegistry } from '../open-responses-extension';
 import type { ResponseError } from './open-responses-api';
 

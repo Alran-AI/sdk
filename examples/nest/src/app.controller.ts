@@ -1,11 +1,11 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import { Controller, Post, Res } from '@nestjs/common';
 import {
   createUIMessageStream,
   streamText,
   pipeUIMessageStreamToResponse,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 import type { Response } from 'express';
 
 @Controller()

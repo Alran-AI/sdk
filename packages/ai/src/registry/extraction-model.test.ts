@@ -1,5 +1,5 @@
-import { NoSuchModelError } from '@ai-sdk/provider';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import { NoSuchModelError } from '@alran/provider';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { UnsupportedModelVersionError } from '../error/unsupported-model-version-error';
 import { extract } from '../extract/extract';

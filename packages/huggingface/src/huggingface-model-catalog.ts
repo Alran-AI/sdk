@@ -3,7 +3,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { HuggingFaceLanguageModelResponsesOptions } from './responses/huggingface-responses-language-model-options';
 /** Known options accepted under providerOptions; open-ended extension keys remain undeclared. */
 export const huggingFaceProviderOptions = {

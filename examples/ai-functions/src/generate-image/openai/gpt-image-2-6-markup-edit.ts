@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
-import { openai, type OpenAIImageModelEditOptions } from '@ai-sdk/openai';
-import { generateImage } from 'ai';
+import { openai, type OpenAIImageModelEditOptions } from '@alran/openai';
+import { generateImage } from '@alran/sdk';
 import { presentImages } from '../../lib/present-image';
 import { run } from '../../lib/run';
 

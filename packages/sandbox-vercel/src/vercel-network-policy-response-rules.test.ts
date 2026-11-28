@@ -1,5 +1,5 @@
 import { readFileSync } from 'node:fs';
-import { HarnessCapabilityUnsupportedError } from '@ai-sdk/harness';
+import { HarnessCapabilityUnsupportedError } from '@alran/harness';
 import { type NetworkPolicy, Sandbox } from '@vercel/sandbox';
 import { describe, expect, it, vi } from 'vitest';
 import { VercelNetworkPolicyManager } from './vercel-network-policy-manager';

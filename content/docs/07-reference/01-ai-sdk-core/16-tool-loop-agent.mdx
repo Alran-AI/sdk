@@ -10,7 +10,7 @@ Creates a reusable AI agent capable of generating text, streaming responses, and
 Unlike single-step calls like `generateText()`, an agent can iteratively invoke tools, collect tool results, and decide next actions until completion or user approval is required.
 
 ```ts
-import { ToolLoopAgent } from 'ai';
+import { ToolLoopAgent } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const agent = new ToolLoopAgent({
@@ -40,7 +40,7 @@ To see `ToolLoopAgent` in action, check out [these examples](#examples).
 
 ## Import
 
-<Snippet text={`import { ToolLoopAgent } from "ai"`} prompt={false} />
+<Snippet text={`import { ToolLoopAgent } from "@alran/sdk"`} prompt={false} />
 
 ## Constructor
 
@@ -123,7 +123,7 @@ To see `ToolLoopAgent` in action, check out [these examples](#examples).
       type: 'Experimental_ToolCallers<TOOLS>',
       isOptional: true,
       description:
-        'Configures which caller tools may invoke each tool. Pass an object keyed by callee tool name whose values list caller-capable tool names. Include `DIRECT_TOOL_CALL` from `@ai-sdk/code-mode` to keep a configured tool directly callable by the model. Local-only callees are hidden from direct model calls and bound to their local caller for each agent step. Provider caller names are translated to provider-native allowed-caller options.',
+        'Configures which caller tools may invoke each tool. Pass an object keyed by callee tool name whose values list caller-capable tool names. Include `DIRECT_TOOL_CALL` from `@alran/code-mode` to keep a configured tool directly callable by the model. Local-only callees are hidden from direct model calls and bound to their local caller for each agent step. Provider caller names are translated to provider-native allowed-caller options.',
     },
     {
       name: 'output',
@@ -995,7 +995,7 @@ Infers the UI message type for the given agent instance. Useful for type-safe UI
 #### Basic Example
 
 ```ts
-import { ToolLoopAgent, InferAgentUIMessage } from 'ai';
+import { ToolLoopAgent, InferAgentUIMessage } from '@alran/sdk';
 
 const weatherAgent = new ToolLoopAgent({
   model: __MODEL__,
@@ -1010,7 +1010,7 @@ type WeatherAgentUIMessage = InferAgentUIMessage<typeof weatherAgent>;
 You can provide a second type argument to customize the metadata for each message. This is useful for tracking rich metadata returned by the agent (such as createdAt, tokens, finish reason, etc.).
 
 ```ts
-import { ToolLoopAgent, InferAgentUIMessage } from 'ai';
+import { ToolLoopAgent, InferAgentUIMessage } from '@alran/sdk';
 import { z } from 'zod';
 
 // Example schema for message metadata
@@ -1040,7 +1040,7 @@ type MetadataAgentUIMessage = InferAgentUIMessage<
 ### Basic Agent with Tools
 
 ```ts
-import { ToolLoopAgent, isStepCount } from 'ai';
+import { ToolLoopAgent, isStepCount } from '@alran/sdk';
 import { weatherTool, calculatorTool } from './tools';
 
 const assistant = new ToolLoopAgent({
@@ -1105,7 +1105,7 @@ console.log(result.output);
 ### Example: Approved Tool Execution
 
 ```ts
-import { ToolLoopAgent, ModelMessage, ToolApprovalResponse, tool } from 'ai';
+import { ToolLoopAgent, ModelMessage, ToolApprovalResponse, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const agent = new ToolLoopAgent({

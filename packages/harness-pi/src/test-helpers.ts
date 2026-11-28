@@ -2,7 +2,7 @@ import type {
   HarnessV1NetworkSandboxSession,
   HarnessV1Session,
   HarnessV1StreamPart,
-} from '@ai-sdk/harness';
+} from '@alran/harness';
 import { mkdtempSync, rmSync } from 'node:fs';
 import { createServer, type IncomingMessage, type Server } from 'node:http';
 import type { AddressInfo } from 'node:net';

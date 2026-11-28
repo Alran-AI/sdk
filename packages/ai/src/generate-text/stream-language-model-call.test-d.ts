@@ -1,5 +1,5 @@
 import { describe, expectTypeOf, it } from 'vitest';
-import type { ToolSet } from '@ai-sdk/provider-utils';
+import type { ToolSet } from '@alran/provider-utils';
 import type {
   Experimental_LanguageModelStreamPart,
   LanguageModelStreamPart,

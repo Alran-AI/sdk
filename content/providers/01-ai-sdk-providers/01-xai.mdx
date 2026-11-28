@@ -6,10 +6,10 @@ description: Learn how to use xAI with AI Gateway and the direct provider.
 # xAI Grok Provider
 
 The [xAI Grok](https://x.ai) provider contains language model support for the [xAI API](https://x.ai/api).
-You can use xAI models through [AI Gateway](/providers/ai-sdk-providers/ai-gateway) (recommended) or connect directly with `@ai-sdk/xai`.
+You can use xAI models through [AI Gateway](/providers/ai-sdk-providers/ai-gateway) (recommended) or connect directly with `@alran/xai`.
 
 ```ts provider="xai" model="spacexai/grok-4.7"
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { text } = await generateText({
@@ -37,11 +37,11 @@ See the [AI Gateway provider documentation](/providers/ai-sdk-providers/ai-gatew
 
 Gateway feature and provider-option support depends on the model and the provider serving the request. See [Gateway provider options](https://vercel.com/docs/ai-gateway/models-and-providers/provider-options).
 
-## Using `@ai-sdk/xai`
+## Using `@alran/xai`
 
-For direct access to xAI, install `ai` and `@ai-sdk/xai`:
+For direct access to xAI, install `ai` and `@alran/xai`:
 
-<InstallPackages packages="ai @ai-sdk/xai" />
+<InstallPackages packages="ai @alran/xai" />
 
 Set your xAI API credential in the `XAI_API_KEY` environment variable:
 
@@ -49,27 +49,27 @@ Set your xAI API credential in the `XAI_API_KEY` environment variable:
 export XAI_API_KEY=your_api_key_here
 ```
 
-AI Gateway does not expose every API in `@ai-sdk/xai`. Use the direct provider for provider-specific APIs or custom connection settings.
+AI Gateway does not expose every API in `@alran/xai`. Use the direct provider for provider-specific APIs or custom connection settings.
 
 <Note>
-  The following sections document the direct `@ai-sdk/xai` provider, including
+  The following sections document the direct `@alran/xai` provider, including
   its model factories and settings. Gateway model and feature availability can
   differ.
 </Note>
 
 ## Provider Instance
 
-You can import the default provider instance `xai` from `@ai-sdk/xai`:
+You can import the default provider instance `xai` from `@alran/xai`:
 
 ```ts
-import { xai } from '@ai-sdk/xai';
+import { xai } from '@alran/xai';
 ```
 
-If you need a customized setup, you can import `createXai` from `@ai-sdk/xai`
+If you need a customized setup, you can import `createXai` from `@alran/xai`
 and create a provider instance with your settings:
 
 ```ts
-import { createXai } from '@ai-sdk/xai';
+import { createXai } from '@alran/xai';
 
 const xai = createXai({
   apiKey: 'your-api-key',
@@ -116,8 +116,8 @@ const model = xai('grok-4.7');
 You can use xAI language models to generate text with the `generateText` function:
 
 ```ts
-import { xai } from '@ai-sdk/xai';
-import { generateText } from 'ai';
+import { xai } from '@alran/xai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: xai('grok-4.7'),
@@ -136,8 +136,8 @@ model spends thinking before responding via
 `providerOptions.xai.reasoningEffort`.
 
 ```ts
-import { xai } from '@ai-sdk/xai';
-import { generateText } from 'ai';
+import { xai } from '@alran/xai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: xai('grok-4.3'),
@@ -184,8 +184,8 @@ The AI SDK option accepts these values, but each xAI model supports a subset:
 typically lowers time-to-first-token and speeds up inter-token latency.
 
 ```ts
-import { xai } from '@ai-sdk/xai';
-import { generateText } from 'ai';
+import { xai } from '@alran/xai';
+import { generateText } from '@alran/sdk';
 
 const { providerMetadata } = await generateText({
   model: xai('grok-4.7'),
@@ -217,7 +217,7 @@ You can create models that call the [xAI Realtime API](https://docs.x.ai/docs/gu
 using the `.experimental_realtime()` factory method.
 
 ```ts
-import { xai } from '@ai-sdk/xai';
+import { xai } from '@alran/xai';
 
 const model = xai.experimental_realtime('grok-voice-latest');
 ```
@@ -257,8 +257,8 @@ The Responses API provides server-side tools that the model can autonomously exe
 The Responses API supports image input with vision models:
 
 ```ts
-import { xai } from '@ai-sdk/xai';
-import { generateText } from 'ai';
+import { xai } from '@alran/xai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: xai.responses('grok-4.7'),
@@ -282,8 +282,8 @@ You can control the resolution at which the model processes an image with
 the `imageDetail` provider option on the image part:
 
 ```ts
-import { xai } from '@ai-sdk/xai';
-import { generateText } from 'ai';
+import { xai } from '@alran/xai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: xai('grok-4.7'),
@@ -319,8 +319,8 @@ When not set, the image is processed at full resolution.
 The web search tool enables autonomous web research with optional domain filtering and image understanding:
 
 ```ts
-import { xai } from '@ai-sdk/xai';
-import { generateText } from 'ai';
+import { xai } from '@alran/xai';
+import { generateText } from '@alran/sdk';
 
 const { text, sources } = await generateText({
   model: xai.responses('grok-4.7'),
@@ -453,8 +453,8 @@ const { text } = await generateText({
 The image generation tool lets the model create and edit images with Grok Imagine as part of a conversation. The model decides when to call the tool, writes the image prompt, and returns the finished image alongside its text response:
 
 ```ts
-import { xai } from '@ai-sdk/xai';
-import { generateText } from 'ai';
+import { xai } from '@alran/xai';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: xai.responses('grok-4.7'),
@@ -541,8 +541,8 @@ The `input` of an MCP server tool call contains the arguments that the model pas
 The file search tool enables searching through documents stored in xAI vector stores (collections):
 
 ```ts
-import { xai, type XaiLanguageModelResponsesOptions } from '@ai-sdk/xai';
-import { streamText } from 'ai';
+import { xai, type XaiLanguageModelResponsesOptions } from '@alran/xai';
+import { streamText } from '@alran/sdk';
 
 const result = streamText({
   model: xai.responses('grok-4.7'),
@@ -588,8 +588,8 @@ const result = streamText({
 You can combine multiple server-side tools for comprehensive research:
 
 ```ts
-import { xai } from '@ai-sdk/xai';
-import { streamText } from 'ai';
+import { xai } from '@alran/xai';
+import { streamText } from '@alran/sdk';
 
 const { stream } = streamText({
   model: xai.responses('grok-4.7'),
@@ -622,8 +622,8 @@ for await (const part of stream) {
 The Responses API supports the following provider options:
 
 ```ts
-import { xai, type XaiLanguageModelResponsesOptions } from '@ai-sdk/xai';
-import { generateText } from 'ai';
+import { xai, type XaiLanguageModelResponsesOptions } from '@alran/xai';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: xai.responses('grok-4.7'),
@@ -757,8 +757,8 @@ const model = xai.speech();
 Use xAI speech models with the `generateSpeech` function:
 
 ```ts
-import { xai } from '@ai-sdk/xai';
-import { generateSpeech } from 'ai';
+import { xai } from '@alran/xai';
+import { generateSpeech } from '@alran/sdk';
 
 const result = await generateSpeech({
   model: xai.speech(),
@@ -806,8 +806,8 @@ const result = await generateSpeech({
 You can pass xAI-specific controls using `providerOptions.xai`:
 
 ```ts
-import { xai, type XaiSpeechModelOptions } from '@ai-sdk/xai';
-import { generateSpeech } from 'ai';
+import { xai, type XaiSpeechModelOptions } from '@alran/xai';
+import { generateSpeech } from '@alran/sdk';
 
 const result = await generateSpeech({
   model: xai.speech(),
@@ -906,8 +906,8 @@ const model = xai.transcription('grok-voice-transcribe-2.0');
 Use xAI transcription models with the `transcribe` function:
 
 ```ts
-import { xai } from '@ai-sdk/xai';
-import { transcribe } from 'ai';
+import { xai } from '@alran/xai';
+import { transcribe } from '@alran/sdk';
 import { readFile } from 'fs/promises';
 
 const result = await transcribe({
@@ -928,8 +928,8 @@ requested.
 You can pass xAI-specific controls using `providerOptions.xai`:
 
 ```ts
-import { xai, type XaiTranscriptionModelOptions } from '@ai-sdk/xai';
-import { transcribe } from 'ai';
+import { xai, type XaiTranscriptionModelOptions } from '@alran/xai';
+import { transcribe } from '@alran/sdk';
 import { readFile } from 'fs/promises';
 
 const result = await transcribe({
@@ -1034,8 +1034,8 @@ const result = await transcribe({
 You can create xAI image models using the `.image()` factory method. For more on image generation with the AI SDK see [generateImage()](/docs/reference/ai-sdk-core/generate-image).
 
 ```ts
-import { xai } from '@ai-sdk/xai';
-import { generateImage } from 'ai';
+import { xai } from '@alran/xai';
+import { generateImage } from '@alran/sdk';
 
 const { image } = await generateImage({
   model: xai.image('grok-imagine-image'),
@@ -1063,8 +1063,8 @@ xAI supports image editing through the `grok-imagine-image` model. Pass input im
 Transform an existing image using text prompts:
 
 ```ts
-import { xai } from '@ai-sdk/xai';
-import { generateImage } from 'ai';
+import { xai } from '@alran/xai';
+import { generateImage } from '@alran/sdk';
 import { readFileSync } from 'fs';
 
 const imageBuffer = readFileSync('./input-image.png');
@@ -1083,8 +1083,8 @@ const { images } = await generateImage({
 Combine or reference multiple input images in the prompt:
 
 ```ts
-import { xai } from '@ai-sdk/xai';
-import { generateImage } from 'ai';
+import { xai } from '@alran/xai';
+import { generateImage } from '@alran/sdk';
 import { readFileSync } from 'fs';
 
 const cat = readFileSync('./cat.png');
@@ -1126,8 +1126,8 @@ const { images } = await generateImage({
 You can customize the image generation behavior with provider-specific settings via `providerOptions.xai`:
 
 ```ts
-import { xai, type XaiImageModelOptions } from '@ai-sdk/xai';
-import { generateImage } from 'ai';
+import { xai, type XaiImageModelOptions } from '@alran/xai';
+import { generateImage } from '@alran/sdk';
 
 const { images } = await generateImage({
   model: xai.image('grok-imagine-image-pro'),
@@ -1182,8 +1182,8 @@ This provider supports standard video generation from text prompts or image inpu
 Generate videos from text prompts:
 
 ```ts
-import { xai, type XaiVideoModelOptions } from '@ai-sdk/xai';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { xai, type XaiVideoModelOptions } from '@alran/xai';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { video } = await generateVideo({
   model: xai.video('grok-imagine-video-1.5'),
@@ -1204,8 +1204,8 @@ const { video } = await generateVideo({
 Generate videos using an image as the starting frame with an optional text prompt. This uses the standard generation path rather than a separate provider mode:
 
 ```ts
-import { xai, type XaiVideoModelOptions } from '@ai-sdk/xai';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { xai, type XaiVideoModelOptions } from '@alran/xai';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { video } = await generateVideo({
   model: xai.video('grok-imagine-video-1.5'),
@@ -1225,8 +1225,8 @@ const { video } = await generateVideo({
 You can also pass the starting frame via the top-level `frameImages` option using the `first_frame` role. This is provider-agnostic and accepts file data (e.g. a `Buffer`) or a `{ type: 'url', url }` object:
 
 ```ts
-import { xai, type XaiVideoModelOptions } from '@ai-sdk/xai';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { xai, type XaiVideoModelOptions } from '@alran/xai';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 import fs from 'node:fs';
 
 const { video } = await generateVideo({
@@ -1258,8 +1258,8 @@ const { video } = await generateVideo({
 Edit an existing video using a text prompt by providing a source video URL via provider options:
 
 ```ts
-import { xai, type XaiVideoModelOptions } from '@ai-sdk/xai';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { xai, type XaiVideoModelOptions } from '@alran/xai';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { video } = await generateVideo({
   model: xai.video('grok-imagine-video-1.5'),
@@ -1287,8 +1287,8 @@ You can use it to chain sequential edits or branch into concurrent edits
 using `Promise.all`:
 
 ```ts
-import { xai, type XaiVideoModelOptions } from '@ai-sdk/xai';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { xai, type XaiVideoModelOptions } from '@alran/xai';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const providerOptions = {
   xai: {
@@ -1340,8 +1340,8 @@ const [withSunglasses, withScarf] = await Promise.all([
 Extend an existing video from its last frame. The `duration` controls the length of the extension only, not the total output. The output inherits `aspectRatio` and `resolution` from the source video.
 
 ```ts
-import { xai, type XaiVideoModelOptions } from '@ai-sdk/xai';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { xai, type XaiVideoModelOptions } from '@alran/xai';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 // Step 1: Generate a source video
 const source = await generateVideo({
@@ -1384,8 +1384,8 @@ const extended = await generateVideo({
 Provide reference images to guide the video's style and content. Unlike image-to-video, reference images are not used as the first frame — the model incorporates their visual elements into the generated video. Each reference image can be a public HTTPS URL or a base64 data URI.
 
 ```ts
-import { xai, type XaiVideoModelOptions } from '@ai-sdk/xai';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { xai, type XaiVideoModelOptions } from '@alran/xai';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { video } = await generateVideo({
   model: xai.video('grok-imagine-video-1.5'),
@@ -1413,8 +1413,8 @@ Use `<IMAGE_1>`, `<IMAGE_2>`, etc. in your prompt to reference specific images. 
 Alternatively, use the provider-agnostic top-level `inputReferences` option. Providing it automatically selects reference-to-video mode, and it accepts file data (e.g. a `Buffer`) or `{ type: 'url', url }` objects:
 
 ```ts
-import { xai, type XaiVideoModelOptions } from '@ai-sdk/xai';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { xai, type XaiVideoModelOptions } from '@alran/xai';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 import fs from 'node:fs';
 
 const { video } = await generateVideo({
@@ -1449,8 +1449,8 @@ ids. Reference them from the prompt with `<AUDIO_0>`, `<AUDIO_1>`, and
 `<AUDIO_2>`, in the order they are passed.
 
 ```ts
-import { xai, type XaiVideoModelOptions } from '@ai-sdk/xai';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { xai, type XaiVideoModelOptions } from '@alran/xai';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { video } = await generateVideo({
   model: xai.video('grok-imagine-video-1.5'),

@@ -6,14 +6,14 @@ import {
   type JSONValue,
   type SharedV4AudioFormat,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   connectToWebSocket,
   safeParseJSON,
   waitForWebSocketBufferDrain,
   type WebSocketConnection,
   type WebSocketLike,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { ElevenLabsConfig } from './elevenlabs-config';
 
 /**

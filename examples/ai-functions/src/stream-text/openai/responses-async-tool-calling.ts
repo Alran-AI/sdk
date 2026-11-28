@@ -3,8 +3,8 @@ import {
   type OpenaiResponsesProviderMetadata,
   type OpenAILanguageModelResponsesOptions,
   type OpenAIToolOptions,
-} from '@ai-sdk/openai';
-import { streamText, tool } from 'ai';
+} from '@alran/openai';
+import { streamText, tool } from '@alran/sdk';
 import { z } from 'zod';
 import { printFullStream } from '../../lib/print-full-stream';
 import { run } from '../../lib/run';

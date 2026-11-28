@@ -1,4 +1,4 @@
-import type { UIMessage } from 'ai';
+import type { UIMessage } from '@alran/sdk';
 
 /**
  * Progress updates during long-running operations.

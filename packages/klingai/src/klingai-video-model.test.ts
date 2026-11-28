@@ -1,6 +1,6 @@
-import type { Experimental_VideoModelV4 as VideoModelV4 } from '@ai-sdk/provider';
-import { DownloadError, type FetchFunction } from '@ai-sdk/provider-utils';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import type { Experimental_VideoModelV4 as VideoModelV4 } from '@alran/provider';
+import { DownloadError, type FetchFunction } from '@alran/provider-utils';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { describe, expect, it } from 'vitest';
 import { KlingAIVideoModel } from './klingai-video-model';
 

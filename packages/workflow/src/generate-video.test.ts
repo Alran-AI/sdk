@@ -1,7 +1,7 @@
 import type {
   Experimental_VideoModelV4,
   Experimental_VideoModelV4VideoData,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import { createWebhook, getStepMetadata } from 'workflow';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { experimental_generateVideo } from './generate-video.js';

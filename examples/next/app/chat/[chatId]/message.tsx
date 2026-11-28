@@ -1,5 +1,5 @@
 import type { MyUIMessage } from '@/util/chat-schema';
-import type { ChatStatus } from 'ai';
+import type { ChatStatus } from '@alran/sdk';
 
 export default function Message({
   message,

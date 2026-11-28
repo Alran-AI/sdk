@@ -1,5 +1,5 @@
-import { createOpenResponses } from '@ai-sdk/open-responses';
-import { streamText } from 'ai';
+import { createOpenResponses } from '@alran/open-responses';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 import { saveRawChunks } from '../../lib/save-raw-chunks';
 

@@ -1,5 +1,5 @@
-import { bedrockAnthropic } from '@ai-sdk/amazon-bedrock/anthropic';
-import { isStepCount, streamText } from 'ai';
+import { bedrockAnthropic } from '@alran/amazon-bedrock/anthropic';
+import { isStepCount, streamText } from '@alran/sdk';
 import fs from 'fs';
 import 'dotenv/config';
 import { run } from '../../lib/run';

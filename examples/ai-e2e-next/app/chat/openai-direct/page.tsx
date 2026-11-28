@@ -1,8 +1,8 @@
 'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { DirectChatTransport, ToolLoopAgent } from 'ai';
-import { createOpenAI } from '@ai-sdk/openai';
+import { useChat } from '@alran/react';
+import { DirectChatTransport, ToolLoopAgent } from '@alran/sdk';
+import { createOpenAI } from '@alran/openai';
 import ChatInput from '@/components/chat-input';
 
 /**

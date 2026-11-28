@@ -61,7 +61,7 @@ This behavior is intentional and consistent across user messages, assistant mess
 ### Utility Function
 
 ```ts
-import type { ModelMessage, JSONValue, LanguageModel } from 'ai';
+import type { ModelMessage, JSONValue, LanguageModel } from '@alran/sdk';
 
 function isAnthropicModel(model: LanguageModel): boolean {
   if (typeof model === 'string') {
@@ -109,8 +109,8 @@ export function addCacheControlToMessages({
 Integrate the utility into your agent using the `prepareStep` callback with `generateText` and `stopWhen`:
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
-import { generateText, tool, isStepCount } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { generateText, tool, isStepCount } from '@alran/sdk';
 import { z } from 'zod';
 import { addCacheControlToMessages } from './add-cache-control-to-messages';
 

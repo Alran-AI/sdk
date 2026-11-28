@@ -19,8 +19,8 @@ On the frontend, use the `useChat` hook to manage the message state and user int
 ```tsx filename="app/page.tsx"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 import { useState } from 'react';
 
 export default function Chat() {
@@ -76,8 +76,8 @@ import {
   tool,
   createUIMessageStreamResponse,
   toUIMessageStream,
-} from 'ai';
-import { openai } from '@ai-sdk/openai';
+} from '@alran/sdk';
+import { openai } from '@alran/openai';
 import { z } from 'zod';
 
 export async function POST(req: Request) {
@@ -122,8 +122,8 @@ import {
   tool,
   createUIMessageStreamResponse,
   toUIMessageStream,
-} from 'ai';
-import { openai } from '@ai-sdk/openai';
+} from '@alran/sdk';
+import { openai } from '@alran/openai';
 import { z } from 'zod';
 
 export async function POST(req: Request) {
@@ -162,11 +162,11 @@ On the frontend, check for the `approval-requested` state and render approve/den
 ```tsx filename="app/page.tsx"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import {
   DefaultChatTransport,
   lastAssistantMessageIsCompleteWithApprovalResponses,
-} from 'ai';
+} from '@alran/sdk';
 import { useState } from 'react';
 
 export default function Chat() {
@@ -272,8 +272,8 @@ Here's how the approval flow works:
 The `sendAutomaticallyWhen` option with `lastAssistantMessageIsCompleteWithApprovalResponses` automatically sends a message after all tool approvals in the last step have been responded to. Without this, you would need to call `sendMessage()` manually after each approval.
 
 ```tsx
-import { useChat } from '@ai-sdk/react';
-import { lastAssistantMessageIsCompleteWithApprovalResponses } from 'ai';
+import { useChat } from '@alran/react';
+import { lastAssistantMessageIsCompleteWithApprovalResponses } from '@alran/sdk';
 
 const { messages, addToolApprovalResponse } = useChat({
   sendAutomaticallyWhen: lastAssistantMessageIsCompleteWithApprovalResponses,
@@ -296,8 +296,8 @@ import {
   tool,
   createUIMessageStreamResponse,
   toUIMessageStream,
-} from 'ai';
-import { openai } from '@ai-sdk/openai';
+} from '@alran/sdk';
+import { openai } from '@alran/openai';
 import { z } from 'zod';
 
 export async function POST(req: Request) {

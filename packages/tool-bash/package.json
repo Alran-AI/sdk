@@ -1,5 +1,5 @@
 {
-  "name": "@ai-sdk/tool-bash",
+  "name": "@alran/tool-bash",
   "version": "1.0.38",
   "description": "Provider-independent bash tool for the AI SDK",
   "type": "module",
@@ -36,15 +36,15 @@
     "zod": "4.6.7"
   },
   "peerDependencies": {
-    "ai": "workspace:^"
+    "@alran/sdk": "workspace:^"
   },
   "devDependencies": {
-    "@ai-sdk/sandbox-just-bash": "workspace:*",
-    "@ai-sdk/sandbox-vercel": "workspace:*",
+    "@alran/sandbox-just-bash": "workspace:*",
+    "@alran/sandbox-vercel": "workspace:*",
     "@types/node": "22.19.19",
     "@vercel/ai-tsconfig": "workspace:*",
     "@vercel/ai-tsdown-config": "workspace:*",
-    "ai": "workspace:*",
+    "@alran/sdk": "workspace:*",
     "tsdown": "^0.23.0",
     "typescript": "6.0.3"
   },
@@ -55,13 +55,13 @@
     "access": "public",
     "provenance": true
   },
-  "homepage": "https://ai-sdk.dev/docs",
+  "homepage": "https://github.com/Alran-AI/sdk#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/vercel/ai",
+    "url": "https://github.com/Alran-AI/sdk.git",
     "directory": "packages/tool-bash"
   },
   "bugs": {
-    "url": "https://github.com/vercel/ai/issues"
+    "url": "https://github.com/Alran-AI/sdk/issues"
   }
 }

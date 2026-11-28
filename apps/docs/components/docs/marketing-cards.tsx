@@ -90,7 +90,7 @@ const supportItems = [
     icon: <IconWrench size={16} />,
     button: {
       label: 'Open GitHub Issue',
-      href: 'https://github.com/vercel/ai/issues/new?assignees=&labels=&projects=&template=1.bug_report.yml',
+      href: 'https://github.com/Alran-AI/sdk/issues/new?assignees=&labels=&projects=&template=1.bug_report.yml',
     },
   },
   {
@@ -100,7 +100,7 @@ const supportItems = [
     icon: <IconSparkles size={16} />,
     button: {
       label: 'Request Feature',
-      href: 'https://github.com/vercel/ai/issues/new?assignees=&labels=&projects=&template=2.feature_request.yml',
+      href: 'https://github.com/Alran-AI/sdk/issues/new?assignees=&labels=&projects=&template=2.feature_request.yml',
     },
   },
   {
@@ -110,7 +110,7 @@ const supportItems = [
     icon: <IconMessage size={16} />,
     button: {
       label: 'Ask a question',
-      href: 'https://github.com/vercel/ai/discussions',
+      href: 'https://github.com/Alran-AI/sdk/discussions',
     },
   },
   {

@@ -2,8 +2,8 @@ import {
   google,
   type GoogleImageModelOptions,
   type GoogleProviderMetadata,
-} from '@ai-sdk/google';
-import { generateImage } from 'ai';
+} from '@alran/google';
+import { generateImage } from '@alran/sdk';
 import { presentImages } from '../../lib/present-image';
 import { run } from '../../lib/run';
 

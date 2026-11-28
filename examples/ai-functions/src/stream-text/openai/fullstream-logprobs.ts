@@ -2,8 +2,8 @@ import {
   openai,
   type OpenAILanguageModelChatOptions,
   type OpenaiResponsesProviderMetadata,
-} from '@ai-sdk/openai';
-import { streamText } from 'ai';
+} from '@alran/openai';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

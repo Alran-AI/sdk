@@ -1,8 +1,8 @@
 import {
   anthropic,
   type AnthropicLanguageModelOptions,
-} from '@ai-sdk/anthropic';
-import { streamText } from 'ai';
+} from '@alran/anthropic';
+import { streamText } from '@alran/sdk';
 import fs from 'node:fs';
 import { run } from '../../lib/run';
 

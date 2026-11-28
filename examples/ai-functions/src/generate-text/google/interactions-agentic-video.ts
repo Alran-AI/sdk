@@ -1,5 +1,5 @@
-import { google, type GoogleInteractionsVideoOptions } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google, type GoogleInteractionsVideoOptions } from '@alran/google';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

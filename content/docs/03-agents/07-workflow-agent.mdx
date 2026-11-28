@@ -1,11 +1,11 @@
 ---
 title: WorkflowAgent
-description: Build durable, resumable agents with the WorkflowAgent from @ai-sdk/workflow.
+description: Build durable, resumable agents with the WorkflowAgent from @alran/workflow.
 ---
 
 # WorkflowAgent
 
-The `WorkflowAgent` from `@ai-sdk/workflow` is designed for building **durable, resumable agents** that run inside a [workflow](https://vercel.com/docs/workflow). It runs a tool loop like [`ToolLoopAgent`](/docs/agents/building-agents) and adds automatic state persistence, tool schema serialization, and tool approval flows that survive workflow step boundaries.
+The `WorkflowAgent` from `@alran/workflow` is designed for building **durable, resumable agents** that run inside a [workflow](https://vercel.com/docs/workflow). It runs a tool loop like [`ToolLoopAgent`](/docs/agents/building-agents) and adds automatic state persistence, tool schema serialization, and tool approval flows that survive workflow step boundaries.
 
 ## Why Durable Agents?
 
@@ -22,7 +22,7 @@ A standard `ToolLoopAgent` runs entirely in memory — if the process crashes, a
 
 |                         | ToolLoopAgent             | WorkflowAgent                                    |
 | ----------------------- | ------------------------- | ------------------------------------------------ |
-| **Package**             | `ai`                      | `@ai-sdk/workflow`                               |
+| **Package**             | `ai`                      | `@alran/workflow`                               |
 | **Runtime**             | In-memory                 | Workflow                                         |
 | **Durability**          | Lost on crash             | Survives restarts                                |
 | **Tool retries**        | Manual                    | Automatic (via workflow steps)                   |
@@ -38,18 +38,18 @@ The two classes have different options, callbacks, and results. Read [Difference
 ## Installation
 
 ```bash
-npm install @ai-sdk/workflow workflow@5
+npm install @alran/workflow workflow@5
 ```
 
-`@ai-sdk/workflow` requires Workflow 5, as well as the `ai` package and `zod` peer dependencies. The `workflow` package provides the Workflow DevKit runtime (`getWritable`, `'use workflow'`, `'use step'`).
+`@alran/workflow` requires Workflow 5, as well as the `ai` package and `zod` peer dependencies. The `workflow` package provides the Workflow DevKit runtime (`getWritable`, `'use workflow'`, `'use step'`).
 
 ## Creating a WorkflowAgent
 
 Define an agent by instantiating the `WorkflowAgent` class with a model, instructions, and tools:
 
 ```ts
-import { WorkflowAgent } from '@ai-sdk/workflow';
-import { tool } from 'ai';
+import { WorkflowAgent } from '@alran/workflow';
+import { tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const agent = new WorkflowAgent({
@@ -79,7 +79,7 @@ The `model` parameter accepts two forms:
 new WorkflowAgent({ model: 'anthropic/claude-sonnet-5.5' });
 
 // Provider instance
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 new WorkflowAgent({ model: openai('gpt-6-astra') });
 ```
 
@@ -94,8 +94,8 @@ new WorkflowAgent({ model: openai('gpt-6-astra') });
 ### End-to-End Example
 
 ```ts filename="workflow/agent-chat.ts"
-import { WorkflowAgent, type ModelCallStreamPart } from '@ai-sdk/workflow';
-import { convertToModelMessages, tool, type UIMessage } from 'ai';
+import { WorkflowAgent, type ModelCallStreamPart } from '@alran/workflow';
+import { convertToModelMessages, tool, type UIMessage } from '@alran/sdk';
 import { getWritable } from 'workflow';
 import { z } from 'zod';
 
@@ -138,8 +138,8 @@ export async function chat(messages: UIMessage[]) {
 ```
 
 ```ts filename="app/api/chat/route.ts"
-import { createModelCallToUIChunkTransform } from '@ai-sdk/workflow';
-import { createUIMessageStreamResponse, type UIMessage } from 'ai';
+import { createModelCallToUIChunkTransform } from '@alran/workflow';
+import { createUIMessageStreamResponse, type UIMessage } from '@alran/sdk';
 import { start } from 'workflow/api';
 import { chat } from '@/workflow/agent-chat';
 
@@ -159,7 +159,7 @@ export async function POST(request: Request) {
 `WorkflowAgent.stream()` expects `ModelMessage[]`, not `UIMessage[]`. When receiving messages from the client (via `useChat`), convert them first:
 
 ```ts
-import { convertToModelMessages, type UIMessage } from 'ai';
+import { convertToModelMessages, type UIMessage } from '@alran/sdk';
 
 export async function chat(messages: UIMessage[]) {
   'use workflow';
@@ -178,8 +178,8 @@ export async function chat(messages: UIMessage[]) {
 Unlike `ToolLoopAgent` where you consume the returned stream, `WorkflowAgent` writes raw `ModelCallStreamPart` chunks to a `writable` stream provided by the workflow runtime via `getWritable()`. At the response boundary, use `createModelCallToUIChunkTransform()` to convert these into `UIMessageChunk` objects for the client:
 
 ```ts
-import { createModelCallToUIChunkTransform } from '@ai-sdk/workflow';
-import { createUIMessageStreamResponse } from 'ai';
+import { createModelCallToUIChunkTransform } from '@alran/workflow';
+import { createUIMessageStreamResponse } from '@alran/sdk';
 
 // Convert raw model stream parts → UI message chunks
 return createUIMessageStreamResponse({
@@ -199,8 +199,8 @@ Workflow functions can time out or be interrupted by network failures. `Workflow
 ```tsx filename="app/page.tsx"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { WorkflowChatTransport } from '@ai-sdk/workflow/client';
+import { useChat } from '@alran/react';
+import { WorkflowChatTransport } from '@alran/workflow/client';
 import { useMemo } from 'react';
 
 export default function Chat() {
@@ -222,8 +222,8 @@ export default function Chat() {
 The transport requires your POST endpoint to return an `x-workflow-run-id` response header, and a GET endpoint at `{api}/{runId}/stream` for reconnection:
 
 ```ts filename="app/api/chat/route.ts"
-import { createModelCallToUIChunkTransform } from '@ai-sdk/workflow';
-import { createUIMessageStreamResponse, type UIMessage } from 'ai';
+import { createModelCallToUIChunkTransform } from '@alran/workflow';
+import { createUIMessageStreamResponse, type UIMessage } from '@alran/sdk';
 import { start } from 'workflow/api';
 import { chat } from '@/workflow/agent-chat';
 
@@ -241,8 +241,8 @@ export async function POST(request: Request) {
 ```
 
 ```ts filename="app/api/chat/[runId]/stream/route.ts"
-import { createModelCallToUIChunkTransform } from '@ai-sdk/workflow';
-import { createUIMessageStreamResponse } from 'ai';
+import { createModelCallToUIChunkTransform } from '@alran/workflow';
+import { createUIMessageStreamResponse } from '@alran/sdk';
 import type { NextRequest } from 'next/server';
 import { getRun } from 'workflow/api';
 
@@ -445,7 +445,7 @@ condition is met. `generate()` stops after 20 steps by default, like
 Control how many steps the agent can take:
 
 ```ts
-import { isStepCount } from 'ai';
+import { isStepCount } from '@alran/sdk';
 
 const result = await agent.stream({
   messages,
@@ -458,7 +458,7 @@ has finished calling tools. You can make that intent explicit with
 `isLoopFinished()`, which also removes the 20-step default of `generate()`:
 
 ```ts
-import { isLoopFinished } from 'ai';
+import { isLoopFinished } from '@alran/sdk';
 
 const result = await agent.stream({
   messages,
@@ -476,7 +476,7 @@ indefinitely and incur significant costs. See
 Parse agent responses into typed objects using `Output`:
 
 ```ts
-import { Output } from '@ai-sdk/workflow';
+import { Output } from '@alran/workflow';
 import { z } from 'zod';
 
 const result = await agent.stream({
@@ -504,8 +504,8 @@ Pass server-side state through the agent loop without putting it into the prompt
 - `toolsContext` is a per-tool map keyed by tool name. Each tool's `execute` only sees its own validated entry as `context`. Tools that declare a `contextSchema` validate their entry against the schema before execution.
 
 ```ts filename="workflow/agent-chat.ts"
-import { WorkflowAgent } from '@ai-sdk/workflow';
-import { tool } from 'ai';
+import { WorkflowAgent } from '@alran/workflow';
+import { tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const agent = new WorkflowAgent({
@@ -700,7 +700,7 @@ stable callback is used.
 Infer the UI message type for type-safe client components:
 
 ```ts
-import { WorkflowAgent, InferWorkflowAgentUIMessage } from '@ai-sdk/workflow';
+import { WorkflowAgent, InferWorkflowAgentUIMessage } from '@alran/workflow';
 
 const myAgent = new WorkflowAgent({
   // ... configuration
@@ -821,11 +821,11 @@ Requests carry `ai-sdk-agent/workflow` in the `user-agent` header. `ToolLoopAgen
 
 ### Change the import and class name
 
-`DurableAgent` was exported from `workflow/ai`. `WorkflowAgent` is exported from `@ai-sdk/workflow`, alongside its helpers.
+`DurableAgent` was exported from `workflow/ai`. `WorkflowAgent` is exported from `@alran/workflow`, alongside its helpers.
 
 ```diff
 - import { DurableAgent } from 'workflow/ai';
-+ import { WorkflowAgent, type ModelCallStreamPart } from '@ai-sdk/workflow';
++ import { WorkflowAgent, type ModelCallStreamPart } from '@alran/workflow';
 
 - const agent = new DurableAgent({
 + const agent = new WorkflowAgent({
@@ -838,7 +838,7 @@ Requests carry `ai-sdk-agent/workflow` in the `user-agent` header. `ToolLoopAgen
 Install the new package alongside `workflow`:
 
 ```bash
-npm install @ai-sdk/workflow workflow@5
+npm install @alran/workflow workflow@5
 ```
 
 ### Write `ModelCallStreamPart`, not `UIMessageChunk`
@@ -856,7 +856,7 @@ npm install @ai-sdk/workflow workflow@5
 
 ```diff
   // Inside the route handler
-+ import { createModelCallToUIChunkTransform } from '@ai-sdk/workflow';
++ import { createModelCallToUIChunkTransform } from '@alran/workflow';
 
   return createUIMessageStreamResponse({
 -   stream: run.readable,
@@ -869,7 +869,7 @@ npm install @ai-sdk/workflow workflow@5
 `DurableAgent` accepted `maxSteps` directly. `WorkflowAgent` uses the AI SDK's shared `stopWhen` conditions so the same stop logic works across `ToolLoopAgent`, `generateText`, and `streamText`.
 
 ```diff
-+ import { isStepCount } from 'ai';
++ import { isStepCount } from '@alran/sdk';
 
   await agent.stream({
     messages,
@@ -883,7 +883,7 @@ See [Loop Control](/docs/agents/loop-control) for the full list of stop conditio
 ### Replace `experimental_output` with `output`
 
 ```diff
-+ import { Output } from '@ai-sdk/workflow';
++ import { Output } from '@alran/workflow';
 
   await agent.stream({
     messages,

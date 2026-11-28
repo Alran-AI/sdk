@@ -95,7 +95,7 @@ Import v4 types for proper type safety:
 
 ```tsx
 import type { Message as V4Message } from 'ai-legacy';
-import type { UIMessage } from 'ai';
+import type { UIMessage } from '@alran/sdk';
 ```
 
 ### Step 2: Add Conversion Functions
@@ -108,7 +108,7 @@ import type {
   Message as V4Message,
   UIMessage as LegacyUIMessage,
 } from 'ai-legacy';
-import type { ToolUIPart, UIMessage, UITools } from 'ai';
+import type { ToolUIPart, UIMessage, UITools } from '@alran/sdk';
 
 export type MyUIMessage = UIMessage<unknown, { custom: any }, UITools>;
 
@@ -452,7 +452,7 @@ import {
   type MyUIMessage,
 } from './conversion';
 import { upsertMessage, loadChat } from './db/actions';
-import { streamText, generateId, convertToModelMessages } from 'ai';
+import { streamText, generateId, convertToModelMessages } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 export async function POST(req: Request) {

@@ -7,14 +7,14 @@ The **Z.AI provider** for the [AI SDK](https://ai-sdk.dev/docs) contains languag
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/zai
+npm i ai @alran/zai
 ```
 
 ## Usage
 
 ```ts
-import { zai } from '@ai-sdk/zai';
-import { generateText } from 'ai';
+import { zai } from '@alran/zai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: zai('glm-5.3'),

@@ -1,5 +1,5 @@
-import { amazonBedrock } from '@ai-sdk/amazon-bedrock';
-import { streamText, tool, type ModelMessage } from 'ai';
+import { amazonBedrock } from '@alran/amazon-bedrock';
+import { streamText, tool, type ModelMessage } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

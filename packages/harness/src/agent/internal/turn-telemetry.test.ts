@@ -1,5 +1,8 @@
-import type { Telemetry } from 'ai';
-import { createNullLanguageModelUsage, DefaultStepResult } from 'ai/internal';
+import type { Telemetry } from '@alran/sdk';
+import {
+  createNullLanguageModelUsage,
+  DefaultStepResult,
+} from '@alran/sdk/internal';
 import { describe, expect, test, vi } from 'vitest';
 import { createTurnLifecycle } from './turn-telemetry';
 

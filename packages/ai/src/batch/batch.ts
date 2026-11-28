@@ -6,13 +6,13 @@ import {
   type LanguageModelV4ToolCall,
   type ImageModelV4Result,
   type ProviderV4,
-} from '@ai-sdk/provider';
-import { gateway } from '@ai-sdk/gateway';
+} from '@alran/provider';
+import { gateway } from '@alran/gateway';
 import {
   detectMediaType,
   type ToolSet,
   withUserAgentSuffix,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { InvalidArgumentError } from '../error/invalid-argument-error';
 import { convertLanguageModelContent } from '../generate-text/convert-language-model-content';
 import {

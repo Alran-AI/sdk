@@ -1,8 +1,4 @@
-import {
-  type InferSchema,
-  lazySchema,
-  zodSchema,
-} from '@ai-sdk/provider-utils';
+import { type InferSchema, lazySchema, zodSchema } from '@alran/provider-utils';
 import { z } from 'zod/v4';
 
 export type DeepSeekChatPrompt = Array<DeepSeekMessage>;

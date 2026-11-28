@@ -1,4 +1,4 @@
-import { tool } from 'ai';
+import { tool } from '@alran/sdk';
 import { z } from 'zod/v4';
 import { WorkflowAgent } from '../workflow-agent.js';
 import { timeoutModel } from './timeout-model.js';

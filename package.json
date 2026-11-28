@@ -1,10 +1,10 @@
 {
   "private": true,
-  "name": "ai-repo",
+  "name": "alran-ai-sdk-monorepo",
   "scripts": {
     "build": "turbo build --concurrency 16",
     "build:examples": "turbo build --filter=@example/*",
-    "build:packages": "turbo build --filter=@ai-sdk/* --filter=ai",
+    "build:packages": "turbo build --filter=@alran/* --filter=@alran/sdk",
     "benchmark:memory": "node tools/memory-benchmark/src/cli.mjs",
     "changeset": "changeset",
     "clean": "turbo clean",
@@ -59,14 +59,14 @@
   "engines": {
     "node": "^22.13.0 || ^24.0.0 || ^26.0.0"
   },
-  "homepage": "https://ai-sdk.dev/docs",
+  "homepage": "https://github.com/Alran-AI/sdk#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/vercel/ai"
+    "url": "https://github.com/Alran-AI/sdk.git"
   },
   "license": "Apache License",
   "bugs": {
-    "url": "https://github.com/vercel/ai/issues"
+    "url": "https://github.com/Alran-AI/sdk/issues"
   },
   "keywords": [
     "ai"

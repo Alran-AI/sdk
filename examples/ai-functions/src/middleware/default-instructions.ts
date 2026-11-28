@@ -1,9 +1,9 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import {
   defaultInstructionsMiddleware,
   generateText,
   wrapLanguageModel,
-} from 'ai';
+} from '@alran/sdk';
 import { run } from '../lib/run';
 
 run(async () => {

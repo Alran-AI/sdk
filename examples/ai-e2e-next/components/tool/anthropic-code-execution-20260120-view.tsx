@@ -1,5 +1,5 @@
-import type { anthropic } from '@ai-sdk/anthropic';
-import type { UIToolInvocation } from 'ai';
+import type { anthropic } from '@alran/anthropic';
+import type { UIToolInvocation } from '@alran/sdk';
 import { Download } from 'lucide-react';
 
 export default function AnthropicCodeExecution20260120View({

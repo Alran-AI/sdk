@@ -1,11 +1,11 @@
-import { createMCPClient, type McpProviderMetadata } from '@ai-sdk/mcp';
-import { openai } from '@ai-sdk/openai';
+import { createMCPClient, type McpProviderMetadata } from '@alran/mcp';
+import { openai } from '@alran/openai';
 import {
   generateText,
   isStepCount,
   type ModelMessage,
   type ToolApprovalResponse,
-} from 'ai';
+} from '@alran/sdk';
 import 'dotenv/config';
 import * as readline from 'node:readline/promises';
 

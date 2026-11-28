@@ -4,7 +4,7 @@ import {
   isSameOrigin,
   resolve,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   generateAuthToken,
   type GoogleCredentials,

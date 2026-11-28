@@ -1,7 +1,7 @@
 import type {
   LanguageModelV4FunctionTool,
   LanguageModelV4ProviderTool,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 
 /**
  * Interface for mapping between custom tool names and provider tool names.

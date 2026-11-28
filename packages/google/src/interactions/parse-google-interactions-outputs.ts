@@ -1,4 +1,4 @@
-import type { JSONValue, LanguageModelV4Content } from '@ai-sdk/provider';
+import type { JSONValue, LanguageModelV4Content } from '@alran/provider';
 import type { GoogleInteractionsStep } from './google-interactions-api';
 import {
   annotationsToSources,

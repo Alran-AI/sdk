@@ -1,5 +1,5 @@
-import { generateText } from 'ai';
-import { anthropic } from '@ai-sdk/anthropic';
+import { generateText } from '@alran/sdk';
+import { anthropic } from '@alran/anthropic';
 import { run } from '../../lib/run';
 
 run(async () => {

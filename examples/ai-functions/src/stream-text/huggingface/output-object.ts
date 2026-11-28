@@ -1,5 +1,5 @@
-import { huggingFace } from '@ai-sdk/huggingface';
-import { Output, streamText } from 'ai';
+import { huggingFace } from '@alran/huggingface';
+import { Output, streamText } from '@alran/sdk';
 import { z } from 'zod/v4';
 import { run } from '../../lib/run';
 

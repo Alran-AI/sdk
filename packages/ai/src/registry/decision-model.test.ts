@@ -1,10 +1,10 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import {
   NoSuchModelError,
   Experimental_DecisionUnsupportedQuestionTypeError as DecisionUnsupportedQuestionTypeError,
   type Experimental_DecisionModelV4State as DecisionModelV4State,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { DecisionState } from '../decide/decision-state';
 import { UnsupportedModelVersionError } from '../error/unsupported-model-version-error';
 import { decide } from '../decide/decide';

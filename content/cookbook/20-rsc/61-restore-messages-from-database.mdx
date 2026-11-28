@@ -39,8 +39,8 @@ export default async function RootLayout({
 
 import { useState, useEffect } from 'react';
 import { ClientMessage } from './actions';
-import { useActions, useUIState } from '@ai-sdk/rsc';
-import { generateId } from 'ai';
+import { useActions, useUIState } from '@alran/rsc';
+import { generateId } from '@alran/sdk';
 
 export default function Home() {
   const [conversation, setConversation] = useUIState();
@@ -97,10 +97,10 @@ export default function Home() {
 The server-side implementation handles the restoration of messages and their transformation into the appropriate format for display. It reuses the `continueConversation` action from the [Save Messages To Database](/cookbook/rsc/save-messages-to-database) example.
 
 ```tsx filename='app/ai.ts'
-import { createAI, getAIState } from '@ai-sdk/rsc';
+import { createAI, getAIState } from '@alran/rsc';
 import { ServerMessage, ClientMessage, continueConversation } from './actions';
 import { Stock } from '@ai-studio/components/stock';
-import { generateId } from 'ai';
+import { generateId } from '@alran/sdk';
 
 export const AI = createAI<ServerMessage[], ClientMessage[]>({
   actions: {

@@ -1,4 +1,4 @@
-import { Experimental_DecisionUnsupportedQuestionTypeError } from '@ai-sdk/provider';
+import { Experimental_DecisionUnsupportedQuestionTypeError } from '@alran/provider';
 
 export {
   AISDKError,
@@ -19,7 +19,7 @@ export {
   TooManyEmbeddingValuesForCallError,
   TypeValidationError,
   UnsupportedFunctionalityError,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 
 export { InvalidArgumentError } from './invalid-argument-error';
 export { InvalidStreamPartError } from './invalid-stream-part-error';
@@ -44,7 +44,7 @@ export { UIMessageStreamError } from './ui-message-stream-error';
 export { InvalidDataContentError } from '../prompt/invalid-data-content-error';
 export { InvalidMessageRoleError } from '../prompt/invalid-message-role-error';
 export { MessageConversionError } from '../prompt/message-conversion-error';
-export { DownloadError } from '@ai-sdk/provider-utils';
+export { DownloadError } from '@alran/provider-utils';
 export { RetryError } from '../util/retry-error';
 
 /** @deprecated Use `Experimental_DecisionUnsupportedQuestionTypeError` instead. */

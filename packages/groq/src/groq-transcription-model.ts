@@ -3,7 +3,7 @@ import {
   InvalidArgumentError,
   type TranscriptionModelV4,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolve,
   combineHeaders,
@@ -17,7 +17,7 @@ import {
   type ResponseHandler,
   WORKFLOW_SERIALIZE,
   WORKFLOW_DESERIALIZE,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import type { GroqConfig } from './groq-config';
 import { groqFailedResponseHandler } from './groq-error';

@@ -8,7 +8,7 @@ import {
 import type {
   Experimental_SandboxDirectoryEntry,
   Experimental_SandboxSession,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import path from 'node:path';
 import { createPiPathMapper } from './pi-paths';
 import {

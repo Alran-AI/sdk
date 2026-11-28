@@ -1,8 +1,8 @@
 import {
   byteDance,
   type ByteDanceVideoProviderOptions,
-} from '@ai-sdk/bytedance';
-import { experimental_generateVideo as generateVideo } from 'ai';
+} from '@alran/bytedance';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 import { presentVideos } from '../../lib/present-video';
 import { run } from '../../lib/run';
 import { withSpinner } from '../../lib/spinner';

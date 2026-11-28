@@ -1,5 +1,5 @@
-import type { LanguageModelV4Usage } from '@ai-sdk/provider';
-import { createNullLanguageModelUsage } from '@ai-sdk/provider-utils';
+import type { LanguageModelV4Usage } from '@alran/provider';
+import { createNullLanguageModelUsage } from '@alran/provider-utils';
 
 /**
  * Usage as reported by Alibaba's OpenAI-compatible chat completions API.

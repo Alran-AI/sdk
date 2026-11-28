@@ -1,5 +1,5 @@
-import { convertUint8ArrayToBase64 } from '@ai-sdk/provider-utils';
-import { tool, type UIToolInvocation } from 'ai';
+import { convertUint8ArrayToBase64 } from '@alran/provider-utils';
+import { tool, type UIToolInvocation } from '@alran/sdk';
 import { z } from 'zod';
 
 export const fetchPdfTool = tool({

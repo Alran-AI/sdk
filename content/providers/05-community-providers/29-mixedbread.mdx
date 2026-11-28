@@ -66,7 +66,7 @@ You can use Mixedbread embedding models to generate embeddings with the `embed` 
 
 ```ts
 import { mixedbread } from 'mixedbread-ai-provider';
-import { embed } from 'ai';
+import { embed } from '@alran/sdk';
 
 const { embedding } = await embed({
   model: mixedbread.embeddingModel('mixedbread-ai/mxbai-embed-large-v1'),
@@ -78,7 +78,7 @@ Mixedbread embedding models support additional provider options that can be pass
 
 ```ts
 import { mixedbread } from 'mixedbread-ai-provider';
-import { embed } from 'ai';
+import { embed } from '@alran/sdk';
 
 const { embedding } = await embed({
   model: mixedbread.embeddingModel('mixedbread-ai/mxbai-embed-large-v1'),

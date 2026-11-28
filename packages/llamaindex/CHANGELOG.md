@@ -1,4 +1,4 @@
-# @ai-sdk/llamaindex
+# @alran/llamaindex
 
 ## 3.0.184
 
@@ -5450,7 +5450,7 @@
 ### Patch Changes
 
 - Updated dependencies
-  - @ai-sdk/provider-utils@3.0.0-canary.15
+  - @alran/provider-utils@3.0.0-canary.15
   - ai@5.0.0-canary.18
 
 ## 1.0.0-canary.5
@@ -5459,7 +5459,7 @@
 
 - Updated dependencies
   - ai@5.0.0-canary.17
-  - @ai-sdk/provider-utils@3.0.0-canary.14
+  - @alran/provider-utils@3.0.0-canary.14
 
 ## 1.0.0-canary.4
 
@@ -5474,7 +5474,7 @@
 
 - Updated dependencies
   - ai@5.0.0-canary.15
-  - @ai-sdk/provider-utils@3.0.0-canary.13
+  - @alran/provider-utils@3.0.0-canary.13
 
 ## 1.0.0-canary.2
 
@@ -5482,7 +5482,7 @@
 
 - Updated dependencies
   - ai@5.0.0-canary.14
-  - @ai-sdk/provider-utils@3.0.0-canary.12
+  - @alran/provider-utils@3.0.0-canary.12
 
 ## 1.0.0-canary.1
 
@@ -5490,4 +5490,4 @@
 
 - Updated dependencies
   - ai@5.0.0-canary.13
-  - @ai-sdk/provider-utils@3.0.0-canary.11
+  - @alran/provider-utils@3.0.0-canary.11

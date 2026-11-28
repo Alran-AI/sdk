@@ -4,8 +4,8 @@ import type {
   LanguageModelV4FilePart,
   LanguageModelV4Prompt,
   SharedV4Warning,
-} from '@ai-sdk/provider';
-import { createToolNameMapping } from '@ai-sdk/provider-utils';
+} from '@alran/provider';
+import { createToolNameMapping } from '@alran/provider-utils';
 import { convertToAnthropicPrompt } from './convert-to-anthropic-prompt';
 import { CacheControlValidator } from './get-cache-control';
 

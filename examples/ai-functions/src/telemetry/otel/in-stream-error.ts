@@ -1,8 +1,11 @@
-import { LegacyOpenTelemetry } from '@ai-sdk/otel';
+import { LegacyOpenTelemetry } from '@alran/otel';
 import { NodeSDK } from '@opentelemetry/sdk-node';
 import { ConsoleSpanExporter } from '@opentelemetry/sdk-trace-node';
-import { registerTelemetry, streamText } from 'ai';
-import { convertArrayToReadableStream, MockLanguageModelV4 } from 'ai/test';
+import { registerTelemetry, streamText } from '@alran/sdk';
+import {
+  convertArrayToReadableStream,
+  MockLanguageModelV4,
+} from '@alran/sdk/test';
 import { run } from '../../lib/run';
 
 const sdk = new NodeSDK({ traceExporter: new ConsoleSpanExporter() });

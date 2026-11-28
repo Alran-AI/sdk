@@ -1,5 +1,5 @@
-import { voyage } from '@ai-sdk/voyage';
-import { embed } from 'ai';
+import { voyage } from '@alran/voyage';
+import { embed } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

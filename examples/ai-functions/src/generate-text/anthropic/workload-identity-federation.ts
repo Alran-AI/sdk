@@ -1,4 +1,4 @@
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 import { createWorkloadIdentityAnthropic } from '../../lib/anthropic-workload-identity';
 import { print } from '../../lib/print';
 import { run } from '../../lib/run';

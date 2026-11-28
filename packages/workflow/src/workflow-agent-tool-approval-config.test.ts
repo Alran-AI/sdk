@@ -2,8 +2,8 @@ import type {
   LanguageModelV4GenerateResult,
   LanguageModelV4Prompt,
   LanguageModelV4StreamPart,
-} from '@ai-sdk/provider';
-import type { Context } from '@ai-sdk/provider-utils';
+} from '@alran/provider';
+import type { Context } from '@alran/provider-utils';
 import {
   ToolLoopAgent,
   tool,
@@ -11,9 +11,12 @@ import {
   type StepResult,
   type ToolApprovalConfiguration,
   type ToolSet,
-} from 'ai';
-import { verifyToolApprovalSignature } from 'ai/internal';
-import { MockLanguageModelV4, convertArrayToReadableStream } from 'ai/test';
+} from '@alran/sdk';
+import { verifyToolApprovalSignature } from '@alran/sdk/internal';
+import {
+  MockLanguageModelV4,
+  convertArrayToReadableStream,
+} from '@alran/sdk/test';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { z } from 'zod/v4';
 import { WorkflowAgent } from './workflow-agent.js';

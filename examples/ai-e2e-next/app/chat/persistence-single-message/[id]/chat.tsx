@@ -1,8 +1,8 @@
 'use client';
 
 import ChatInput from '@/components/chat-input';
-import { useChat, type UIMessage } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat, type UIMessage } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 
 export default function Chat({
   id,

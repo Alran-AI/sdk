@@ -1,8 +1,8 @@
 import {
   convertArrayToReadableStream,
   convertReadableStreamToArray,
-} from '@ai-sdk/provider-utils/test';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+} from '@alran/provider-utils/test';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import {
   GatewayAuthenticationError,

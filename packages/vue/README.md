@@ -5,14 +5,14 @@
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/vue
+npm i ai @alran/vue
 ```
 
 ## Usage
 
 ```typescript
 <script setup lang="ts">
-import { useChat } from "@ai-sdk/vue";
+import { useChat } from "@alran/vue";
 import { ref } from "vue";
 
 const input = ref("");

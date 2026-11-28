@@ -1,8 +1,8 @@
 import {
   fireworks,
   type FireworksLanguageModelOptions,
-} from '@ai-sdk/fireworks';
-import { isStepCount, streamText } from 'ai';
+} from '@alran/fireworks';
+import { isStepCount, streamText } from '@alran/sdk';
 import { printFullStream } from '../../lib/print-full-stream';
 import { run } from '../../lib/run';
 import { weatherTool } from '../../tools/weather-tool';

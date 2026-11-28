@@ -24,8 +24,8 @@ specification (`Experimental_SpeechTranslationModelV4`).
 </Note>
 
 ```ts
-import { openai } from '@ai-sdk/openai';
-import { experimental_streamTranslate as streamTranslate } from 'ai';
+import { openai } from '@alran/openai';
+import { experimental_streamTranslate as streamTranslate } from '@alran/sdk';
 
 const result = streamTranslate({
   model: openai.translation('gpt-realtime-translate'),
@@ -108,8 +108,8 @@ Use `outputAudioFormat` to request a specific audio format for translated
 audio chunks. When absent, the provider default output format is used.
 
 ```ts highlight="8"
-import { openai } from '@ai-sdk/openai';
-import { experimental_streamTranslate as streamTranslate } from 'ai';
+import { openai } from '@alran/openai';
+import { experimental_streamTranslate as streamTranslate } from '@alran/sdk';
 
 const result = streamTranslate({
   model: openai.translation('gpt-realtime-translate'),
@@ -126,8 +126,8 @@ Translation models often have provider or model-specific settings which you can
 set using the `providerOptions` parameter.
 
 ```ts highlight="9-13"
-import { openai } from '@ai-sdk/openai';
-import { experimental_streamTranslate as streamTranslate } from 'ai';
+import { openai } from '@alran/openai';
+import { experimental_streamTranslate as streamTranslate } from '@alran/sdk';
 
 const result = streamTranslate({
   model: openai.translation('gpt-realtime-translate'),
@@ -147,8 +147,8 @@ const result = streamTranslate({
 Pass an `abortSignal` to cancel the translation:
 
 ```ts highlight="9"
-import { openai } from '@ai-sdk/openai';
-import { experimental_streamTranslate as streamTranslate } from 'ai';
+import { openai } from '@alran/openai';
+import { experimental_streamTranslate as streamTranslate } from '@alran/sdk';
 
 const result = streamTranslate({
   model: openai.translation('gpt-realtime-translate'),
@@ -174,11 +174,11 @@ The error preserves the following information to help you log the issue:
   handling.
 
 ```ts
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import {
   experimental_streamTranslate as streamTranslate,
   NoTranslationGeneratedError,
-} from 'ai';
+} from '@alran/sdk';
 
 try {
   const result = streamTranslate({

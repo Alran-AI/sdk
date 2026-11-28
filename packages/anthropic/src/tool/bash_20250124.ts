@@ -6,7 +6,7 @@ import {
   type Tool,
   type ToolExecuteFunction,
   zodSchema,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 
 type Bash20250124Input = {

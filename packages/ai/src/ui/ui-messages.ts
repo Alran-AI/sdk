@@ -1,12 +1,12 @@
 import type { Citation } from '../types/citation';
-import type { JSONObject } from '@ai-sdk/provider';
+import type { JSONObject } from '@alran/provider';
 import type {
   InferToolInput,
   InferToolOutput,
   Tool,
   ToolCall,
   ToolSet,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { ProviderMetadata } from '../types/provider-metadata';
 import type { ProviderReference } from '../types/provider-reference';
 import type { DeepPartial } from '../util/deep-partial';
@@ -196,7 +196,7 @@ export type FileUIPart = {
    *
    * `*`-subtype wildcards (e.g. `image/*`) are normalized as equivalent to the
    * top-level segment alone (e.g. `image`). Providers can use the helpers in
-   * `@ai-sdk/provider-utils` (`isFullMediaType`, `getTopLevelMediaType`,
+   * `@alran/provider-utils` (`isFullMediaType`, `getTopLevelMediaType`,
    * `detectMediaType`) to resolve the field according to their API
    * requirements.
    *

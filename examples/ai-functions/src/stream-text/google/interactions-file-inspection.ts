@@ -1,5 +1,5 @@
-import { google, type GoogleInteractionsFileOptions } from '@ai-sdk/google';
-import { isStepCount, streamText, tool, uploadFile } from 'ai';
+import { google, type GoogleInteractionsFileOptions } from '@alran/google';
+import { isStepCount, streamText, tool, uploadFile } from '@alran/sdk';
 import fs from 'node:fs';
 import { z } from 'zod/v4';
 import { printFullStream } from '../../lib/print-full-stream';

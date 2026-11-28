@@ -3,9 +3,9 @@ import type {
   HarnessV1NetworkSandboxSession,
   HarnessV1ResumeSessionState,
   HarnessV1Session,
-} from '@ai-sdk/harness';
-import type * as HarnessUtils from '@ai-sdk/harness/utils';
-import { createBridgeAuthKeyPair } from '@ai-sdk/harness/utils';
+} from '@alran/harness';
+import type * as HarnessUtils from '@alran/harness/utils';
+import { createBridgeAuthKeyPair } from '@alran/harness/utils';
 import { mkdtemp, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -22,7 +22,7 @@ const openCalls: Array<{ resume?: boolean } | undefined> = [];
 let listenerAttachmentsStarted = 0;
 let listenerAttachmentsFinished = 0;
 
-vi.mock('@ai-sdk/harness/utils', async importOriginal => {
+vi.mock('@alran/harness/utils', async importOriginal => {
   const actual = await importOriginal<typeof HarnessUtils>();
   class FakeSandboxChannel {
     async open(opts?: { resume?: boolean }): Promise<void> {

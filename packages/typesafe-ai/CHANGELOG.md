@@ -1,25 +1,25 @@
-# @ai-sdk/typesafe-ai
+# @alran/typesafe-ai
 
 ## 3.0.44
 
 ### Patch Changes
 
 - Updated dependencies [80d778a]
-  - @ai-sdk/provider-utils@5.0.85
+  - @alran/provider-utils@5.0.85
 
 ## 3.0.43
 
 ### Patch Changes
 
 - Updated dependencies [aa7cb79]
-  - @ai-sdk/provider-utils@5.0.84
+  - @alran/provider-utils@5.0.84
 
 ## 3.0.42
 
 ### Patch Changes
 
 - Updated dependencies [1d2c2ff]
-  - @ai-sdk/provider-utils@5.0.83
+  - @alran/provider-utils@5.0.83
 
 ## 3.0.41
 
@@ -28,15 +28,15 @@
 - Updated dependencies [10ff0b1]
 - Updated dependencies [e878ab3]
 - Updated dependencies [d99098a]
-  - @ai-sdk/provider@4.0.39
-  - @ai-sdk/provider-utils@5.0.82
+  - @alran/provider@4.0.39
+  - @alran/provider-utils@5.0.82
 
 ## 3.0.40
 
 ### Patch Changes
 
 - Updated dependencies [6d50947]
-  - @ai-sdk/provider-utils@5.0.81
+  - @alran/provider-utils@5.0.81
 
 ## 3.0.39
 
@@ -45,8 +45,8 @@
 - 05bf552: Add a TypeSafe AI decision model catalog for model ID suggestions, supported question types, image inputs, and call-level and file-part provider options.
 - Updated dependencies [2ebc78b]
 - Updated dependencies [cb4fa52]
-  - @ai-sdk/provider-utils@5.0.80
-  - @ai-sdk/provider@4.0.38
+  - @alran/provider-utils@5.0.80
+  - @alran/provider@4.0.38
 
 ## 3.0.38
 
@@ -54,21 +54,21 @@
 
 - Updated dependencies [4311fa1]
 - Updated dependencies [4311fa1]
-  - @ai-sdk/provider-utils@5.0.79
+  - @alran/provider-utils@5.0.79
 
 ## 3.0.37
 
 ### Patch Changes
 
 - Updated dependencies [88b9575]
-  - @ai-sdk/provider-utils@5.0.78
+  - @alran/provider-utils@5.0.78
 
 ## 3.0.36
 
 ### Patch Changes
 
 - Updated dependencies [9f37b45]
-  - @ai-sdk/provider-utils@5.0.77
+  - @alran/provider-utils@5.0.77
 
 ## 3.0.35
 
@@ -79,8 +79,8 @@
 - Updated dependencies [f608c05]
 - Updated dependencies [cab9c1f]
 - Updated dependencies [c70adf6]
-  - @ai-sdk/provider-utils@5.0.76
-  - @ai-sdk/provider@4.0.37
+  - @alran/provider-utils@5.0.76
+  - @alran/provider@4.0.37
 
 ## 3.0.34
 
@@ -95,15 +95,15 @@
 - Updated dependencies [9754014]
 - Updated dependencies [4bb73b0]
 - Updated dependencies [2e44144]
-  - @ai-sdk/provider@4.0.36
-  - @ai-sdk/provider-utils@5.0.75
+  - @alran/provider@4.0.36
+  - @alran/provider-utils@5.0.75
 
 ## 3.0.33
 
 ### Patch Changes
 
 - Updated dependencies [fa15312]
-  - @ai-sdk/provider-utils@5.0.74
+  - @alran/provider-utils@5.0.74
 
 ## 3.0.32
 
@@ -112,7 +112,7 @@
 - Updated dependencies [51ca5b7]
 - Updated dependencies [dc6f1c3]
 - Updated dependencies [4ae6986]
-  - @ai-sdk/provider-utils@5.0.73
+  - @alran/provider-utils@5.0.73
 
 ## 3.0.31
 
@@ -125,15 +125,15 @@
 - Updated dependencies [7716e18]
 - Updated dependencies [5c247e9]
 - Updated dependencies [dcd2f8d]
-  - @ai-sdk/provider-utils@5.0.72
-  - @ai-sdk/provider@4.0.35
+  - @alran/provider-utils@5.0.72
+  - @alran/provider@4.0.35
 
 ## 3.0.30
 
 ### Patch Changes
 
 - Updated dependencies [61a315e]
-  - @ai-sdk/provider-utils@5.0.71
+  - @alran/provider-utils@5.0.71
 
 ## 3.0.29
 
@@ -141,14 +141,14 @@
 
 - Updated dependencies [57086ff]
 - Updated dependencies [95348b3]
-  - @ai-sdk/provider-utils@5.0.70
+  - @alran/provider-utils@5.0.70
 
 ## 3.0.28
 
 ### Patch Changes
 
 - Updated dependencies [e64ed82]
-  - @ai-sdk/provider-utils@5.0.69
+  - @alran/provider-utils@5.0.69
 
 ## 3.0.27
 
@@ -157,8 +157,8 @@
 - e729d58: chore(docs): update `README.md` for consistent format and to avoid duplication
 - Updated dependencies [5475347]
 - Updated dependencies [e729d58]
-  - @ai-sdk/provider@4.0.34
-  - @ai-sdk/provider-utils@5.0.68
+  - @alran/provider@4.0.34
+  - @alran/provider-utils@5.0.68
 
 ## 3.0.26
 
@@ -166,16 +166,16 @@
 
 - Updated dependencies [8202f5b]
 - Updated dependencies [85d84a1]
-  - @ai-sdk/provider-utils@5.0.67
-  - @ai-sdk/provider@4.0.33
+  - @alran/provider-utils@5.0.67
+  - @alran/provider@4.0.33
 
 ## 3.0.25
 
 ### Patch Changes
 
 - Updated dependencies [10026d1]
-  - @ai-sdk/provider@4.0.32
-  - @ai-sdk/provider-utils@5.0.66
+  - @alran/provider@4.0.32
+  - @alran/provider-utils@5.0.66
 
 ## 3.0.24
 
@@ -184,7 +184,7 @@
 - b9f9a30: Defer construction of provider validation schemas until first use to reduce package import time.
 - Updated dependencies [b089ce8]
 - Updated dependencies [39a776b]
-  - @ai-sdk/provider-utils@5.0.65
+  - @alran/provider-utils@5.0.65
 
 ## 3.0.23
 
@@ -193,16 +193,16 @@
 - 0c2a9de: Add `maxOutputTokens` and `reasoning` to experimental decision calls and forward them to language-model-backed decisions. Language-model adapters keep reasoning disabled when omitted. Native decision providers warn when either setting is unsupported.
 - Updated dependencies [0c2a9de]
 - Updated dependencies [200c47f]
-  - @ai-sdk/provider@4.0.31
-  - @ai-sdk/provider-utils@5.0.64
+  - @alran/provider@4.0.31
+  - @alran/provider-utils@5.0.64
 
 ## 3.0.22
 
 ### Patch Changes
 
 - Updated dependencies [60cc252]
-  - @ai-sdk/provider@4.0.30
-  - @ai-sdk/provider-utils@5.0.63
+  - @alran/provider@4.0.30
+  - @alran/provider-utils@5.0.63
 
 ## 3.0.21
 
@@ -210,8 +210,8 @@
 
 - 0957554: Add `box` decision question type with image bounds for TypeSafe AI.
 - Updated dependencies [0957554]
-  - @ai-sdk/provider@4.0.29
-  - @ai-sdk/provider-utils@5.0.62
+  - @alran/provider@4.0.29
+  - @alran/provider-utils@5.0.62
 
 ## 3.0.20
 
@@ -219,8 +219,8 @@
 
 - 8c5a1d7: feat(typesafe): avoid duplicate image references and add insertReference
 - Updated dependencies [130e871]
-  - @ai-sdk/provider@4.0.28
-  - @ai-sdk/provider-utils@5.0.61
+  - @alran/provider@4.0.28
+  - @alran/provider-utils@5.0.61
 
 ## 3.0.19
 
@@ -231,7 +231,7 @@
   Add the `typesafe.longContext` provider option to enable experimental 262k-token context limits, and add the `jev-1.13.0`, `jev-1.14.0`, and `jev-preview` model IDs alongside `jev-latest`.
 
 - Updated dependencies [2e89fa4]
-  - @ai-sdk/provider-utils@5.0.60
+  - @alran/provider-utils@5.0.60
 
 ## 3.0.18
 
@@ -240,16 +240,16 @@
 - Updated dependencies [9667bf2]
 - Updated dependencies [e57803c]
 - Updated dependencies [81663cc]
-  - @ai-sdk/provider-utils@5.0.59
-  - @ai-sdk/provider@4.0.27
+  - @alran/provider-utils@5.0.59
+  - @alran/provider@4.0.27
 
 ## 3.0.17
 
 ### Patch Changes
 
 - Updated dependencies [4dbc902]
-  - @ai-sdk/provider@4.0.26
-  - @ai-sdk/provider-utils@5.0.58
+  - @alran/provider@4.0.26
+  - @alran/provider-utils@5.0.58
 
 ## 3.0.16
 
@@ -266,16 +266,16 @@
   Preserve native JSON state in TypeSafe AI when state contains one JSON part. Label shared state in language-model decision prompts.
 
 - Updated dependencies [9184a35]
-  - @ai-sdk/provider@4.0.25
-  - @ai-sdk/provider-utils@5.0.57
+  - @alran/provider@4.0.25
+  - @alran/provider-utils@5.0.57
 
 ## 3.0.15
 
 ### Patch Changes
 
 - Updated dependencies [d3bcad9]
-  - @ai-sdk/provider@4.0.24
-  - @ai-sdk/provider-utils@5.0.56
+  - @alran/provider@4.0.24
+  - @alran/provider-utils@5.0.56
 
 ## 3.0.14
 
@@ -285,8 +285,8 @@
 - Updated dependencies [5094ebd]
 - Updated dependencies [268225c]
 - Updated dependencies [0af2f7c]
-  - @ai-sdk/provider-utils@5.0.55
-  - @ai-sdk/provider@4.0.23
+  - @alran/provider-utils@5.0.55
+  - @alran/provider@4.0.23
 
 ## 3.0.13
 
@@ -296,8 +296,8 @@
 - e6d6dab: feat(typesafe-ai): read `TYPESAFE_AI_BASE_URL` when no explicit base URL is configured
 - Updated dependencies [2959d35]
 - Updated dependencies [59116e6]
-  - @ai-sdk/provider@4.0.22
-  - @ai-sdk/provider-utils@5.0.54
+  - @alran/provider@4.0.22
+  - @alran/provider-utils@5.0.54
 
 ## 3.0.12
 
@@ -305,8 +305,8 @@
 
 - Updated dependencies [8c65988]
 - Updated dependencies [527a163]
-  - @ai-sdk/provider@4.0.21
-  - @ai-sdk/provider-utils@5.0.53
+  - @alran/provider@4.0.21
+  - @alran/provider-utils@5.0.53
 
 ## 3.0.11
 
@@ -314,8 +314,8 @@
 
 - ede5b89: chore: migrate package builds from tsup to tsdown
 - Updated dependencies [ede5b89]
-  - @ai-sdk/provider@4.0.20
-  - @ai-sdk/provider-utils@5.0.52
+  - @alran/provider@4.0.20
+  - @alran/provider-utils@5.0.52
 
 ## 3.0.10
 
@@ -323,7 +323,7 @@
 
 - c2511c1: fix: use standards-compliant User-Agent header
 - Updated dependencies [c2511c1]
-  - @ai-sdk/provider-utils@5.0.51
+  - @alran/provider-utils@5.0.51
 
 ## 3.0.9
 
@@ -331,8 +331,8 @@
 
 - Updated dependencies [e3605f6]
 - Updated dependencies [525efc5]
-  - @ai-sdk/provider-utils@5.0.50
-  - @ai-sdk/provider@4.0.19
+  - @alran/provider-utils@5.0.50
+  - @alran/provider@4.0.19
 
 ## 3.0.8
 
@@ -340,14 +340,14 @@
 
 - Updated dependencies [af9597b]
 - Updated dependencies [bc49f78]
-  - @ai-sdk/provider-utils@5.0.49
+  - @alran/provider-utils@5.0.49
 
 ## 3.0.7
 
 ### Patch Changes
 
 - Updated dependencies [be877ff]
-  - @ai-sdk/provider-utils@5.0.48
+  - @alran/provider-utils@5.0.48
 
 ## 3.0.6
 
@@ -356,15 +356,15 @@
 - Updated dependencies [fe07867]
 - Updated dependencies [a4b0940]
 - Updated dependencies [771e74b]
-  - @ai-sdk/provider-utils@5.0.47
+  - @alran/provider-utils@5.0.47
 
 ## 3.0.5
 
 ### Patch Changes
 
 - Updated dependencies [ffb0e76]
-  - @ai-sdk/provider@4.0.18
-  - @ai-sdk/provider-utils@5.0.46
+  - @alran/provider@4.0.18
+  - @alran/provider-utils@5.0.46
 
 ## 3.0.4
 
@@ -373,14 +373,14 @@
 - Updated dependencies [2973485]
 - Updated dependencies [a4db5ea]
 - Updated dependencies [2937ea2]
-  - @ai-sdk/provider-utils@5.0.45
+  - @alran/provider-utils@5.0.45
 
 ## 3.0.3
 
 ### Patch Changes
 
 - Updated dependencies [0455398]
-  - @ai-sdk/provider-utils@5.0.44
+  - @alran/provider-utils@5.0.44
 
 ## 3.0.2
 
@@ -397,8 +397,8 @@
 - Updated dependencies [a7dd893]
 - Updated dependencies [3456e2c]
 - Updated dependencies [c4e76de]
-  - @ai-sdk/provider-utils@5.0.43
-  - @ai-sdk/provider@4.0.17
+  - @alran/provider-utils@5.0.43
+  - @alran/provider@4.0.17
 
 ## 3.0.0
 
@@ -413,5 +413,5 @@
 - Updated dependencies [d06bb2a]
 - Updated dependencies [123d71f]
 - Updated dependencies [2fa5e0e]
-  - @ai-sdk/provider-utils@5.0.42
-  - @ai-sdk/provider@4.0.16
+  - @alran/provider-utils@5.0.42
+  - @alran/provider@4.0.16

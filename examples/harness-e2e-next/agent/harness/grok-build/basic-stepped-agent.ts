@@ -2,10 +2,10 @@ import {
   HarnessAgent,
   createFileReporter,
   createTraceTreeReporter,
-} from '@ai-sdk/harness/agent';
-import { grokBuild } from '@ai-sdk/harness-grok-build';
+} from '@alran/harness/agent';
+import { grokBuild } from '@alran/harness-grok-build';
 import { getUserNameTool } from '@/lib/tools/get-user-name-tool';
-import { isStepCount } from 'ai';
+import { isStepCount } from '@alran/sdk';
 
 export const grokBuildSteppedWorkflowAgent = new HarnessAgent({
   harness: grokBuild,

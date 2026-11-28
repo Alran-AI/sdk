@@ -3,7 +3,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { TencentLanguageModelChatOptions } from './tencent-chat-language-model-options';
 import type { TencentVideoModelOptions } from './tencent-video-model-options';
 

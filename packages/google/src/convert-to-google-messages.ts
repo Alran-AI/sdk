@@ -4,7 +4,7 @@ import {
   type LanguageModelV4Prompt,
   type LanguageModelV4ToolResultOutput,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   stringifyWithBigIntAndCycles,
   convertToBase64,
@@ -14,7 +14,7 @@ import {
   resolveFullMediaType,
   resolveProviderReference,
   secureJsonParse,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type {
   GoogleContent,
   GoogleContentPart,

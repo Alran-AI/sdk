@@ -1,6 +1,6 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { runAgentTUI } from '@ai-sdk/tui';
-import { ToolLoopAgent } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { runAgentTUI } from '@alran/tui';
+import { ToolLoopAgent } from '@alran/sdk';
 import { run } from '../../lib/run';
 import { weatherTool } from '../../tools/weather-tool';
 

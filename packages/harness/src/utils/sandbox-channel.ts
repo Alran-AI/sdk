@@ -2,7 +2,7 @@ import {
   safeParseJSON,
   safeValidateTypes,
   type FlexibleSchema,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { WebSocket } from 'ws';
 import { sleep } from './sleep';
 

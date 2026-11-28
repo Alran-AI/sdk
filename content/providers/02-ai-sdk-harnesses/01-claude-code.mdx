@@ -17,7 +17,7 @@ WebSocket.
 
 ## Setup
 
-<InstallPackages packages="@ai-sdk/harness @ai-sdk/harness-claude-code @ai-sdk/sandbox-vercel" />
+<InstallPackages packages="@alran/harness @alran/harness-claude-code @alran/sandbox-vercel" />
 
 The adapter bootstraps the Claude Code bridge dependencies inside the sandbox
 when the first session starts.
@@ -25,7 +25,7 @@ when the first session starts.
 ## Import
 
 ```ts
-import { claudeCode, createClaudeCode } from '@ai-sdk/harness-claude-code';
+import { claudeCode, createClaudeCode } from '@alran/harness-claude-code';
 ```
 
 `claudeCode` is equivalent to `createClaudeCode()` with its default configuration.
@@ -33,9 +33,9 @@ import { claudeCode, createClaudeCode } from '@ai-sdk/harness-claude-code';
 ## Basic Usage
 
 ```ts
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { claudeCode } from '@ai-sdk/harness-claude-code';
-import { createVercelNetworkSandboxSession } from '@ai-sdk/sandbox-vercel';
+import { HarnessAgent } from '@alran/harness/agent';
+import { claudeCode } from '@alran/harness-claude-code';
+import { createVercelNetworkSandboxSession } from '@alran/sandbox-vercel';
 
 const agent = new HarnessAgent({
   harness: claudeCode,
@@ -317,7 +317,7 @@ discovery. Only recognized authentication variables are forwarded.
 ## Sandbox
 
 Claude Code requires a network sandbox with at least one exposed port,
-e.g. `@ai-sdk/sandbox-vercel`:
+e.g. `@alran/sandbox-vercel`:
 
 ```ts
 const sandboxSession = await createVercelNetworkSandboxSession({

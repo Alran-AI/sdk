@@ -1,5 +1,5 @@
 {
-  "name": "@ai-sdk/react",
+  "name": "@alran/react",
   "version": "4.0.189",
   "type": "module",
   "license": "Apache-2.0",
@@ -34,15 +34,15 @@
     "README.md"
   ],
   "dependencies": {
-    "@ai-sdk/mcp": "workspace:*",
-    "@ai-sdk/provider": "workspace:*",
-    "@ai-sdk/provider-utils": "workspace:*",
-    "ai": "workspace:*",
+    "@alran/mcp": "workspace:*",
+    "@alran/provider": "workspace:*",
+    "@alran/provider-utils": "workspace:*",
+    "@alran/sdk": "workspace:*",
     "swr": "^2.4.1",
     "throttleit": "2.1.0"
   },
   "devDependencies": {
-    "@ai-sdk/test-server": "workspace:*",
+    "@alran/test-server": "workspace:*",
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.2",
     "@testing-library/user-event": "^14.6.1",
@@ -70,14 +70,14 @@
     "access": "public",
     "provenance": true
   },
-  "homepage": "https://ai-sdk.dev/docs",
+  "homepage": "https://github.com/Alran-AI/sdk#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/vercel/ai",
+    "url": "https://github.com/Alran-AI/sdk.git",
     "directory": "packages/react"
   },
   "bugs": {
-    "url": "https://github.com/vercel/ai/issues"
+    "url": "https://github.com/Alran-AI/sdk/issues"
   },
   "keywords": [
     "ai",

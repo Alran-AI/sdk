@@ -10,7 +10,7 @@ description: Middleware that appends tool input examples to tool descriptions.
 ## Import
 
 <Snippet
-  text={`import { addToolInputExamplesMiddleware } from "ai"`}
+  text={`import { addToolInputExamplesMiddleware } from "@alran/sdk"`}
   prompt={false}
 />
 
@@ -72,8 +72,8 @@ import {
   tool,
   wrapLanguageModel,
   addToolInputExamplesMiddleware,
-} from 'ai';
-import { openai } from '@ai-sdk/openai';
+} from '@alran/sdk';
+import { openai } from '@alran/openai';
 import { z } from 'zod';
 
 const model = wrapLanguageModel({

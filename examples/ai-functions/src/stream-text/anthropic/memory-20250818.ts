@@ -1,5 +1,5 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { streamText, isStepCount } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { streamText, isStepCount } from '@alran/sdk';
 import { run } from '../../lib/run';
 import { anthropicLocalFsMemoryTool } from '../../lib/anthropic-local-fs-memory-tool';
 

@@ -1,11 +1,11 @@
-import type { LanguageModelV4Usage } from '@ai-sdk/provider';
+import type { LanguageModelV4Usage } from '@alran/provider';
 import {
   dynamicTool,
   jsonSchema,
   type ModelMessage,
   tool,
-} from '@ai-sdk/provider-utils';
-import { convertArrayToReadableStream } from '@ai-sdk/provider-utils/test';
+} from '@alran/provider-utils';
+import { convertArrayToReadableStream } from '@alran/provider-utils/test';
 import { describe, expect, it, vi } from 'vitest';
 import { z } from 'zod/v4';
 import { MissingToolResultsError } from '../error/missing-tool-result-error';

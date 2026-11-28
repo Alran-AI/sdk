@@ -4,8 +4,8 @@ import {
   type ResponseStatisticsMode,
   type RunAgentTUIOptions,
   type TerminalPartDisplayMode,
-} from '@ai-sdk/tui';
-import { MockLanguageModelV4 } from 'ai/test';
+} from '@alran/tui';
+import { MockLanguageModelV4 } from '@alran/sdk/test';
 import {
   Output,
   ToolLoopAgent,
@@ -14,7 +14,7 @@ import {
   type ChatTransport,
   type Experimental_SandboxSession,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 import { assertType, describe, expectTypeOf, it } from 'vitest';
 import { z } from 'zod/v4';
 

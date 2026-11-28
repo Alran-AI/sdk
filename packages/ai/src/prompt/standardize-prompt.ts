@@ -1,5 +1,5 @@
-import { InvalidPromptError } from '@ai-sdk/provider';
-import type { ModelMessage } from '@ai-sdk/provider-utils';
+import { InvalidPromptError } from '@alran/provider';
+import type { ModelMessage } from '@alran/provider-utils';
 import type { Instructions, Prompt } from './prompt';
 
 export type StandardizedPrompt = {

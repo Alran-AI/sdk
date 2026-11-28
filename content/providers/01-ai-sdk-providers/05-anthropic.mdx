@@ -11,10 +11,10 @@ keywords:
 # Anthropic Provider
 
 The [Anthropic](https://www.anthropic.com/) provider contains language model support for the [Anthropic Messages API](https://docs.anthropic.com/claude/reference/messages_post).
-You can use Anthropic models through [AI Gateway](/providers/ai-sdk-providers/ai-gateway) (recommended) or connect directly with `@ai-sdk/anthropic`.
+You can use Anthropic models through [AI Gateway](/providers/ai-sdk-providers/ai-gateway) (recommended) or connect directly with `@alran/anthropic`.
 
 ```ts provider="anthropic" model="anthropic/claude-sonnet-5.5"
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { text } = await generateText({
@@ -42,11 +42,11 @@ See the [AI Gateway provider documentation](/providers/ai-sdk-providers/ai-gatew
 
 Gateway feature and provider-option support depends on the model and the provider serving the request. See [Gateway provider options](https://vercel.com/docs/ai-gateway/models-and-providers/provider-options).
 
-## Using `@ai-sdk/anthropic`
+## Using `@alran/anthropic`
 
-For direct access to Anthropic, install `ai` and `@ai-sdk/anthropic`:
+For direct access to Anthropic, install `ai` and `@alran/anthropic`:
 
-<InstallPackages packages="ai @ai-sdk/anthropic" />
+<InstallPackages packages="ai @alran/anthropic" />
 
 Set your Anthropic API credential in the `ANTHROPIC_API_KEY` environment variable:
 
@@ -54,26 +54,26 @@ Set your Anthropic API credential in the `ANTHROPIC_API_KEY` environment variabl
 export ANTHROPIC_API_KEY=your_api_key_here
 ```
 
-AI Gateway does not expose every API in `@ai-sdk/anthropic`. Use the direct provider for provider-specific APIs or custom connection settings.
+AI Gateway does not expose every API in `@alran/anthropic`. Use the direct provider for provider-specific APIs or custom connection settings.
 
 <Note>
-  The following sections document the direct `@ai-sdk/anthropic` provider,
+  The following sections document the direct `@alran/anthropic` provider,
   including its model factories and settings. Gateway model and feature
   availability can differ.
 </Note>
 
 ## Provider Instance
 
-You can import the default provider instance `anthropic` from `@ai-sdk/anthropic`:
+You can import the default provider instance `anthropic` from `@alran/anthropic`:
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
+import { anthropic } from '@alran/anthropic';
 ```
 
-If you need a customized setup, you can import `createAnthropic` from `@ai-sdk/anthropic` and create a provider instance with your settings:
+If you need a customized setup, you can import `createAnthropic` from `@alran/anthropic` and create a provider instance with your settings:
 
 ```ts
-import { createAnthropic } from '@ai-sdk/anthropic';
+import { createAnthropic } from '@alran/anthropic';
 
 const anthropic = createAnthropic({
   // custom settings
@@ -129,14 +129,14 @@ first, as described in [Anthropic's workload identity federation guide](https://
 
 The following example uses the credential helpers from `@anthropic-ai/sdk@0.129.0`:
 
-<InstallPackages packages="ai @ai-sdk/anthropic @anthropic-ai/sdk@0.129.0" />
+<InstallPackages packages="ai @alran/anthropic @anthropic-ai/sdk@0.129.0" />
 
 ```ts
-import { createAnthropic } from '@ai-sdk/anthropic';
+import { createAnthropic } from '@alran/anthropic';
 import { identityTokenFromFile } from '@anthropic-ai/sdk/lib/credentials/identity-token';
 import { oidcFederationProvider } from '@anthropic-ai/sdk/lib/credentials/oidc-federation';
 import { TokenCache } from '@anthropic-ai/sdk/lib/credentials/token-cache';
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 // Create the cache and provider once, then reuse them across requests.
 const tokenCache = new TokenCache(
@@ -210,8 +210,8 @@ You can also use the following aliases for model creation:
 You can use Anthropic language models to generate text with the `generateText` function:
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: anthropic('claude-haiku-5-5'),
@@ -230,8 +230,8 @@ During streaming, each Anthropic `message_start` event is exposed as an
 and raw initial token usage. No provider option is required.
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
-import { streamText } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { streamText } from '@alran/sdk';
 
 const result = streamText({
   model: anthropic('claude-haiku-5-5'),
@@ -257,8 +257,8 @@ request sends the full conversation; subsequent requests send only new messages.
 Token usage, pricing, and rate limits remain unchanged. Prompt caching is separate.
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 
 const model = anthropic('claude-sonnet-4-6');
 const first = await generateText({
@@ -302,7 +302,7 @@ agent does not automatically continue its thread.
 For example, with an existing client-side `weather` tool:
 
 ```ts
-import { ToolLoopAgent, stepCountIs } from 'ai';
+import { ToolLoopAgent, stepCountIs } from '@alran/sdk';
 
 const agent = new ToolLoopAgent({
   model,
@@ -377,13 +377,13 @@ but `generateText` and `streamText` currently reject empty `messages`. Check
 requires using the provider-level `doGenerate` or `doStream` interface with the
 same fixed settings; the agent example above does not handle paused server turns.
 
-The `@ai-sdk/anthropic` provider supports this beta on the native Claude API and
+The `@alran/anthropic` provider supports this beta on the native Claude API and
 compatible Anthropic-managed endpoints. Anthropic's Claude Platform on AWS and
 Anthropic-managed Google Cloud are distinct from Amazon Bedrock and Vertex AI.
-The direct `@ai-sdk/anthropic-aws` provider supports message threads; with SigV4,
+The direct `@alran/anthropic-aws` provider supports message threads; with SigV4,
 use the same IAM role or IAM user throughout the thread.
 
-`@ai-sdk/amazon-bedrock/anthropic` and `@ai-sdk/google-vertex/anthropic` do not
+`@alran/amazon-bedrock/anthropic` and `@alran/google-vertex/anthropic` do not
 support message threads.
 
 Threads do not support Message Batches, compaction, or context editing other than
@@ -539,8 +539,8 @@ Tool call streaming is enabled by default. You can opt out by setting the
 `toolStreaming` provider option to `false`.
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
-import { streamText, tool } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { streamText, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const result = streamText({
@@ -636,8 +636,8 @@ accepted at `low`, `medium`, and `high` effort. When you combine it with
 and emits a warning.
 
 ```ts highlight="8-10"
-import { anthropic, AnthropicLanguageModelOptions } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { anthropic, AnthropicLanguageModelOptions } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 
 const { text, usage } = await generateText({
   model: anthropic('claude-opus-5-5'),
@@ -658,8 +658,8 @@ console.log(usage); // token usage
 Anthropic supports a [`speed` option](https://code.claude.com/docs/en/fast-mode) for `claude-opus-4-6` that enables faster inference with approximately 2.5x faster output token speeds.
 
 ```ts highlight="8-10"
-import { anthropic, AnthropicLanguageModelOptions } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { anthropic, AnthropicLanguageModelOptions } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: anthropic('claude-opus-4-6'),
@@ -681,8 +681,8 @@ The `speed` option accepts `'fast'` or `'standard'` (default behavior).
 Task budgets are advisory — they do not enforce a hard token limit. The model will attempt to stay within budget, but actual usage may vary.
 
 ```ts highlight="8-13"
-import { anthropic, AnthropicLanguageModelOptions } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { anthropic, AnthropicLanguageModelOptions } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: anthropic('claude-opus-5-5'),
@@ -719,8 +719,8 @@ The `taskBudget` object accepts:
 Anthropic supports an [`inferenceGeo` option](https://platform.claude.com/docs/en/build-with-claude/data-residency) that controls where model inference runs for a request.
 
 ```ts highlight="8-10"
-import { anthropic, AnthropicLanguageModelOptions } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { anthropic, AnthropicLanguageModelOptions } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: anthropic('claude-opus-5-5'),
@@ -768,8 +768,8 @@ To avoid receiving a classifier block, pass the `fallbacks` option. When the pri
 The recommended configuration is `fallbacks: 'default'`, which lets the API route the retry to Anthropic's recommended fallback model based on the refusal category and removes the need to migrate when a fallback model is deprecated:
 
 ```ts highlight="8-10"
-import { anthropic, AnthropicLanguageModelOptions } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { anthropic, AnthropicLanguageModelOptions } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: anthropic('claude-fable-5-1'),
@@ -785,8 +785,8 @@ const { text } = await generateText({
 You can also pin an explicit fallback chain:
 
 ```ts highlight="8-10"
-import { anthropic, AnthropicLanguageModelOptions } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { anthropic, AnthropicLanguageModelOptions } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: anthropic('claude-fable-5-1'),
@@ -821,8 +821,8 @@ console.log('Served by fallback:', servedByFallback);
 The `safeguards` option asks the API to run additional server-side checks as part of the request. The `dangerous_tool_use` safeguard classifies every `tool_use` block in the response for dangerous actions, such as destructive shell commands or data exfiltration, and returns a verdict per tool call. This is the check that Claude Code's auto mode relies on. The `dangerous-tool-use-2026-09-03` beta header is added for you.
 
 ```ts highlight="9-16"
-import { anthropic, AnthropicLanguageModelOptions } from '@ai-sdk/anthropic';
-import { generateText, tool } from 'ai';
+import { anthropic, AnthropicLanguageModelOptions } from '@alran/anthropic';
+import { generateText, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const result = await generateText({
@@ -877,8 +877,8 @@ For newer models (`claude-sonnet-4-6`, `claude-opus-4-6`, and later), use adapti
 Claude automatically determines how much reasoning to use based on the complexity of the prompt.
 
 ```ts highlight="4,8-10"
-import { anthropic, AnthropicLanguageModelOptions } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { anthropic, AnthropicLanguageModelOptions } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 
 const { text, reasoningText, reasoning } = await generateText({
   model: anthropic('claude-opus-4-6'),
@@ -964,8 +964,8 @@ and `high` effort. Per-message effort changes via
 supported with `between_tools`.
 
 ```ts highlight="16-17"
-import { anthropic, AnthropicLanguageModelOptions } from '@ai-sdk/anthropic';
-import { generateText, isStepCount, tool } from 'ai';
+import { anthropic, AnthropicLanguageModelOptions } from '@alran/anthropic';
+import { generateText, isStepCount, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const { text, steps } = await generateText({
@@ -1021,8 +1021,8 @@ without this setting a long tool-calling turn can look silent. The provider adds
 the required `thinking-display-updates-2026-08-18` beta header automatically:
 
 ```ts highlight="12-16"
-import { anthropic, AnthropicLanguageModelOptions } from '@ai-sdk/anthropic';
-import { streamText, tool } from 'ai';
+import { anthropic, AnthropicLanguageModelOptions } from '@alran/anthropic';
+import { streamText, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const result = streamText({
@@ -1110,8 +1110,8 @@ For earlier models (`claude-opus-4-20250514`, `claude-sonnet-4-20250514`, `claud
 use `type: 'enabled'` with an explicit token budget:
 
 ```ts highlight="4,8-10"
-import { anthropic, AnthropicLanguageModelOptions } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { anthropic, AnthropicLanguageModelOptions } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 
 const { text, reasoningText, reasoning } = await generateText({
   model: anthropic('claude-sonnet-4-5-20250929'),
@@ -1153,8 +1153,8 @@ Anthropic's Context Management feature allows you to automatically manage conver
 You can configure context management using the `contextManagement` provider option:
 
 ```ts highlight="7-20"
-import { anthropic, AnthropicLanguageModelOptions } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { anthropic, AnthropicLanguageModelOptions } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: anthropic('claude-sonnet-4-5-20250929'),
@@ -1228,8 +1228,8 @@ conversation immediately. The provider automatically adds the
 `compact-2026-09-04` beta header.
 
 ```ts highlight="10-15,21-22"
-import { anthropic, AnthropicLanguageModelOptions } from '@ai-sdk/anthropic';
-import { generateText, ModelMessage } from 'ai';
+import { anthropic, AnthropicLanguageModelOptions } from '@alran/anthropic';
+import { generateText, ModelMessage } from '@alran/sdk';
 
 const history: ModelMessage[] = [
   { role: 'user', content: 'Help me design a recipe application.' },
@@ -1308,8 +1308,8 @@ For more details, see
 The `compact_20260112` edit type automatically summarizes earlier conversation context when token limits are reached. This is useful for long-running conversations where you want to preserve the essence of earlier exchanges while staying within token limits.
 
 ```ts highlight="7-19"
-import { anthropic, AnthropicLanguageModelOptions } from '@ai-sdk/anthropic';
-import { streamText } from 'ai';
+import { anthropic, AnthropicLanguageModelOptions } from '@alran/anthropic';
+import { streamText } from '@alran/sdk';
 
 const result = streamText({
   model: anthropic('claude-opus-5-5'),
@@ -1430,8 +1430,8 @@ Cache read and cache write (creation) token counts are returned on the standard
 `result.usage.inputTokenDetails.cacheWriteTokens`.
 
 ```ts highlight="8,18-20,29-32"
-import { anthropic } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 
 const errorMessage = '... long error message ...';
 
@@ -1570,8 +1570,8 @@ The Bash Tool allows running bash commands. By default, the tool executes
 commands through the `experimental_sandbox` that you pass to `generateText` or `streamText`:
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
-import { generateText, isStepCount } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { generateText, isStepCount } from '@alran/sdk';
 
 const result = await generateText({
   model: anthropic('claude-opus-4-8'),
@@ -1805,8 +1805,8 @@ Anthropic provides a provider-defined web search tool that gives Claude direct a
 You can enable web search using the provider-defined web search tool:
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 
 const webSearchTool = anthropic.tools.webSearch_20260318({
   maxUses: 5,
@@ -1846,7 +1846,7 @@ access. `AnthropicCitation` is a union of `web_search_result_location`,
 the source document, rather than the generated answer.
 
 ```ts
-import type { AnthropicTextProviderMetadata } from '@ai-sdk/anthropic';
+import type { AnthropicTextProviderMetadata } from '@alran/anthropic';
 
 for (const part of result.content) {
   if (part.type === 'text') {
@@ -1929,8 +1929,8 @@ Anthropic provides a provider-defined web fetch tool that allows Claude to retri
 You can enable web fetch using the provider-defined web fetch tool:
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: anthropic('claude-opus-5-5'),
@@ -1952,8 +1952,8 @@ Anthropic provides a provider-executed advisor tool that lets an executor model 
 You can enable the advisor tool using `anthropic.tools.advisor_20260301`:
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: anthropic('claude-sonnet-4-6'),
@@ -2020,8 +2020,8 @@ There are two variants:
 #### Basic Usage
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
-import { generateText, tool } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { generateText, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const result = await generateText({
@@ -2071,8 +2071,8 @@ Claude will construct regex patterns like `weather|temperature|forecast` to find
 You can implement your own tool search logic (e.g., using embeddings or semantic search) by returning `tool-reference` content blocks via `toModelOutput`:
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
-import { generateText, tool } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { generateText, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const result = await generateText({
@@ -2129,8 +2129,8 @@ The provider adds the required
 `mid-conversation-output-config-2026-07-01` beta headers automatically.
 
 ```ts highlight="16-24,29-37"
-import { anthropic } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: anthropic('claude-fable-5-1'),
@@ -2213,8 +2213,8 @@ With `claude-opus-4-8`, you can add or remove tools between turns of a conversat
 Tools referenced by a `tool_addition` must be declared in the `tools` option — typically with `deferLoading: true`, so they are not loaded into context until the addition surfaces them. A `tool_removal` removes a previously available tool from the conversation going forward.
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
-import { generateText, tool } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { generateText, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const result = await generateText({
@@ -2258,8 +2258,8 @@ const result = await generateText({
 A `tool_addition` can also define the tool by value with `tool`, in the same shape as an entry of the `tools` option. The tool does not need to be declared in `tools` up front, which lets you introduce tools that did not exist when the conversation started, for example after an MCP server connects. Defining a tool under an existing name replaces the earlier definition from that point on, so this also changes a tool's schema mid-conversation. The required `inline-tools-2026-09-15` beta header is added automatically.
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: anthropic('claude-opus-4-8'),
@@ -2322,8 +2322,8 @@ Anthropic supports connecting to [MCP servers](https://docs.claude.com/en/docs/a
 You can enable this feature with the `mcpServers` provider option:
 
 ```ts
-import { anthropic, AnthropicLanguageModelOptions } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { anthropic, AnthropicLanguageModelOptions } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: anthropic('claude-sonnet-5-5'),
@@ -2439,8 +2439,8 @@ Anthropic provides a provider-defined code execution tool that gives Claude dire
 You can enable code execution using the provider-defined code execution tool:
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 
 const codeExecutionTool = anthropic.tools.codeExecution_20260120();
 
@@ -2466,8 +2466,8 @@ const result = await generateText({
 You can upload files via the [Files API](https://docs.anthropic.com/en/docs/build-with-claude/files) and make them available inside the code execution sandbox. First upload the file, then reference it in your message using `containerUpload: true` in the provider options:
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
-import { generateText, uploadFile } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { generateText, uploadFile } from '@alran/sdk';
 import * as fs from 'fs';
 
 const { providerReference } = await uploadFile({
@@ -2508,8 +2508,8 @@ Supported file types include CSV, Excel, JSON, XML, images (JPEG, PNG, GIF, WebP
 `anthropic.files()` also supports metadata reads, generated-file downloads, and deletion directly through its optional FilesV4 methods:
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
-import { uploadFile } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { uploadFile } from '@alran/sdk';
 
 const files = anthropic.files();
 const { providerReference } = await uploadFile({
@@ -2600,8 +2600,8 @@ To enable programmatic tool calling, use the `allowedCallers` provider option on
 import {
   anthropic,
   forwardAnthropicContainerIdFromLastStep,
-} from '@ai-sdk/anthropic';
-import { generateText, tool, isStepCount } from 'ai';
+} from '@alran/anthropic';
+import { generateText, tool, isStepCount } from '@alran/sdk';
 import { z } from 'zod';
 
 const result = await generateText({
@@ -2682,8 +2682,8 @@ To use skills, you need to:
 2. Specify the container with skills in `providerOptions`
 
 ```ts highlight="6-8,10-23"
-import { anthropic, AnthropicLanguageModelOptions } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { anthropic, AnthropicLanguageModelOptions } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: anthropic('claude-sonnet-4-5'),
@@ -2840,8 +2840,8 @@ It uses the Messages API's structured-output support for Choice, Score, and Bool
 questions. `claude-haiku-4-5-20251001` is one supported model.
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
-import { experimental_decide } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { experimental_decide } from '@alran/sdk';
 
 const { answers } = await experimental_decide({
   model: anthropic.decisionModel('claude-haiku-4-5-20251001'),
@@ -2889,8 +2889,8 @@ It wraps an Anthropic language model and uses the Messages API's structured
 output to extract typed fields in one call.
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
-import { experimental_extract } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { experimental_extract } from '@alran/sdk';
 
 const { answers } = await experimental_extract({
   model: anthropic.extractionModel('claude-sonnet-5-5'),

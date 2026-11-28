@@ -1,5 +1,5 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { streamText, tool, isStepCount } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { streamText, tool, isStepCount } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

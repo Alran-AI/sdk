@@ -1,25 +1,25 @@
-# @ai-sdk/bytedance
+# @alran/bytedance
 
 ## 2.0.90
 
 ### Patch Changes
 
 - Updated dependencies [80d778a]
-  - @ai-sdk/provider-utils@5.0.85
+  - @alran/provider-utils@5.0.85
 
 ## 2.0.89
 
 ### Patch Changes
 
 - Updated dependencies [aa7cb79]
-  - @ai-sdk/provider-utils@5.0.84
+  - @alran/provider-utils@5.0.84
 
 ## 2.0.88
 
 ### Patch Changes
 
 - Updated dependencies [1d2c2ff]
-  - @ai-sdk/provider-utils@5.0.83
+  - @alran/provider-utils@5.0.83
 
 ## 2.0.87
 
@@ -28,8 +28,8 @@
 - Updated dependencies [10ff0b1]
 - Updated dependencies [e878ab3]
 - Updated dependencies [d99098a]
-  - @ai-sdk/provider@4.0.39
-  - @ai-sdk/provider-utils@5.0.82
+  - @alran/provider@4.0.39
+  - @alran/provider-utils@5.0.82
 
 ## 2.0.86
 
@@ -42,7 +42,7 @@
 ### Patch Changes
 
 - Updated dependencies [6d50947]
-  - @ai-sdk/provider-utils@5.0.81
+  - @alran/provider-utils@5.0.81
 
 ## 2.0.84
 
@@ -50,8 +50,8 @@
 
 - Updated dependencies [2ebc78b]
 - Updated dependencies [cb4fa52]
-  - @ai-sdk/provider-utils@5.0.80
-  - @ai-sdk/provider@4.0.38
+  - @alran/provider-utils@5.0.80
+  - @alran/provider@4.0.38
 
 ## 2.0.83
 
@@ -59,21 +59,21 @@
 
 - Updated dependencies [4311fa1]
 - Updated dependencies [4311fa1]
-  - @ai-sdk/provider-utils@5.0.79
+  - @alran/provider-utils@5.0.79
 
 ## 2.0.82
 
 ### Patch Changes
 
 - Updated dependencies [88b9575]
-  - @ai-sdk/provider-utils@5.0.78
+  - @alran/provider-utils@5.0.78
 
 ## 2.0.81
 
 ### Patch Changes
 
 - Updated dependencies [9f37b45]
-  - @ai-sdk/provider-utils@5.0.77
+  - @alran/provider-utils@5.0.77
 
 ## 2.0.80
 
@@ -83,8 +83,8 @@
 - Updated dependencies [f608c05]
 - Updated dependencies [cab9c1f]
 - Updated dependencies [c70adf6]
-  - @ai-sdk/provider-utils@5.0.76
-  - @ai-sdk/provider@4.0.37
+  - @alran/provider-utils@5.0.76
+  - @alran/provider@4.0.37
 
 ## 2.0.79
 
@@ -106,15 +106,15 @@
 - Updated dependencies [9754014]
 - Updated dependencies [4bb73b0]
 - Updated dependencies [2e44144]
-  - @ai-sdk/provider@4.0.36
-  - @ai-sdk/provider-utils@5.0.75
+  - @alran/provider@4.0.36
+  - @alran/provider-utils@5.0.75
 
 ## 2.0.77
 
 ### Patch Changes
 
 - Updated dependencies [fa15312]
-  - @ai-sdk/provider-utils@5.0.74
+  - @alran/provider-utils@5.0.74
 
 ## 2.0.76
 
@@ -123,7 +123,7 @@
 - Updated dependencies [51ca5b7]
 - Updated dependencies [dc6f1c3]
 - Updated dependencies [4ae6986]
-  - @ai-sdk/provider-utils@5.0.73
+  - @alran/provider-utils@5.0.73
 
 ## 2.0.75
 
@@ -136,15 +136,15 @@
 - Updated dependencies [7716e18]
 - Updated dependencies [5c247e9]
 - Updated dependencies [dcd2f8d]
-  - @ai-sdk/provider-utils@5.0.72
-  - @ai-sdk/provider@4.0.35
+  - @alran/provider-utils@5.0.72
+  - @alran/provider@4.0.35
 
 ## 2.0.74
 
 ### Patch Changes
 
 - Updated dependencies [61a315e]
-  - @ai-sdk/provider-utils@5.0.71
+  - @alran/provider-utils@5.0.71
 
 ## 2.0.73
 
@@ -152,14 +152,14 @@
 
 - Updated dependencies [57086ff]
 - Updated dependencies [95348b3]
-  - @ai-sdk/provider-utils@5.0.70
+  - @alran/provider-utils@5.0.70
 
 ## 2.0.72
 
 ### Patch Changes
 
 - Updated dependencies [e64ed82]
-  - @ai-sdk/provider-utils@5.0.69
+  - @alran/provider-utils@5.0.69
 
 ## 2.0.71
 
@@ -168,8 +168,8 @@
 - e729d58: chore(docs): update `README.md` for consistent format and to avoid duplication
 - Updated dependencies [5475347]
 - Updated dependencies [e729d58]
-  - @ai-sdk/provider@4.0.34
-  - @ai-sdk/provider-utils@5.0.68
+  - @alran/provider@4.0.34
+  - @alran/provider-utils@5.0.68
 
 ## 2.0.70
 
@@ -177,16 +177,16 @@
 
 - Updated dependencies [8202f5b]
 - Updated dependencies [85d84a1]
-  - @ai-sdk/provider-utils@5.0.67
-  - @ai-sdk/provider@4.0.33
+  - @alran/provider-utils@5.0.67
+  - @alran/provider@4.0.33
 
 ## 2.0.69
 
 ### Patch Changes
 
 - Updated dependencies [10026d1]
-  - @ai-sdk/provider@4.0.32
-  - @ai-sdk/provider-utils@5.0.66
+  - @alran/provider@4.0.32
+  - @alran/provider-utils@5.0.66
 
 ## 2.0.68
 
@@ -196,7 +196,7 @@
 - 6b83055: Defer construction of provider validation schemas until first use to reduce package import time.
 - Updated dependencies [b089ce8]
 - Updated dependencies [39a776b]
-  - @ai-sdk/provider-utils@5.0.65
+  - @alran/provider-utils@5.0.65
 
 ## 2.0.67
 
@@ -204,39 +204,39 @@
 
 - Updated dependencies [0c2a9de]
 - Updated dependencies [200c47f]
-  - @ai-sdk/provider@4.0.31
-  - @ai-sdk/provider-utils@5.0.64
+  - @alran/provider@4.0.31
+  - @alran/provider-utils@5.0.64
 
 ## 2.0.66
 
 ### Patch Changes
 
 - Updated dependencies [60cc252]
-  - @ai-sdk/provider@4.0.30
-  - @ai-sdk/provider-utils@5.0.63
+  - @alran/provider@4.0.30
+  - @alran/provider-utils@5.0.63
 
 ## 2.0.65
 
 ### Patch Changes
 
 - Updated dependencies [0957554]
-  - @ai-sdk/provider@4.0.29
-  - @ai-sdk/provider-utils@5.0.62
+  - @alran/provider@4.0.29
+  - @alran/provider-utils@5.0.62
 
 ## 2.0.64
 
 ### Patch Changes
 
 - Updated dependencies [130e871]
-  - @ai-sdk/provider@4.0.28
-  - @ai-sdk/provider-utils@5.0.61
+  - @alran/provider@4.0.28
+  - @alran/provider-utils@5.0.61
 
 ## 2.0.63
 
 ### Patch Changes
 
 - Updated dependencies [2e89fa4]
-  - @ai-sdk/provider-utils@5.0.60
+  - @alran/provider-utils@5.0.60
 
 ## 2.0.62
 
@@ -245,32 +245,32 @@
 - Updated dependencies [9667bf2]
 - Updated dependencies [e57803c]
 - Updated dependencies [81663cc]
-  - @ai-sdk/provider-utils@5.0.59
-  - @ai-sdk/provider@4.0.27
+  - @alran/provider-utils@5.0.59
+  - @alran/provider@4.0.27
 
 ## 2.0.61
 
 ### Patch Changes
 
 - Updated dependencies [4dbc902]
-  - @ai-sdk/provider@4.0.26
-  - @ai-sdk/provider-utils@5.0.58
+  - @alran/provider@4.0.26
+  - @alran/provider-utils@5.0.58
 
 ## 2.0.60
 
 ### Patch Changes
 
 - Updated dependencies [9184a35]
-  - @ai-sdk/provider@4.0.25
-  - @ai-sdk/provider-utils@5.0.57
+  - @alran/provider@4.0.25
+  - @alran/provider-utils@5.0.57
 
 ## 2.0.59
 
 ### Patch Changes
 
 - Updated dependencies [d3bcad9]
-  - @ai-sdk/provider@4.0.24
-  - @ai-sdk/provider-utils@5.0.56
+  - @alran/provider@4.0.24
+  - @alran/provider-utils@5.0.56
 
 ## 2.0.58
 
@@ -280,8 +280,8 @@
 - Updated dependencies [5094ebd]
 - Updated dependencies [268225c]
 - Updated dependencies [0af2f7c]
-  - @ai-sdk/provider-utils@5.0.55
-  - @ai-sdk/provider@4.0.23
+  - @alran/provider-utils@5.0.55
+  - @alran/provider@4.0.23
 
 ## 2.0.57
 
@@ -289,8 +289,8 @@
 
 - Updated dependencies [2959d35]
 - Updated dependencies [59116e6]
-  - @ai-sdk/provider@4.0.22
-  - @ai-sdk/provider-utils@5.0.54
+  - @alran/provider@4.0.22
+  - @alran/provider-utils@5.0.54
 
 ## 2.0.56
 
@@ -298,8 +298,8 @@
 
 - Updated dependencies [8c65988]
 - Updated dependencies [527a163]
-  - @ai-sdk/provider@4.0.21
-  - @ai-sdk/provider-utils@5.0.53
+  - @alran/provider@4.0.21
+  - @alran/provider-utils@5.0.53
 
 ## 2.0.55
 
@@ -307,15 +307,15 @@
 
 - ede5b89: chore: migrate package builds from tsup to tsdown
 - Updated dependencies [ede5b89]
-  - @ai-sdk/provider@4.0.20
-  - @ai-sdk/provider-utils@5.0.52
+  - @alran/provider@4.0.20
+  - @alran/provider-utils@5.0.52
 
 ## 2.0.54
 
 ### Patch Changes
 
 - Updated dependencies [c2511c1]
-  - @ai-sdk/provider-utils@5.0.51
+  - @alran/provider-utils@5.0.51
 
 ## 2.0.53
 
@@ -333,8 +333,8 @@
 
 - Updated dependencies [e3605f6]
 - Updated dependencies [525efc5]
-  - @ai-sdk/provider-utils@5.0.50
-  - @ai-sdk/provider@4.0.19
+  - @alran/provider-utils@5.0.50
+  - @alran/provider@4.0.19
 
 ## 2.0.52
 
@@ -342,14 +342,14 @@
 
 - Updated dependencies [af9597b]
 - Updated dependencies [bc49f78]
-  - @ai-sdk/provider-utils@5.0.49
+  - @alran/provider-utils@5.0.49
 
 ## 2.0.51
 
 ### Patch Changes
 
 - Updated dependencies [be877ff]
-  - @ai-sdk/provider-utils@5.0.48
+  - @alran/provider-utils@5.0.48
 
 ## 2.0.50
 
@@ -358,15 +358,15 @@
 - Updated dependencies [fe07867]
 - Updated dependencies [a4b0940]
 - Updated dependencies [771e74b]
-  - @ai-sdk/provider-utils@5.0.47
+  - @alran/provider-utils@5.0.47
 
 ## 2.0.49
 
 ### Patch Changes
 
 - Updated dependencies [ffb0e76]
-  - @ai-sdk/provider@4.0.18
-  - @ai-sdk/provider-utils@5.0.46
+  - @alran/provider@4.0.18
+  - @alran/provider-utils@5.0.46
 
 ## 2.0.48
 
@@ -376,14 +376,14 @@
 - Updated dependencies [2973485]
 - Updated dependencies [a4db5ea]
 - Updated dependencies [2937ea2]
-  - @ai-sdk/provider-utils@5.0.45
+  - @alran/provider-utils@5.0.45
 
 ## 2.0.47
 
 ### Patch Changes
 
 - Updated dependencies [0455398]
-  - @ai-sdk/provider-utils@5.0.44
+  - @alran/provider-utils@5.0.44
 
 ## 2.0.46
 
@@ -394,8 +394,8 @@
 - Updated dependencies [a7dd893]
 - Updated dependencies [3456e2c]
 - Updated dependencies [c4e76de]
-  - @ai-sdk/provider-utils@5.0.43
-  - @ai-sdk/provider@4.0.17
+  - @alran/provider-utils@5.0.43
+  - @alran/provider@4.0.17
 
 ## 2.0.45
 
@@ -406,8 +406,8 @@
 - Updated dependencies [d06bb2a]
 - Updated dependencies [123d71f]
 - Updated dependencies [2fa5e0e]
-  - @ai-sdk/provider-utils@5.0.42
-  - @ai-sdk/provider@4.0.16
+  - @alran/provider-utils@5.0.42
+  - @alran/provider@4.0.16
 
 ## 2.0.44
 
@@ -415,8 +415,8 @@
 
 - Updated dependencies [5c0054d]
 - Updated dependencies [39535af]
-  - @ai-sdk/provider@4.0.15
-  - @ai-sdk/provider-utils@5.0.41
+  - @alran/provider@4.0.15
+  - @alran/provider-utils@5.0.41
 
 ## 2.0.43
 
@@ -426,8 +426,8 @@
 - Updated dependencies [7469a3b]
 - Updated dependencies [813bb36]
 - Updated dependencies [c43e4b7]
-  - @ai-sdk/provider@4.0.14
-  - @ai-sdk/provider-utils@5.0.40
+  - @alran/provider@4.0.14
+  - @alran/provider-utils@5.0.40
 
 ## 2.0.42
 
@@ -438,16 +438,16 @@
   Treat expired video generation tasks as terminal errors, preserving the provider's diagnostic details.
 
 - Updated dependencies [9942196]
-  - @ai-sdk/provider@4.0.13
-  - @ai-sdk/provider-utils@5.0.39
+  - @alran/provider@4.0.13
+  - @alran/provider-utils@5.0.39
 
 ## 2.0.41
 
 ### Patch Changes
 
 - Updated dependencies [912fb01]
-  - @ai-sdk/provider@4.0.12
-  - @ai-sdk/provider-utils@5.0.38
+  - @alran/provider@4.0.12
+  - @alran/provider-utils@5.0.38
 
 ## 2.0.40
 
@@ -457,8 +457,8 @@
 - Updated dependencies [45099da]
 - Updated dependencies [9e1d1b2]
 - Updated dependencies [a495511]
-  - @ai-sdk/provider@4.0.11
-  - @ai-sdk/provider-utils@5.0.37
+  - @alran/provider@4.0.11
+  - @alran/provider-utils@5.0.37
 
 ## 2.0.39
 
@@ -466,23 +466,23 @@
 
 - a580ec8: feat(minimax): validate video status polling redirects for MiniMax, Kling AI, and ByteDance
 - Updated dependencies [6bcc0f8]
-  - @ai-sdk/provider-utils@5.0.36
+  - @alran/provider-utils@5.0.36
 
 ## 2.0.38
 
 ### Patch Changes
 
 - Updated dependencies [5190b67]
-  - @ai-sdk/provider@4.0.10
-  - @ai-sdk/provider-utils@5.0.35
+  - @alran/provider@4.0.10
+  - @alran/provider-utils@5.0.35
 
 ## 2.0.37
 
 ### Patch Changes
 
 - Updated dependencies [aa45741]
-  - @ai-sdk/provider@4.0.9
-  - @ai-sdk/provider-utils@5.0.34
+  - @alran/provider@4.0.9
+  - @alran/provider-utils@5.0.34
 
 ## 2.0.36
 
@@ -490,14 +490,14 @@
 
 - 99d4211: Expose the returned last frame URL in video generation provider metadata.
 - Updated dependencies [90192f1]
-  - @ai-sdk/provider-utils@5.0.33
+  - @alran/provider-utils@5.0.33
 
 ## 2.0.35
 
 ### Patch Changes
 
 - Updated dependencies [3e125ba]
-  - @ai-sdk/provider-utils@5.0.32
+  - @alran/provider-utils@5.0.32
 
 ## 2.0.34
 
@@ -506,22 +506,22 @@
 - Updated dependencies [a9782e1]
 - Updated dependencies [35841f5]
 - Updated dependencies [d2f3353]
-  - @ai-sdk/provider-utils@5.0.31
+  - @alran/provider-utils@5.0.31
 
 ## 2.0.33
 
 ### Patch Changes
 
 - Updated dependencies [591d25b]
-  - @ai-sdk/provider@4.0.8
-  - @ai-sdk/provider-utils@5.0.30
+  - @alran/provider@4.0.8
+  - @alran/provider-utils@5.0.30
 
 ## 2.0.32
 
 ### Patch Changes
 
 - Updated dependencies [b74971f]
-  - @ai-sdk/provider-utils@5.0.29
+  - @alran/provider-utils@5.0.29
 
 ## 2.0.31
 
@@ -534,21 +534,21 @@
 ### Patch Changes
 
 - Updated dependencies [e6087c9]
-  - @ai-sdk/provider-utils@5.0.28
+  - @alran/provider-utils@5.0.28
 
 ## 2.0.29
 
 ### Patch Changes
 
 - Updated dependencies [7fbfc6d]
-  - @ai-sdk/provider-utils@5.0.27
+  - @alran/provider-utils@5.0.27
 
 ## 2.0.28
 
 ### Patch Changes
 
 - Updated dependencies [401a4ba]
-  - @ai-sdk/provider-utils@5.0.26
+  - @alran/provider-utils@5.0.26
 
 ## 2.0.27
 
@@ -560,44 +560,44 @@
 
 - Updated dependencies [ad6a650]
 - Updated dependencies [81cd026]
-  - @ai-sdk/provider@4.0.7
-  - @ai-sdk/provider-utils@5.0.25
+  - @alran/provider@4.0.7
+  - @alran/provider-utils@5.0.25
 
 ## 2.0.26
 
 ### Patch Changes
 
 - Updated dependencies [1937bef]
-  - @ai-sdk/provider-utils@5.0.24
+  - @alran/provider-utils@5.0.24
 
 ## 2.0.25
 
 ### Patch Changes
 
 - Updated dependencies [3469d0c]
-  - @ai-sdk/provider@4.0.6
-  - @ai-sdk/provider-utils@5.0.23
+  - @alran/provider@4.0.6
+  - @alran/provider-utils@5.0.23
 
 ## 2.0.24
 
 ### Patch Changes
 
 - Updated dependencies [2b60826]
-  - @ai-sdk/provider-utils@5.0.22
+  - @alran/provider-utils@5.0.22
 
 ## 2.0.23
 
 ### Patch Changes
 
 - Updated dependencies [1bec07d]
-  - @ai-sdk/provider-utils@5.0.21
+  - @alran/provider-utils@5.0.21
 
 ## 2.0.22
 
 ### Patch Changes
 
 - Updated dependencies [160ccdb]
-  - @ai-sdk/provider-utils@5.0.20
+  - @alran/provider-utils@5.0.20
 
 ## 2.0.21
 
@@ -613,8 +613,8 @@
   a custom delay implementation for durable workflow compatibility.
 
 - Updated dependencies [79e133c]
-  - @ai-sdk/provider@4.0.5
-  - @ai-sdk/provider-utils@5.0.19
+  - @alran/provider@4.0.5
+  - @alran/provider-utils@5.0.19
 
 ## 2.0.20
 
@@ -622,14 +622,14 @@
 
 - Updated dependencies [5fc7da5]
 - Updated dependencies [93b2acd]
-  - @ai-sdk/provider-utils@5.0.18
+  - @alran/provider-utils@5.0.18
 
 ## 2.0.19
 
 ### Patch Changes
 
 - Updated dependencies [fa95504]
-  - @ai-sdk/provider-utils@5.0.17
+  - @alran/provider-utils@5.0.17
 
 ## 2.0.18
 
@@ -637,7 +637,7 @@
 
 - Updated dependencies [d8210b6]
 - Updated dependencies [b192878]
-  - @ai-sdk/provider-utils@5.0.16
+  - @alran/provider-utils@5.0.16
 
 ## 2.0.17
 
@@ -645,7 +645,7 @@
 
 - Updated dependencies [1659cd5]
 - Updated dependencies [6a5bdff]
-  - @ai-sdk/provider-utils@5.0.15
+  - @alran/provider-utils@5.0.15
 
 ## 2.0.16
 
@@ -653,15 +653,15 @@
 
 - Updated dependencies [0c464d9]
 - Updated dependencies [c49380c]
-  - @ai-sdk/provider-utils@5.0.14
+  - @alran/provider-utils@5.0.14
 
 ## 2.0.15
 
 ### Patch Changes
 
 - Updated dependencies [1e2f324]
-  - @ai-sdk/provider@4.0.4
-  - @ai-sdk/provider-utils@5.0.13
+  - @alran/provider@4.0.4
+  - @alran/provider-utils@5.0.13
 
 ## 2.0.14
 
@@ -669,21 +669,21 @@
 
 - Updated dependencies [02ffdcb]
 - Updated dependencies [76cb673]
-  - @ai-sdk/provider-utils@5.0.12
+  - @alran/provider-utils@5.0.12
 
 ## 2.0.13
 
 ### Patch Changes
 
 - Updated dependencies [cd06458]
-  - @ai-sdk/provider-utils@5.0.11
+  - @alran/provider-utils@5.0.11
 
 ## 2.0.12
 
 ### Patch Changes
 
 - Updated dependencies [31c7be8]
-  - @ai-sdk/provider-utils@5.0.10
+  - @alran/provider-utils@5.0.10
 
 ## 2.0.11
 
@@ -708,14 +708,14 @@
 - Updated dependencies [4be62c1]
 - Updated dependencies [7805e4a]
 - Updated dependencies [cd12954]
-  - @ai-sdk/provider-utils@5.0.9
+  - @alran/provider-utils@5.0.9
 
 ## 2.0.9
 
 ### Patch Changes
 
 - Updated dependencies [e193290]
-  - @ai-sdk/provider-utils@5.0.8
+  - @alran/provider-utils@5.0.8
 
 ## 2.0.8
 
@@ -724,15 +724,15 @@
 - b0650cb: fix(bytedance): rename inconsistent `ByteDanceVideoProviderOptions` to `ByteDanceVideoModelOptions`
 - 0f93c57: feat (video): support video (not just image) reference inputs in `inputReferences` for reference-to-video generation
 - Updated dependencies [0f93c57]
-  - @ai-sdk/provider@4.0.3
-  - @ai-sdk/provider-utils@5.0.7
+  - @alran/provider@4.0.3
+  - @alran/provider-utils@5.0.7
 
 ## 2.0.7
 
 ### Patch Changes
 
 - Updated dependencies [ac306ed]
-  - @ai-sdk/provider-utils@5.0.6
+  - @alran/provider-utils@5.0.6
 
 ## 2.0.6
 
@@ -740,22 +740,22 @@
 
 - 5c5c0f5: Add experimental streaming transcription support for transcription models, including OpenAI `gpt-realtime-whisper` and xAI WebSocket STT.
 - Updated dependencies [5c5c0f5]
-  - @ai-sdk/provider@4.0.2
-  - @ai-sdk/provider-utils@5.0.5
+  - @alran/provider@4.0.2
+  - @alran/provider-utils@5.0.5
 
 ## 2.0.5
 
 ### Patch Changes
 
 - Updated dependencies [c6f5e62]
-  - @ai-sdk/provider-utils@5.0.4
+  - @alran/provider-utils@5.0.4
 
 ## 2.0.4
 
 ### Patch Changes
 
 - Updated dependencies [8c616f0]
-  - @ai-sdk/provider-utils@5.0.3
+  - @alran/provider-utils@5.0.3
 
 ## 2.0.3
 
@@ -763,15 +763,15 @@
 
 - 0274f34: feat (video): add first-class `frameImages` and `inputReferences` call options for video generation
 - Updated dependencies [0274f34]
-  - @ai-sdk/provider@4.0.1
-  - @ai-sdk/provider-utils@5.0.2
+  - @alran/provider@4.0.1
+  - @alran/provider-utils@5.0.2
 
 ## 2.0.2
 
 ### Patch Changes
 
 - Updated dependencies [6a436e3]
-  - @ai-sdk/provider-utils@5.0.1
+  - @alran/provider-utils@5.0.1
 
 ## 2.0.1
 
@@ -804,8 +804,8 @@
 
 - 0416e3e: feat (video): add first-class `generateAudio` call option
 - Updated dependencies [0416e3e]
-  - @ai-sdk/provider@4.0.0-beta.20
-  - @ai-sdk/provider-utils@5.0.0-beta.50
+  - @alran/provider@4.0.0-beta.20
+  - @alran/provider-utils@5.0.0-beta.50
 
 ## 2.0.0-beta.52
 
@@ -813,8 +813,8 @@
 
 - b8396f0: trigger initial beta release
 - Updated dependencies [b8396f0]
-  - @ai-sdk/provider-utils@5.0.0-beta.49
-  - @ai-sdk/provider@4.0.0-beta.19
+  - @alran/provider-utils@5.0.0-beta.49
+  - @alran/provider@4.0.0-beta.19
 
 ## 2.0.0-canary.51
 
@@ -823,22 +823,22 @@
 - Updated dependencies [aeda373]
 - Updated dependencies [375fdd7]
 - Updated dependencies [b4507d5]
-  - @ai-sdk/provider-utils@5.0.0-canary.48
+  - @alran/provider-utils@5.0.0-canary.48
 
 ## 2.0.0-canary.50
 
 ### Patch Changes
 
 - Updated dependencies [bae5e2b]
-  - @ai-sdk/provider-utils@5.0.0-canary.47
+  - @alran/provider-utils@5.0.0-canary.47
 
 ## 2.0.0-canary.49
 
 ### Patch Changes
 
 - Updated dependencies [ce769dd]
-  - @ai-sdk/provider@4.0.0-canary.18
-  - @ai-sdk/provider-utils@5.0.0-canary.46
+  - @alran/provider@4.0.0-canary.18
+  - @alran/provider-utils@5.0.0-canary.46
 
 ## 2.0.0-canary.48
 
@@ -846,7 +846,7 @@
 
 - Updated dependencies [ee798eb]
 - Updated dependencies [daf6637]
-  - @ai-sdk/provider-utils@5.0.0-canary.45
+  - @alran/provider-utils@5.0.0-canary.45
 
 ## 2.0.0-canary.47
 
@@ -860,7 +860,7 @@
 
 - Updated dependencies [6c93e36]
 - Updated dependencies [f617ac2]
-  - @ai-sdk/provider-utils@5.0.0-canary.44
+  - @alran/provider-utils@5.0.0-canary.44
 
 ## 2.0.0-canary.45
 
@@ -868,15 +868,15 @@
 
 - 7fc6bd6: Raise minimum supported Node.js version to 22. Supported versions: 22, 24, and 26.
 - Updated dependencies [7fc6bd6]
-  - @ai-sdk/provider-utils@5.0.0-canary.43
-  - @ai-sdk/provider@4.0.0-canary.17
+  - @alran/provider-utils@5.0.0-canary.43
+  - @alran/provider@4.0.0-canary.17
 
 ## 2.0.0-canary.44
 
 ### Patch Changes
 
 - Updated dependencies [a6617c5]
-  - @ai-sdk/provider-utils@5.0.0-canary.42
+  - @alran/provider-utils@5.0.0-canary.42
 
 ## 2.0.0-canary.43
 
@@ -884,49 +884,49 @@
 
 - Updated dependencies [28dfa06]
 - Updated dependencies [e93fa91]
-  - @ai-sdk/provider-utils@5.0.0-canary.41
+  - @alran/provider-utils@5.0.0-canary.41
 
 ## 2.0.0-canary.42
 
 ### Patch Changes
 
 - Updated dependencies [a7de9c9]
-  - @ai-sdk/provider-utils@5.0.0-canary.40
+  - @alran/provider-utils@5.0.0-canary.40
 
 ## 2.0.0-canary.41
 
 ### Patch Changes
 
 - Updated dependencies [105f95b]
-  - @ai-sdk/provider-utils@5.0.0-canary.39
+  - @alran/provider-utils@5.0.0-canary.39
 
 ## 2.0.0-canary.40
 
 ### Patch Changes
 
 - Updated dependencies [ca446f8]
-  - @ai-sdk/provider-utils@5.0.0-canary.38
+  - @alran/provider-utils@5.0.0-canary.38
 
 ## 2.0.0-canary.39
 
 ### Patch Changes
 
 - Updated dependencies [d848405]
-  - @ai-sdk/provider-utils@5.0.0-canary.37
+  - @alran/provider-utils@5.0.0-canary.37
 
 ## 2.0.0-canary.38
 
 ### Patch Changes
 
 - Updated dependencies [ca39020]
-  - @ai-sdk/provider-utils@5.0.0-canary.36
+  - @alran/provider-utils@5.0.0-canary.36
 
 ## 2.0.0-canary.37
 
 ### Patch Changes
 
 - Updated dependencies [f634bac]
-  - @ai-sdk/provider-utils@5.0.0-canary.35
+  - @alran/provider-utils@5.0.0-canary.35
 
 ## 2.0.0-canary.36
 
@@ -934,22 +934,22 @@
 
 - Updated dependencies [69254e0]
 - Updated dependencies [3015fc3]
-  - @ai-sdk/provider-utils@5.0.0-canary.34
+  - @alran/provider-utils@5.0.0-canary.34
 
 ## 2.0.0-canary.35
 
 ### Patch Changes
 
 - Updated dependencies [2427d88]
-  - @ai-sdk/provider-utils@5.0.0-canary.33
+  - @alran/provider-utils@5.0.0-canary.33
 
 ## 2.0.0-canary.34
 
 ### Patch Changes
 
 - Updated dependencies [5463d0d]
-  - @ai-sdk/provider-utils@5.0.0-canary.32
-  - @ai-sdk/provider@4.0.0-canary.16
+  - @alran/provider-utils@5.0.0-canary.32
+  - @alran/provider@4.0.0-canary.16
 
 ## 2.0.0-canary.33
 
@@ -957,15 +957,15 @@
 
 - 0c4c275: trigger initial canary release
 - Updated dependencies [0c4c275]
-  - @ai-sdk/provider-utils@5.0.0-canary.31
-  - @ai-sdk/provider@4.0.0-canary.15
+  - @alran/provider-utils@5.0.0-canary.31
+  - @alran/provider@4.0.0-canary.15
 
 ## 2.0.0-beta.32
 
 ### Patch Changes
 
 - Updated dependencies [08d2129]
-  - @ai-sdk/provider-utils@5.0.0-beta.30
+  - @alran/provider-utils@5.0.0-beta.30
 
 ## 2.0.0-beta.31
 
@@ -975,8 +975,8 @@
 - Updated dependencies [9bd6512]
 - Updated dependencies [258c093]
 - Updated dependencies [b6783da]
-  - @ai-sdk/provider-utils@5.0.0-beta.29
-  - @ai-sdk/provider@4.0.0-beta.14
+  - @alran/provider-utils@5.0.0-beta.29
+  - @alran/provider@4.0.0-beta.14
 
 ## 2.0.0-beta.30
 
@@ -984,8 +984,8 @@
 
 - 9f0e36c: trigger release for all packages after provenance setup
 - Updated dependencies [9f0e36c]
-  - @ai-sdk/provider@4.0.0-beta.13
-  - @ai-sdk/provider-utils@5.0.0-beta.28
+  - @alran/provider@4.0.0-beta.13
+  - @alran/provider-utils@5.0.0-beta.28
 
 ## 2.0.0-beta.29
 
@@ -997,49 +997,49 @@
 - Updated dependencies [0458559]
 - Updated dependencies [5852c0a]
 - Updated dependencies [fc92055]
-  - @ai-sdk/provider-utils@5.0.0-beta.27
+  - @alran/provider-utils@5.0.0-beta.27
 
 ## 2.0.0-beta.28
 
 ### Patch Changes
 
 - Updated dependencies [2e98477]
-  - @ai-sdk/provider-utils@5.0.0-beta.26
+  - @alran/provider-utils@5.0.0-beta.26
 
 ## 2.0.0-beta.27
 
 ### Patch Changes
 
 - Updated dependencies [eea8d98]
-  - @ai-sdk/provider-utils@5.0.0-beta.25
+  - @alran/provider-utils@5.0.0-beta.25
 
 ## 2.0.0-beta.26
 
 ### Patch Changes
 
 - Updated dependencies [f807e45]
-  - @ai-sdk/provider-utils@5.0.0-beta.24
+  - @alran/provider-utils@5.0.0-beta.24
 
 ## 2.0.0-beta.25
 
 ### Patch Changes
 
 - Updated dependencies [350ea38]
-  - @ai-sdk/provider-utils@5.0.0-beta.23
+  - @alran/provider-utils@5.0.0-beta.23
 
 ## 2.0.0-beta.24
 
 ### Patch Changes
 
 - Updated dependencies [083947b]
-  - @ai-sdk/provider-utils@5.0.0-beta.22
+  - @alran/provider-utils@5.0.0-beta.22
 
 ## 2.0.0-beta.23
 
 ### Patch Changes
 
 - Updated dependencies [add1126]
-  - @ai-sdk/provider-utils@5.0.0-beta.21
+  - @alran/provider-utils@5.0.0-beta.21
 
 ## 2.0.0-beta.22
 
@@ -1053,8 +1053,8 @@
 
 - Updated dependencies [b3976a2]
 - Updated dependencies [ff5eba1]
-  - @ai-sdk/provider-utils@5.0.0-beta.20
-  - @ai-sdk/provider@4.0.0-beta.12
+  - @alran/provider-utils@5.0.0-beta.20
+  - @alran/provider@4.0.0-beta.12
 
 ## 2.0.0-beta.20
 
@@ -1065,38 +1065,38 @@
 ### Patch Changes
 
 - Updated dependencies [ef992f8]
-  - @ai-sdk/provider@4.0.0-beta.11
-  - @ai-sdk/provider-utils@5.0.0-beta.19
+  - @alran/provider@4.0.0-beta.11
+  - @alran/provider-utils@5.0.0-beta.19
 
 ## 2.0.0-beta.19
 
 ### Patch Changes
 
 - Updated dependencies [90e2d8a]
-  - @ai-sdk/provider-utils@5.0.0-beta.18
+  - @alran/provider-utils@5.0.0-beta.18
 
 ## 2.0.0-beta.18
 
 ### Patch Changes
 
 - Updated dependencies [3ae1786]
-  - @ai-sdk/provider-utils@5.0.0-beta.17
+  - @alran/provider-utils@5.0.0-beta.17
 
 ## 2.0.0-beta.17
 
 ### Patch Changes
 
 - Updated dependencies [176466a]
-  - @ai-sdk/provider@4.0.0-beta.10
-  - @ai-sdk/provider-utils@5.0.0-beta.16
+  - @alran/provider@4.0.0-beta.10
+  - @alran/provider-utils@5.0.0-beta.16
 
 ## 2.0.0-beta.16
 
 ### Patch Changes
 
 - Updated dependencies [e311194]
-  - @ai-sdk/provider@4.0.0-beta.9
-  - @ai-sdk/provider-utils@5.0.0-beta.15
+  - @alran/provider@4.0.0-beta.9
+  - @alran/provider-utils@5.0.0-beta.15
 
 ## 2.0.0-beta.15
 
@@ -1104,8 +1104,8 @@
 
 - Updated dependencies [34bd95d]
 - Updated dependencies [008271d]
-  - @ai-sdk/provider@4.0.0-beta.8
-  - @ai-sdk/provider-utils@5.0.0-beta.14
+  - @alran/provider@4.0.0-beta.8
+  - @alran/provider-utils@5.0.0-beta.14
 
 ## 2.0.0-beta.14
 
@@ -1113,30 +1113,30 @@
 
 - Updated dependencies [b0c2869]
 - Updated dependencies [7e26e81]
-  - @ai-sdk/provider-utils@5.0.0-beta.13
+  - @alran/provider-utils@5.0.0-beta.13
 
 ## 2.0.0-beta.13
 
 ### Patch Changes
 
 - Updated dependencies [46d1149]
-  - @ai-sdk/provider-utils@5.0.0-beta.12
+  - @alran/provider-utils@5.0.0-beta.12
 
 ## 2.0.0-beta.12
 
 ### Patch Changes
 
 - Updated dependencies [6fd51c0]
-  - @ai-sdk/provider-utils@5.0.0-beta.11
-  - @ai-sdk/provider@4.0.0-beta.7
+  - @alran/provider-utils@5.0.0-beta.11
+  - @alran/provider@4.0.0-beta.7
 
 ## 2.0.0-beta.11
 
 ### Patch Changes
 
 - Updated dependencies [c29a26f]
-  - @ai-sdk/provider-utils@5.0.0-beta.10
-  - @ai-sdk/provider@4.0.0-beta.6
+  - @alran/provider-utils@5.0.0-beta.10
+  - @alran/provider@4.0.0-beta.6
 
 ## 2.0.0-beta.10
 
@@ -1149,7 +1149,7 @@
 ### Patch Changes
 
 - Updated dependencies [2e17091]
-  - @ai-sdk/provider-utils@5.0.0-beta.9
+  - @alran/provider-utils@5.0.0-beta.9
 
 ## 2.0.0-beta.8
 
@@ -1157,61 +1157,61 @@
 
 - Updated dependencies [986c6fd]
 - Updated dependencies [493295c]
-  - @ai-sdk/provider-utils@5.0.0-beta.8
+  - @alran/provider-utils@5.0.0-beta.8
 
 ## 2.0.0-beta.7
 
 ### Patch Changes
 
 - Updated dependencies [1f509d4]
-  - @ai-sdk/provider-utils@5.0.0-beta.7
-  - @ai-sdk/provider@4.0.0-beta.5
+  - @alran/provider-utils@5.0.0-beta.7
+  - @alran/provider@4.0.0-beta.5
 
 ## 2.0.0-beta.6
 
 ### Patch Changes
 
 - Updated dependencies [3887c70]
-  - @ai-sdk/provider-utils@5.0.0-beta.6
-  - @ai-sdk/provider@4.0.0-beta.4
+  - @alran/provider-utils@5.0.0-beta.6
+  - @alran/provider@4.0.0-beta.4
 
 ## 2.0.0-beta.5
 
 ### Patch Changes
 
 - Updated dependencies [776b617]
-  - @ai-sdk/provider-utils@5.0.0-beta.5
-  - @ai-sdk/provider@4.0.0-beta.3
+  - @alran/provider-utils@5.0.0-beta.5
+  - @alran/provider@4.0.0-beta.3
 
 ## 2.0.0-beta.4
 
 ### Patch Changes
 
 - Updated dependencies [61753c3]
-  - @ai-sdk/provider-utils@5.0.0-beta.4
+  - @alran/provider-utils@5.0.0-beta.4
 
 ## 2.0.0-beta.3
 
 ### Patch Changes
 
 - Updated dependencies [f7d4f01]
-  - @ai-sdk/provider-utils@5.0.0-beta.3
-  - @ai-sdk/provider@4.0.0-beta.2
+  - @alran/provider-utils@5.0.0-beta.3
+  - @alran/provider@4.0.0-beta.2
 
 ## 2.0.0-beta.2
 
 ### Patch Changes
 
 - Updated dependencies [5c2a5a2]
-  - @ai-sdk/provider@4.0.0-beta.1
-  - @ai-sdk/provider-utils@5.0.0-beta.2
+  - @alran/provider@4.0.0-beta.1
+  - @alran/provider-utils@5.0.0-beta.2
 
 ## 2.0.0-beta.1
 
 ### Patch Changes
 
 - Updated dependencies [531251e]
-  - @ai-sdk/provider-utils@5.0.0-beta.1
+  - @alran/provider-utils@5.0.0-beta.1
 
 ## 2.0.0-beta.0
 
@@ -1222,36 +1222,36 @@
 ### Patch Changes
 
 - Updated dependencies [8359612]
-  - @ai-sdk/provider@4.0.0-beta.0
-  - @ai-sdk/provider-utils@5.0.0-beta.0
+  - @alran/provider@4.0.0-beta.0
+  - @alran/provider-utils@5.0.0-beta.0
 
 ## 1.0.4
 
 ### Patch Changes
 
 - Updated dependencies [ad4cfc2]
-  - @ai-sdk/provider-utils@4.0.19
+  - @alran/provider-utils@4.0.19
 
 ## 1.0.3
 
 ### Patch Changes
 
 - Updated dependencies [824b295]
-  - @ai-sdk/provider-utils@4.0.18
+  - @alran/provider-utils@4.0.18
 
 ## 1.0.2
 
 ### Patch Changes
 
 - Updated dependencies [08336f1]
-  - @ai-sdk/provider-utils@4.0.17
+  - @alran/provider-utils@4.0.17
 
 ## 1.0.1
 
 ### Patch Changes
 
 - Updated dependencies [58bc42d]
-  - @ai-sdk/provider-utils@4.0.16
+  - @alran/provider-utils@4.0.16
 
 ## 1.0.0
 

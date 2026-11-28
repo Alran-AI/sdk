@@ -3,8 +3,8 @@ import {
   type LanguageModelV4FunctionTool,
   type LanguageModelV4ToolCall,
   type SharedV4ProviderOptions,
-} from '@ai-sdk/provider';
-import { safeParseJSON } from '@ai-sdk/provider-utils';
+} from '@alran/provider';
+import { safeParseJSON } from '@alran/provider-utils';
 
 const parallelToolName = 'parallel';
 const recipientNamePrefix = 'functions.';

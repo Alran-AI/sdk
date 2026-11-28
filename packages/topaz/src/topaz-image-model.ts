@@ -10,7 +10,7 @@ import {
   type ImageModelV4CallOptions,
   type ImageModelV4Result,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   type Resolvable,
   lazySchema,
@@ -30,7 +30,7 @@ import {
   serializeModelOptions,
   WORKFLOW_DESERIALIZE,
   WORKFLOW_SERIALIZE,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import type { TopazConfig } from './topaz-config';
 import { topazFailedResponseHandler } from './topaz-error';

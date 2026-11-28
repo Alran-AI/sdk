@@ -8,10 +8,10 @@ description: Learn how to use MiniMax with AI Gateway and the direct provider.
 The [MiniMax](https://www.minimax.io) provider offers access to the MiniMax-M
 series of language models through the MiniMax API, including models with
 reasoning capabilities, as well as video generation with the MiniMax-H series.
-You can use MiniMax models through [AI Gateway](/providers/ai-sdk-providers/ai-gateway) (recommended) or connect directly with `@ai-sdk/minimax`.
+You can use MiniMax models through [AI Gateway](/providers/ai-sdk-providers/ai-gateway) (recommended) or connect directly with `@alran/minimax`.
 
 ```ts provider="minimax" model="minimax/minimax-m3"
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { text } = await generateText({
@@ -39,11 +39,11 @@ See the [AI Gateway provider documentation](/providers/ai-sdk-providers/ai-gatew
 
 Gateway feature and provider-option support depends on the model and the provider serving the request. See [Gateway provider options](https://vercel.com/docs/ai-gateway/models-and-providers/provider-options).
 
-## Using `@ai-sdk/minimax`
+## Using `@alran/minimax`
 
-For direct access to MiniMax, install `ai` and `@ai-sdk/minimax`:
+For direct access to MiniMax, install `ai` and `@alran/minimax`:
 
-<InstallPackages packages="ai @ai-sdk/minimax" />
+<InstallPackages packages="ai @alran/minimax" />
 
 Set your MiniMax API credential in the `MINIMAX_API_KEY` environment variable:
 
@@ -51,10 +51,10 @@ Set your MiniMax API credential in the `MINIMAX_API_KEY` environment variable:
 export MINIMAX_API_KEY=your_api_key_here
 ```
 
-AI Gateway does not expose every API in `@ai-sdk/minimax`. Use the direct provider for provider-specific APIs or custom connection settings.
+AI Gateway does not expose every API in `@alran/minimax`. Use the direct provider for provider-specific APIs or custom connection settings.
 
 <Note>
-  The following sections document the direct `@ai-sdk/minimax` provider,
+  The following sections document the direct `@alran/minimax` provider,
   including its model factories and settings. Gateway model and feature
   availability can differ.
 </Note>
@@ -63,16 +63,16 @@ API keys can be obtained from the [MiniMax Platform](https://platform.minimax.io
 
 ## Provider Instance
 
-You can import the default provider instance `minimax` from `@ai-sdk/minimax`:
+You can import the default provider instance `minimax` from `@alran/minimax`:
 
 ```ts
-import { minimax } from '@ai-sdk/minimax';
+import { minimax } from '@alran/minimax';
 ```
 
 For custom configuration, you can import `createMiniMax` and create a provider instance with your settings:
 
 ```ts
-import { createMiniMax } from '@ai-sdk/minimax';
+import { createMiniMax } from '@alran/minimax';
 
 const minimax = createMiniMax({
   apiKey: process.env.MINIMAX_API_KEY ?? '',
@@ -122,8 +122,8 @@ You can use the following optional settings to customize the MiniMax provider in
 You can create language models using a provider instance:
 
 ```ts
-import { minimax } from '@ai-sdk/minimax';
-import { generateText } from 'ai';
+import { minimax } from '@alran/minimax';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: minimax('minimax-m3'),
@@ -168,8 +168,8 @@ For MiniMax M3.1 and later model IDs, mark stable text with
 a system message, or on a user message to mark its final content block.
 
 ```ts
-import { minimax, type MiniMaxCacheControlOptions } from '@ai-sdk/minimax';
-import { generateText } from 'ai';
+import { minimax, type MiniMaxCacheControlOptions } from '@alran/minimax';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: minimax('minimax-m3.1-flash'),
@@ -213,8 +213,8 @@ MiniMax M3.1 and later model IDs accept images and videos in user messages with 
 URL. URLs are sent directly to MiniMax.
 
 ```ts
-import { minimax, type MiniMaxVideoPartOptions } from '@ai-sdk/minimax';
-import { generateText } from 'ai';
+import { minimax, type MiniMaxVideoPartOptions } from '@alran/minimax';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: minimax('minimax-m3.1-flash'),
@@ -281,8 +281,8 @@ final response. You control this behavior through provider options. The reasonin
 output is streamed through the standard AI SDK reasoning parts.
 
 ```ts
-import { minimax, type MiniMaxLanguageModelOptions } from '@ai-sdk/minimax';
-import { generateText } from 'ai';
+import { minimax, type MiniMaxLanguageModelOptions } from '@alran/minimax';
+import { generateText } from '@alran/sdk';
 
 const { text, reasoningText } = await generateText({
   model: minimax('minimax-m3'),
@@ -305,8 +305,8 @@ See [AI SDK UI: Chatbot](/docs/ai-sdk-ui/chatbot#reasoning) for more details on 
 MiniMax M3.1 Flash always reasons. Use `effort` to control reasoning depth:
 
 ```ts
-import { minimax, type MiniMaxLanguageModelOptions } from '@ai-sdk/minimax';
-import { generateText } from 'ai';
+import { minimax, type MiniMaxLanguageModelOptions } from '@alran/minimax';
+import { generateText } from '@alran/sdk';
 
 const { text, reasoningText } = await generateText({
   model: minimax('minimax-m3.1-flash'),
@@ -390,8 +390,8 @@ The following optional provider options are available for MiniMax language model
 Use `minimax.image()` or `minimax.imageModel()` with `generateImage`:
 
 ```ts
-import { minimax, type MiniMaxImageModelOptions } from '@ai-sdk/minimax';
-import { generateImage } from 'ai';
+import { minimax, type MiniMaxImageModelOptions } from '@alran/minimax';
+import { generateImage } from '@alran/sdk';
 
 const { image, usage, providerMetadata } = await generateImage({
   model: minimax.image('MiniMax-H3-Image'),
@@ -424,8 +424,8 @@ Pass 1–16 reference images in the prompt. Image masks are not supported.
 
 ```ts
 import { readFile } from 'node:fs/promises';
-import { minimax } from '@ai-sdk/minimax';
-import { generateImage } from 'ai';
+import { minimax } from '@alran/minimax';
+import { generateImage } from '@alran/sdk';
 
 const { image } = await generateImage({
   model: minimax.image('MiniMax-H3-Image'),
@@ -465,8 +465,8 @@ function. MiniMax-H3-Max is the faster variant: it renders at lower resolutions
 and serves every mode except reference-to-video.
 
 ```ts
-import { minimax, type MiniMaxVideoModelOptions } from '@ai-sdk/minimax';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { minimax, type MiniMaxVideoModelOptions } from '@alran/minimax';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { video } = await generateVideo({
   model: minimax.video('MiniMax-H3'),
@@ -523,8 +523,8 @@ ratio follows the input image.
 To let the SDK manage the start/status flow, pass `poll` to `generateVideo`:
 
 ```ts
-import { minimax } from '@ai-sdk/minimax';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { minimax } from '@alran/minimax';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { video } = await generateVideo({
   model: minimax.video('MiniMax-H3'),
@@ -561,11 +561,11 @@ For application-managed callbacks, pass an explicit `webhookUrl` to
 `experimental_startVideo`:
 
 ```ts
-import { minimax } from '@ai-sdk/minimax';
+import { minimax } from '@alran/minimax';
 import {
   experimental_startVideo as startVideo,
   experimental_getVideoStatus as getVideoStatus,
-} from 'ai';
+} from '@alran/sdk';
 
 const model = minimax.video('MiniMax-H3');
 const { operation } = await startVideo({

@@ -1,6 +1,6 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import { Sandbox } from '@vercel/sandbox';
-import { ToolLoopAgent, type InferAgentUIMessage } from 'ai';
+import { ToolLoopAgent, type InferAgentUIMessage } from '@alran/sdk';
 // This sandbox is shared across local demo chats. The API route enforces local
 // development only; deployed use requires authentication and sandbox ownership.
 let globalSandboxName: string | null = null;

@@ -1,4 +1,4 @@
-import type { Experimental_SandboxSession } from '@ai-sdk/provider-utils';
+import type { Experimental_SandboxSession } from '@alran/provider-utils';
 import path from 'node:path';
 import { shellQuote } from './shell-quote';
 import {
@@ -95,7 +95,7 @@ scan() {
  * file tools map them. `writeProtectedPaths` entries are relative to
  * `workDir` and must not contain empty, `.`, or `..` segments.
  *
- * Matching follows `isWriteProtectedPath` from `@ai-sdk/harness/bridge`: a
+ * Matching follows `isWriteProtectedPath` from `@alran/harness/bridge`: a
  * path matches when its canonical location is a protected path, lies inside
  * one, or is a parent of one. Symlinks inside protected directories protect
  * their targets, and while any protected path exists, writes to files with

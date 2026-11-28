@@ -1,9 +1,9 @@
 import {
   bedrockAnthropic,
   createBedrockAnthropic,
-} from '@ai-sdk/amazon-bedrock/anthropic';
-import type { LanguageModelV3, LanguageModelV4 } from '@ai-sdk/provider';
-import { generateText, isStepCount, type APICallError } from 'ai';
+} from '@alran/amazon-bedrock/anthropic';
+import type { LanguageModelV3, LanguageModelV4 } from '@alran/provider';
+import { generateText, isStepCount, type APICallError } from '@alran/sdk';
 import 'dotenv/config';
 import fs from 'fs';
 import { describe, expect, it } from 'vitest';

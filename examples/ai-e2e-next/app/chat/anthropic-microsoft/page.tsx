@@ -8,8 +8,8 @@ import SourcesView from '@/components/sources-view';
 import AnthropicCodeExecutionView from '@/components/tool/anthropic-code-execution-view';
 import AnthropicWebFetchView from '@/components/tool/anthropic-web-fetch-view';
 import AnthropicWebSearchView from '@/components/tool/anthropic-web-search-view';
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 
 export default function TestAnthropicWebFetch() {
   const { error, status, sendMessage, messages, regenerate } =

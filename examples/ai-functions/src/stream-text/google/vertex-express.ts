@@ -1,5 +1,5 @@
-import { createGoogleVertex } from '@ai-sdk/google-vertex';
-import { streamText } from 'ai';
+import { createGoogleVertex } from '@alran/google-vertex';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

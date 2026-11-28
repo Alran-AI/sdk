@@ -6,10 +6,10 @@ description: Learn how to use Together.ai with AI Gateway and the direct provide
 # Together.ai Provider
 
 The [Together.ai](https://together.ai) provider contains support for 200+ open-source models through the [Together.ai API](https://docs.together.ai/reference).
-Start with [AI Gateway](/providers/ai-sdk-providers/ai-gateway) for models in its catalog (recommended), or use `@ai-sdk/togetherai` to connect directly to Together.ai.
+Start with [AI Gateway](/providers/ai-sdk-providers/ai-gateway) for models in its catalog (recommended), or use `@alran/togetherai` to connect directly to Together.ai.
 
 ```ts provider="togetherai" model="deepseek/deepseek-v4-flash-0731"
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { text } = await generateText({
@@ -40,11 +40,11 @@ The example sets `providerOptions.gateway.order` to `['togetherai']`. This sends
 
 The dropdown lists models served by Together.ai through Gateway with a corresponding direct-provider example. Provider availability depends on the model and your team's [Provider Allowlist](https://vercel.com/docs/ai-gateway/models-and-providers/provider-filtering-and-ordering).
 
-## Using `@ai-sdk/togetherai`
+## Using `@alran/togetherai`
 
-For direct access to Together.ai, install `ai` and `@ai-sdk/togetherai`:
+For direct access to Together.ai, install `ai` and `@alran/togetherai`:
 
-<InstallPackages packages="ai @ai-sdk/togetherai" />
+<InstallPackages packages="ai @alran/togetherai" />
 
 Set your Together.ai API credential in the `TOGETHER_API_KEY` environment variable:
 
@@ -52,27 +52,27 @@ Set your Together.ai API credential in the `TOGETHER_API_KEY` environment variab
 export TOGETHER_API_KEY=your_api_key_here
 ```
 
-AI Gateway does not expose every API in `@ai-sdk/togetherai`. Use the direct provider for provider-specific APIs or custom connection settings.
+AI Gateway does not expose every API in `@alran/togetherai`. Use the direct provider for provider-specific APIs or custom connection settings.
 
 <Note>
-  The following sections document the direct `@ai-sdk/togetherai` provider,
+  The following sections document the direct `@alran/togetherai` provider,
   including its model factories and settings. Gateway model and feature
   availability can differ.
 </Note>
 
 ## Provider Instance
 
-You can import the default provider instance `togetherai` from `@ai-sdk/togetherai`:
+You can import the default provider instance `togetherai` from `@alran/togetherai`:
 
 ```ts
-import { togetherai } from '@ai-sdk/togetherai';
+import { togetherai } from '@alran/togetherai';
 ```
 
-If you need a customized setup, you can import `createTogetherAI` from `@ai-sdk/togetherai`
+If you need a customized setup, you can import `createTogetherAI` from `@alran/togetherai`
 and create a provider instance with your settings:
 
 ```ts
-import { createTogetherAI } from '@ai-sdk/togetherai';
+import { createTogetherAI } from '@alran/togetherai';
 
 const togetherai = createTogetherAI({
   apiKey: process.env.TOGETHER_API_KEY ?? '',
@@ -119,8 +119,8 @@ Together.ai exposes the thinking of `deepseek-ai/DeepSeek-R1` in the generated t
 You can use the `extractReasoningMiddleware` to extract this reasoning and expose it as a `reasoning` property on the result:
 
 ```ts
-import { togetherai } from '@ai-sdk/togetherai';
-import { wrapLanguageModel, extractReasoningMiddleware } from 'ai';
+import { togetherai } from '@alran/togetherai';
+import { wrapLanguageModel, extractReasoningMiddleware } from '@alran/sdk';
 
 const enhancedModel = wrapLanguageModel({
   model: togetherai('deepseek-ai/DeepSeek-R1'),
@@ -135,8 +135,8 @@ You can then use that enhanced model in functions like `generateText` and `strea
 You can use Together.ai language models to generate text with the `generateText` function:
 
 ```ts
-import { togetherai } from '@ai-sdk/togetherai';
-import { generateText } from 'ai';
+import { togetherai } from '@alran/togetherai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: togetherai('meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo'),
@@ -179,8 +179,8 @@ You can create Together.ai image models using the `.image()` factory method.
 For more on image generation with the AI SDK see [generateImage()](/docs/reference/ai-sdk-core/generate-image).
 
 ```ts
-import { togetherai } from '@ai-sdk/togetherai';
-import { generateImage } from 'ai';
+import { togetherai } from '@alran/togetherai';
+import { generateImage } from '@alran/sdk';
 
 const { images } = await generateImage({
   model: togetherai.image('black-forest-labs/FLUX.1-dev'),
@@ -194,8 +194,8 @@ You can pass optional provider-specific request parameters using the `providerOp
 import {
   togetherai,
   type TogetherAIImageModelOptions,
-} from '@ai-sdk/togetherai';
-import { generateImage } from 'ai';
+} from '@alran/togetherai';
+import { generateImage } from '@alran/sdk';
 
 const { images } = await generateImage({
   model: togetherai.image('black-forest-labs/FLUX.1-dev'),
@@ -348,8 +348,8 @@ You can create Together.ai embedding models using the `.embeddingModel()` factor
 For more on embedding models with the AI SDK see [embed()](/docs/reference/ai-sdk-core/embed).
 
 ```ts
-import { togetherai } from '@ai-sdk/togetherai';
-import { embed } from 'ai';
+import { togetherai } from '@alran/togetherai';
+import { embed } from '@alran/sdk';
 
 const { embedding } = await embed({
   model: togetherai.embeddingModel('togethercomputer/m2-bert-80M-2k-retrieval'),
@@ -380,8 +380,8 @@ You can create Together.ai reranking models using the `.reranking()` factory met
 For more on reranking with the AI SDK see [rerank()](/docs/reference/ai-sdk-core/rerank).
 
 ```ts
-import { togetherai } from '@ai-sdk/togetherai';
-import { rerank } from 'ai';
+import { togetherai } from '@alran/togetherai';
+import { rerank } from '@alran/sdk';
 
 const documents = [
   'sunny day at the beach',
@@ -409,8 +409,8 @@ Together.ai reranking models support additional provider options for object docu
 import {
   togetherai,
   type TogetherAIRerankingModelOptions,
-} from '@ai-sdk/togetherai';
-import { rerank } from 'ai';
+} from '@alran/togetherai';
+import { rerank } from '@alran/sdk';
 
 const documents = [
   {

@@ -1,5 +1,5 @@
-import { elevenLabs } from '@ai-sdk/elevenlabs';
-import { experimental_streamSpeech as streamSpeech } from 'ai';
+import { elevenLabs } from '@alran/elevenlabs';
+import { experimental_streamSpeech as streamSpeech } from '@alran/sdk';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { run } from '../../lib/run';
 

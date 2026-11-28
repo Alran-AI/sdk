@@ -5,7 +5,7 @@ import {
   getTopLevelMediaType,
   isFullMediaType,
   type ToolResultOutput,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { HarnessCapabilityUnsupportedError } from '../errors/harness-capability-unsupported-error';
 
 export function normalizeHarnessToolModelOutput({

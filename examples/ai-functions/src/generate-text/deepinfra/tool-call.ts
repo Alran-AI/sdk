@@ -1,5 +1,5 @@
-import { deepInfra } from '@ai-sdk/deepinfra';
-import { generateText, tool } from 'ai';
+import { deepInfra } from '@alran/deepinfra';
+import { generateText, tool } from '@alran/sdk';
 import { z } from 'zod';
 import { weatherTool } from '../../tools/weather-tool';
 import { run } from '../../lib/run';

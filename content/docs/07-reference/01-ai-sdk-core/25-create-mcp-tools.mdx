@@ -11,8 +11,8 @@ elsewhere, such as in a browser using
 [`Experimental_WebMCPTransport`](/docs/ai-sdk-core/mcp-tools#webmcp-transport).
 
 ```ts
-import { createMCPTools } from '@ai-sdk/mcp';
-import { convertToModelMessages, streamText } from 'ai';
+import { createMCPTools } from '@alran/mcp';
+import { convertToModelMessages, streamText } from '@alran/sdk';
 
 // In your API route, after applying application-specific request policies:
 const { messages, tools: definitions } = await request.json();

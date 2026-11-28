@@ -10,7 +10,7 @@ import {
   type LanguageModelV4Usage,
   type SharedV4ProviderMetadata,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   createProviderStreamError,
   delay,
@@ -24,7 +24,7 @@ import {
   type Experimental_SandboxSession as SandboxSession,
   type Tool,
   type ToolExecuteFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   convertArrayToReadableStream,
   convertAsyncIterableToArray,
@@ -32,7 +32,7 @@ import {
   convertResponseStreamToArray,
   isNodeVersionAtLeast,
   mockId,
-} from '@ai-sdk/provider-utils/test';
+} from '@alran/provider-utils/test';
 import assert from 'node:assert';
 import {
   afterEach,

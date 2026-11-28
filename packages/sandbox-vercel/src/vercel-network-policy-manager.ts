@@ -2,7 +2,7 @@ import {
   HarnessCapabilityUnsupportedError,
   type HarnessV1NetworkPolicy,
   type HarnessV1RequestTransformation,
-} from '@ai-sdk/harness';
+} from '@alran/harness';
 import type {
   NetworkPolicy,
   NetworkPolicyKeyValueMatcher,

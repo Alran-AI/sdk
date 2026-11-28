@@ -4,8 +4,8 @@ import type { OpenAIProgrammaticToolCallingMessage } from '@/agent/openai/progra
 import { Response } from '@/components/ai-elements/response';
 import ChatInput from '@/components/chat-input';
 import OpenAIProgrammaticToolCallingView from '@/components/tool/openai-programmatic-tool-calling-view';
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 
 export default function ChatOpenAIProgrammaticToolCalling() {
   const { error, status, sendMessage, messages, regenerate } =

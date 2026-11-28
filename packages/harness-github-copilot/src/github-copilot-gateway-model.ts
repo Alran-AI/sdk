@@ -2,8 +2,8 @@ import type {
   HarnessV1,
   HarnessV1Session,
   HarnessV1StreamPart,
-} from '@ai-sdk/harness';
-import type { ToolSet } from '@ai-sdk/provider-utils';
+} from '@alran/harness';
+import type { ToolSet } from '@alran/provider-utils';
 
 /**
  * Fills in the AI Gateway model on `stream-start` parts that do not report a

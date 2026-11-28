@@ -1,6 +1,6 @@
-import type { GoogleLanguageModelOptions } from '@ai-sdk/google';
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { streamText, type ModelMessage } from 'ai';
+import type { GoogleLanguageModelOptions } from '@alran/google';
+import { googleVertex } from '@alran/google-vertex';
+import { streamText, type ModelMessage } from '@alran/sdk';
 import * as readline from 'node:readline/promises';
 import { presentImages } from '../../lib/present-image';
 import { run } from '../../lib/run';

@@ -3,13 +3,13 @@ import {
   Experimental_DecisionUnsupportedQuestionTypeError as DecisionUnsupportedQuestionTypeError,
   type Experimental_DecisionModelV4Question as DecisionQuestion,
   type Experimental_DecisionModelV4CallOptions as DecisionCallOptions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   createIdGenerator,
   withUserAgentSuffix,
   type Context,
   type ProviderOptions,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { prepareDecisionState, type DecisionState } from './decision-state';
 import { resolveDecisionModel } from '../model/resolve-model';
 import { logWarnings } from '../logger/log-warnings';

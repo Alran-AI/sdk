@@ -1,9 +1,9 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import {
   experimental_streamLanguageModelCall as streamLanguageModelCall,
   type LanguageModelStreamPart,
   type AsyncIterableStream,
-} from 'ai';
+} from '@alran/sdk';
 import { run } from '../lib/run';
 
 run(async () => {

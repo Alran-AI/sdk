@@ -1,5 +1,5 @@
-import { blackForestLabs } from '@ai-sdk/black-forest-labs';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { blackForestLabs } from '@alran/black-forest-labs';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 import fs from 'node:fs';
 import { presentVideos } from '../../lib/present-video';
 import { run } from '../../lib/run';

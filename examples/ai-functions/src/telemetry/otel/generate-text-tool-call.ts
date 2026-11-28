@@ -1,6 +1,6 @@
-import { openai } from '@ai-sdk/openai';
-import { OpenTelemetry } from '@ai-sdk/otel';
-import { generateText, registerTelemetry, tool } from 'ai';
+import { openai } from '@alran/openai';
+import { OpenTelemetry } from '@alran/otel';
+import { generateText, registerTelemetry, tool } from '@alran/sdk';
 import { z } from 'zod';
 import { weatherTool } from '../../tools/weather-tool';
 

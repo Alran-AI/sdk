@@ -3,13 +3,13 @@ import type {
   LanguageModelV4StreamResult,
   LanguageModelV4Usage,
   SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   safeParseJSON,
   type FlexibleSchema,
   type InferSchema,
   type ProviderOptions,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   InvalidToolInputError,
   NoSuchToolError,
@@ -20,7 +20,7 @@ import {
   type Prompt,
   type RequestOptions,
   type ToolChoice,
-} from 'ai';
+} from '@alran/sdk';
 import {
   asLanguageModelUsage,
   convertToLanguageModelPrompt,
@@ -29,7 +29,7 @@ import {
   prepareToolChoice,
   prepareTools,
   standardizePrompt,
-} from 'ai/internal';
+} from '@alran/sdk/internal';
 import type { ReactNode } from 'react';
 import { createStreamableUI } from '../streamable-ui/create-streamable-ui';
 import { createResolvablePromise } from '../util/create-resolvable-promise';

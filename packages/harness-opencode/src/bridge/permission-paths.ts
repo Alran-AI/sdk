@@ -1,4 +1,4 @@
-import { isWriteProtectedPath } from '@ai-sdk/harness/bridge';
+import { isWriteProtectedPath } from '@alran/harness/bridge';
 import { lstat, realpath } from 'node:fs/promises';
 import path from 'node:path';
 

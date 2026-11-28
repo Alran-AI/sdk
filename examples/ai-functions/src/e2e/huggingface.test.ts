@@ -1,5 +1,5 @@
-import { huggingFace } from '@ai-sdk/huggingface';
-import { generateText, streamText, Output } from 'ai';
+import { huggingFace } from '@alran/huggingface';
+import { generateText, streamText, Output } from '@alran/sdk';
 import { describe, it, expect } from 'vitest';
 import { z } from 'zod/v4';
 import 'dotenv/config';

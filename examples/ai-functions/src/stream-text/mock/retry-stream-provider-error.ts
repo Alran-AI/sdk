@@ -1,6 +1,9 @@
-import { StreamProviderError, streamText } from 'ai';
-import type { LanguageModelV4StreamPart } from '@ai-sdk/provider';
-import { convertArrayToReadableStream, MockLanguageModelV4 } from 'ai/test';
+import { StreamProviderError, streamText } from '@alran/sdk';
+import type { LanguageModelV4StreamPart } from '@alran/provider';
+import {
+  convertArrayToReadableStream,
+  MockLanguageModelV4,
+} from '@alran/sdk/test';
 import { run } from '../../lib/run';
 
 let modelCallCount = 0;

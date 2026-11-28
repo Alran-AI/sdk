@@ -1,5 +1,5 @@
-import { xai } from '@ai-sdk/xai';
-import { generateText, Output } from 'ai';
+import { xai } from '@alran/xai';
+import { generateText, Output } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

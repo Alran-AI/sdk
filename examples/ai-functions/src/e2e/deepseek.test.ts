@@ -1,7 +1,7 @@
 import 'dotenv/config';
 import { expect } from 'vitest';
-import { deepSeek as provider, type DeepSeekErrorData } from '@ai-sdk/deepseek';
-import type { APICallError } from 'ai';
+import { deepSeek as provider, type DeepSeekErrorData } from '@alran/deepseek';
+import type { APICallError } from '@alran/sdk';
 import {
   createFeatureTestSuite,
   createLanguageModelWithCapabilities,

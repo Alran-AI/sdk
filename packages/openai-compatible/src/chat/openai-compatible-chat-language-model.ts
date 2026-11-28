@@ -14,7 +14,7 @@ import {
   type SharedV4ProviderMetadata,
   type SharedV4ProviderOptions,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   type Resolvable,
   resolve,
@@ -38,7 +38,7 @@ import {
   type FetchFunction,
   type ParseResult,
   type ResponseHandler,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import {
   resolveProviderOptionsKey,

@@ -1,4 +1,4 @@
-# @ai-sdk/tool-bash
+# @alran/tool-bash
 
 ## 1.0.38
 

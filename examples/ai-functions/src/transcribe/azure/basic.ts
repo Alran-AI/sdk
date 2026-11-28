@@ -1,5 +1,5 @@
-import { azure } from '@ai-sdk/azure';
-import { transcribe } from 'ai';
+import { azure } from '@alran/azure';
+import { transcribe } from '@alran/sdk';
 import { readFile } from 'fs/promises';
 import { run } from '../../lib/run';
 

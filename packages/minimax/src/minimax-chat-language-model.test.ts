@@ -3,13 +3,13 @@ import type {
   LanguageModelV4FilePart,
   LanguageModelV4Prompt,
   SharedV4Warning,
-} from '@ai-sdk/provider';
-import { convertReadableStreamToArray } from '@ai-sdk/provider-utils/test';
+} from '@alran/provider';
+import { convertReadableStreamToArray } from '@alran/provider-utils/test';
 import {
   WORKFLOW_DESERIALIZE,
   WORKFLOW_SERIALIZE,
-} from '@ai-sdk/provider-utils';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+} from '@alran/provider-utils';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { beforeEach, describe, expect, it } from 'vitest';
 import {
   minimaxLanguageModelOptions,

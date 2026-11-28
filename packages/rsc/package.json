@@ -1,5 +1,5 @@
 {
-  "name": "@ai-sdk/rsc",
+  "name": "@alran/rsc",
   "version": "3.0.184",
   "type": "module",
   "license": "Apache-2.0",
@@ -43,9 +43,9 @@
     "README.md"
   ],
   "dependencies": {
-    "@ai-sdk/provider": "workspace:*",
-    "@ai-sdk/provider-utils": "workspace:*",
-    "ai": "workspace:*",
+    "@alran/provider": "workspace:*",
+    "@alran/provider-utils": "workspace:*",
+    "@alran/sdk": "workspace:*",
     "jsondiffpatch": "0.7.6"
   },
   "devDependencies": {
@@ -83,14 +83,14 @@
     "access": "public",
     "provenance": true
   },
-  "homepage": "https://ai-sdk.dev/docs",
+  "homepage": "https://github.com/Alran-AI/sdk#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/vercel/ai",
+    "url": "https://github.com/Alran-AI/sdk.git",
     "directory": "packages/rsc"
   },
   "bugs": {
-    "url": "https://github.com/vercel/ai/issues"
+    "url": "https://github.com/Alran-AI/sdk/issues"
   },
   "keywords": [
     "ai",

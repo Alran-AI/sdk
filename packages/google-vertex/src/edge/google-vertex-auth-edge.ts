@@ -3,7 +3,7 @@ import {
   loadSetting,
   withUserAgentSuffix,
   getRuntimeEnvironmentUserAgent,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { VERSION } from '../version';
 
 export interface GoogleCredentials {

@@ -4,14 +4,14 @@ import type {
   LanguageModelV4ToolCall,
   LanguageModelV4ToolResultPart,
   SharedV4ProviderOptions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   asSchema,
   getErrorMessage,
   safeParseJSON,
   withUserAgentSuffix,
   type Context,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   filterActiveTools,
   InvalidToolInputError,
@@ -29,14 +29,14 @@ import {
   type ToolChoice,
   type ToolOrder,
   type ToolSet,
-} from 'ai';
+} from '@alran/sdk';
 import {
   createRestrictedTelemetryDispatcher,
   createToolSearchState,
   filterIncludedContext,
   mergeObjects,
   parseToolCall,
-} from 'ai/internal';
+} from '@alran/sdk/internal';
 import { buildModelStepResult } from './build-model-step-result.js';
 import { doGenerateStep } from './do-generate-step.js';
 import { doStreamStep } from './do-stream-step.js';

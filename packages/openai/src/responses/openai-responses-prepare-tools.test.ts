@@ -1,7 +1,7 @@
 import {
   NoSuchProviderReferenceError,
   type LanguageModelV4FunctionTool,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import { openai } from '../openai-provider';
 import { imageGeneration } from '../tool/image-generation';
 import {
@@ -9,7 +9,7 @@ import {
   prepareResponsesTools,
 } from './openai-responses-prepare-tools';
 import { describe, it, expect } from 'vitest';
-import { redactTelemetryValue } from '@ai-sdk/provider-utils';
+import { redactTelemetryValue } from '@alran/provider-utils';
 import { withOpenAIResponseRedaction } from '../redact-openai-tool-credentials';
 
 describe('prepareResponsesTools', () => {

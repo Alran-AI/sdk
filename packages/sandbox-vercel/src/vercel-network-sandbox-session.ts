@@ -4,8 +4,8 @@ import {
   type HarnessV1NetworkSandboxSession,
   type HarnessV1PortEndpoint,
   type HarnessV1RequestTransformation,
-} from '@ai-sdk/harness';
-import type { Experimental_SandboxSession as SandboxSession } from '@ai-sdk/provider-utils';
+} from '@alran/harness';
+import type { Experimental_SandboxSession as SandboxSession } from '@alran/provider-utils';
 import type { Sandbox } from '@vercel/sandbox';
 import { VercelNetworkPolicyManager } from './vercel-network-policy-manager';
 import { VercelSandboxSession } from './vercel-sandbox-session';

@@ -7,7 +7,7 @@ be divided into time slices or semantic agent steps.
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/workflow-harness workflow @ai-sdk/harness @ai-sdk/harness-claude-code @ai-sdk/sandbox-vercel zod
+npm i ai @alran/workflow-harness workflow @alran/harness @alran/harness-claude-code @alran/sandbox-vercel zod
 ```
 
 ## Usage
@@ -16,20 +16,20 @@ npm i ai @ai-sdk/workflow-harness workflow @ai-sdk/harness @ai-sdk/harness-claud
 import {
   runHarnessAgentStep,
   type HarnessWorkflowState,
-} from '@ai-sdk/workflow-harness';
+} from '@alran/workflow-harness';
 
 export async function agentStep(
   state: HarnessWorkflowState,
 ): Promise<HarnessWorkflowState> {
   'use step';
 
-  const { HarnessAgent } = await import('@ai-sdk/harness/agent');
-  const { claudeCode } = await import('@ai-sdk/harness-claude-code');
-  const { isStepCount } = await import('ai');
+  const { HarnessAgent } = await import('@alran/harness/agent');
+  const { claudeCode } = await import('@alran/harness-claude-code');
+  const { isStepCount } = await import('@alran/sdk');
   const {
     createVercelNetworkSandboxSession,
     resumeVercelNetworkSandboxSession,
-  } = await import('@ai-sdk/sandbox-vercel');
+  } = await import('@alran/sandbox-vercel');
   const steppedAgent = new HarnessAgent({
     harness: claudeCode,
     stopWhen: isStepCount(1),

@@ -3,8 +3,8 @@
 import type { OpenAIAdditionalToolsMessage } from '@/agent/openai/additional-tools-agent';
 import { Response } from '@/components/ai-elements/response';
 import ChatInput from '@/components/chat-input';
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 
 export default function OpenAIAdditionalTools() {
   const { messages, sendMessage, status, error, regenerate } =

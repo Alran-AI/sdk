@@ -1,6 +1,6 @@
-import type { LanguageModelV4GenerateResult } from '@ai-sdk/provider';
-import { tool, type Tool } from '@ai-sdk/provider-utils';
-import { convertArrayToReadableStream } from '@ai-sdk/provider-utils/test';
+import type { LanguageModelV4GenerateResult } from '@alran/provider';
+import { tool, type Tool } from '@alran/provider-utils';
+import { convertArrayToReadableStream } from '@alran/provider-utils/test';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { z } from 'zod/v4';
 import { ToolLoopAgent } from './tool-loop-agent';

@@ -1,14 +1,14 @@
-import { OpenAICompatibleChatLanguageModel } from '@ai-sdk/openai-compatible';
+import { OpenAICompatibleChatLanguageModel } from '@alran/openai-compatible';
 import {
   LoadAPIKeyError,
   NoSuchModelError,
   type Experimental_VideoModelV4 as VideoModelV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   WORKFLOW_DESERIALIZE,
   WORKFLOW_SERIALIZE,
-} from '@ai-sdk/provider-utils';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+} from '@alran/provider-utils';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { TencentChatLanguageModel } from './tencent-chat-language-model';
 import { createTencent } from './tencent-provider';

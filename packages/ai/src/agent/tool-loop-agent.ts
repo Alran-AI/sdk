@@ -5,7 +5,7 @@ import {
   type Experimental_SandboxSession as SandboxSession,
   type ModelMessage,
   type ToolSet,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { generateText } from '../generate-text/generate-text';
 import type {
   GenerateTextOnStartCallback,

@@ -8,8 +8,8 @@ description: API Reference for transcribe.
 Generates a transcript from an audio file.
 
 ```ts
-import { transcribe } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { transcribe } from '@alran/sdk';
+import { openai } from '@alran/openai';
 import { readFile } from 'fs/promises';
 
 const { text: transcript } = await transcribe({
@@ -22,7 +22,7 @@ console.log(transcript);
 
 ## Import
 
-<Snippet text={`import { transcribe } from "ai"`} prompt={false} />
+<Snippet text={`import { transcribe } from "@alran/sdk"`} prompt={false} />
 
 ## API Signature
 

@@ -32,7 +32,7 @@ import {
   customProvider,
   defaultSettingsMiddleware,
   wrapLanguageModel,
-} from 'ai';
+} from '@alran/sdk';
 
 // custom provider with different provider options:
 export const openai = customProvider({
@@ -73,7 +73,7 @@ export const openai = customProvider({
 You can also provide model name aliases, so you can update the model version in one place in the future:
 
 ```ts
-import { customProvider, gateway } from 'ai';
+import { customProvider, gateway } from '@alran/sdk';
 
 // custom provider with alias names:
 export const anthropic = customProvider({
@@ -96,7 +96,7 @@ import {
   defaultSettingsMiddleware,
   wrapLanguageModel,
   gateway,
-} from 'ai';
+} from '@alran/sdk';
 
 export const myProvider = customProvider({
   languageModels: {
@@ -139,9 +139,9 @@ export const myProvider = customProvider({
 You can attach a provider's `files` or `skills` interface to your custom provider. This allows you to use `uploadFile` and `uploadSkill` through the same provider abstraction.
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
-import { openai } from '@ai-sdk/openai';
-import { customProvider, uploadFile, uploadSkill } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { openai } from '@alran/openai';
+import { customProvider, uploadFile, uploadSkill } from '@alran/sdk';
 
 // custom provider with files interface:
 const myOpenAI = customProvider({
@@ -181,9 +181,9 @@ You can create a [provider registry](/docs/reference/ai-sdk-core/provider-regist
 ### Setup
 
 ```ts filename={"registry.ts"}
-import { anthropic } from '@ai-sdk/anthropic';
-import { openai } from '@ai-sdk/openai';
-import { createProviderRegistry, gateway } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { openai } from '@alran/openai';
+import { createProviderRegistry, gateway } from '@alran/sdk';
 
 export const registry = createProviderRegistry({
   // register provider with prefix and default setup using gateway:
@@ -200,9 +200,9 @@ export const registry = createProviderRegistry({
 By default, the registry uses `:` as the separator between provider and model IDs. You can customize this separator:
 
 ```ts filename={"registry.ts"}
-import { anthropic } from '@ai-sdk/anthropic';
-import { openai } from '@ai-sdk/openai';
-import { createProviderRegistry, gateway } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { openai } from '@alran/openai';
+import { createProviderRegistry, gateway } from '@alran/sdk';
 
 export const customSeparatorRegistry = createProviderRegistry(
   {
@@ -220,7 +220,7 @@ You can access language models by using the `languageModel` method on the regist
 The provider id will become the prefix of the model id: `providerId:modelId`.
 
 ```ts highlight={"5"}
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 import { registry } from './registry';
 
 const { text } = await generateText({
@@ -237,7 +237,7 @@ You can access text embedding models by using the `.embeddingModel` method on th
 The provider id will become the prefix of the model id: `providerId:modelId`.
 
 ```ts highlight={"5"}
-import { embed } from 'ai';
+import { embed } from '@alran/sdk';
 import { registry } from './registry';
 
 const { embedding } = await embed({
@@ -252,7 +252,7 @@ You can access image models by using the `imageModel` method on the registry.
 The provider id will become the prefix of the model id: `providerId:modelId`.
 
 ```ts highlight={"5"}
-import { generateImage } from 'ai';
+import { generateImage } from '@alran/sdk';
 import { registry } from './registry';
 
 const { image } = await generateImage({
@@ -267,9 +267,9 @@ You can access video models by using the `videoModel` method on the registry.
 The provider id will become the prefix of the model id: `providerId:modelId`.
 
 ```ts highlight={"8"}
-import { experimental_generateVideo } from 'ai';
-import { fal } from '@ai-sdk/fal';
-import { createProviderRegistry } from 'ai';
+import { experimental_generateVideo } from '@alran/sdk';
+import { fal } from '@alran/fal';
+import { createProviderRegistry } from '@alran/sdk';
 
 const registry = createProviderRegistry({ fal });
 
@@ -285,13 +285,13 @@ You can access a provider's files interface by calling `registry.files(providerI
 This is useful when you want to upload files through a provider in the registry before referencing them in model requests.
 
 ```ts highlight={"12,17"}
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import {
   createProviderRegistry,
   customProvider,
   generateText,
   uploadFile,
-} from 'ai';
+} from '@alran/sdk';
 
 const registry = createProviderRegistry({
   openai: customProvider({
@@ -325,8 +325,8 @@ const { text } = await generateText({
 You can access a provider's skills interface by calling `registry.skills(providerId)`.
 
 ```ts highlight={"7,12"}
-import { anthropic } from '@ai-sdk/anthropic';
-import { createProviderRegistry, customProvider, uploadSkill } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { createProviderRegistry, customProvider, uploadSkill } from '@alran/sdk';
 
 const registry = createProviderRegistry({
   anthropic: customProvider({
@@ -360,17 +360,17 @@ Here is an example that implements the following concepts:
 - define a custom separator for the provider registry (here: `>`)
 
 ```ts
-import { anthropic, AnthropicLanguageModelOptions } from '@ai-sdk/anthropic';
-import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
-import { xai } from '@ai-sdk/xai';
-import { groq } from '@ai-sdk/groq';
+import { anthropic, AnthropicLanguageModelOptions } from '@alran/anthropic';
+import { createOpenAICompatible } from '@alran/openai-compatible';
+import { xai } from '@alran/xai';
+import { groq } from '@alran/groq';
 import {
   createProviderRegistry,
   customProvider,
   defaultSettingsMiddleware,
   gateway,
   wrapLanguageModel,
-} from 'ai';
+} from '@alran/sdk';
 
 export const registry = createProviderRegistry(
   {
@@ -436,7 +436,7 @@ const model = registry.languageModel('anthropic > reasoning');
 The AI SDK 5 includes a global provider feature that allows you to specify a model using just a plain model ID string:
 
 ```ts
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const result = await streamText({
@@ -452,14 +452,14 @@ By default, the global provider is set to the Vercel AI Gateway.
 You can set your own preferred global provider:
 
 ```ts filename="setup.ts"
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 
 // Initialize once during startup:
 globalThis.AI_SDK_DEFAULT_PROVIDER = openai;
 ```
 
 ```ts filename="app.ts"
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 
 const result = await streamText({
   model: 'gpt-6-astra', // Uses OpenAI provider without prefix

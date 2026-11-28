@@ -2,7 +2,7 @@ import {
   InvalidArgumentError,
   UnsupportedFunctionalityError,
   type Experimental_DecisionModelV4State as DecisionModelV4State,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import { describe, expect, it } from 'vitest';
 import { convertToPerplexityDecisionState } from './convert-to-perplexity-decision-state';
 

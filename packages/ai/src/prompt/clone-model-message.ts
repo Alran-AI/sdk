@@ -2,7 +2,7 @@ import {
   isArrayBuffer,
   isUint8Array,
   type ModelMessage,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 
 /**
  * Clone model messages while preserving URL instances. Node's structuredClone

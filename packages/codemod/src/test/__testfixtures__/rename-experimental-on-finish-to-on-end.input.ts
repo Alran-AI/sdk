@@ -1,4 +1,4 @@
-import { embed } from 'ai';
+import { embed } from '@alran/sdk';
 
 declare const model: any;
 declare const value: string;

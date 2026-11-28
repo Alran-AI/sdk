@@ -1,13 +1,13 @@
-import { openai } from '@ai-sdk/openai';
-import { google } from '@ai-sdk/google';
-import { xai } from '@ai-sdk/xai';
+import { openai } from '@alran/openai';
+import { google } from '@alran/google';
+import { xai } from '@alran/xai';
 import {
   experimental_getRealtimeToolDefinitions as getRealtimeToolDefinitions,
   gateway,
   type Experimental_RealtimeFactory as RealtimeFactory,
   type Experimental_RealtimeSessionConfig as RealtimeSessionConfig,
   tool,
-} from 'ai';
+} from '@alran/sdk';
 import { z } from 'zod';
 
 const getWeatherInputSchema = z.object({

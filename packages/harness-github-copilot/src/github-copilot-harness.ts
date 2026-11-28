@@ -7,18 +7,18 @@ import {
   type HarnessV1PortEndpoint,
   type HarnessV1RequestTransformation,
   type HarnessV1MintBridgeTokenCallback,
-} from '@ai-sdk/harness';
+} from '@alran/harness';
 import {
   createCredentialRequestTransformation,
   isSandboxCredentialPlaceholder,
   type SandboxChannelReconnectOptions,
-} from '@ai-sdk/harness/utils';
+} from '@alran/harness/utils';
 import {
   createACP,
   type ACPAuthenticationMode,
   type ACPResolveHostToolCall,
-} from '@ai-sdk/harness-acp';
-import { tool } from '@ai-sdk/provider-utils';
+} from '@alran/harness-acp';
+import { tool } from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import {
   normalizeGitHubHost,

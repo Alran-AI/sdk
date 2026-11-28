@@ -6,7 +6,7 @@
  * decides, `generateText` either runs `tool.execute` or returns an
  * execution-denied result.
  */
-import { jsonSchema, type ModelMessage } from '@ai-sdk/provider-utils';
+import { jsonSchema, type ModelMessage } from '@alran/provider-utils';
 import {
   generateText,
   isStepCount,
@@ -14,12 +14,12 @@ import {
   tool,
   ToolLoopAgent,
   type ToolApprovalConfiguration,
-} from 'ai';
+} from '@alran/sdk';
 import {
   convertArrayToReadableStream,
   MockLanguageModelV3,
   MockLanguageModelV4,
-} from 'ai/test';
+} from '@alran/sdk/test';
 import { describe, expect, it, vi } from 'vitest';
 import type { PolicyClient } from '../policy-client';
 import { type DefaultOpaInput, opaPolicy } from './opa-policy';

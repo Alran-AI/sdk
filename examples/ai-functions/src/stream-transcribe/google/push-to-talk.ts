@@ -1,9 +1,9 @@
-import { google } from '@ai-sdk/google';
-import { xai } from '@ai-sdk/xai';
+import { google } from '@alran/google';
+import { xai } from '@alran/xai';
 import {
   experimental_streamTranscribe as streamTranscribe,
   generateSpeech,
-} from 'ai';
+} from '@alran/sdk';
 import { setTimeout as delay } from 'node:timers/promises';
 import { run } from '../../lib/run';
 

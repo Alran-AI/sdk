@@ -4,7 +4,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { CohereLanguageModelChatOptions } from './cohere-chat-language-model-options';
 import type { CohereEmbeddingModelOptions } from './cohere-embedding-model-options';
 import type { CohereRerankingModelOptions } from './reranking/cohere-reranking-model-options';

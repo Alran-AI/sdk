@@ -1,5 +1,5 @@
 {
-  "name": "@ai-sdk/code-mode",
+  "name": "@alran/code-mode",
   "version": "1.0.141",
   "description": "QuickJS-backed code mode tool for AI SDK",
   "keywords": [
@@ -46,13 +46,13 @@
     "test:e2e": "vitest --config vitest.e2e.config.ts --run"
   },
   "peerDependencies": {
-    "ai": "workspace:*"
+    "@alran/sdk": "workspace:*"
   },
   "devDependencies": {
     "@types/node": "22.19.19",
     "@vercel/ai-tsconfig": "workspace:*",
     "@vercel/ai-tsdown-config": "workspace:*",
-    "ai": "workspace:*",
+    "@alran/sdk": "workspace:*",
     "tsdown": "^0.23.0",
     "typescript": "6.0.3",
     "zod": "4.6.7"
@@ -64,14 +64,14 @@
     "access": "public",
     "provenance": true
   },
-  "homepage": "https://ai-sdk.dev/docs",
+  "homepage": "https://github.com/Alran-AI/sdk#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/vercel/ai",
+    "url": "https://github.com/Alran-AI/sdk.git",
     "directory": "packages/code-mode"
   },
   "bugs": {
-    "url": "https://github.com/vercel/ai/issues"
+    "url": "https://github.com/Alran-AI/sdk/issues"
   },
   "dependencies": {
     "run": "^2.1.8"

@@ -1,11 +1,11 @@
 ---
 title: MCP Apps
-description: API reference for MCP Apps helpers in @ai-sdk/mcp.
+description: API reference for MCP Apps helpers in @alran/mcp.
 ---
 
 # MCP Apps
 
-The MCP Apps helpers in `@ai-sdk/mcp` help an MCP host advertise UI support, keep model-visible and app-visible tools separate, and read `ui://` HTML resources for rendering.
+The MCP Apps helpers in `@alran/mcp` help an MCP host advertise UI support, keep model-visible and app-visible tools separate, and read `ui://` HTML resources for rendering.
 
 ## Import
 
@@ -15,7 +15,7 @@ The MCP Apps helpers in `@ai-sdk/mcp` help an MCP host advertise UI support, kee
   mcpAppClientCapabilities,
   readMCPAppResource,
   splitMCPAppTools,
-} from "@ai-sdk/mcp"`}
+} from "@alran/mcp"`}
   prompt={false}
 />
 
@@ -32,7 +32,7 @@ const MCP_APP_MIME_TYPE = 'text/html;profile=mcp-app';
 Client capabilities to pass to [`createMCPClient`](/docs/reference/ai-sdk-core/create-mcp-client) when your host supports MCP Apps.
 
 ```ts
-import { createMCPClient, mcpAppClientCapabilities } from '@ai-sdk/mcp';
+import { createMCPClient, mcpAppClientCapabilities } from '@alran/mcp';
 
 const client = await createMCPClient({
   transport: {

@@ -1,5 +1,5 @@
-import { cohere } from '@ai-sdk/cohere';
-import { isStepCount, streamText, tool, type ModelMessage } from 'ai';
+import { cohere } from '@alran/cohere';
+import { isStepCount, streamText, tool, type ModelMessage } from '@alran/sdk';
 import * as readline from 'node:readline/promises';
 import { z } from 'zod';
 import { run } from '../../lib/run';

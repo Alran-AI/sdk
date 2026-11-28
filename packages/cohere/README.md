@@ -7,7 +7,7 @@ The **[Cohere provider](https://ai-sdk.dev/providers/ai-sdk-providers/cohere)** 
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/cohere
+npm i ai @alran/cohere
 ```
 
 ## Skill for Coding Agents
@@ -21,8 +21,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { cohere } from '@ai-sdk/cohere';
-import { generateText } from 'ai';
+import { cohere } from '@alran/cohere';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: cohere('command-a-03-2025'),

@@ -1,13 +1,13 @@
-import type { LanguageModelV4ToolResultOutput } from '@ai-sdk/provider';
-import type { Tool } from '@ai-sdk/provider-utils';
-import type { ModelMessage } from 'ai';
+import type { LanguageModelV4ToolResultOutput } from '@alran/provider';
+import type { Tool } from '@alran/provider-utils';
+import type { ModelMessage } from '@alran/sdk';
 import {
   createDefaultDownloadFunction,
   createToolModelOutput,
   downloadAssets,
   mapToolResultOutput,
   type DownloadFunction,
-} from 'ai/internal';
+} from '@alran/sdk/internal';
 
 /**
  * Converts a single tool result into a provider-level
@@ -18,7 +18,7 @@ import {
  * `LanguageModelV4` prompt incrementally — appending one tool result at a time
  * — instead of building AI-level `ModelMessage`s and converting the whole
  * prompt once via `convertToLanguageModelPrompt`. This helper performs the
- * equivalent per-result conversion using the shared `ai/internal` primitives:
+ * equivalent per-result conversion using the shared `@alran/sdk/internal` primitives:
  *
  *   1. `createToolModelOutput` — applies `tool.toModelOutput` (or the
  *      text/json/error fallback).

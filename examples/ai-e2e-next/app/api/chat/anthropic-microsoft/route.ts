@@ -1,4 +1,4 @@
-import { createAgentUIStreamResponse } from 'ai';
+import { createAgentUIStreamResponse } from '@alran/sdk';
 import { createAnthropicMicrosoftAgent } from '@/agent/anthropic/microsoft-agent';
 
 export async function POST(req: Request) {

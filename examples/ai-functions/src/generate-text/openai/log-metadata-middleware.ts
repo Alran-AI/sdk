@@ -1,9 +1,9 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import {
   generateText,
   wrapLanguageModel,
   type LanguageModelMiddleware,
-} from 'ai';
+} from '@alran/sdk';
 import { run } from '../../lib/run';
 
 const logProviderMetadataMiddleware: LanguageModelMiddleware = {

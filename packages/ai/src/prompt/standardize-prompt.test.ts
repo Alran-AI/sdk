@@ -1,4 +1,4 @@
-import { InvalidPromptError } from '@ai-sdk/provider';
+import { InvalidPromptError } from '@alran/provider';
 import { standardizePrompt } from './standardize-prompt';
 import { describe, it, expect } from 'vitest';
 

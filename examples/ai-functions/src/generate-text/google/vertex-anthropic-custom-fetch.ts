@@ -1,5 +1,5 @@
-import { createVertexAnthropic } from '@ai-sdk/google-vertex/anthropic';
-import { generateText } from 'ai';
+import { createVertexAnthropic } from '@alran/google-vertex/anthropic';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 const vertexAnthropic = createVertexAnthropic({

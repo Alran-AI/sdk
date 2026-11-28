@@ -1,5 +1,5 @@
-import { byteDance } from '@ai-sdk/bytedance';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { byteDance } from '@alran/bytedance';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 import { presentVideos } from '../../lib/present-video';
 import { run } from '../../lib/run';
 import { withSpinner } from '../../lib/spinner';

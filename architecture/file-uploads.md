@@ -99,10 +99,10 @@ const provider = {
 
 ### 3. Handle provider references in message conversion
 
-In the message conversion code (e.g. `convert-to-myprovider-messages.ts`), check for provider references in file parts and resolve them using `resolveProviderReference` from `@ai-sdk/provider-utils`:
+In the message conversion code (e.g. `convert-to-myprovider-messages.ts`), check for provider references in file parts and resolve them using `resolveProviderReference` from `@alran/provider-utils`:
 
 ```ts
-import { isProviderReference, resolveProviderReference } from '@ai-sdk/provider-utils';
+import { isProviderReference, resolveProviderReference } from '@alran/provider-utils';
 
 // Inside the file part handling:
 case 'file': {
@@ -126,7 +126,7 @@ case 'file': {
 Providers that don't support file uploads should add a guard at the top of their `case 'file':` block to throw `UnsupportedFunctionalityError` when a provider reference is encountered:
 
 ```ts
-import { isProviderReference } from '@ai-sdk/provider-utils';
+import { isProviderReference } from '@alran/provider-utils';
 
 case 'file': {
   if (isProviderReference(part.data)) {

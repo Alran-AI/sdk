@@ -3,9 +3,9 @@ import {
   LoadAPIKeyError,
   NoSuchModelError,
   type ImageModelV4CallOptions,
-} from '@ai-sdk/provider';
-import { convertUint8ArrayToBase64 } from '@ai-sdk/provider-utils';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+} from '@alran/provider';
+import { convertUint8ArrayToBase64 } from '@alran/provider-utils';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import {
   animateSvgResponseFixture,

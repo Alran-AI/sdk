@@ -21,7 +21,7 @@ You can then configure the ACP harness adapter with a few lines of code.
 
 ## Setup
 
-<InstallPackages packages="@ai-sdk/harness @ai-sdk/harness-acp @ai-sdk/sandbox-vercel" />
+<InstallPackages packages="@alran/harness @alran/harness-acp @alran/sandbox-vercel" />
 
 ## Basic Usage
 
@@ -30,8 +30,8 @@ Define an ACP harness profile, such as one of the
 pass it to `HarnessAgent`:
 
 ```ts
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { createVercelNetworkSandboxSession } from '@ai-sdk/sandbox-vercel';
+import { HarnessAgent } from '@alran/harness/agent';
+import { createVercelNetworkSandboxSession } from '@alran/sandbox-vercel';
 import { codexACPHarness } from './codex-acp-harness';
 
 const agent = new HarnessAgent({
@@ -233,7 +233,7 @@ when the locked installation needs workspace-level pnpm configuration, such as
 an exact-version `allowBuilds` policy for a required dependency build script.
 
 The locked `package.json` must also declare every dependency of the
-`@ai-sdk/harness-acp` bridge manifest (`dist/bridge/package.json`) at the same
+`@alran/harness-acp` bridge manifest (`dist/bridge/package.json`) at the same
 versions.
 
 The manifest, lockfile, and optional workspace configuration are persisted
@@ -324,7 +324,7 @@ one callback works for both authentication modes.
 ## Sandbox
 
 Every ACP harness requires a network sandbox with at least one exposed port,
-e.g. `@ai-sdk/sandbox-vercel`:
+e.g. `@alran/sandbox-vercel`:
 
 ```ts
 const sandboxSession = await createVercelNetworkSandboxSession({
@@ -395,9 +395,9 @@ environment. Its OpenAI-compatible endpoint must end in `/v1`:
 
 ```ts
 import { readFileSync } from 'node:fs';
-import { createACP, type ACPPermissionModeMapping } from '@ai-sdk/harness-acp';
-import { createCredentialRequestTransformation } from '@ai-sdk/harness/utils';
-import { secureJsonParse } from '@ai-sdk/provider-utils';
+import { createACP, type ACPPermissionModeMapping } from '@alran/harness-acp';
+import { createCredentialRequestTransformation } from '@alran/harness/utils';
+import { secureJsonParse } from '@alran/provider-utils';
 
 export const codexACPHarness = createACP({
   harnessId: 'acp-codex',
@@ -515,7 +515,7 @@ Cursor exposes ACP through `agent acp` and installs its CLI with a Bash
 installer rather than an NPM package:
 
 ```ts
-import { createACP } from '@ai-sdk/harness-acp';
+import { createACP } from '@alran/harness-acp';
 
 export const cursorACPHarness = createACP({
   harnessId: 'cursor-acp',
@@ -609,8 +609,8 @@ advertise ACP session modes for its permission behavior, so this profile omits
 `permissionModeMapping`:
 
 ```ts
-import { createACP } from '@ai-sdk/harness-acp';
-import { createCredentialRequestTransformation } from '@ai-sdk/harness/utils';
+import { createACP } from '@alran/harness-acp';
+import { createCredentialRequestTransformation } from '@alran/harness/utils';
 
 export const grokBuildACPHarness = createACP({
   harnessId: 'acp-grok-build',

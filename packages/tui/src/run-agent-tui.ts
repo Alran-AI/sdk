@@ -4,7 +4,7 @@ import type {
   ChatTransport,
   Experimental_SandboxSession,
   UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 
 /**
  * Controls how terminal UI sections for stream parts are displayed.

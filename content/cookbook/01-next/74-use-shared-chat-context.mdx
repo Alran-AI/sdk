@@ -16,8 +16,8 @@ First, create a context that will hold your chat instance and provide methods to
 'use client';
 
 import React, { createContext, useContext, ReactNode, useState } from 'react';
-import { Chat } from '@ai-sdk/react';
-import { DefaultChatTransport, UIMessage } from 'ai';
+import { Chat } from '@alran/react';
+import { DefaultChatTransport, UIMessage } from '@alran/sdk';
 
 interface ChatContextValue {
   // replace with your custom message type
@@ -82,7 +82,7 @@ Create a component that displays messages and provides a button to clear the cha
 ```tsx filename='app/page.tsx'
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import { useSharedChatContext } from './chat-context';
 import ChatInput from './chat-input';
 
@@ -120,7 +120,7 @@ export default function Chat() {
 Create an input component that uses the shared chat context to send messages.
 
 ```tsx filename='app/chat-input.tsx'
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import { useState } from 'react';
 import { useSharedChatContext } from './chat-context';
 
@@ -165,7 +165,7 @@ import {
   streamText,
   toUIMessageStream,
   UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 
 export const maxDuration = 30;
 

@@ -1,10 +1,10 @@
 import { expectTypeOf } from 'vitest';
-import type { HarnessV1SandboxTemplate } from '@ai-sdk/harness';
+import type { HarnessV1SandboxTemplate } from '@alran/harness';
 import type {
   Experimental_SandboxProcess as SandboxProcess,
   Experimental_SandboxSession as SandboxSession,
   Experimental_WritableSandboxProcess as WritableSandboxProcess,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type {
   createVercelNetworkSandboxSessionFromNativeSandbox,
   createVercelSandboxSessionFromNativeSandbox,

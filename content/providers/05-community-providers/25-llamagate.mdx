@@ -99,7 +99,7 @@ Here are examples of using LlamaGate with the AI SDK:
 
 ```typescript
 import { createLlamaGate } from '@llamagate/ai-sdk-provider';
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const llamagate = createLlamaGate({
   apiKey: 'YOUR_LLAMAGATE_API_KEY',
@@ -117,7 +117,7 @@ console.log(text);
 
 ```typescript
 import { createLlamaGate } from '@llamagate/ai-sdk-provider';
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 
 const llamagate = createLlamaGate({
   apiKey: 'YOUR_LLAMAGATE_API_KEY',
@@ -137,7 +137,7 @@ for await (const chunk of result) {
 
 ```typescript
 import { createLlamaGate } from '@llamagate/ai-sdk-provider';
-import { embed } from 'ai';
+import { embed } from '@alran/sdk';
 
 const llamagate = createLlamaGate({
   apiKey: 'YOUR_LLAMAGATE_API_KEY',
@@ -155,7 +155,7 @@ console.log(embedding);
 
 ```typescript
 import { createLlamaGate } from '@llamagate/ai-sdk-provider';
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const llamagate = createLlamaGate({
   apiKey: 'YOUR_LLAMAGATE_API_KEY',

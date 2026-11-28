@@ -1,5 +1,5 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { streamText, uploadFile } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { streamText, uploadFile } from '@alran/sdk';
 import { run } from '../../lib/run';
 import * as fs from 'fs';
 import { saveRawChunks } from '../../lib/save-raw-chunks';

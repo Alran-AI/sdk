@@ -1,4 +1,4 @@
-import type { LanguageModelV4 } from '@ai-sdk/provider';
+import type { LanguageModelV4 } from '@alran/provider';
 import { expectTypeOf, it } from 'vitest';
 import * as z3 from 'zod/v3';
 import { streamUI } from './stream-ui';

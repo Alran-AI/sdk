@@ -1,5 +1,5 @@
 import type { Attributes, AttributeValue } from '@opentelemetry/api';
-import type { TelemetryOptions } from 'ai';
+import type { TelemetryOptions } from '@alran/sdk';
 import { sanitizeAttributeValue } from './sanitize-attribute-value';
 
 export type AttributeSpec =

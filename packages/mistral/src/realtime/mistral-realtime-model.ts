@@ -4,7 +4,7 @@ import {
   type Experimental_RealtimeModelV4ClientEvent as RealtimeModelV4ClientEvent,
   type Experimental_RealtimeModelV4SessionConfig as RealtimeModelV4SessionConfig,
   type Experimental_RealtimeModelV4TransportOptions as RealtimeModelV4TransportOptions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { MistralChatModelId } from '../mistral-chat-language-model-options';
 import { buildMistralRealtimeSessionConfig } from './mistral-realtime-model-options';
 import {

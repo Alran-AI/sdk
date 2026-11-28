@@ -6,7 +6,7 @@ import {
   type ImageModelV4Usage,
   type SharedV4ProviderOptions,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   toCamelCase,
   warnIfDeprecatedProviderOptionsKey,
@@ -32,7 +32,7 @@ import {
   WORKFLOW_SERIALIZE,
   WORKFLOW_DESERIALIZE,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import {
   defaultOpenAICompatibleErrorStructure,

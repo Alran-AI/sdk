@@ -2,7 +2,7 @@ import type {
   HarnessV1ContinueTurnState,
   HarnessV1Prompt,
   HarnessV1ResumeSessionState,
-} from '@ai-sdk/harness';
+} from '@alran/harness';
 
 export type HarnessWorkflowModelMessage =
   | { readonly role: 'system'; readonly content: any }

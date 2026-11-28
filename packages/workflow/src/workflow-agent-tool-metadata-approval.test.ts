@@ -2,7 +2,7 @@ import type {
   JSONObject,
   LanguageModelV4GenerateResult,
   LanguageModelV4StreamPart,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   dynamicTool,
   jsonSchema,
@@ -10,8 +10,11 @@ import {
   type ModelMessage,
   type StepResult,
   type ToolSet,
-} from 'ai';
-import { MockLanguageModelV4, convertArrayToReadableStream } from 'ai/test';
+} from '@alran/sdk';
+import {
+  MockLanguageModelV4,
+  convertArrayToReadableStream,
+} from '@alran/sdk/test';
 import { describe, expect, it, vi } from 'vitest';
 import { WorkflowAgent } from './workflow-agent.js';
 
@@ -38,7 +41,7 @@ const recordsSchema = jsonSchema<{ table?: string }>({
 
 /**
  * A dynamic tool with a `jsonSchema()` input schema has no runtime validator,
- * which is the shape `@ai-sdk/mcp` produces for tools with automatic schemas.
+ * which is the shape `@alran/mcp` produces for tools with automatic schemas.
  */
 function dynamicDeleteRecords(execute: () => Promise<string>) {
   return dynamicTool({

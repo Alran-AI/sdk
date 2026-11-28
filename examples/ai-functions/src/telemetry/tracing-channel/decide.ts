@@ -1,10 +1,10 @@
-import { typeSafeAi } from '@ai-sdk/typesafe-ai';
+import { typeSafeAi } from '@alran/typesafe-ai';
 import { tracingChannel } from 'node:diagnostics_channel';
 import {
   AI_SDK_TELEMETRY_TRACING_CHANNEL,
   experimental_decide,
   type TelemetryTracingChannelMessage,
-} from 'ai';
+} from '@alran/sdk';
 import { run } from '../../lib/run';
 
 tracingChannel(AI_SDK_TELEMETRY_TRACING_CHANNEL).subscribe({

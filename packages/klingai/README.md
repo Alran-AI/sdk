@@ -7,7 +7,7 @@ The **Kling AI provider** for the [AI SDK](https://ai-sdk.dev/docs) contains vid
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/klingai
+npm i ai @alran/klingai
 ```
 
 ## Skill for Coding Agents
@@ -21,8 +21,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { klingai } from '@ai-sdk/klingai';
-import { experimental_generateVideo } from 'ai';
+import { klingai } from '@alran/klingai';
+import { experimental_generateVideo } from '@alran/sdk';
 
 const { videos } = await experimental_generateVideo({
   model: klingai.video('kling-v3.0-t2v'),

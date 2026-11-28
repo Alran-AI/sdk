@@ -1,4 +1,4 @@
-import { mergeAbortSignals, setAbortTimeout } from 'ai/internal';
+import { mergeAbortSignals, setAbortTimeout } from '@alran/sdk/internal';
 
 /**
  * Timers that limit one model call: the whole call, the wait for its first

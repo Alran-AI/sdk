@@ -3,12 +3,12 @@ import {
   type JSONObject,
   type RerankingModelV4CallOptions,
   type RerankingModelV4Result,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   createIdGenerator,
   type Context,
   type ProviderOptions,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { prepareRetries } from '../../src/util/prepare-retries';
 import { logWarnings } from '../logger/log-warnings';
 import { resolveRerankingModel } from '../model/resolve-model';

@@ -1,5 +1,9 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { ToolLoopAgent, dynamicTool, createAgentUIStreamResponse } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import {
+  ToolLoopAgent,
+  dynamicTool,
+  createAgentUIStreamResponse,
+} from '@alran/sdk';
 import { z } from 'zod';
 
 function randomWeather() {

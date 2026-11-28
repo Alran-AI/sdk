@@ -1,5 +1,5 @@
-import type { LanguageModelV4Content } from '@ai-sdk/provider';
-import type { ToolSet } from '@ai-sdk/provider-utils';
+import type { LanguageModelV4Content } from '@alran/provider';
+import type { ToolSet } from '@alran/provider-utils';
 import { ToolCallNotFoundForApprovalError } from '../error/tool-call-not-found-for-approval-error';
 import type { DownloadFunction } from '../util/download/download-function';
 import { getOwn } from '../util/get-own';

@@ -6,7 +6,7 @@ import {
   createGoogleGenerativeAI as makeGoogle,
   type GoogleGenerativeAIProvider,
   type GoogleGenerativeAIProvider as LegacyGoogleGenerativeAIProvider,
-} from '@ai-sdk/google';
+} from '@alran/google';
 import { createGoogleGenerativeAI as createOtherProvider } from 'other-provider';
 
 export const provider: GoogleGenerativeAIProvider = createGoogleGenerativeAI();

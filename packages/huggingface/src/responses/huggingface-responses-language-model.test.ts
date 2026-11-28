@@ -1,10 +1,10 @@
-import type { LanguageModelV4Prompt } from '@ai-sdk/provider';
-import { isProviderStreamError } from '@ai-sdk/provider-utils';
+import type { LanguageModelV4Prompt } from '@alran/provider';
+import { isProviderStreamError } from '@alran/provider-utils';
 import {
   convertReadableStreamToArray,
   mockId,
-} from '@ai-sdk/provider-utils/test';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+} from '@alran/provider-utils/test';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { describe, it, expect, beforeEach } from 'vitest';
 import { HuggingFaceResponsesLanguageModel } from './huggingface-responses-language-model';
 

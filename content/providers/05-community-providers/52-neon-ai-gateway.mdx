@@ -84,7 +84,7 @@ Neon updates the model catalog as availability changes. Check the [Neon model ca
 
 ```ts
 import { neon } from '@neon/ai-sdk-provider';
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: neon('gpt-5-mini'),
@@ -98,7 +98,7 @@ console.log(text);
 
 ```ts
 import { neon } from '@neon/ai-sdk-provider';
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 
 const result = streamText({
   model: neon('gemini-3-5-flash'),
@@ -116,7 +116,7 @@ For OpenAI models that support image generation, `neon.tools.imageGeneration` ex
 
 ```ts
 import { neon } from '@neon/ai-sdk-provider';
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 
 const result = streamText({
   model: neon('gpt-5-mini'),

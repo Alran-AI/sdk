@@ -1,5 +1,5 @@
-import { google, type GoogleLanguageModelOptions } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google, type GoogleLanguageModelOptions } from '@alran/google';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

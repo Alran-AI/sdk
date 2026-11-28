@@ -5,13 +5,13 @@ description: Use the ModelRush OpenAI compatible API with the AI SDK.
 
 # ModelRush Provider
 
-[ModelRush](https://modelrush.ai/) provides access to AI models through an OpenAI-compatible API. You can use its Chat Completions endpoint with the AI SDK through the `@ai-sdk/openai-compatible` module.
+[ModelRush](https://modelrush.ai/) provides access to AI models through an OpenAI-compatible API. You can use its Chat Completions endpoint with the AI SDK through the `@alran/openai-compatible` module.
 
 ## Setup
 
 Install the OpenAI Compatible provider:
 
-<InstallPackages packages="@ai-sdk/openai-compatible" />
+<InstallPackages packages="@alran/openai-compatible" />
 
 Create a ModelRush API key and set it as a server-side environment variable:
 
@@ -26,7 +26,7 @@ See the [ModelRush quick start](https://modelrush.ai/docs/quickstart) for instru
 Create a ModelRush provider instance with `createOpenAICompatible`:
 
 ```ts
-import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
+import { createOpenAICompatible } from '@alran/openai-compatible';
 
 const modelrush = createOpenAICompatible({
   name: 'modelrush',
@@ -48,8 +48,8 @@ const model = modelrush.chatModel('modelrush/deepseek-v4-flash-0731');
 Use `generateText` to generate text with the model:
 
 ```ts
-import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
-import { generateText } from 'ai';
+import { createOpenAICompatible } from '@alran/openai-compatible';
+import { generateText } from '@alran/sdk';
 
 const modelrush = createOpenAICompatible({
   name: 'modelrush',

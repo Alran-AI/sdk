@@ -1,4 +1,4 @@
-import type { TelemetryOptions } from 'ai';
+import type { TelemetryOptions } from '@alran/sdk';
 
 export function assembleOperationName({
   operationId,

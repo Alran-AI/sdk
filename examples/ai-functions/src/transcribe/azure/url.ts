@@ -1,5 +1,5 @@
-import { createAzure } from '@ai-sdk/azure';
-import { transcribe } from 'ai';
+import { createAzure } from '@alran/azure';
+import { transcribe } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

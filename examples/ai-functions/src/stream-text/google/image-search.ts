@@ -2,8 +2,8 @@ import {
   google,
   type GoogleLanguageModelOptions,
   type GoogleProviderMetadata,
-} from '@ai-sdk/google';
-import { streamText } from 'ai';
+} from '@alran/google';
+import { streamText } from '@alran/sdk';
 import { presentImages } from '../../lib/present-image';
 import { run } from '../../lib/run';
 

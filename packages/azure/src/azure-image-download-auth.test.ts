@@ -1,4 +1,4 @@
-import type { FetchFunction } from '@ai-sdk/provider-utils';
+import type { FetchFunction } from '@alran/provider-utils';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { createAzure } from './azure-openai-provider';
 

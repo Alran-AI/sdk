@@ -11,7 +11,7 @@
  *
  * Run: pnpm tsx src/generate-text/gateway/timeout.ts
  */
-import { createGateway, generateText } from 'ai';
+import { createGateway, generateText } from '@alran/sdk';
 import { Agent, fetch as undiciFetch } from 'undici';
 import { run } from '../../lib/run';
 

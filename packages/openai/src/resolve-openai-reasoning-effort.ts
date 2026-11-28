@@ -1,8 +1,8 @@
 import type {
   LanguageModelV4CallOptions,
   SharedV4Warning,
-} from '@ai-sdk/provider';
-import { mapReasoningToProviderEffort } from '@ai-sdk/provider-utils';
+} from '@alran/provider';
+import { mapReasoningToProviderEffort } from '@alran/provider-utils';
 
 type OpenAIReasoningEffort = Exclude<
   LanguageModelV4CallOptions['reasoning'],

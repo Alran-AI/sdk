@@ -1,11 +1,11 @@
-import { groq } from '@ai-sdk/groq';
+import { groq } from '@alran/groq';
 import {
   convertToModelMessages,
   createUIMessageStreamResponse,
   streamText,
   toUIMessageStream,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 // Allow streaming responses up to 30 seconds
 export const maxDuration = 30;
 

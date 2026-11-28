@@ -1,5 +1,5 @@
-import { google } from '@ai-sdk/google';
-import { generateSpeech } from 'ai';
+import { google } from '@alran/google';
+import { generateSpeech } from '@alran/sdk';
 import { writeFile } from 'node:fs/promises';
 import { run } from '../../lib/run';
 

@@ -1,8 +1,8 @@
 import {
   anthropic,
   type AnthropicLanguageModelOptions,
-} from '@ai-sdk/anthropic';
-import { generateText, uploadSkill } from 'ai';
+} from '@alran/anthropic';
+import { generateText, uploadSkill } from '@alran/sdk';
 import { readFileSync } from 'fs';
 import { deleteUploadedAnthropicSkill } from '../../lib/delete-uploaded-skill';
 import { run } from '../../lib/run';

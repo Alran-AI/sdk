@@ -11,7 +11,7 @@ import type {
   LanguageModelV4ToolCall,
   LanguageModelV4ToolResult,
   SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolve,
   type Resolvable,
@@ -34,7 +34,7 @@ import {
   WORKFLOW_DESERIALIZE,
   type FetchFunction,
   type ParseResult,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import {
   convertMistralUsage,

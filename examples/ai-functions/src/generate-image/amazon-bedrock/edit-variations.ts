@@ -2,8 +2,8 @@ import { readFileSync } from 'node:fs';
 import {
   amazonBedrock,
   type AmazonBedrockImageModelOptions,
-} from '@ai-sdk/amazon-bedrock';
-import { generateImage } from 'ai';
+} from '@alran/amazon-bedrock';
+import { generateImage } from '@alran/sdk';
 import { presentImages } from '../../lib/present-image';
 import { run } from '../../lib/run';
 

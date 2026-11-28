@@ -17,8 +17,8 @@ Use it in the server-side setup endpoint that creates a short-lived realtime
 provider token.
 
 ```ts
-import { openai } from '@ai-sdk/openai';
-import { experimental_getRealtimeToolDefinitions, tool } from 'ai';
+import { openai } from '@alran/openai';
+import { experimental_getRealtimeToolDefinitions, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const tools = {
@@ -45,7 +45,7 @@ const token = await openai.experimental_realtime.getToken({
 ## Import
 
 <Snippet
-  text={`import { experimental_getRealtimeToolDefinitions } from "ai"`}
+  text={`import { experimental_getRealtimeToolDefinitions } from "@alran/sdk"`}
   prompt={false}
 />
 

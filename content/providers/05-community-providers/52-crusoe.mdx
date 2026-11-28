@@ -64,7 +64,7 @@ You can create language models using a provider instance:
 
 ```ts
 import { crusoe } from 'crusoe-ai-provider';
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: crusoe('zai/GLM-5.2'),
@@ -76,7 +76,7 @@ Crusoe language models can also be used in the `streamText` function:
 
 ```ts
 import { crusoe } from 'crusoe-ai-provider';
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 
 const result = streamText({
   model: crusoe('deepseek-ai/DeepSeek-V4-Pro'),

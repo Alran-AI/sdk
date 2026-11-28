@@ -1,5 +1,5 @@
-import { azure } from '@ai-sdk/azure';
-import { isStepCount, streamText } from 'ai';
+import { azure } from '@alran/azure';
+import { isStepCount, streamText } from '@alran/sdk';
 import { readFileSync } from 'node:fs';
 import { run } from '../../lib/run';
 

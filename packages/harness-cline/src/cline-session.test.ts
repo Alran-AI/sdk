@@ -2,7 +2,7 @@ import type {
   HarnessV1BuiltinToolFiltering,
   HarnessV1NetworkSandboxSession,
   HarnessV1PermissionMode,
-} from '@ai-sdk/harness';
+} from '@alran/harness';
 import type {
   AgentMessage,
   AgentRunInput,
@@ -33,7 +33,7 @@ const clineMock = vi.hoisted(() => ({
   writeProtectedPaths: [] as string[][],
 }));
 
-vi.mock('@ai-sdk/harness/utils', async importOriginal => ({
+vi.mock('@alran/harness/utils', async importOriginal => ({
   ...(await importOriginal()),
   resolveSandboxHomeDir: vi.fn(async () => '/sandbox/home'),
   shellQuote: vi.fn((value: string) => value),

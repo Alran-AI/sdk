@@ -1,4 +1,4 @@
-import { asSchema } from '@ai-sdk/provider-utils';
+import { asSchema } from '@alran/provider-utils';
 import { describe, expect, it, vi } from 'vitest';
 import * as z from 'zod/v4';
 import { createArrayOutputStreamParser } from './array-output-stream';

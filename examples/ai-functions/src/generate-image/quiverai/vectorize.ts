@@ -1,5 +1,5 @@
-import { quiverai, type QuiverAIImageModelOptions } from '@ai-sdk/quiverai';
-import { generateImage } from 'ai';
+import { quiverai, type QuiverAIImageModelOptions } from '@alran/quiverai';
+import { generateImage } from '@alran/sdk';
 import fs from 'node:fs/promises';
 import { presentImages } from '../../lib/present-image';
 import { run } from '../../lib/run';

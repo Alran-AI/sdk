@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto';
-import { isRecord, secureJsonParse } from '@ai-sdk/provider-utils';
-import type { HarnessV1ResponseFormat } from '@ai-sdk/harness';
+import { isRecord, secureJsonParse } from '@alran/provider-utils';
+import type { HarnessV1ResponseFormat } from '@alran/harness';
 import type { FxModelRecord, FxTurnState } from './fx-resume-state';
 import type { FxProvider } from './fx-subscription';
 

@@ -1,5 +1,5 @@
-import type { HarnessV1Bootstrap } from '@ai-sdk/harness';
-import { createReadBridgeAsset } from '@ai-sdk/harness/utils';
+import type { HarnessV1Bootstrap } from '@alran/harness';
+import { createReadBridgeAsset } from '@alran/harness/utils';
 import type { ACPSource } from './acp-v1-settings';
 import type { ACPAgentLaunch } from './bridge/acp-v1-bridge-environment';
 

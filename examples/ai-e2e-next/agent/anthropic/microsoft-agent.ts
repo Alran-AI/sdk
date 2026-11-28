@@ -1,6 +1,6 @@
 // anthropic-microsoft-agent.ts
-import { createAnthropic } from '@ai-sdk/anthropic';
-import { ToolLoopAgent, type InferAgentUIMessage } from 'ai';
+import { createAnthropic } from '@alran/anthropic';
+import { ToolLoopAgent, type InferAgentUIMessage } from '@alran/sdk';
 export function createAnthropicMicrosoftAgent() {
   const resourceName = process.env.ANTHROPIC_MICROSOFT_RESOURCE_NAME;
   const apiKey = process.env.ANTHROPIC_MICROSOFT_API_KEY;

@@ -5,7 +5,7 @@ import {
   readResponseWithSizeLimit,
   validateDownloadUrl,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 
 const MAX_REDIRECTS = 5;
 

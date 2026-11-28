@@ -2,10 +2,10 @@ import {
   HarnessAgent,
   type HarnessAgentAdapter,
   type HarnessAgentSettings,
-} from '@ai-sdk/harness/agent';
-import type { HarnessV1QuestionsToolOutput } from '@ai-sdk/harness';
-import type { SandboxChannelReconnectOptions } from '@ai-sdk/harness/utils';
-import type { InferToolInput, InferToolOutput } from '@ai-sdk/provider-utils';
+} from '@alran/harness/agent';
+import type { HarnessV1QuestionsToolOutput } from '@alran/harness';
+import type { SandboxChannelReconnectOptions } from '@alran/harness/utils';
+import type { InferToolInput, InferToolOutput } from '@alran/provider-utils';
 import { assertType, describe, expectTypeOf, test } from 'vitest';
 import {
   claudeCode,

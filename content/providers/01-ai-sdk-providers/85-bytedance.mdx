@@ -6,10 +6,10 @@ description: Learn how to use ByteDance with AI Gateway and the direct provider.
 # ByteDance Provider
 
 The [ByteDance](https://www.bytedance.com/) provider contains support for the Seedance family of video generation models and the Seedream family of image generation models through the [BytePlus ModelArk](https://docs.byteplus.com/en/docs/ModelArk/) platform. Seedance provides high-quality text-to-video and image-to-video generation capabilities, including audio-video synchronization, first-and-last frame control, and multi-reference image generation (see the [video generation API](https://docs.byteplus.com/en/docs/ModelArk/Video_Generation_API)). Seedream provides text-to-image and image-to-image generation, including multi-image blending and batch image generation (see the [image generation API](https://docs.byteplus.com/en/docs/ModelArk/1824690)).
-You can use ByteDance models through [AI Gateway](/providers/ai-sdk-providers/ai-gateway) (recommended) or connect directly with `@ai-sdk/bytedance`.
+You can use ByteDance models through [AI Gateway](/providers/ai-sdk-providers/ai-gateway) (recommended) or connect directly with `@alran/bytedance`.
 
 ```ts provider="bytedance" model="bytedance/seedream-5.0-pro"
-import { generateImage } from 'ai';
+import { generateImage } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { image } = await generateImage({
@@ -37,11 +37,11 @@ See the [AI Gateway provider documentation](/providers/ai-sdk-providers/ai-gatew
 
 Gateway feature and provider-option support depends on the model and the provider serving the request. See [Gateway provider options](https://vercel.com/docs/ai-gateway/models-and-providers/provider-options).
 
-## Using `@ai-sdk/bytedance`
+## Using `@alran/bytedance`
 
-For direct access to ByteDance, install `ai` and `@ai-sdk/bytedance`:
+For direct access to ByteDance, install `ai` and `@alran/bytedance`:
 
-<InstallPackages packages="ai @ai-sdk/bytedance" />
+<InstallPackages packages="ai @alran/bytedance" />
 
 Set your ByteDance API credential in the `ARK_API_KEY` environment variable:
 
@@ -49,26 +49,26 @@ Set your ByteDance API credential in the `ARK_API_KEY` environment variable:
 export ARK_API_KEY=your_api_key_here
 ```
 
-AI Gateway does not expose every API in `@ai-sdk/bytedance`. Use the direct provider for provider-specific APIs or custom connection settings.
+AI Gateway does not expose every API in `@alran/bytedance`. Use the direct provider for provider-specific APIs or custom connection settings.
 
 <Note>
-  The following sections document the direct `@ai-sdk/bytedance` provider,
+  The following sections document the direct `@alran/bytedance` provider,
   including its model factories and settings. Gateway model and feature
   availability can differ.
 </Note>
 
 ## Provider Instance
 
-You can import the default provider instance `byteDance` from `@ai-sdk/bytedance`:
+You can import the default provider instance `byteDance` from `@alran/bytedance`:
 
 ```ts
-import { byteDance } from '@ai-sdk/bytedance';
+import { byteDance } from '@alran/bytedance';
 ```
 
 If you need a customized setup, you can import `createByteDance` and create a provider instance with your settings:
 
 ```ts
-import { createByteDance } from '@ai-sdk/bytedance';
+import { createByteDance } from '@alran/bytedance';
 
 const byteDance = createByteDance({
   apiKey: 'your-api-key', // optional, defaults to ARK_API_KEY environment variable
@@ -116,8 +116,8 @@ For more on image generation with the AI SDK see [generateImage()](/docs/referen
 Generate images from text prompts:
 
 ```ts
-import { byteDance, type ByteDanceImageModelOptions } from '@ai-sdk/bytedance';
-import { generateImage } from 'ai';
+import { byteDance, type ByteDanceImageModelOptions } from '@alran/bytedance';
+import { generateImage } from '@alran/sdk';
 
 const { image } = await generateImage({
   model: byteDance.image('seedream-5-0-260128'),
@@ -145,8 +145,8 @@ Pass input images via `prompt.images` to transform an existing image
 
 ```ts
 import { readFileSync } from 'node:fs';
-import { byteDance, type ByteDanceImageModelOptions } from '@ai-sdk/bytedance';
-import { generateImage } from 'ai';
+import { byteDance, type ByteDanceImageModelOptions } from '@alran/bytedance';
+import { generateImage } from '@alran/sdk';
 
 const inputImage = readFileSync('./input-image.png');
 
@@ -169,8 +169,8 @@ references into a single output (multi-image blending). Images may be provided
 as binary data, base64 strings, or URLs:
 
 ```ts
-import { byteDance, type ByteDanceImageModelOptions } from '@ai-sdk/bytedance';
-import { generateImage } from 'ai';
+import { byteDance, type ByteDanceImageModelOptions } from '@alran/bytedance';
+import { generateImage } from '@alran/sdk';
 
 const { image } = await generateImage({
   model: byteDance.image('seedream-5-0-260128'),
@@ -264,8 +264,8 @@ For more on video generation with the AI SDK see [generateVideo()](/docs/referen
 Generate videos from text prompts:
 
 ```ts
-import { byteDance, type ByteDanceVideoModelOptions } from '@ai-sdk/bytedance';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { byteDance, type ByteDanceVideoModelOptions } from '@alran/bytedance';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { video } = await generateVideo({
   model: byteDance.video('seedance-1-0-pro-250528'),
@@ -288,8 +288,8 @@ console.log(video.url);
 Generate videos from a first-frame image with an optional text prompt:
 
 ```ts
-import { byteDance, type ByteDanceVideoModelOptions } from '@ai-sdk/bytedance';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { byteDance, type ByteDanceVideoModelOptions } from '@alran/bytedance';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { video } = await generateVideo({
   model: byteDance.video('seedance-1-5-pro-251215'),
@@ -319,8 +319,8 @@ const { video } = await generateVideo({
 Seedance 1.5 Pro supports generating synchronized audio alongside the video:
 
 ```ts
-import { byteDance, type ByteDanceVideoModelOptions } from '@ai-sdk/bytedance';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { byteDance, type ByteDanceVideoModelOptions } from '@alran/bytedance';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { video } = await generateVideo({
   model: byteDance.video('seedance-1-5-pro-251215'),
@@ -343,8 +343,8 @@ const { video } = await generateVideo({
 Generate smooth transitions between a starting and ending keyframe image:
 
 ```ts
-import { byteDance, type ByteDanceVideoModelOptions } from '@ai-sdk/bytedance';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { byteDance, type ByteDanceVideoModelOptions } from '@alran/bytedance';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { video } = await generateVideo({
   model: byteDance.video('seedance-1-5-pro-251215'),
@@ -368,8 +368,8 @@ const { video } = await generateVideo({
 Using the Seedance 1.0 Lite I2V model, you can provide multiple reference images (1-4) that the model uses to faithfully reproduce object shapes, colors, and textures:
 
 ```ts
-import { byteDance, type ByteDanceVideoModelOptions } from '@ai-sdk/bytedance';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { byteDance, type ByteDanceVideoModelOptions } from '@alran/bytedance';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { video } = await generateVideo({
   model: byteDance.video('seedance-1-0-lite-i2v-250428'),
@@ -395,8 +395,8 @@ const { video } = await generateVideo({
 Seedance 2.0 supports reference videos that guide the style, motion, or composition of the generated video:
 
 ```ts
-import { byteDance, type ByteDanceVideoModelOptions } from '@ai-sdk/bytedance';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { byteDance, type ByteDanceVideoModelOptions } from '@alran/bytedance';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { video } = await generateVideo({
   model: byteDance.video('dreamina-seedance-2-0-260128'),
@@ -418,8 +418,8 @@ const { video } = await generateVideo({
 Seedance 2.0 supports reference audio that is used as background music or sound for the generated video:
 
 ```ts
-import { byteDance, type ByteDanceVideoModelOptions } from '@ai-sdk/bytedance';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { byteDance, type ByteDanceVideoModelOptions } from '@alran/bytedance';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { video } = await generateVideo({
   model: byteDance.video('dreamina-seedance-2-0-260128'),

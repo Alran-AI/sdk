@@ -1,4 +1,4 @@
-import type { JSONSchema7, JSONValue, SharedV4Warning } from '@ai-sdk/provider';
+import type { JSONSchema7, JSONValue, SharedV4Warning } from '@alran/provider';
 import { z } from 'zod/v4';
 import { normalizeOpenAIJsonSchema } from '../normalize-openai-json-schema';
 

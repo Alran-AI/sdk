@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { HarnessToolModelOutputContent } from '@ai-sdk/harness/utils';
+import type { HarnessToolModelOutputContent } from '@alran/harness/utils';
 import {
   truncatePiToolModelOutput,
   truncatePiToolOutputHead,

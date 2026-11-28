@@ -1,4 +1,4 @@
-# @ai-sdk/test-server
+# @alran/test-server
 
 ## 2.0.4
 

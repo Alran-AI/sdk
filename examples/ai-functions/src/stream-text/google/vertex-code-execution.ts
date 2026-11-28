@@ -1,10 +1,10 @@
-import { googleVertex } from '@ai-sdk/google-vertex';
+import { googleVertex } from '@alran/google-vertex';
 import {
   streamText,
   type ModelMessage,
   type ToolCallPart,
   type ToolResultPart,
-} from 'ai';
+} from '@alran/sdk';
 import * as process from 'process';
 import { run } from '../../lib/run';
 

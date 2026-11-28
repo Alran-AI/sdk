@@ -3,7 +3,7 @@ import { join, resolve } from 'node:path';
 import {
   isHarnessAuthenticationEnvironment,
   shouldResolveNativeSubscription,
-} from '@ai-sdk/harness/utils';
+} from '@alran/harness/utils';
 import {
   Llms,
   ProviderSettingsManager,

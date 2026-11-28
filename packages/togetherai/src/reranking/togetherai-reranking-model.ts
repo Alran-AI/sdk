@@ -1,4 +1,4 @@
-import type { RerankingModelV4 } from '@ai-sdk/provider';
+import type { RerankingModelV4 } from '@alran/provider';
 import {
   type Resolvable,
   resolve,
@@ -8,7 +8,7 @@ import {
   parseProviderOptions,
   postJsonToApi,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   togetheraiErrorSchema,
   togetheraiRerankingResponseSchema,

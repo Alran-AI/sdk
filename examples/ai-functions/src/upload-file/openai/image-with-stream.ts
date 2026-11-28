@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { streamText, uploadFile } from 'ai';
+import { openai } from '@alran/openai';
+import { streamText, uploadFile } from '@alran/sdk';
 import fs from 'node:fs';
 import { run } from '../../lib/run';
 

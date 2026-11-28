@@ -2,12 +2,12 @@ import type {
   HarnessV1Authentication,
   HarnessV1RequestTransformation,
   HarnessV1RequestTransformationSources,
-} from '@ai-sdk/harness';
+} from '@alran/harness';
 import {
   createCredentialRequestTransformation,
   getAiGatewayAuthFromEnv,
   isHarnessAuthenticationEnvironment,
-} from '@ai-sdk/harness/utils';
+} from '@alran/harness/utils';
 
 const DEFAULT_AI_GATEWAY_BASE_URL = 'https://ai-gateway.vercel.sh/v1';
 export const DEFAULT_OPENAI_BASE_URL = 'https://api.openai.com/v1';

@@ -5,10 +5,10 @@ import {
   type ACPPermissionModeMapping,
   type ACPResolveHostToolCall,
   type ACPSource,
-} from '@ai-sdk/harness-acp';
-import { commonTool, type HarnessV1PortEndpoint } from '@ai-sdk/harness';
-import { createCredentialRequestTransformation } from '@ai-sdk/harness/utils';
-import { secureJsonParse } from '@ai-sdk/provider-utils';
+} from '@alran/harness-acp';
+import { commonTool, type HarnessV1PortEndpoint } from '@alran/harness';
+import { createCredentialRequestTransformation } from '@alran/harness/utils';
+import { secureJsonParse } from '@alran/provider-utils';
 import { z } from 'zod';
 import { codexACPAskUserQuestions } from './codex-acp-question-tool';
 

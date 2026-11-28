@@ -8,7 +8,7 @@ contains language model support for Perplexity's Agent API, including web search
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/perplexity
+npm i ai @alran/perplexity
 ```
 
 ## Skill for Coding Agents
@@ -22,8 +22,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { perplexity } from '@ai-sdk/perplexity';
-import { generateText } from 'ai';
+import { perplexity } from '@alran/perplexity';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: perplexity('low'),

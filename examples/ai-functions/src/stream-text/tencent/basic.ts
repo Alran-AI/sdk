@@ -1,5 +1,5 @@
-import { tencent } from '@ai-sdk/tencent';
-import { streamText } from 'ai';
+import { tencent } from '@alran/tencent';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

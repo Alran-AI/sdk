@@ -2,10 +2,10 @@ import {
   createFileReporter,
   createTraceTreeReporter,
   HarnessAgent,
-} from '@ai-sdk/harness/agent';
-import { deepAgents } from '@ai-sdk/harness-deepagents';
-import { createVercelSandbox } from '@ai-sdk/sandbox-vercel';
-import type { InferUITools, UIMessage } from 'ai';
+} from '@alran/harness/agent';
+import { deepAgents } from '@alran/harness-deepagents';
+import { createVercelSandbox } from '@alran/sandbox-vercel';
+import type { InferUITools, UIMessage } from '@alran/sdk';
 
 export const deepAgentsHarnessAgent = new HarnessAgent({
   harness: deepAgents,

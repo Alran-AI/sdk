@@ -1,4 +1,4 @@
-import { embedMany } from 'ai';
+import { embedMany } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

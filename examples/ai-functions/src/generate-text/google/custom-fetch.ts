@@ -1,5 +1,5 @@
-import { createGoogle } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { createGoogle } from '@alran/google';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 const google = createGoogle({

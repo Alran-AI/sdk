@@ -1,5 +1,5 @@
-import { APICallError } from '@ai-sdk/provider';
-import { lazySchema, zodSchema } from '@ai-sdk/provider-utils';
+import { APICallError } from '@alran/provider';
+import { lazySchema, zodSchema } from '@alran/provider-utils';
 import { describe, expect, it, vi } from 'vitest';
 import { z } from 'zod/v4';
 import {

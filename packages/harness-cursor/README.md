@@ -1,21 +1,21 @@
 # AI SDK - Cursor Harness
 
-The **[@ai-sdk/harness-cursor](https://www.npmjs.com/package/@ai-sdk/harness-cursor)** package adapts [Cursor CLI](https://cursor.com/cli) to the AI SDK harness abstraction through the Agent Client Protocol (ACP).
+The **[@alran/harness-cursor](https://www.npmjs.com/package/@alran/harness-cursor)** package adapts [Cursor CLI](https://cursor.com/cli) to the AI SDK harness abstraction through the Agent Client Protocol (ACP).
 
 -> **Note**: This package is experimental.
 
 ## Setup
 
 ```bash
-npm i @ai-sdk/harness-cursor @ai-sdk/harness @ai-sdk/sandbox-vercel
+npm i @alran/harness-cursor @alran/harness @alran/sandbox-vercel
 ```
 
 ## Usage
 
 ```ts
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { cursor } from '@ai-sdk/harness-cursor';
-import { createVercelNetworkSandboxSession } from '@ai-sdk/sandbox-vercel';
+import { HarnessAgent } from '@alran/harness/agent';
+import { cursor } from '@alran/harness-cursor';
+import { createVercelNetworkSandboxSession } from '@alran/sandbox-vercel';
 
 const agent = new HarnessAgent({
   harness: cursor,

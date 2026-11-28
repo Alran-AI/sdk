@@ -1,5 +1,5 @@
-import { deepSeek, type DeepSeekFilesOptions } from '@ai-sdk/deepseek';
-import { generateText, uploadFile } from 'ai';
+import { deepSeek, type DeepSeekFilesOptions } from '@alran/deepseek';
+import { generateText, uploadFile } from '@alran/sdk';
 import fs from 'node:fs';
 import { run } from '../../lib/run';
 

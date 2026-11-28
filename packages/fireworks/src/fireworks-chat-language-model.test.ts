@@ -1,7 +1,7 @@
-import type { LanguageModelV4Prompt } from '@ai-sdk/provider';
-import { convertReadableStreamToArray } from '@ai-sdk/provider-utils/test';
-import type { OpenAICompatibleChatLanguageModel } from '@ai-sdk/openai-compatible';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import type { LanguageModelV4Prompt } from '@alran/provider';
+import { convertReadableStreamToArray } from '@alran/provider-utils/test';
+import type { OpenAICompatibleChatLanguageModel } from '@alran/openai-compatible';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { describe, expect, it } from 'vitest';
 import { createFireworks } from './fireworks-provider';
 

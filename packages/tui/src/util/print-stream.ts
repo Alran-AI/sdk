@@ -1,4 +1,4 @@
-import { type StreamTextResult } from 'ai';
+import { type StreamTextResult } from '@alran/sdk';
 import { sanitizeTerminalText } from '../tui/sanitize-terminal-text';
 
 export async function printStream(result: StreamTextResult<any, any, any>) {

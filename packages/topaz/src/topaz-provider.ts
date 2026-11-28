@@ -3,7 +3,7 @@ import {
   type Experimental_VideoModelV4 as VideoModelV4,
   type ImageModelV4,
   type ProviderV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolveWith,
   type Resolvable,
@@ -11,7 +11,7 @@ import {
   withoutTrailingSlash,
   withUserAgentSuffix,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { TopazImageModel } from './topaz-image-model';
 import type { TopazImageModelId } from './topaz-image-settings';
 import { TopazVideoModel } from './topaz-video-model';

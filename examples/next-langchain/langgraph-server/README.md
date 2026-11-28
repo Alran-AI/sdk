@@ -1,6 +1,6 @@
 # LangGraph Development Server
 
-This is a simple LangGraph agent for local development and testing with the `@ai-sdk/langchain` adapter.
+This is a simple LangGraph agent for local development and testing with the `@alran/langchain` adapter.
 
 ## Setup
 
@@ -73,8 +73,8 @@ See the [LangGraph documentation](https://langchain-ai.github.io/langgraph/) for
 Connect to this server from the frontend using `LangSmithDeploymentTransport`:
 
 ```typescript
-import { LangSmithDeploymentTransport } from '@ai-sdk/langchain';
-import { useChat } from '@ai-sdk/react';
+import { LangSmithDeploymentTransport } from '@alran/langchain';
+import { useChat } from '@alran/react';
 
 const transport = new LangSmithDeploymentTransport({
   url: 'http://localhost:2024',

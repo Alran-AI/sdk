@@ -1,6 +1,6 @@
 import type { HarnessV1StreamPart } from '../../v1';
-import type { TextStreamPart } from 'ai';
-import { generateId, type ToolSet } from '@ai-sdk/provider-utils';
+import type { TextStreamPart } from '@alran/sdk';
+import { generateId, type ToolSet } from '@alran/provider-utils';
 
 /**
  * Translate one event from the harness wire format to the AI SDK

@@ -1,9 +1,9 @@
 import {
   createOpenResponses,
   type OpenResponsesLanguageModelOptions,
-} from '@ai-sdk/open-responses';
+} from '@alran/open-responses';
 import assert from 'node:assert/strict';
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 const openResponses = createOpenResponses({

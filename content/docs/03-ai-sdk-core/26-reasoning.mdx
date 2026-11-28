@@ -10,7 +10,7 @@ Many language models support an internal "reasoning" phase (sometimes also calle
 ## Basic Usage
 
 ```ts
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const { text, reasoning, reasoningText } = await generateText({
   model: 'anthropic/claude-sonnet-5.5',
@@ -37,7 +37,7 @@ The `reasoning` parameter accepts the following values:
 The `reasoning` parameter works the same way with `streamText`:
 
 ```ts
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 
 const result = streamText({
   model: 'google/gemini-4-hydrogen',
@@ -59,8 +59,8 @@ for await (const part of result.stream) {
 Provider-specific settings take precedence over the corresponding fields derived from `reasoning`. Partial configurations may still use portable reasoning to fill missing fields; summary and display settings can be used alongside it.
 
 ```ts
-import { generateText } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 const { text } = await generateText({
   model: openai.responses('gpt-6-astra'),

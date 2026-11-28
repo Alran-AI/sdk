@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { createIdGenerator } from 'ai';
+import { createIdGenerator } from '@alran/sdk';
 
 // Case 1: createIdGenerator() with size passed to generator call
 const generator = createIdGenerator({

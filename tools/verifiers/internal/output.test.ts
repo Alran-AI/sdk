@@ -79,13 +79,13 @@ The example provider supports language models.
 ## Setup
 
 \`\`\`sh
-npm i @ai-sdk/example
+npm i @alran/example
 \`\`\`
 
 ## Usage
 
 \`\`\`ts
-import { example } from '@ai-sdk/example';
+import { example } from '@alran/example';
 \`\`\`
 
 See the [documentation](https://ai-sdk.dev/providers/ai-sdk-providers/example).
@@ -232,7 +232,7 @@ test('reports violated guideline IDs grouped by file', context => {
           'The example provider supports language models.',
           'First sentence. Second sentence. Third sentence.',
         )
-        .replace('npm i @ai-sdk/example', 'pnpm add @ai-sdk/example')
+        .replace('npm i @alran/example', 'pnpm add @alran/example')
         .replace('```ts', '```js'),
     },
   });

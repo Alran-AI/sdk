@@ -17,12 +17,12 @@ inside the sandbox.
 
 ## Setup
 
-<InstallPackages packages="@ai-sdk/harness @ai-sdk/harness-pi @ai-sdk/sandbox-vercel" />
+<InstallPackages packages="@alran/harness @alran/harness-pi @alran/sandbox-vercel" />
 
 ## Import
 
 ```ts
-import { pi, createPi } from '@ai-sdk/harness-pi';
+import { pi, createPi } from '@alran/harness-pi';
 ```
 
 `pi` is equivalent to `createPi()` with its default configuration.
@@ -30,9 +30,9 @@ import { pi, createPi } from '@ai-sdk/harness-pi';
 ## Basic Usage
 
 ```ts
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { pi } from '@ai-sdk/harness-pi';
-import { createVercelNetworkSandboxSession } from '@ai-sdk/sandbox-vercel';
+import { HarnessAgent } from '@alran/harness/agent';
+import { pi } from '@alran/harness-pi';
+import { createVercelNetworkSandboxSession } from '@alran/sandbox-vercel';
 
 const agent = new HarnessAgent({
   harness: pi,
@@ -277,7 +277,7 @@ that entry. Each entry's `data` is a Pi session entry, a JSON value; the harness
 checks each entry when it reads it.
 
 ```ts
-import { createPi, type PiSessionStorage } from '@ai-sdk/harness-pi';
+import { createPi, type PiSessionStorage } from '@alran/harness-pi';
 
 const storage: PiSessionStorage = {
   append: async ({ sessionId, entry }) => {
@@ -375,7 +375,7 @@ application-owned credential store. Pi performs credential reads, refreshes,
 and updates through this interface:
 
 ```ts
-import { createPi, type PiCredentialStore } from '@ai-sdk/harness-pi';
+import { createPi, type PiCredentialStore } from '@alran/harness-pi';
 
 declare const credentials: PiCredentialStore;
 

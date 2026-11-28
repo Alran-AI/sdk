@@ -6,7 +6,7 @@ import {
   type Experimental_VideoModelV4OperationStartResult as VideoModelV4OperationStartResult,
   type Experimental_VideoModelV4OperationStatusResult as VideoModelV4OperationStatusResult,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   combineHeaders,
   encodePathSegment,
@@ -16,7 +16,7 @@ import {
   postJsonToApi,
   type Resolvable,
   resolve,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   postTencentCloudApi,
   type TencentCloudCredentials,

@@ -1,7 +1,7 @@
 import {
   openai,
   type OpenAILanguageModelResponsesOptions,
-} from '@ai-sdk/openai';
+} from '@alran/openai';
 import {
   convertToModelMessages,
   createUIMessageStreamResponse,
@@ -10,7 +10,7 @@ import {
   type InferUITools,
   type UIDataTypes,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 const tools = {
   web_search: openai.tools.webSearch({
     searchContextSize: 'high',

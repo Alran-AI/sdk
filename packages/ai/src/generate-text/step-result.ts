@@ -5,7 +5,7 @@ import type {
   ReasoningPart,
   ToolSet,
   UserModelMessage,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type {
   CallWarning,
   FinishReason,

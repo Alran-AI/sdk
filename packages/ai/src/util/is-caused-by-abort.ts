@@ -1,4 +1,4 @@
-import { isAbortError } from '@ai-sdk/provider-utils';
+import { isAbortError } from '@alran/provider-utils';
 
 /**
  * Checks if the error is an abort or timeout error, or is caused by one.

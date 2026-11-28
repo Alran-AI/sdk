@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { ToolCallOptions } from 'ai';
+import { ToolCallOptions } from '@alran/sdk';
 
 // Type annotation in function parameter
 function executeWithOptions(options: ToolCallOptions) {

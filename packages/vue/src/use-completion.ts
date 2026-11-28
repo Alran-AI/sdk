@@ -2,7 +2,7 @@ import {
   callCompletionApi,
   type CompletionRequestOptions,
   type UseCompletionOptions,
-} from 'ai';
+} from '@alran/sdk';
 import type * as SwrvModule from 'swrv';
 import swrv from 'swrv';
 import { ref, unref, type Ref } from 'vue';

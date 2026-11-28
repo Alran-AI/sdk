@@ -1,5 +1,5 @@
-import { fireworks } from '@ai-sdk/fireworks';
-import { streamText } from 'ai';
+import { fireworks } from '@alran/fireworks';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

@@ -2,7 +2,7 @@ import {
   runBridge,
   type BridgeEvent,
   type BridgeTurn,
-} from '@ai-sdk/harness/bridge';
+} from '@alran/harness/bridge';
 import { randomUUID } from 'node:crypto';
 import { mkdirSync, realpathSync, writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
@@ -520,7 +520,7 @@ function buildProviderConfig(
     return {
       [providerID]: {
         ...(providerID === 'google' || providerID === 'mistral'
-          ? { npm: '@ai-sdk/openai-compatible' }
+          ? { npm: '@alran/openai-compatible' }
           : {}),
         options: {
           apiKey: procEnv.AI_GATEWAY_API_KEY,

@@ -1,5 +1,5 @@
-import { google } from '@ai-sdk/google';
-import { Output, streamText } from 'ai';
+import { google } from '@alran/google';
+import { Output, streamText } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

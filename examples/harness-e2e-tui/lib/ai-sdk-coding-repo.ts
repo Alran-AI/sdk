@@ -1,4 +1,4 @@
-import type { Experimental_SandboxSession as SandboxSession } from 'ai';
+import type { Experimental_SandboxSession as SandboxSession } from '@alran/sdk';
 
 export const aiSdkCodingSandboxWorkDir = 'ai-sdk';
 export const aiSdkCodingSandboxBootstrapHash = 'vercel-ai-shallow-clone-v1';

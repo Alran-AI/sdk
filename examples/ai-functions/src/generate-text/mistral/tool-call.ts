@@ -1,5 +1,5 @@
-import { mistral } from '@ai-sdk/mistral';
-import { generateText, tool } from 'ai';
+import { mistral } from '@alran/mistral';
+import { generateText, tool } from '@alran/sdk';
 import { z } from 'zod';
 import { weatherTool } from '../../tools/weather-tool';
 import { run } from '../../lib/run';

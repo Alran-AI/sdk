@@ -1,9 +1,12 @@
-import { APICallError } from '@ai-sdk/provider';
+import { APICallError } from '@alran/provider';
 import {
   WORKFLOW_DESERIALIZE,
   WORKFLOW_SERIALIZE,
-} from '@ai-sdk/provider-utils';
-import { convertArrayToReadableStream, MockLanguageModelV4 } from 'ai/test';
+} from '@alran/provider-utils';
+import {
+  convertArrayToReadableStream,
+  MockLanguageModelV4,
+} from '@alran/sdk/test';
 import { getStepMetadata } from 'workflow';
 
 type MockStreamResult = Awaited<ReturnType<MockLanguageModelV4['doStream']>>;

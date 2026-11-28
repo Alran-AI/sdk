@@ -2,7 +2,7 @@ import type {
   Experimental_TranscriptionModelV4StreamPart as TranscriptionModelV4StreamPart,
   SpeechModelV4,
   TranscriptionModelV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import { LangfuseSpanProcessor } from '@langfuse/otel';
 import { LangfuseVercelAiSdkIntegration } from '@langfuse/vercel-ai-sdk';
 import { NodeSDK } from '@opentelemetry/sdk-node';
@@ -11,10 +11,10 @@ import {
   generateSpeech,
   registerTelemetry,
   transcribe,
-} from 'ai';
+} from '@alran/sdk';
 import { run } from '../../lib/run';
 import { consoleTelemetry } from './console-telemetry';
-import { OpenTelemetry } from '@ai-sdk/otel';
+import { OpenTelemetry } from '@alran/otel';
 
 // Set LANGFUSE_PUBLIC_KEY, LANGFUSE_SECRET_KEY, and LANGFUSE_BASE_URL in .env.
 // These mock models exercise telemetry without requiring a provider API key.

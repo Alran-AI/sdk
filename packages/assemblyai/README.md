@@ -8,7 +8,7 @@ contains transcription model support for the AssemblyAI transcription API and sp
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/assemblyai
+npm i ai @alran/assemblyai
 ```
 
 ## Skill for Coding Agents
@@ -22,13 +22,13 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { assemblyai } from '@ai-sdk/assemblyai';
-import { transcribe } from 'ai';
+import { assemblyai } from '@alran/assemblyai';
+import { transcribe } from '@alran/sdk';
 
 const { text } = await transcribe({
   model: assemblyai.transcription('assemblyai-stt-3-7'),
   audio: new URL(
-    'https://github.com/vercel/ai/raw/refs/heads/main/examples/ai-functions/data/galileo.mp3',
+    'https://github.com/Alran-AI/sdk/raw/refs/heads/main/examples/ai-functions/data/galileo.mp3',
   ),
 });
 ```

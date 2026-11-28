@@ -3,7 +3,7 @@ import {
   lazySchema,
   zodSchema,
   createJsonErrorResponseHandler,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 
 export const openaiErrorDataSchema = () =>
   z.object({

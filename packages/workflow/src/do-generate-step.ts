@@ -1,11 +1,11 @@
 import { serializeTelemetryBody } from './serializable-telemetry-body.js';
-import type { LanguageModelV4Prompt } from '@ai-sdk/provider';
-import { generateId, convertUint8ArrayToBase64 } from '@ai-sdk/provider-utils';
+import type { LanguageModelV4Prompt } from '@alran/provider';
+import { generateId, convertUint8ArrayToBase64 } from '@alran/provider-utils';
 import {
   ToolChoiceViolationError,
   type LanguageModel,
   type ModelMessage,
-} from 'ai';
+} from '@alran/sdk';
 import {
   asLanguageModelUsage,
   convertToLanguageModelPrompt,
@@ -17,7 +17,7 @@ import {
   prepareToolChoice,
   prepareTools,
   resolveLanguageModel,
-} from 'ai/internal';
+} from '@alran/sdk/internal';
 import { languageModelPromptToModelMessages } from './language-model-prompt-to-model-messages.js';
 import { createModelCallTimeouts } from './model-call-timeouts.js';
 import type {

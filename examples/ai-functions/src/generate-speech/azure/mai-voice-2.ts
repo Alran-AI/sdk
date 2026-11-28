@@ -1,5 +1,5 @@
-import { createAzure, type AzureSpeechModelOptions } from '@ai-sdk/azure';
-import { generateSpeech } from 'ai';
+import { createAzure, type AzureSpeechModelOptions } from '@alran/azure';
+import { generateSpeech } from '@alran/sdk';
 import { run } from '../../lib/run';
 import { saveAudioFile } from '../../lib/save-audio';
 

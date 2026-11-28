@@ -2,7 +2,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { ProdiaImageModelOptions } from './prodia-image-model-options';
 import type { ProdiaLanguageModelOptions } from './prodia-language-model-options';
 import type { ProdiaVideoModelOptions } from './prodia-video-model-options';

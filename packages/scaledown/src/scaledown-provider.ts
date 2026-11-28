@@ -3,7 +3,7 @@ import {
   type Experimental_DecisionModelV4 as DecisionModelV4,
   type Experimental_ExtractionModelV4 as ExtractionModelV4,
   type ProviderV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   loadApiKey,
   resolveWith,
@@ -11,7 +11,7 @@ import {
   withUserAgentSuffix,
   type FetchFunction,
   type Resolvable,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   DecisionScaleDownModel,
   type ScaleDownDecisionModelId,

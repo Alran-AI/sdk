@@ -48,7 +48,7 @@ Generate text using Apple's on-device language models:
 
 ```ts
 import { apple } from '@react-native-ai/apple';
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: apple(),
@@ -62,7 +62,7 @@ For real-time text generation:
 
 ```ts
 import { apple } from '@react-native-ai/apple';
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 
 const result = streamText({
   model: apple(),
@@ -80,7 +80,7 @@ Generate structured data using Zod schemas:
 
 ```ts
 import { apple } from '@react-native-ai/apple';
-import { generateText, Output } from 'ai';
+import { generateText, Output } from '@alran/sdk';
 import { z } from 'zod';
 
 const result = await generateText({
@@ -117,7 +117,7 @@ The Apple provider supports tool calling, where tools are executed by Apple Inte
 
 ```ts
 import { createAppleProvider } from '@react-native-ai/apple';
-import { generateText, tool } from 'ai';
+import { generateText, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const getWeather = tool({
@@ -157,7 +157,7 @@ Apple provides multilingual text embeddings using `NLContextualEmbedding`, avail
 
 ```ts
 import { apple } from '@react-native-ai/apple';
-import { embed } from 'ai';
+import { embed } from '@alran/sdk';
 
 const { embedding } = await embed({
   model: apple.embeddingModel(),
@@ -171,7 +171,7 @@ Apple provides speech-to-text transcription using `SpeechAnalyzer` and `SpeechTr
 
 ```ts
 import { apple } from '@react-native-ai/apple';
-import { transcribe } from 'ai';
+import { transcribe } from '@alran/sdk';
 
 const response = await transcribe({
   model: apple.transcriptionModel(),
@@ -191,7 +191,7 @@ Convert text to speech:
 
 ```ts
 import { apple } from '@react-native-ai/apple';
-import { generateSpeech } from 'ai';
+import { generateSpeech } from '@alran/sdk';
 
 const response = await generateSpeech({
   model: apple.speechModel(),

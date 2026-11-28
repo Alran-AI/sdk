@@ -1,4 +1,4 @@
-import { withTelemetryRedaction } from '@ai-sdk/provider-utils';
+import { withTelemetryRedaction } from '@alran/provider-utils';
 
 /** OpenAI owns both the SDK configuration paths and their wire equivalents. */
 export function redactOpenAIToolArgs(

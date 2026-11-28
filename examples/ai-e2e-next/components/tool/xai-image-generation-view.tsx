@@ -1,5 +1,5 @@
-import type { xai } from '@ai-sdk/xai';
-import type { UIToolInvocation } from 'ai';
+import type { xai } from '@alran/xai';
+import type { UIToolInvocation } from '@alran/sdk';
 
 export default function XaiImageGenerationView({
   invocation,

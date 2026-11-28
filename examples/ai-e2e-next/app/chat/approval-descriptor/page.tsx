@@ -1,7 +1,7 @@
 'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport, isToolUIPart } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport, isToolUIPart } from '@alran/sdk';
 
 function formatDescriptor(descriptor: unknown) {
   return JSON.stringify(descriptor, null, 2);

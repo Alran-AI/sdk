@@ -6,10 +6,10 @@ description: Learn how to use Moonshot AI with AI Gateway and the direct provide
 # Moonshot AI Provider
 
 The [Moonshot AI](https://www.moonshot.ai) provider offers access to powerful language models through the Moonshot API, including the Kimi series of models with reasoning capabilities.
-You can use Moonshot AI models through [AI Gateway](/providers/ai-sdk-providers/ai-gateway) (recommended) or connect directly with `@ai-sdk/moonshotai`.
+You can use Moonshot AI models through [AI Gateway](/providers/ai-sdk-providers/ai-gateway) (recommended) or connect directly with `@alran/moonshotai`.
 
 ```ts provider="moonshotai" model="moonshotai/kimi-k3"
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { text } = await generateText({
@@ -37,11 +37,11 @@ See the [AI Gateway provider documentation](/providers/ai-sdk-providers/ai-gatew
 
 Gateway feature and provider-option support depends on the model and the provider serving the request. See [Gateway provider options](https://vercel.com/docs/ai-gateway/models-and-providers/provider-options).
 
-## Using `@ai-sdk/moonshotai`
+## Using `@alran/moonshotai`
 
-For direct access to Moonshot AI, install `ai` and `@ai-sdk/moonshotai`:
+For direct access to Moonshot AI, install `ai` and `@alran/moonshotai`:
 
-<InstallPackages packages="ai @ai-sdk/moonshotai" />
+<InstallPackages packages="ai @alran/moonshotai" />
 
 Set your Moonshot AI API credential in the `MOONSHOT_API_KEY` environment variable:
 
@@ -49,10 +49,10 @@ Set your Moonshot AI API credential in the `MOONSHOT_API_KEY` environment variab
 export MOONSHOT_API_KEY=your_api_key_here
 ```
 
-AI Gateway does not expose every API in `@ai-sdk/moonshotai`. Use the direct provider for provider-specific APIs or custom connection settings.
+AI Gateway does not expose every API in `@alran/moonshotai`. Use the direct provider for provider-specific APIs or custom connection settings.
 
 <Note>
-  The following sections document the direct `@ai-sdk/moonshotai` provider,
+  The following sections document the direct `@alran/moonshotai` provider,
   including its model factories and settings. Gateway model and feature
   availability can differ.
 </Note>
@@ -61,16 +61,16 @@ API keys can be obtained from the [Kimi API Platform](https://platform.kimi.ai/c
 
 ## Provider Instance
 
-You can import the default provider instance `moonshotai` from `@ai-sdk/moonshotai`:
+You can import the default provider instance `moonshotai` from `@alran/moonshotai`:
 
 ```ts
-import { moonshotai } from '@ai-sdk/moonshotai';
+import { moonshotai } from '@alran/moonshotai';
 ```
 
 For custom configuration, you can import `createMoonshotAI` and create a provider instance with your settings:
 
 ```ts
-import { createMoonshotAI } from '@ai-sdk/moonshotai';
+import { createMoonshotAI } from '@alran/moonshotai';
 
 const moonshotai = createMoonshotAI({
   apiKey: process.env.MOONSHOT_API_KEY ?? '',
@@ -105,8 +105,8 @@ You can use the following optional settings to customize the Moonshot AI provide
 You can create language models using a provider instance:
 
 ```ts
-import { moonshotai } from '@ai-sdk/moonshotai';
-import { generateText } from 'ai';
+import { moonshotai } from '@alran/moonshotai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: moonshotai('kimi-k3'),
@@ -156,8 +156,8 @@ include a name:
 import {
   moonshotai,
   type MoonshotAIMessageProviderOptions,
-} from '@ai-sdk/moonshotai';
-import { generateText } from 'ai';
+} from '@alran/moonshotai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: moonshotai('kimi-k3'),
@@ -190,8 +190,8 @@ assistant message's provider options:
 import {
   moonshotai,
   type MoonshotAIAssistantMessageProviderOptions,
-} from '@ai-sdk/moonshotai';
-import { generateText } from 'ai';
+} from '@alran/moonshotai';
+import { generateText } from '@alran/sdk';
 
 const prefix = 'The sky is';
 
@@ -240,8 +240,8 @@ used for top-level tools.
 import {
   moonshotai,
   type MoonshotAISystemMessageProviderOptions,
-} from '@ai-sdk/moonshotai';
-import { generateText } from 'ai';
+} from '@alran/moonshotai';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: moonshotai('kimi-k3'),
@@ -300,8 +300,8 @@ the generic `reasoning` setting:
 import {
   moonshotai,
   type MoonshotAILanguageModelOptions,
-} from '@ai-sdk/moonshotai';
-import { generateText } from 'ai';
+} from '@alran/moonshotai';
+import { generateText } from '@alran/sdk';
 
 const { text, reasoningText } = await generateText({
   model: moonshotai('kimi-k3'),
@@ -326,8 +326,8 @@ AI SDK reasoning parts.
 import {
   moonshotai,
   type MoonshotAILanguageModelOptions,
-} from '@ai-sdk/moonshotai';
-import { streamText } from 'ai';
+} from '@alran/moonshotai';
+import { streamText } from '@alran/sdk';
 
 const result = streamText({
   model: moonshotai('kimi-k2.7-code'),
@@ -362,8 +362,8 @@ automatically enables `logprobs`.
 import {
   moonshotai,
   type MoonshotAILanguageModelOptions,
-} from '@ai-sdk/moonshotai';
-import { generateText } from 'ai';
+} from '@alran/moonshotai';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: moonshotai('moonshot-v1-8k'),
@@ -401,8 +401,8 @@ entries, including each token's `logprob`, nullable `bytes`, and
 Kimi K3, Kimi K2.7 Code, Kimi K2.6, and Kimi K2.5 support video input. Pass the video as a `file` content part with a video media type:
 
 ```ts
-import { moonshotai } from '@ai-sdk/moonshotai';
-import { generateText } from 'ai';
+import { moonshotai } from '@alran/moonshotai';
+import { generateText } from '@alran/sdk';
 import fs from 'node:fs';
 
 const { text } = await generateText({
@@ -492,8 +492,8 @@ while still generating any changed content:
 import {
   moonshotai,
   type MoonshotAILanguageModelOptions,
-} from '@ai-sdk/moonshotai';
-import { streamText } from 'ai';
+} from '@alran/moonshotai';
+import { streamText } from '@alran/sdk';
 
 const source = `export function greet(name: string) {
   return \`Hello, \${name}!\`;
@@ -612,8 +612,8 @@ The following optional provider options are available for Moonshot AI language m
 import {
   moonshotai,
   type MoonshotAILanguageModelOptions,
-} from '@ai-sdk/moonshotai';
-import { generateText } from 'ai';
+} from '@alran/moonshotai';
+import { generateText } from '@alran/sdk';
 
 const { usage, providerMetadata } = await generateText({
   model: moonshotai('kimi-k3.1-pro'),

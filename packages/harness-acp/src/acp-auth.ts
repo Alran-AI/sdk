@@ -2,7 +2,7 @@ import { createHash } from 'node:crypto';
 import {
   getAiGatewayAuthFromEnv,
   isHarnessAuthenticationEnvironment,
-} from '@ai-sdk/harness/utils';
+} from '@alran/harness/utils';
 import type {
   ACPAuthentication,
   ACPAuthenticationMode as ACPV1AuthenticationMode,

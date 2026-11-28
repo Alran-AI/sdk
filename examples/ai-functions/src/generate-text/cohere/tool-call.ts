@@ -1,5 +1,5 @@
-import { cohere } from '@ai-sdk/cohere';
-import { generateText, tool } from 'ai';
+import { cohere } from '@alran/cohere';
+import { generateText, tool } from '@alran/sdk';
 import { z } from 'zod';
 import { weatherTool } from '../../tools/weather-tool';
 import { run } from '../../lib/run';

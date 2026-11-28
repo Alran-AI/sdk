@@ -2,7 +2,7 @@ import type {
   SpeechModelV2,
   SpeechModelV3,
   SpeechModelV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 
 /**
  * Speech model that is used by the AI SDK.

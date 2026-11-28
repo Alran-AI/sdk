@@ -85,7 +85,7 @@ Now let's implement the `getNotifications` function. We'll use the `generateText
 ```typescript filename='app/actions.ts'
 'use server';
 
-import { generateText, Output } from 'ai';
+import { generateText, Output } from '@alran/sdk';
 import { z } from 'zod';
 
 export async function getNotifications(input: string) {

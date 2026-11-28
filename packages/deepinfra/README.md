@@ -8,7 +8,7 @@ contains language model support for the DeepInfra API, giving you access to mode
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/deepinfra
+npm i ai @alran/deepinfra
 ```
 
 ## Skill for Coding Agents
@@ -22,8 +22,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { deepinfra } from '@ai-sdk/deepinfra';
-import { generateText } from 'ai';
+import { deepinfra } from '@alran/deepinfra';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: deepinfra('meta-llama/Llama-3.3-70B-Instruct'),

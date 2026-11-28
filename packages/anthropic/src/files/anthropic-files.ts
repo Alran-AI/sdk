@@ -10,7 +10,7 @@ import {
   type FilesV4DownloadFileResult,
   type FilesV4GetFileMetadataCallOptions,
   type FilesV4GetFileMetadataResult,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   combineHeaders,
   convertInlineFileDataToUint8Array,
@@ -24,7 +24,7 @@ import {
   type Resolvable,
   type FetchFunction,
   type InferSchema,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { anthropicFailedResponseHandler } from '../anthropic-error';
 import {
   anthropicDeleteFileResponseSchema,

@@ -1,4 +1,4 @@
-import type { JSONValue } from '@ai-sdk/provider';
+import type { JSONValue } from '@alran/provider';
 import {
   experimental_toolCaller,
   tool,
@@ -6,7 +6,7 @@ import {
   type ModelMessage,
   type SystemModelMessage,
   type Tool,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { describe, expectTypeOf, it } from 'vitest';
 import { z } from 'zod/v4';
 import { ToolLoopAgent } from '../agent';

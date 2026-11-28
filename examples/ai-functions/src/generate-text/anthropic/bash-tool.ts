@@ -1,5 +1,5 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { generateText, isStepCount } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { generateText, isStepCount } from '@alran/sdk';
 import { run } from '../../lib/run';
 import { LocalSandboxSession } from '../../sandbox/local-sandbox';
 

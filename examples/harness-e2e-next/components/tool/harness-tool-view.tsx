@@ -1,6 +1,6 @@
 'use client';
 
-import type { DynamicToolUIPart } from 'ai';
+import type { DynamicToolUIPart } from '@alran/sdk';
 import CollapsibleOutput from './collapsible-output';
 import ToolSpinner from './tool-spinner';
 

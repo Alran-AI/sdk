@@ -2,7 +2,7 @@ import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import {
   convertArrayToReadableStream,
   convertAsyncIterableToArray,
-} from '@ai-sdk/provider-utils/test';
+} from '@alran/provider-utils/test';
 import {
   context,
   createTraceState,
@@ -44,13 +44,13 @@ import {
   tool,
   type GenerateTextEndEvent,
   type Telemetry,
-} from 'ai';
+} from '@alran/sdk';
 import {
   Experimental_DecisionMockModelV4,
   Experimental_ExtractionMockModelV4,
   MockEmbeddingModelV4,
   MockLanguageModelV4,
-} from 'ai/test';
+} from '@alran/sdk/test';
 import { OpenTelemetryIdGenerator } from './durable-span-ids';
 import { OpenTelemetry, type EnrichSpan } from './open-telemetry';
 

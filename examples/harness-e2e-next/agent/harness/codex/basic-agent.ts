@@ -2,10 +2,10 @@ import {
   HarnessAgent,
   createFileReporter,
   createTraceTreeReporter,
-} from '@ai-sdk/harness/agent';
-import { codex } from '@ai-sdk/harness-codex';
+} from '@alran/harness/agent';
+import { codex } from '@alran/harness-codex';
 import { getUserNameTool } from '@/lib/tools/get-user-name-tool';
-import type { InferUITools, UIMessage } from 'ai';
+import type { InferUITools, UIMessage } from '@alran/sdk';
 
 export const codexHarnessAgent = new HarnessAgent({
   harness: codex,

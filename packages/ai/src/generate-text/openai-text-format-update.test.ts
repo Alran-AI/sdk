@@ -1,9 +1,9 @@
 import {
   createOpenAI,
   type OpenAIResponsesSystemMessageOptions,
-} from '@ai-sdk/openai';
-import type { ModelMessage } from '@ai-sdk/provider-utils';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+} from '@alran/openai';
+import type { ModelMessage } from '@alran/provider-utils';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { describe, expect, it } from 'vitest';
 import { z } from 'zod/v4';
 import { generateText } from './generate-text';

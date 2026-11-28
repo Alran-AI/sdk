@@ -1,15 +1,15 @@
 'use client';
 
 import ChatInput from '@/components/chat-input';
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import {
   DefaultChatTransport,
   getToolName,
   isToolUIPart,
   type DynamicToolUIPart,
   type ToolUIPart,
-} from 'ai';
-import type { McpProviderMetadata } from '@ai-sdk/mcp';
+} from '@alran/sdk';
+import type { McpProviderMetadata } from '@alran/mcp';
 export default function Chat() {
   const { error, status, sendMessage, messages, regenerate, stop } = useChat({
     transport: new DefaultChatTransport({ api: '/chat/mcp/chat' }),

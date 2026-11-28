@@ -1,5 +1,5 @@
 {
-  "name": "@ai-sdk/harness",
+  "name": "@alran/harness",
   "version": "1.0.196",
   "type": "module",
   "license": "Apache-2.0",
@@ -53,9 +53,9 @@
     }
   },
   "dependencies": {
-    "@ai-sdk/provider": "workspace:*",
-    "@ai-sdk/provider-utils": "workspace:*",
-    "ai": "workspace:*"
+    "@alran/provider": "workspace:*",
+    "@alran/provider-utils": "workspace:*",
+    "@alran/sdk": "workspace:*"
   },
   "peerDependencies": {
     "ws": "^8.21.0",
@@ -67,7 +67,7 @@
     }
   },
   "devDependencies": {
-    "@ai-sdk/otel": "workspace:*",
+    "@alran/otel": "workspace:*",
     "@opentelemetry/sdk-trace-base": "2.7.1",
     "@types/node": "22.19.19",
     "@types/ws": "^8.5.13",
@@ -85,14 +85,14 @@
     "access": "public",
     "provenance": true
   },
-  "homepage": "https://ai-sdk.dev/docs",
+  "homepage": "https://github.com/Alran-AI/sdk#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/vercel/ai",
+    "url": "https://github.com/Alran-AI/sdk.git",
     "directory": "packages/harness"
   },
   "bugs": {
-    "url": "https://github.com/vercel/ai/issues"
+    "url": "https://github.com/Alran-AI/sdk/issues"
   },
   "keywords": [
     "ai",

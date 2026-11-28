@@ -26,13 +26,13 @@ import {
   type ToolResultPart,
   type ToolResultOutput,
   type ToolSet,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   getErrorMessage,
   type LanguageModelV4FinishReason,
   type LanguageModelV4ToolCall,
   type LanguageModelV4Usage,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   addLanguageModelUsage,
   asLanguageModelUsage,
@@ -40,7 +40,7 @@ import {
   createToolModelOutput,
   parseToolCall,
   validateToolContext,
-} from 'ai/internal';
+} from '@alran/sdk/internal';
 import type {
   ContentPart,
   OutputInterface as Output,
@@ -52,7 +52,7 @@ import type {
   TypedToolCall,
   TypedToolError,
   TypedToolResult,
-} from 'ai';
+} from '@alran/sdk';
 import type { HarnessAgentToolApprovalConfiguration } from '../harness-agent-settings';
 import { HarnessStreamTextResult } from './harness-stream-text-result';
 import { getOwn } from './get-own';

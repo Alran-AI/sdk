@@ -1,4 +1,4 @@
-import { HarnessBridgeCapabilityUnsupportedError } from '@ai-sdk/harness/bridge';
+import { HarnessBridgeCapabilityUnsupportedError } from '@alran/harness/bridge';
 import { describe, expect, it } from 'vitest';
 import { createHostToolMcpServerDefinition } from './host-tool-mcp-definition';
 

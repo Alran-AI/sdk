@@ -1,8 +1,8 @@
 import {
   fireworks,
   type FireworksLanguageModelOptions,
-} from '@ai-sdk/fireworks';
-import { generateText } from 'ai';
+} from '@alran/fireworks';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

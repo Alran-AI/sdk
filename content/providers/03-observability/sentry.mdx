@@ -8,7 +8,7 @@ description: Monitor AI SDK calls and agent traces with Sentry
 [Sentry](https://sentry.io/) helps you monitor errors, traces, latency, and
 token usage for AI applications. Sentry's Next.js and Node.js SDKs instrument
 AI SDK v7 through the native Node.js telemetry channel, so you do not need
-`@ai-sdk/otel`
+`@alran/otel`
 or `registerTelemetry` to send AI SDK traces to Sentry.
 
 Sentry captures spans for `generateText`, `streamText`, model calls, tool calls,
@@ -95,8 +95,8 @@ Use the AI SDK normally. No `registerTelemetry(new OpenTelemetry())` call and no
 `telemetry.isEnabled: true` flag are required for Sentry.
 
 ```ts filename="app/api/generate/route.ts"
-import { anthropic } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 
 export const runtime = 'nodejs';
 
@@ -119,8 +119,8 @@ spans have a parent trace, then flush before the process exits:
 ```ts filename="index.ts"
 import './instrumentation';
 import * as Sentry from '@sentry/node';
-import { openai } from '@ai-sdk/openai';
-import { generateText } from 'ai';
+import { openai } from '@alran/openai';
+import { generateText } from '@alran/sdk';
 
 await Sentry.startSpan({ name: 'ai-sdk-demo' }, async () => {
   const result = await generateText({

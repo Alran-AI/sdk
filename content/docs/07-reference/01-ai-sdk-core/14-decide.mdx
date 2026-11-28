@@ -6,7 +6,7 @@ description: Decide answers to typed questions against shared state with a decis
 # `experimental_decide()`
 
 ```ts
-import { experimental_decide } from 'ai';
+import { experimental_decide } from '@alran/sdk';
 ```
 
 Decides answers to a nonempty map of `choice`, `score`, `boolean`, and `box` questions against one
@@ -77,7 +77,7 @@ Returns `Promise<Experimental_DecisionResult<QUESTIONS>>`:
 
 ## Provider specification
 
-`Experimental_DecisionModelV4` is exported from `@ai-sdk/provider` and declares
+`Experimental_DecisionModelV4` is exported from `@alran/provider` and declares
 `specificationVersion: 'v4'`, `provider`, `modelId`, `supportedQuestionTypes`, and
 `doDecide(options)`. Decision models are isolated from stable `ProviderV4`.
 

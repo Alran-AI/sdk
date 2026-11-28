@@ -1,6 +1,6 @@
 // @ts-nocheck
-import { fal } from '@ai-sdk/fal';
-import { generateImage } from 'ai';
+import { fal } from '@alran/fal';
+import { generateImage } from '@alran/sdk';
 
 // Test 1: Basic snake_case conversion
 const result1 = await generateImage({

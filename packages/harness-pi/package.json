@@ -1,5 +1,5 @@
 {
-  "name": "@ai-sdk/harness-pi",
+  "name": "@alran/harness-pi",
   "version": "1.0.199",
   "type": "module",
   "license": "Apache-2.0",
@@ -35,8 +35,8 @@
     }
   },
   "dependencies": {
-    "@ai-sdk/harness": "workspace:*",
-    "@ai-sdk/provider-utils": "workspace:*",
+    "@alran/harness": "workspace:*",
+    "@alran/provider-utils": "workspace:*",
     "@earendil-works/pi-coding-agent": "^1.5.0",
     "typebox": "^1.1.38"
   },
@@ -44,7 +44,7 @@
     "zod": "^3.25.76 || ^4.1.8"
   },
   "devDependencies": {
-    "@ai-sdk/sandbox-just-bash": "workspace:*",
+    "@alran/sandbox-just-bash": "workspace:*",
     "@types/node": "22.19.19",
     "@vercel/ai-tsconfig": "workspace:*",
     "@vercel/ai-tsdown-config": "workspace:*",
@@ -59,14 +59,14 @@
     "access": "public",
     "provenance": true
   },
-  "homepage": "https://ai-sdk.dev/docs",
+  "homepage": "https://github.com/Alran-AI/sdk#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/vercel/ai",
+    "url": "https://github.com/Alran-AI/sdk.git",
     "directory": "packages/harness-pi"
   },
   "bugs": {
-    "url": "https://github.com/vercel/ai/issues"
+    "url": "https://github.com/Alran-AI/sdk/issues"
   },
   "keywords": [
     "ai",

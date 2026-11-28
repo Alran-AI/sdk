@@ -15,11 +15,11 @@ previously available in `release.yml`. They are never published to npm.
 For example, substituting the deployment's actual origin:
 
 ```sh
-npm install ai@https://ai-tarballs-abc123-vercel-labs.vercel.app/pkg/ai.tgz @ai-sdk/openai@https://ai-tarballs-abc123-vercel-labs.vercel.app/pkg/ai-sdk/openai.tgz
+npm install ai@https://ai-tarballs-abc123-vercel-labs.vercel.app/pkg/ai.tgz @alran/openai@https://ai-tarballs-abc123-vercel-labs.vercel.app/pkg/ai-sdk/openai.tgz
 ```
 
 Downloads use `/pkg/ai.tgz` for `ai` and `/pkg/ai-sdk/<name>.tgz` for scoped
-packages such as `@ai-sdk/openai`. The browser lists every public package and
+packages such as `@alran/openai`. The browser lists every public package and
 provides install commands including any required internal peer packages.
 `/catalog.json` exposes the same metadata, commit SHA, integrity hashes, download
 URLs, and install commands for agents.

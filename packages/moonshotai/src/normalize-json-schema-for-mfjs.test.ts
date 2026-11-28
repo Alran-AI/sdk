@@ -1,4 +1,4 @@
-import { UnsupportedFunctionalityError } from '@ai-sdk/provider';
+import { UnsupportedFunctionalityError } from '@alran/provider';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { normalizeJsonSchemaForMFJS } from './normalize-json-schema-for-mfjs';
 

@@ -1,6 +1,6 @@
-import { tool, type UIToolInvocation } from 'ai';
+import { tool, type UIToolInvocation } from '@alran/sdk';
 import * as v from 'valibot';
-import { valibotSchema } from '@ai-sdk/valibot';
+import { valibotSchema } from '@alran/valibot';
 
 function randomWeather() {
   const weatherOptions = ['sunny', 'cloudy', 'rainy', 'windy'];

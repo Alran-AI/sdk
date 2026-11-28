@@ -1,6 +1,6 @@
-import type { JSONSchema7, LanguageModelV4CallOptions } from '@ai-sdk/provider';
-import { convertReadableStreamToArray } from '@ai-sdk/provider-utils/test';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import type { JSONSchema7, LanguageModelV4CallOptions } from '@alran/provider';
+import { convertReadableStreamToArray } from '@alran/provider-utils/test';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { createBaseten } from './baseten-provider';
 
