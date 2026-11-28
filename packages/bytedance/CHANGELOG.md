@@ -1,5 +1,14 @@
 # @alran/bytedance
 
+## 2.0.91
+
+### Patch Changes
+
+- 02d3239: Prepare the independent Alran/Ottili AI SDK source fork and its initial package releases.
+- Updated dependencies [02d3239]
+  - @alran/provider@4.0.40
+  - @alran/provider-utils@5.0.86
+
 ## 2.0.90
 
 ### Patch Changes

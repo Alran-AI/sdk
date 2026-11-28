@@ -1,5 +1,15 @@
 # @alran/harness
 
+## 1.0.197
+
+### Patch Changes
+
+- 02d3239: Prepare the independent Alran/Ottili AI SDK source fork and its initial package releases.
+- Updated dependencies [02d3239]
+  - @alran/sdk@0.1.1
+  - @alran/provider@4.0.40
+  - @alran/provider-utils@5.0.86
+
 ## 1.0.196
 
 ### Patch Changes

@@ -1,5 +1,16 @@
 # @alran/harness-grok-build
 
+## 1.0.136
+
+### Patch Changes
+
+- 02d3239: Prepare the independent Alran/Ottili AI SDK source fork and its initial package releases.
+- Updated dependencies [02d3239]
+  - @alran/harness@1.0.197
+  - @alran/harness-acp@1.0.137
+  - @alran/provider@4.0.40
+  - @alran/provider-utils@5.0.86
+
 ## 1.0.135
 
 ### Patch Changes

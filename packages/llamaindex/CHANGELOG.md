@@ -1,5 +1,13 @@
 # @alran/llamaindex
 
+## 3.0.185
+
+### Patch Changes
+
+- 02d3239: Prepare the independent Alran/Ottili AI SDK source fork and its initial package releases.
+- Updated dependencies [02d3239]
+  - @alran/sdk@0.1.1
+
 ## 3.0.184
 
 ### Patch Changes

@@ -1,5 +1,14 @@
 # @alran/harness-deepagents
 
+## 1.0.197
+
+### Patch Changes
+
+- 02d3239: Prepare the independent Alran/Ottili AI SDK source fork and its initial package releases.
+- Updated dependencies [02d3239]
+  - @alran/harness@1.0.197
+  - @alran/provider-utils@5.0.86
+
 ## 1.0.196
 
 ### Patch Changes

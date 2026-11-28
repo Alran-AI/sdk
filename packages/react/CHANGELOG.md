@@ -1,5 +1,16 @@
 # @alran/react
 
+## 4.0.190
+
+### Patch Changes
+
+- 02d3239: Prepare the independent Alran/Ottili AI SDK source fork and its initial package releases.
+- Updated dependencies [02d3239]
+  - @alran/sdk@0.1.1
+  - @alran/mcp@2.0.107
+  - @alran/provider@4.0.40
+  - @alran/provider-utils@5.0.86
+
 ## 4.0.189
 
 ### Patch Changes

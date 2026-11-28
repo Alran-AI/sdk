@@ -1,6 +1,6 @@
 {
   "name": "@alran/sdk",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "Ottili and Alran AI SDK fork with a native first-party provider for Ottili AI Platform.",
   "license": "Apache-2.0",
