@@ -135,7 +135,7 @@ test('minor update', async () => {
     () => verifyChangesets(event, env, readFile, lstat),
     Object.assign(
       new Error(
-        `Invalid .changeset file - invalid version bump (only "patch" is allowed, see https://ai-sdk.dev/docs/migration-guides/versioning). To bypass, add one of the following labels: minor, major`,
+        `Invalid .changeset file - invalid version bump (only "patch" is allowed, see the repository versioning guidelines). To bypass, add one of the following labels: minor, major`,
       ),
       {
         path: '.changeset/minor-update.md',
@@ -629,4 +629,45 @@ test('private package code change does not require changeset', async () => {
   const lstat = mockLstat();
 
   await verifyChangesets(event, env, readFile, lstat);
+});
+
+test('loads large changed-file lists from git instead of environment variables', async () => {
+  const event = {
+    pull_request: {
+      labels: [],
+      base: { sha: 'base-sha' },
+    },
+  };
+  const env = { GITHUB_SHA: 'head-sha' };
+  const gitDiff = mock.fn(({ pathspec }) => {
+    if (pathspec === '.changeset/*.md') return '.changeset/initial-fork.md\n';
+    return 'packages/ai/src/index.ts\n';
+  });
+  const readFile = mockReadFile(async path => {
+    if (path.endsWith('package.json')) {
+      return JSON.stringify({ name: '@alran/sdk' });
+    }
+    return `---\n@alran/sdk: patch\n---\n## Initial fork`;
+  });
+
+  await verifyChangesets(event, env, readFile, mockLstat(), gitDiff);
+
+  assert.strictEqual(gitDiff.mock.callCount(), 2);
+  assert.deepStrictEqual(
+    gitDiff.mock.calls.map(call => call.arguments[0]),
+    [
+      {
+        baseSha: 'base-sha',
+        headSha: 'head-sha',
+        pathspec: '.changeset/*.md',
+        diffFilter: 'dr',
+      },
+      {
+        baseSha: 'base-sha',
+        headSha: 'head-sha',
+        pathspec: 'packages/**',
+        diffFilter: undefined,
+      },
+    ],
+  );
 });

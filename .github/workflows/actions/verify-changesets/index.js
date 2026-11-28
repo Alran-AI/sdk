@@ -1,3 +1,4 @@
+import { execFileSync } from 'node:child_process';
 import fs from 'node:fs/promises';
 
 const BYPASS_LABELS = ['minor', 'major'];
@@ -6,8 +7,19 @@ const CODE_EXTENSIONS = /\.(ts|tsx|js|jsx|mts|mjs|cts|cjs)$/;
 const TEST_FILE_PATTERNS =
   /\.(test|spec)\.(ts|tsx|js|jsx|mts|mjs|cts|cjs)$|\.test-d\.ts$/;
 
-function getChangedFiles(value) {
-  return (value || '').trim().split(/\s+/).filter(Boolean);
+function getChangedFiles(value, fallback) {
+  const source = value === undefined ? (fallback?.() ?? '') : value;
+  return source.trim().split(/\s+/).filter(Boolean);
+}
+
+function getGitChangedFiles({ baseSha, headSha, pathspec, diffFilter }) {
+  if (!baseSha || !headSha) return '';
+
+  const args = ['diff'];
+  if (diffFilter) args.push(`--diff-filter=${diffFilter}`);
+  args.push('--name-only', baseSha, headSha, '--', pathspec);
+
+  return execFileSync('git', args, { encoding: 'utf-8' });
 }
 
 function isCodeFile(path) {
@@ -136,6 +148,7 @@ export async function verifyChangesets(
   env = process.env,
   readFile = fs.readFile,
   lstat = fs.lstat,
+  gitDiffImpl = getGitChangedFiles,
 ) {
   // Skip check if pull request has "minor" or "major" label
   const byPassLabel = event.pull_request.labels.find(label =>
@@ -155,9 +168,22 @@ export async function verifyChangesets(
   }
 
   const changesets = [];
+  const baseSha = env.BASE_SHA ?? event.pull_request.base?.sha;
+  const headSha = env.HEAD_SHA ?? env.GITHUB_SHA;
+  const gitDiff = (pathspec, diffFilter) =>
+    gitDiffImpl({ baseSha, headSha, pathspec, diffFilter });
+
+  // Derive file lists from git inside Node instead of exporting thousands of
+  // paths as workflow environment variables (which can exceed ARG_MAX).
+  const changedFiles = getChangedFiles(env.CHANGED_FILES, () =>
+    gitDiff('.changeset/*.md', 'dr'),
+  );
+  const changedPackageFiles = getChangedFiles(env.CHANGED_PACKAGE_FILES, () =>
+    gitDiff('packages/**'),
+  );
 
   // Iterate through all changed .changeset/*.md files
-  for (const path of getChangedFiles(env.CHANGED_FILES)) {
+  for (const path of changedFiles) {
     const changeset = await readChangeset(path, readFile, lstat);
     if (changeset == null) continue;
     changesets.push(changeset);
@@ -171,7 +197,7 @@ export async function verifyChangesets(
     if (invalidVersionBumps.length > 0) {
       throw Object.assign(
         new Error(
-          `Invalid .changeset file - invalid version bump (only "patch" is allowed, see https://ai-sdk.dev/docs/migration-guides/versioning). To bypass, add one of the following labels: ${BYPASS_LABELS.join(', ')}`,
+          `Invalid .changeset file - invalid version bump (only "patch" is allowed, see the repository versioning guidelines). To bypass, add one of the following labels: ${BYPASS_LABELS.join(', ')}`,
         ),
 
         { path, frontmatter: changeset.frontmatter },
@@ -180,9 +206,7 @@ export async function verifyChangesets(
   }
 
   // Check that all packages with code changes are covered by a changeset.
-  const codeFiles = getChangedFiles(env.CHANGED_PACKAGE_FILES).filter(
-    isCodeFile,
-  );
+  const codeFiles = changedPackageFiles.filter(isCodeFile);
   if (codeFiles.length === 0) return;
 
   const packageDirs = [
