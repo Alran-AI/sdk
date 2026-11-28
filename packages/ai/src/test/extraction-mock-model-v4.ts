@@ -1,4 +1,4 @@
-import type { Experimental_ExtractionModelV4 as ExtractionModelV4 } from '@ai-sdk/provider';
+import type { Experimental_ExtractionModelV4 as ExtractionModelV4 } from '@alran/provider';
 import { notImplemented } from './not-implemented';
 
 export class ExtractionMockModelV4 implements ExtractionModelV4 {

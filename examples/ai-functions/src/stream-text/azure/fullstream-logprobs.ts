@@ -1,6 +1,6 @@
-import { azure, type AzureResponsesProviderMetadata } from '@ai-sdk/azure';
-import type { OpenAILanguageModelChatOptions } from '@ai-sdk/openai';
-import { streamText } from 'ai';
+import { azure, type AzureResponsesProviderMetadata } from '@alran/azure';
+import type { OpenAILanguageModelChatOptions } from '@alran/openai';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

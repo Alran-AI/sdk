@@ -1,10 +1,10 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import {
   generateText,
   tool,
   type StaticToolCall,
   type StaticToolResult,
-} from 'ai';
+} from '@alran/sdk';
 import { z } from 'zod';
 
 const myToolSet = {

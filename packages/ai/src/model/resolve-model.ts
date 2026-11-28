@@ -1,4 +1,4 @@
-import { gateway } from '@ai-sdk/gateway';
+import { gateway } from '@alran/gateway';
 import {
   NoSuchModelError,
   type Experimental_DecisionModelV4 as DecisionModelV4,
@@ -12,7 +12,7 @@ import {
   type RerankingModelV4,
   type SpeechModelV4,
   type TranscriptionModelV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { DecisionModel } from '../decide/decision-result';
 import type { DecisionProvider } from '../decide/decision-provider';
 import { UnsupportedModelVersionError } from '../error';

@@ -1,9 +1,9 @@
 import {
   harnessV1QuestionsToolOutputSchema,
   type HarnessV1QuestionsToolInput,
-} from '@ai-sdk/harness';
-import type { ACPAskUserQuestionsSettings } from '@ai-sdk/harness-acp';
-import type { ToolResultPart } from '@ai-sdk/provider-utils';
+} from '@alran/harness';
+import type { ACPAskUserQuestionsSettings } from '@alran/harness-acp';
+import type { ToolResultPart } from '@alran/provider-utils';
 import { z } from 'zod/v4';
 
 const codexQuestionPropertySchema = z.object({

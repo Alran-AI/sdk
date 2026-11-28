@@ -1,8 +1,8 @@
 import {
   createGoogle,
   type GoogleLanguageModelInteractionsOptions,
-} from '@ai-sdk/google';
-import { generateText } from 'ai';
+} from '@alran/google';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 /*

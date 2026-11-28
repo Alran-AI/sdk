@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { Chat } from '@ai-sdk/vue';
-import { createIdGenerator, type UIMessage } from 'ai';
+import { Chat } from '@alran/vue';
+import { createIdGenerator, type UIMessage } from '@alran/sdk';
 import { computed, ref } from 'vue';
 
 const messages = ref<UIMessage[]>([

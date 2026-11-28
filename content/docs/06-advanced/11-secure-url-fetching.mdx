@@ -77,13 +77,13 @@ A blocked URL surfaces as a `DownloadError`.
 
 ## Fetching untrusted URLs directly
 
-For custom integrations using `@ai-sdk/provider-utils`, use `fetchUntrustedUrl`
+For custom integrations using `@alran/provider-utils`, use `fetchUntrustedUrl`
 when the URL comes from a response or other untrusted input. It validates URLs
 and redirects and withholds credentials and unknown custom headers on the first
 request unless the URL matches a configured origin:
 
 ```ts
-import { fetchUntrustedUrl } from '@ai-sdk/provider-utils';
+import { fetchUntrustedUrl } from '@alran/provider-utils';
 
 const response = await fetchUntrustedUrl({
   url: result.downloadUrl,
@@ -134,9 +134,9 @@ npm install guarded-fetch@^0.3.0
 Pass it to providers that fetch untrusted URLs:
 
 ```ts
-import { createFal } from '@ai-sdk/fal';
+import { createFal } from '@alran/fal';
 import { createGuardedFetch } from 'guarded-fetch';
-import { generateImage } from 'ai';
+import { generateImage } from '@alran/sdk';
 
 const fetch = createGuardedFetch();
 const fal = createFal({ fetch });
@@ -217,9 +217,9 @@ forwards it to the transport; custom download functions should do the same so
 cancellation and timeouts stop in-flight downloads.
 
 ```ts
-import { createOpenAI } from '@ai-sdk/openai';
+import { createOpenAI } from '@alran/openai';
 import { createGuardedFetch } from 'guarded-fetch';
-import { createDownload, generateText } from 'ai';
+import { createDownload, generateText } from '@alran/sdk';
 
 const fetch = createGuardedFetch();
 const openai = createOpenAI({ fetch });

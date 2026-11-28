@@ -1,11 +1,11 @@
-import { deepSeek } from '@ai-sdk/deepseek';
+import { deepSeek } from '@alran/deepseek';
 import {
   convertToModelMessages,
   createUIMessageStreamResponse,
   streamText,
   toUIMessageStream,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 
 export const maxDuration = 30;
 

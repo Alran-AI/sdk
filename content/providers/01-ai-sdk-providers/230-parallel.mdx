@@ -14,13 +14,13 @@ questions against that shared evidence.
 Install the provider:
 
 ```sh
-pnpm add @ai-sdk/parallel
+pnpm add @alran/parallel
 ```
 
 Set the `PARALLEL_API_KEY` environment variable, or create an instance:
 
 ```ts
-import { createParallel } from '@ai-sdk/parallel';
+import { createParallel } from '@alran/parallel';
 
 const parallel = createParallel({ apiKey: 'your-api-key' });
 ```
@@ -31,8 +31,8 @@ const parallel = createParallel({ apiKey: 'your-api-key' });
 ## Decision Models
 
 ```ts
-import { parallel } from '@ai-sdk/parallel';
-import { experimental_decide as decide } from 'ai';
+import { parallel } from '@alran/parallel';
+import { experimental_decide as decide } from '@alran/sdk';
 
 const result = await decide({
   model: parallel.decisionModel('fast'),

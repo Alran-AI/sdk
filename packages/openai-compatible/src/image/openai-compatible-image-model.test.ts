@@ -1,11 +1,11 @@
 import { describe, it, expect, vi } from 'vitest';
-import type { FetchFunction } from '@ai-sdk/provider-utils';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import type { FetchFunction } from '@alran/provider-utils';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { OpenAICompatibleImageModel } from './openai-compatible-image-model';
 import type { OpenAICompatibleImageModelOptions } from './openai-compatible-image-model-options';
 import { z } from 'zod/v4';
 import type { ProviderErrorStructure } from '../openai-compatible-error';
-import type { ImageModelV4CallOptions } from '@ai-sdk/provider';
+import type { ImageModelV4CallOptions } from '@alran/provider';
 
 const prompt = 'A photorealistic astronaut riding a horse';
 

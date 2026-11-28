@@ -1,8 +1,8 @@
 import {
   google,
   type GoogleLanguageModelInteractionsOptions,
-} from '@ai-sdk/google';
-import { generateText } from 'ai';
+} from '@alran/google';
+import { generateText } from '@alran/sdk';
 import { presentVideos } from '../../lib/present-video';
 import { run } from '../../lib/run';
 import { withSpinner } from '../../lib/spinner';

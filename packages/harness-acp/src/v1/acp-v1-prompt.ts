@@ -1,8 +1,8 @@
 import {
   HarnessCapabilityUnsupportedError,
   type HarnessV1Prompt,
-} from '@ai-sdk/harness';
-import { extractHarnessPromptContent } from '@ai-sdk/harness/utils';
+} from '@alran/harness';
+import { extractHarnessPromptContent } from '@alran/harness/utils';
 import { z } from 'zod/v4';
 
 export const acpContentBlockSchema = z.discriminatedUnion('type', [

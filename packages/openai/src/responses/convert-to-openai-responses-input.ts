@@ -6,7 +6,7 @@ import {
   type SharedV4ProviderOptions,
   type LanguageModelV4ToolApprovalResponsePart,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   secureJsonParse,
   stringifyWithBigIntAndCycles,
@@ -23,7 +23,7 @@ import {
   safeValidateTypes,
   validateTypes,
   type ToolNameMapping,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import {
   openaiResponsesSystemMessageOptionsSchema,

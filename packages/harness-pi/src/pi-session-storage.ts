@@ -1,4 +1,4 @@
-import { HarnessError } from '@ai-sdk/harness';
+import { HarnessError } from '@alran/harness';
 import {
   CURRENT_SESSION_VERSION,
   migrateSessionEntries,

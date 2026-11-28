@@ -1,11 +1,11 @@
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import ChatInput from '@/components/chat-input';
 import {
   DefaultChatTransport,
   lastAssistantMessageIsCompleteWithToolCalls,
-} from 'ai';
+} from '@alran/sdk';
 import type { VertexStreamingToolCallsMessage } from '@/app/api/chat/vertex-streaming-tool-calls/route';
 
 export default function Chat() {

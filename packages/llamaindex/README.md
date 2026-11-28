@@ -5,15 +5,15 @@ This package contains a LlamaIndex adapter for the AI SDK.
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/llamaindex llamaindex
+npm i ai @alran/llamaindex llamaindex
 ```
 
 ## Usage
 
 ```tsx
 import { OpenAI, SimpleChatEngine } from 'llamaindex';
-import { toUIMessageStream } from '@ai-sdk/llamaindex';
-import { createUIMessageStreamResponse } from 'ai';
+import { toUIMessageStream } from '@alran/llamaindex';
+import { createUIMessageStreamResponse } from '@alran/sdk';
 
 export const maxDuration = 60;
 

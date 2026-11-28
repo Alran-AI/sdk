@@ -4,8 +4,8 @@ import {
   generateText,
   Output,
   wrapLanguageModel,
-} from 'ai';
-import { google } from '@ai-sdk/google';
+} from '@alran/sdk';
+import { google } from '@alran/google';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

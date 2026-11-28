@@ -6,10 +6,10 @@ description: Learn how to use Topaz Labs with AI Gateway and the direct provider
 # Topaz Labs Provider
 
 The [Topaz Labs](https://www.topazlabs.com/) provider contains support for Topaz Labs' image and video enhancement models.
-You can use Topaz Labs models through [AI Gateway](/providers/ai-sdk-providers/ai-gateway) (recommended) or connect directly with `@ai-sdk/topaz`.
+You can use Topaz Labs models through [AI Gateway](/providers/ai-sdk-providers/ai-gateway) (recommended) or connect directly with `@alran/topaz`.
 
 ```ts provider="topaz" model="topaz/wonder-3.5"
-import { generateImage } from 'ai';
+import { generateImage } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 import { readFile } from 'node:fs/promises';
 
@@ -41,11 +41,11 @@ See the [AI Gateway provider documentation](/providers/ai-sdk-providers/ai-gatew
 
 Gateway feature and provider-option support depends on the model and the provider serving the request. See [Gateway provider options](https://vercel.com/docs/ai-gateway/models-and-providers/provider-options).
 
-## Using `@ai-sdk/topaz`
+## Using `@alran/topaz`
 
-For direct access to Topaz Labs, install `ai` and `@ai-sdk/topaz`:
+For direct access to Topaz Labs, install `ai` and `@alran/topaz`:
 
-<InstallPackages packages="ai @ai-sdk/topaz" />
+<InstallPackages packages="ai @alran/topaz" />
 
 Set your Topaz Labs API credential in the `TOPAZ_API_KEY` environment variable:
 
@@ -56,7 +56,7 @@ export TOPAZ_API_KEY=your_api_key_here
 Topaz enhances media you supply. The example requires an `input.png` file; these models do not generate images from a text prompt.
 
 <Note>
-  The following sections document the direct `@ai-sdk/topaz` provider, including
+  The following sections document the direct `@alran/topaz` provider, including
   its model factories and settings. Gateway model and feature availability can
   differ.
 </Note>
@@ -65,16 +65,16 @@ Topaz models **enhance media you supply**. They upscale, denoise, sharpen and re
 
 ## Provider Instance
 
-You can import the default provider instance `topaz` from `@ai-sdk/topaz`:
+You can import the default provider instance `topaz` from `@alran/topaz`:
 
 ```ts
-import { topaz } from '@ai-sdk/topaz';
+import { topaz } from '@alran/topaz';
 ```
 
 If you need a customized setup, you can import `createTopaz` and create a provider instance with your settings:
 
 ```ts
-import { createTopaz } from '@ai-sdk/topaz';
+import { createTopaz } from '@alran/topaz';
 
 const topaz = createTopaz({
   apiKey: process.env.TOPAZ_API_KEY,
@@ -110,8 +110,8 @@ You can use the following optional settings to customize the Topaz Labs provider
 You can create Topaz image models using `topaz.image()`:
 
 ```ts
-import { topaz } from '@ai-sdk/topaz';
-import { generateImage } from 'ai';
+import { topaz } from '@alran/topaz';
+import { generateImage } from '@alran/sdk';
 
 const { images } = await generateImage({
   model: topaz.image('wonder-3.5'),
@@ -134,8 +134,8 @@ Passing a raw Topaz model name (for example `Wonder 3.5`) also works, and unknow
 ### Image Provider Options
 
 ```ts
-import { topaz, type TopazImageModelOptions } from '@ai-sdk/topaz';
-import { generateImage } from 'ai';
+import { topaz, type TopazImageModelOptions } from '@alran/topaz';
+import { generateImage } from '@alran/sdk';
 
 const { images } = await generateImage({
   model: topaz.image('wonder-3.5'),
@@ -184,8 +184,8 @@ const { images } = await generateImage({
 You can create Topaz video models using `topaz.video()`:
 
 ```ts
-import { topaz } from '@ai-sdk/topaz';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { topaz } from '@alran/topaz';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { videos } = await generateVideo({
   model: topaz.video('proteus'),
@@ -281,8 +281,8 @@ A non-empty `prompt`, `aspectRatio`, `seed`, `duration`, `generateAudio`, `frame
 Video enhancement takes minutes, so Topaz video models implement the AI SDK's async operation protocol. `generateVideo` polls to completion, and long clips can exceed its default 10 minute timeout, so raise `poll.timeoutMs` when needed. Use `experimental_startVideo` when you would rather persist the operation and check its status later:
 
 ```ts
-import { topaz } from '@ai-sdk/topaz';
-import { experimental_startVideo as startVideo } from 'ai';
+import { topaz } from '@alran/topaz';
+import { experimental_startVideo as startVideo } from '@alran/sdk';
 
 const operation = await startVideo({
   model: topaz.video('proteus'),

@@ -2,9 +2,12 @@ import type {
   LanguageModelV4CallOptions,
   LanguageModelV4GenerateResult,
   LanguageModelV4StreamPart,
-} from '@ai-sdk/provider';
-import { ToolLoopAgent, tool, type Instructions } from 'ai';
-import { MockLanguageModelV4, convertArrayToReadableStream } from 'ai/test';
+} from '@alran/provider';
+import { ToolLoopAgent, tool, type Instructions } from '@alran/sdk';
+import {
+  MockLanguageModelV4,
+  convertArrayToReadableStream,
+} from '@alran/sdk/test';
 import { describe, expect, it } from 'vitest';
 import { z } from 'zod/v4';
 import { WorkflowAgent, type ProviderOptions } from './workflow-agent.js';

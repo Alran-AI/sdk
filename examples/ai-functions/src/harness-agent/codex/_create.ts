@@ -1,7 +1,7 @@
 import {
   createCodex as createCodexHarness,
   type CodexHarnessSettings,
-} from '@ai-sdk/harness-codex';
+} from '@alran/harness-codex';
 
 export function createCodex(
   settings: CodexHarnessSettings = {},

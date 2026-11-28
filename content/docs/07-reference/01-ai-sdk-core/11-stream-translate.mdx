@@ -18,7 +18,7 @@ implementations of the specification ship separately — see your provider's
 documentation for available translation models.
 
 ```ts
-import { experimental_streamTranslate as streamTranslate } from 'ai';
+import { experimental_streamTranslate as streamTranslate } from '@alran/sdk';
 
 const result = streamTranslate({
   // any provider model instance that implements the experimental
@@ -41,7 +41,7 @@ console.log(await result.translationText);
 ## Import
 
 <Snippet
-  text={`import { experimental_streamTranslate as streamTranslate } from "ai"`}
+  text={`import { experimental_streamTranslate as streamTranslate } from "@alran/sdk"`}
   prompt={false}
 />
 

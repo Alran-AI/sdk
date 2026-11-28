@@ -8,13 +8,13 @@ description: Use the TopxAI OpenAI compatible API with the AI SDK.
 [TopxAI](https://ai.topxea.com/) is an API gateway that provides access to
 models from multiple AI providers through an OpenAI-compatible API. You can use
 its Chat Completions endpoint with the AI SDK through the
-`@ai-sdk/openai-compatible` module.
+`@alran/openai-compatible` module.
 
 ## Setup
 
 Install the OpenAI Compatible provider:
 
-<InstallPackages packages="@ai-sdk/openai-compatible" />
+<InstallPackages packages="@alran/openai-compatible" />
 
 Create a [TopxAI API key](https://ai.topxea.com/keys), choose a route that
 includes the models you want to use, and set the key as a server-side
@@ -32,7 +32,7 @@ for details.
 Create a TopxAI provider instance with `createOpenAICompatible`:
 
 ```ts
-import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
+import { createOpenAICompatible } from '@alran/openai-compatible';
 
 const topxai = createOpenAICompatible({
   name: 'topxai',
@@ -58,8 +58,8 @@ const model = topxai('kimi-k3');
 Use `generateText` to generate text with the model:
 
 ```ts
-import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
-import { generateText } from 'ai';
+import { createOpenAICompatible } from '@alran/openai-compatible';
+import { generateText } from '@alran/sdk';
 
 const topxai = createOpenAICompatible({
   name: 'topxai',

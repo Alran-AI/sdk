@@ -2,8 +2,8 @@ import {
   google,
   type GoogleLanguageModelOptions,
   type GoogleProviderMetadata,
-} from '@ai-sdk/google';
-import { generateText } from 'ai';
+} from '@alran/google';
+import { generateText } from '@alran/sdk';
 import { presentImages } from '../../lib/present-image';
 import { run } from '../../lib/run';
 

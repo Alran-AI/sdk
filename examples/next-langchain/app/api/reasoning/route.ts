@@ -1,6 +1,6 @@
-import { toBaseMessages, toUIMessageStream } from '@ai-sdk/langchain';
+import { toBaseMessages, toUIMessageStream } from '@alran/langchain';
 import { ChatOpenAI } from '@langchain/openai';
-import { createUIMessageStreamResponse, type UIMessage } from 'ai';
+import { createUIMessageStreamResponse, type UIMessage } from '@alran/sdk';
 import { NextResponse } from 'next/server';
 
 export const maxDuration = 30;

@@ -1,5 +1,5 @@
-import type { LanguageModelV4FunctionTool } from '@ai-sdk/provider';
-import { redactTelemetryValue } from '@ai-sdk/provider-utils';
+import type { LanguageModelV4FunctionTool } from '@alran/provider';
+import { redactTelemetryValue } from '@alran/provider-utils';
 import { describe, expect, it } from 'vitest';
 import { withGoogleInteractionsRequestRedaction } from '../redact-google-tool-credentials';
 import { mcpServer } from '../tool/mcp-server';

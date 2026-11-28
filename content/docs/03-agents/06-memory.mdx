@@ -26,8 +26,8 @@ You can add memory to your agent with the AI SDK in three ways, each with differ
 The [Anthropic Memory Tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool) gives Claude a structured interface for managing a `/memories` directory. Claude reads its memory before starting tasks, creates and updates files as it works, and references them in future conversations.
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
-import { ToolLoopAgent } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { ToolLoopAgent } from '@alran/sdk';
 
 const memory = anthropic.tools.memory_20250818({
   execute: async action => {
@@ -67,7 +67,7 @@ pnpm add @letta-ai/vercel-ai-sdk-provider
 
 ```ts
 import { lettaCloud } from '@letta-ai/vercel-ai-sdk-provider';
-import { ToolLoopAgent } from 'ai';
+import { ToolLoopAgent } from '@alran/sdk';
 
 const agent = new ToolLoopAgent({
   model: lettaCloud(),
@@ -87,7 +87,7 @@ You can also use Letta's built-in memory tools alongside custom tools:
 
 ```ts
 import { lettaCloud } from '@letta-ai/vercel-ai-sdk-provider';
-import { ToolLoopAgent } from 'ai';
+import { ToolLoopAgent } from '@alran/sdk';
 
 const agent = new ToolLoopAgent({
   model: lettaCloud(),
@@ -120,7 +120,7 @@ pnpm add @mem0/vercel-ai-provider
 
 ```ts
 import { createMem0 } from '@mem0/vercel-ai-provider';
-import { ToolLoopAgent } from 'ai';
+import { ToolLoopAgent } from '@alran/sdk';
 
 const mem0 = createMem0({
   provider: 'openai',
@@ -159,7 +159,7 @@ pnpm add @supermemory/tools
 ```ts
 __PROVIDER_IMPORT__;
 import { supermemoryTools } from '@supermemory/tools/ai-sdk';
-import { ToolLoopAgent } from 'ai';
+import { ToolLoopAgent } from '@alran/sdk';
 
 const agent = new ToolLoopAgent({
   model: __MODEL__,
@@ -187,8 +187,8 @@ pnpm add @vectorize-io/hindsight-ai-sdk @vectorize-io/hindsight-client
 __PROVIDER_IMPORT__;
 import { HindsightClient } from '@vectorize-io/hindsight-client';
 import { createHindsightTools } from '@vectorize-io/hindsight-ai-sdk';
-import { ToolLoopAgent } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { ToolLoopAgent } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 const client = new HindsightClient({ baseUrl: process.env.HINDSIGHT_API_URL });
 
@@ -229,8 +229,8 @@ This integration targets AI SDK v6 because it relies on v6 APIs such as `ModelMe
 
 ```ts
 import { createMongoDBMemory } from '@mongodb-developer/vercel-ai-memory';
-import { openai } from '@ai-sdk/openai';
-import { ToolLoopAgent, isLoopFinished } from 'ai';
+import { openai } from '@alran/openai';
+import { ToolLoopAgent, isLoopFinished } from '@alran/sdk';
 
 // Create the memory instance once at module/server level
 const mongodbMemory = createMongoDBMemory({
@@ -267,9 +267,9 @@ pnpm add @redis/vercel-ai-sdk
 ```
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
+import { anthropic } from '@alran/anthropic';
 import { createRedisAgentMemory } from '@redis/vercel-ai-sdk';
-import { ToolLoopAgent } from 'ai';
+import { ToolLoopAgent } from '@alran/sdk';
 
 // Create the memory factory once at module/server level
 const memory = createRedisAgentMemory({
@@ -311,7 +311,7 @@ pnpm add @upstash/agentkit-ai-sdk
 ```ts
 __PROVIDER_IMPORT__;
 import { createMemoryTools } from '@upstash/agentkit-ai-sdk';
-import { ToolLoopAgent } from 'ai';
+import { ToolLoopAgent } from '@alran/sdk';
 
 const agent = new ToolLoopAgent({
   model: __MODEL__,

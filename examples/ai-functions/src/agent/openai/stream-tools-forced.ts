@@ -1,8 +1,8 @@
 import {
   openai,
   type OpenAILanguageModelResponsesOptions,
-} from '@ai-sdk/openai';
-import { tool, ToolLoopAgent } from 'ai';
+} from '@alran/openai';
+import { tool, ToolLoopAgent } from '@alran/sdk';
 import { z } from 'zod';
 import { printFullStream } from '../../lib/print-full-stream';
 import { run } from '../../lib/run';

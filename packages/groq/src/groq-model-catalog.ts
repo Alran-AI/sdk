@@ -4,7 +4,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { GroqLanguageModelChatOptions } from './groq-chat-language-model-options';
 import type { GroqTranscriptionModelOptions } from './groq-transcription-model-options';
 

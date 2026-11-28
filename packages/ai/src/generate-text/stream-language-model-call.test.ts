@@ -1,12 +1,12 @@
 import type {
   LanguageModelV4StreamPart,
   LanguageModelV4Usage,
-} from '@ai-sdk/provider';
-import { tool, type ToolSet } from '@ai-sdk/provider-utils';
+} from '@alran/provider';
+import { tool, type ToolSet } from '@alran/provider-utils';
 import {
   convertArrayToReadableStream,
   convertReadableStreamToArray,
-} from '@ai-sdk/provider-utils/test';
+} from '@alran/provider-utils/test';
 import { describe, expect, it, vi } from 'vitest';
 import { z } from 'zod/v4';
 import { NoSuchToolError } from '../error/no-such-tool-error';

@@ -1,5 +1,5 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { generateText, uploadFile } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { generateText, uploadFile } from '@alran/sdk';
 import fs from 'node:fs';
 import { run } from '../../lib/run';
 

@@ -5,7 +5,7 @@ description: Run AI SDK agents in an interactive terminal UI.
 
 # Terminal UI
 
-The `@ai-sdk/tui` package lets you run a local `ToolLoopAgent` or connect to a
+The `@alran/tui` package lets you run a local `ToolLoopAgent` or connect to a
 remote agent through a `ChatTransport` in an interactive terminal interface.
 It is useful for local development, demos, and internal tools where a terminal
 experience is enough and you do not want to build a custom UI.
@@ -15,18 +15,18 @@ rendering, tool cards, reasoning sections, scrolling, and tool approval prompts.
 
 ## Installation
 
-Install `@ai-sdk/tui` alongside `ai` and the provider package you use:
+Install `@alran/tui` alongside `ai` and the provider package you use:
 
-<Snippet text={`pnpm add @ai-sdk/tui ai @ai-sdk/openai`} prompt={false} />
+<Snippet text={`pnpm add @alran/tui ai @alran/openai`} prompt={false} />
 
 ## Running an Agent
 
 Create a `ToolLoopAgent` and pass it to `runAgentTUI`:
 
 ```ts
-import { openai } from '@ai-sdk/openai';
-import { runAgentTUI } from '@ai-sdk/tui';
-import { ToolLoopAgent, tool } from 'ai';
+import { openai } from '@alran/openai';
+import { runAgentTUI } from '@alran/tui';
+import { ToolLoopAgent, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const agent = new ToolLoopAgent({
@@ -61,8 +61,8 @@ Pass a `ChatTransport` instead of an `agent` to connect the terminal UI to a
 remote AI SDK UI message endpoint:
 
 ```ts
-import { runAgentTUI } from '@ai-sdk/tui';
-import { DefaultChatTransport } from 'ai';
+import { runAgentTUI } from '@alran/tui';
+import { DefaultChatTransport } from '@alran/sdk';
 
 await runAgentTUI({
   title: 'Remote Agent',
@@ -82,7 +82,7 @@ Pass a sandbox session with the `sandbox` option when your agent tools need an
 execution environment:
 
 ```ts
-import { createJustBashNetworkSandboxSession } from '@ai-sdk/sandbox-just-bash';
+import { createJustBashNetworkSandboxSession } from '@alran/sandbox-just-bash';
 
 const sandboxSession = await createJustBashNetworkSandboxSession({
   cwd: '/home/user',

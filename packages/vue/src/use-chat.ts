@@ -5,7 +5,7 @@ import {
   type ChatState,
   type ChatStatus,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 import {
   computed,
   getCurrentScope,

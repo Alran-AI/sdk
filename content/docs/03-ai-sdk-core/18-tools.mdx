@@ -10,7 +10,7 @@ includes its input schema, model-facing description, and
 execution logic, ready to use with `generateText`, `streamText`, or `ToolLoopAgent`.
 These tools work with any model that supports function calling.
 
-Install tools from their individual `@ai-sdk/tool-*` packages.
+Install tools from their individual `@alran/tool-*` packages.
 
 For defining your own tools and configuring tool execution, see
 [Tools and Tool Calling](/docs/ai-sdk-core/tools-and-tool-calling).
@@ -19,8 +19,8 @@ For defining your own tools and configuring tool execution, see
 
 `experimental_createBashTool` lets agents run Bash commands to search, analyze, and transform files.
 Supply an `Experimental_SandboxSession` to choose where commands run. Use
-`@ai-sdk/sandbox-just-bash` for an in-memory environment,
-`@ai-sdk/sandbox-vercel` for Vercel Sandbox, or your own implementation.
+`@alran/sandbox-just-bash` for an in-memory environment,
+`@alran/sandbox-vercel` for Vercel Sandbox, or your own implementation.
 The tool has no direct dependency on either runtime.
 
 ### Installation
@@ -28,16 +28,16 @@ The tool has no direct dependency on either runtime.
 Install the tool and the sandbox adapter you want to use. The following examples
 use just-bash:
 
-<InstallPackages packages="ai @ai-sdk/tool-bash @ai-sdk/sandbox-just-bash" />
+<InstallPackages packages="ai @alran/tool-bash @alran/sandbox-just-bash" />
 
 Requires Node.js 22.13 or newer.
 
 ### Usage
 
 ```ts
-import { createJustBashNetworkSandboxSession } from '@ai-sdk/sandbox-just-bash';
-import { experimental_createBashTool as createBashTool } from '@ai-sdk/tool-bash';
-import { generateText, isStepCount } from 'ai';
+import { createJustBashNetworkSandboxSession } from '@alran/sandbox-just-bash';
+import { experimental_createBashTool as createBashTool } from '@alran/tool-bash';
+import { generateText, isStepCount } from '@alran/sdk';
 
 const session = await createJustBashNetworkSandboxSession();
 
@@ -65,12 +65,12 @@ try {
 
 ### Vercel Sandbox
 
-Install `@ai-sdk/sandbox-vercel` and `@vercel/sandbox` to use an existing native
+Install `@alran/sandbox-vercel` and `@vercel/sandbox` to use an existing native
 Vercel Sandbox. Wrap it with the adapter before passing it to the tool:
 
 ```ts
-import { createVercelSandboxSessionFromNativeSandbox } from '@ai-sdk/sandbox-vercel';
-import { experimental_createBashTool as createBashTool } from '@ai-sdk/tool-bash';
+import { createVercelSandboxSessionFromNativeSandbox } from '@alran/sandbox-vercel';
+import { experimental_createBashTool as createBashTool } from '@alran/tool-bash';
 import { Sandbox } from '@vercel/sandbox';
 
 const nativeSandbox = await Sandbox.create();
@@ -90,9 +90,9 @@ try {
 ```
 
 You can also create a managed session with
-`createVercelNetworkSandboxSession()` from `@ai-sdk/sandbox-vercel` and pass
+`createVercelNetworkSandboxSession()` from `@alran/sandbox-vercel` and pass
 `session.restricted()`. For an existing native just-bash `Sandbox`, use
-`createJustBashSandboxSessionFromNativeSandbox()` from `@ai-sdk/sandbox-just-bash`.
+`createJustBashSandboxSessionFromNativeSandbox()` from `@alran/sandbox-just-bash`.
 Raw runtime instances need their respective adapters; a custom
 `Experimental_SandboxSession` can be passed directly.
 
@@ -188,15 +188,15 @@ The same session provides other file operations.
 
 ### Installation
 
-<InstallPackages packages="ai @ai-sdk/tool-web-fetch" />
+<InstallPackages packages="ai @alran/tool-web-fetch" />
 
 Requires Node.js 22.13 or newer.
 
 ### Usage
 
 ```ts
-import { experimental_createWebFetchTool as createWebFetchTool } from '@ai-sdk/tool-web-fetch';
-import { generateText, isStepCount } from 'ai';
+import { experimental_createWebFetchTool as createWebFetchTool } from '@alran/tool-web-fetch';
+import { generateText, isStepCount } from '@alran/sdk';
 
 const result = await generateText({
   model, // Your configured model with function calling support.
@@ -325,7 +325,7 @@ egress policy. URLs selected by a model remain untrusted:
 
 ```ts
 import { createGuardedFetch } from 'guarded-fetch';
-import { experimental_createWebFetchTool as createWebFetchTool } from '@ai-sdk/tool-web-fetch';
+import { experimental_createWebFetchTool as createWebFetchTool } from '@alran/tool-web-fetch';
 
 const fetch = createGuardedFetch();
 const webFetch = createWebFetchTool({ fetch });

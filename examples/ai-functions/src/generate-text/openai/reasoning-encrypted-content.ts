@@ -1,10 +1,10 @@
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 import {
   openai,
   type OpenAILanguageModelResponsesOptions,
   type OpenaiResponsesReasoningProviderMetadata,
-} from '@ai-sdk/openai';
+} from '@alran/openai';
 run(async () => {
   const result = await generateText({
     model: openai('gpt-6-astra'),

@@ -1,8 +1,8 @@
 import {
   openai,
   type OpenAILanguageModelResponsesOptions,
-} from '@ai-sdk/openai';
-import { ToolLoopAgent, type InferAgentUIMessage } from 'ai';
+} from '@alran/openai';
+import { ToolLoopAgent, type InferAgentUIMessage } from '@alran/sdk';
 import * as path from 'node:path';
 import * as fs from 'node:fs/promises';
 import { createApplyPatchExecutor } from '@/lib/apply-patch-file-editor';

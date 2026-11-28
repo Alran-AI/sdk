@@ -2,8 +2,8 @@ import {
   APICallError,
   UnsupportedFunctionalityError,
   type Experimental_RealtimeModelV4SessionConfig as RealtimeModelV4SessionConfig,
-} from '@ai-sdk/provider';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+} from '@alran/provider';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { describe, expect, it, vi } from 'vitest';
 import { createMistral } from '../mistral-provider';
 import { MistralRealtimeModel } from './mistral-realtime-model';

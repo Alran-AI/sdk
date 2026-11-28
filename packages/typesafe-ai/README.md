@@ -7,14 +7,14 @@ questions using TypeSafe's System One models.
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/typesafe-ai
+npm i ai @alran/typesafe-ai
 ```
 
 ## Usage
 
 ```ts
-import { typeSafeAi } from '@ai-sdk/typesafe-ai';
-import { experimental_decide } from 'ai';
+import { typeSafeAi } from '@alran/typesafe-ai';
+import { experimental_decide } from '@alran/sdk';
 
 const result = await experimental_decide({
   model: typeSafeAi.decisionModel('jev-latest'),

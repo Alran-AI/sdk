@@ -5,8 +5,8 @@ import type {
   Experimental_RealtimeModelV4ServerEvent as RealtimeModelV4ServerEvent,
   Experimental_RealtimeModelV4SessionConfig as RealtimeModelV4SessionConfig,
   Experimental_RealtimeModelV4Usage as RealtimeModelV4Usage,
-} from '@ai-sdk/provider';
-import { isRecord, safeParseJSON } from '@ai-sdk/provider-utils';
+} from '@alran/provider';
+import { isRecord, safeParseJSON } from '@alran/provider-utils';
 import { getModelPath } from '../get-model-path';
 import type { GoogleRealtimeModelOptions } from './google-realtime-model-options';
 

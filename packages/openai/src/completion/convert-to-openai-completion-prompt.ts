@@ -2,7 +2,7 @@ import {
   InvalidPromptError,
   UnsupportedFunctionalityError,
   type LanguageModelV4Prompt,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 export function convertToOpenAICompletionPrompt({
   prompt,
   user = 'user',

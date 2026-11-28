@@ -1,5 +1,5 @@
-import { shellQuote } from '@ai-sdk/harness/utils';
-import { createJustBashNetworkSandboxSession } from '@ai-sdk/sandbox-just-bash';
+import { shellQuote } from '@alran/harness/utils';
+import { createJustBashNetworkSandboxSession } from '@alran/sandbox-just-bash';
 import { describe, expect, it, vi } from 'vitest';
 import { createPiPathMapper } from './pi-paths';
 import { createPiRemoteOps } from './pi-remote-ops';

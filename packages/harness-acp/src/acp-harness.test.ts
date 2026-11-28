@@ -3,10 +3,10 @@ import {
   HarnessCapabilityUnsupportedError,
   type HarnessV1NetworkSandboxSession,
   type HarnessV1PortEndpoint,
-} from '@ai-sdk/harness';
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import type * as HarnessUtils from '@ai-sdk/harness/utils';
-import { safeParseJSON, safeValidateTypes, tool } from '@ai-sdk/provider-utils';
+} from '@alran/harness';
+import { HarnessAgent } from '@alran/harness/agent';
+import type * as HarnessUtils from '@alran/harness/utils';
+import { safeParseJSON, safeValidateTypes, tool } from '@alran/provider-utils';
 import * as fsPromises from 'node:fs/promises';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { z } from 'zod/v4';
@@ -224,7 +224,7 @@ const harnessUtilsMocks = vi.hoisted(() => {
   };
 });
 
-vi.mock('@ai-sdk/harness/utils', async importOriginal => {
+vi.mock('@alran/harness/utils', async importOriginal => {
   const actual = await importOriginal<typeof HarnessUtils>();
   return {
     ...actual,

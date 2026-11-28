@@ -1,4 +1,4 @@
-import type { SharedV4Warning, TranscriptionModelV4 } from '@ai-sdk/provider';
+import type { SharedV4Warning, TranscriptionModelV4 } from '@alran/provider';
 import {
   lazySchema,
   zodSchema,
@@ -11,7 +11,7 @@ import {
   resolve,
   type Resolvable,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import type { AzureTranscriptionProviderMetadata } from './azure-transcription-provider-metadata';
 import type { AzureTranscriptionModelSpeechOptions } from './azure-speech-transcription-model-options';

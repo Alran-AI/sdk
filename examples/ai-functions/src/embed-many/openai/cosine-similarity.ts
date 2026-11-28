@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { cosineSimilarity, embedMany } from 'ai';
+import { openai } from '@alran/openai';
+import { cosineSimilarity, embedMany } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

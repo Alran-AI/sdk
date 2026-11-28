@@ -1,4 +1,4 @@
-import { redactTelemetryValue } from '@ai-sdk/provider-utils';
+import { redactTelemetryValue } from '@alran/provider-utils';
 import { describe, expect, it } from 'vitest';
 import {
   redactGoogleToolArgs,

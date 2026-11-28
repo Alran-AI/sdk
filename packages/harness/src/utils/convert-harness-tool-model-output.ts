@@ -1,4 +1,4 @@
-import type { ToolResultOutput } from '@ai-sdk/provider-utils';
+import type { ToolResultOutput } from '@alran/provider-utils';
 import { HarnessBridgeCapabilityUnsupportedError } from '../bridge/harness-bridge-capability-unsupported-error';
 
 export type HarnessToolModelOutputContent =

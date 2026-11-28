@@ -23,7 +23,7 @@ Tracing requires Node.js 22 or later and AI SDK `>=7.0.93 <8`.
 ### 1. Install confident-trace
 
 ```bash
-npm install confident-trace @ai-sdk/otel
+npm install confident-trace @alran/otel
 ```
 
 ### 2. Set Your API Key
@@ -47,8 +47,8 @@ application startup, before any AI SDK call. `init()` sets up the exporter that
 ships the spans to your project:
 
 ```ts filename="instrumentation.ts"
-import { registerTelemetry } from 'ai';
-import { OpenTelemetry } from '@ai-sdk/otel';
+import { registerTelemetry } from '@alran/sdk';
+import { OpenTelemetry } from '@alran/otel';
 import { init } from 'confident-trace';
 import { createVercelAITracer } from 'confident-trace/vercel-ai';
 
@@ -63,9 +63,9 @@ In Next.js, put this in `instrumentation.ts` at your project root — Next.js ca
 lines at the top level of your entry file:
 
 ```ts filename="index.ts"
-import { generateText, registerTelemetry } from 'ai';
-import { openai } from '@ai-sdk/openai';
-import { OpenTelemetry } from '@ai-sdk/otel';
+import { generateText, registerTelemetry } from '@alran/sdk';
+import { openai } from '@alran/openai';
+import { OpenTelemetry } from '@alran/otel';
 import { init } from 'confident-trace';
 import { createVercelAITracer } from 'confident-trace/vercel-ai';
 
@@ -129,8 +129,8 @@ To evaluate a component or trace manually, pass a metric collection via `updateT
 Use a [trace context](https://www.confident-ai.com/docs/llm-tracing/features/trace-context) to attach attributes you know before the call starts. It creates no extra span — the trace started by `generateText()` inherits everything you pass:
 
 ```ts
-import { generateText } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText } from '@alran/sdk';
+import { openai } from '@alran/openai';
 import { traceContext } from 'confident-trace';
 
 const { text } = await traceContext(
@@ -153,8 +153,8 @@ const { text } = await traceContext(
 `confident-trace` provides a `turn()` method you can use to group sequential AI SDK calls into one turn. Reuse the same thread ID on later turns to group them into one thread you can view and evaluate on Confident AI:
 
 ```ts
-import { generateText } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText } from '@alran/sdk';
+import { openai } from '@alran/openai';
 import { turn, updateTrace } from 'confident-trace';
 
 async function chat(prompt: string, threadId: string) {

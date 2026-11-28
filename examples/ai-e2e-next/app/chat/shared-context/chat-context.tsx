@@ -6,8 +6,8 @@ import React, {
   useState,
   type ReactNode,
 } from 'react';
-import { Chat } from '@ai-sdk/react';
-import { DefaultChatTransport, type UIMessage } from 'ai';
+import { Chat } from '@alran/react';
+import { DefaultChatTransport, type UIMessage } from '@alran/sdk';
 interface ChatContextValue {
   // replace with your custom message type
   chat: Chat<UIMessage>;

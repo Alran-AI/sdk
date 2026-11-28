@@ -1,7 +1,7 @@
 import 'dotenv/config';
 import { expect } from 'vitest';
-import { mistral as provider } from '@ai-sdk/mistral';
-import type { APICallError } from 'ai';
+import { mistral as provider } from '@alran/mistral';
+import type { APICallError } from '@alran/sdk';
 import {
   createFeatureTestSuite,
   createLanguageModelWithCapabilities,

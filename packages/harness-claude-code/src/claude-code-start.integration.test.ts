@@ -1,8 +1,8 @@
 import { once } from 'node:events';
-import type { HarnessV1Diagnostic, HarnessV1StreamPart } from '@ai-sdk/harness';
+import type { HarnessV1Diagnostic, HarnessV1StreamPart } from '@alran/harness';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { WebSocketServer, type WebSocket } from 'ws';
-import { createBridgeAuthKeyPair } from '@ai-sdk/harness/utils';
+import { createBridgeAuthKeyPair } from '@alran/harness/utils';
 import { createClaudeCode } from './claude-code-harness';
 
 const cleanups: Array<() => Promise<void>> = [];

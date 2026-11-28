@@ -41,11 +41,11 @@ const tools = {
 2. For client-side execution with `useChat` (omitting the `execute` function), you must provide results using `addToolOutput`:
 
 ```tsx
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import {
   DefaultChatTransport,
   lastAssistantMessageIsCompleteWithToolCalls,
-} from 'ai';
+} from '@alran/sdk';
 
 const { messages, sendMessage, addToolOutput } = useChat({
   // Automatically submit when all tool results are available

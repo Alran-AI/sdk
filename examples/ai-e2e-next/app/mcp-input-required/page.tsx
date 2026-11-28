@@ -5,7 +5,7 @@ import {
   ElicitationRequestSchema,
   type ElicitResult,
   type MCPClient,
-} from '@ai-sdk/mcp';
+} from '@alran/mcp';
 import { useEffect, useRef, useState } from 'react';
 
 export default function Page() {

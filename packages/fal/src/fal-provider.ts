@@ -5,14 +5,14 @@ import {
   type ProviderV4,
   type SpeechModelV4,
   type TranscriptionModelV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolveWith,
   type Resolvable,
   withoutTrailingSlash,
   withUserAgentSuffix,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { FalImageModel } from './fal-image-model';
 import type { FalImageModelId } from './fal-image-settings';
 import type { FalTranscriptionModelId } from './fal-transcription-options';

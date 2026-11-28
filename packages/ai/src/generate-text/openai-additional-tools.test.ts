@@ -1,6 +1,6 @@
-import { createOpenAI } from '@ai-sdk/openai';
-import { asSchema, tool, type ModelMessage } from '@ai-sdk/provider-utils';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import { createOpenAI } from '@alran/openai';
+import { asSchema, tool, type ModelMessage } from '@alran/provider-utils';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { describe, expect, it, vi } from 'vitest';
 import { z } from 'zod/v4';
 import { generateText } from './generate-text';

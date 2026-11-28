@@ -1,8 +1,8 @@
 import {
   typeSafeAi,
   type TypeSafeAiFilePartProviderOptions,
-} from '@ai-sdk/typesafe-ai';
-import { experimental_decide } from 'ai';
+} from '@alran/typesafe-ai';
+import { experimental_decide } from '@alran/sdk';
 import { readFileSync } from 'node:fs';
 import { run } from '../../lib/run';
 

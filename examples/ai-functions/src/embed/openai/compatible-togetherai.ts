@@ -1,5 +1,5 @@
-import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
-import { embed } from 'ai';
+import { createOpenAICompatible } from '@alran/openai-compatible';
+import { embed } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

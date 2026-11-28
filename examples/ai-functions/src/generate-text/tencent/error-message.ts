@@ -1,6 +1,6 @@
-import { APICallError } from '@ai-sdk/provider';
-import { createTencent } from '@ai-sdk/tencent';
-import { generateText } from 'ai';
+import { APICallError } from '@alran/provider';
+import { createTencent } from '@alran/tencent';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 /**

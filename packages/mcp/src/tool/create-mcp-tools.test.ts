@@ -1,4 +1,4 @@
-import { asSchema } from '@ai-sdk/provider-utils';
+import { asSchema } from '@alran/provider-utils';
 import { describe, expect, it } from 'vitest';
 import { createMCPTools, MCPClientError } from '../index';
 

@@ -24,8 +24,8 @@ test('hosted-provider dropdowns include mapped models from other creators and re
 });
 
 test('direct examples use SDK exports and provider IDs rather than Gateway slugs', () => {
-  assert.equal(providerImport('deepseek'), 'import { deepSeek } from "@ai-sdk/deepseek"');
-  assert.equal(providerImport('amazon'), 'import { amazonBedrock } from "@ai-sdk/amazon-bedrock"');
+  assert.equal(providerImport('deepseek'), 'import { deepSeek } from "@alran/deepseek"');
+  assert.equal(providerImport('amazon'), 'import { amazonBedrock } from "@alran/amazon-bedrock"');
   assert.equal(providerModelExpression('anthropic', 'anthropic/claude-sonnet-5.5', ''), 'anthropic("claude-sonnet-5-5")');
   assert.equal(providerModelExpression('groq', 'openai/gpt-oss-120b', ''), 'groq("openai/gpt-oss-120b")');
   assert.equal(providerModelExpression('cohere', 'cohere/command-a', ''), 'cohere("command-a-03-2025")');
@@ -68,7 +68,7 @@ test('native-provider selectors exclude Gateway routing variants and models requ
 
 
 test('hosted Gateway examples prefer the endpoint provider and keep fallback enabled', () => {
-  const code = "import { generateText } from 'ai';\n__PROVIDER_IMPORT__;\nconst result = await generateText({\n  model: __MODEL__,\n  __GATEWAY_OPTIONS__,\n});";
+  const code = "import { generateText } from '@alran/sdk';\n__PROVIDER_IMPORT__;\nconst result = await generateText({\n  model: __MODEL__,\n  __GATEWAY_OPTIONS__,\n});";
   for (const [provider, slug] of [
     ['groq', 'groq'], ['deepinfra', 'deepinfra'], ['togetherai', 'togetherai'],
     ['fireworks', 'fireworks'], ['cerebras', 'cerebras'], ['baseten', 'baseten'],

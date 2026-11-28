@@ -1,4 +1,4 @@
-import { tool, type ModelMessage } from 'ai';
+import { tool, type ModelMessage } from '@alran/sdk';
 import { createHook } from 'workflow';
 import { z } from 'zod/v4';
 import { mockTextModel } from '../providers/mock.js';

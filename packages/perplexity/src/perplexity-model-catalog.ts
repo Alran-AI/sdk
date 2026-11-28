@@ -4,7 +4,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { PerplexityDecisionModelOptions } from './perplexity-decision-model-options';
 import type { PerplexityEmbeddingModelOptions } from './perplexity-embedding-model-options';
 import type { PerplexityLanguageModelOptions } from './perplexity-language-model-options';

@@ -1,10 +1,10 @@
-import type { JSONObject } from '@ai-sdk/provider';
+import type { JSONObject } from '@alran/provider';
 import {
   createProviderDefinedToolFactoryWithOutputSchema,
   lazySchema,
   zodSchema,
   type FlexibleSchema,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 
 export const toolSearchArgsSchema = lazySchema(() =>

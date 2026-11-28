@@ -11,7 +11,7 @@ import {
   type JSONValue,
   type SharedV4ProviderMetadata,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   lazySchema,
   zodSchema,
@@ -23,7 +23,7 @@ import {
   postJsonToApi,
   resolve,
   type Resolvable,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from './zod';
 import type { GatewayConfig } from './gateway-config';
 import { asGatewayError } from './errors';

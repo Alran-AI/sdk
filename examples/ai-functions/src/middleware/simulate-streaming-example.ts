@@ -1,5 +1,9 @@
-import { openai } from '@ai-sdk/openai';
-import { simulateStreamingMiddleware, streamText, wrapLanguageModel } from 'ai';
+import { openai } from '@alran/openai';
+import {
+  simulateStreamingMiddleware,
+  streamText,
+  wrapLanguageModel,
+} from '@alran/sdk';
 import { run } from '../lib/run';
 
 run(async () => {

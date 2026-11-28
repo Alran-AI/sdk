@@ -1,5 +1,5 @@
-import { cartesia } from '@ai-sdk/cartesia';
-import { transcribe } from 'ai';
+import { cartesia } from '@alran/cartesia';
+import { transcribe } from '@alran/sdk';
 import { readFile } from 'fs/promises';
 import { run } from '../../lib/run';
 

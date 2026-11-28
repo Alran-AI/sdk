@@ -1,5 +1,5 @@
-import { deepInfra } from '@ai-sdk/deepinfra';
-import { generateText } from 'ai';
+import { deepInfra } from '@alran/deepinfra';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

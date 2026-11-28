@@ -1,4 +1,4 @@
-import { asSchema, type FlexibleSchema } from '@ai-sdk/provider-utils';
+import { asSchema, type FlexibleSchema } from '@alran/provider-utils';
 import { describe, expect, it, vi } from 'vitest';
 import type * as Zod from 'zod/v4';
 

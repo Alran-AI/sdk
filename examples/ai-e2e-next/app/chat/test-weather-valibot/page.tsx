@@ -1,10 +1,10 @@
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import {
   DefaultChatTransport,
   lastAssistantMessageIsCompleteWithApprovalResponses,
-} from 'ai';
+} from '@alran/sdk';
 import ChatInput from '@/components/chat-input';
 import type { WeatherValibotAgentUIMessage } from '@/agent/anthropic/weather-valibot-agent';
 import WeatherValibotView from '@/components/tool/weather-valibot-view';

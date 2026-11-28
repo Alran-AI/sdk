@@ -1,9 +1,9 @@
-import { gateway } from '@ai-sdk/gateway';
+import { gateway } from '@alran/gateway';
 import {
   experimental_cancelBatch as cancelBatch,
   experimental_getBatchResults as getBatchResults,
   experimental_getBatchStatus as getBatchStatus,
-} from 'ai';
+} from '@alran/sdk';
 import { setTimeout } from 'node:timers/promises';
 import { print } from '../../lib/print';
 import { run } from '../../lib/run';

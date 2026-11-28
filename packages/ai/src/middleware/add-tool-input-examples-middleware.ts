@@ -1,4 +1,4 @@
-import type { JSONObject, LanguageModelV4FunctionTool } from '@ai-sdk/provider';
+import type { JSONObject, LanguageModelV4FunctionTool } from '@alran/provider';
 import type { LanguageModelMiddleware } from '../types';
 
 function defaultFormatExample(example: { input: JSONObject }): string {
@@ -20,7 +20,7 @@ function defaultFormatExample(example: { input: JSONObject }): string {
  *
  * @example
  * ```ts
- * import { wrapLanguageModel, addToolInputExamplesMiddleware } from 'ai';
+ * import { wrapLanguageModel, addToolInputExamplesMiddleware } from '@alran/sdk';
  *
  * const model = wrapLanguageModel({
  *   model: yourModel,

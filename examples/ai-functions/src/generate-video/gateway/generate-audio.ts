@@ -1,4 +1,7 @@
-import { gateway, experimental_generateVideo as generateVideo } from 'ai';
+import {
+  gateway,
+  experimental_generateVideo as generateVideo,
+} from '@alran/sdk';
 import { presentVideos } from '../../lib/present-video';
 import { run } from '../../lib/run';
 import { withSpinner } from '../../lib/spinner';

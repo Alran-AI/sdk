@@ -8,7 +8,7 @@ description: Learn how to use the Grok Build harness adapter.
 The Grok Build harness adapter connects `HarnessAgent` to the
 [Grok Build CLI](https://x.ai/cli) through the Agent Client Protocol (ACP).
 The adapter delegates ACP installation, sessions, streaming, tools, and
-lifecycle management to `@ai-sdk/harness-acp`.
+lifecycle management to `@alran/harness-acp`.
 
 <Note>
   Harness packages are **experimental**. Expect breaking changes between
@@ -17,7 +17,7 @@ lifecycle management to `@ai-sdk/harness-acp`.
 
 ## Setup
 
-<InstallPackages packages="@ai-sdk/harness @ai-sdk/harness-grok-build @ai-sdk/sandbox-vercel" />
+<InstallPackages packages="@alran/harness @alran/harness-grok-build @alran/sandbox-vercel" />
 
 The ACP harness installs the pinned Grok Build CLI inside the sandbox when the
 first session starts.
@@ -25,7 +25,7 @@ first session starts.
 ## Import
 
 ```ts
-import { createGrokBuild, grokBuild } from '@ai-sdk/harness-grok-build';
+import { createGrokBuild, grokBuild } from '@alran/harness-grok-build';
 ```
 
 `grokBuild` is equivalent to `createGrokBuild()` with its default
@@ -34,9 +34,9 @@ configuration.
 ## Basic Usage
 
 ```ts
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { grokBuild } from '@ai-sdk/harness-grok-build';
-import { createVercelNetworkSandboxSession } from '@ai-sdk/sandbox-vercel';
+import { HarnessAgent } from '@alran/harness/agent';
+import { grokBuild } from '@alran/harness-grok-build';
+import { createVercelNetworkSandboxSession } from '@alran/sandbox-vercel';
 
 const agent = new HarnessAgent({
   harness: grokBuild,
@@ -187,9 +187,9 @@ discovery, so it can also select direct authentication with `XAI_API_KEY`.
 
 ## Sandbox
 
-Grok Build runs inside the sandbox through `@ai-sdk/harness-acp`. It requires a
+Grok Build runs inside the sandbox through `@alran/harness-acp`. It requires a
 network sandbox with at least one exposed port, such as
-`@ai-sdk/sandbox-vercel`:
+`@alran/sandbox-vercel`:
 
 ```ts
 const sandboxSession = await createVercelNetworkSandboxSession({

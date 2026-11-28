@@ -1,15 +1,23 @@
 import type {
   LanguageModelV4StreamPart,
   LanguageModelV4Usage,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import { SpanStatusCode } from '@opentelemetry/api';
 import {
   BasicTracerProvider,
   InMemorySpanExporter,
   SimpleSpanProcessor,
 } from '@opentelemetry/sdk-trace-base';
-import { generateObject, generateText, streamObject, streamText } from 'ai';
-import { convertArrayToReadableStream, MockLanguageModelV4 } from 'ai/test';
+import {
+  generateObject,
+  generateText,
+  streamObject,
+  streamText,
+} from '@alran/sdk';
+import {
+  convertArrayToReadableStream,
+  MockLanguageModelV4,
+} from '@alran/sdk/test';
 import { describe, expect, it, vi } from 'vitest';
 import { LegacyOpenTelemetry } from './legacy-open-telemetry';
 import { OpenTelemetry } from './open-telemetry';

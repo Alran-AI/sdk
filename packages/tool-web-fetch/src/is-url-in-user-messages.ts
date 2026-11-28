@@ -1,4 +1,4 @@
-import type { ModelMessage } from 'ai';
+import type { ModelMessage } from '@alran/sdk';
 
 /**
  * Checks whether a URL appears in the text of a user message.

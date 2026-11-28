@@ -1,7 +1,7 @@
 import {
   runHarnessAgentTimeSlice,
   type HarnessWorkflowState,
-} from '@ai-sdk/workflow-harness';
+} from '@alran/workflow-harness';
 
 /*
  * The slice step lives in its own step-only module and the agent is imported

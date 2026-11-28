@@ -1,6 +1,6 @@
 import { HarnessCapabilityUnsupportedError } from '../errors/harness-capability-unsupported-error';
 import type { HarnessV1Prompt } from '../v1/harness-v1-prompt';
-import { convertBase64ToUint8Array } from '@ai-sdk/provider-utils';
+import { convertBase64ToUint8Array } from '@alran/provider-utils';
 import { describe, expect, it } from 'vitest';
 import {
   extractHarnessPromptContent,

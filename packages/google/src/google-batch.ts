@@ -18,7 +18,7 @@ import {
   type ImageModelV4Result,
   type LanguageModelV4Prompt,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   combineHeaders,
   convertAsyncIteratorToReadableStream,
@@ -37,7 +37,7 @@ import {
   convertToBase64,
   type InferSchema,
   type ResponseHandler,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import { getModelPath } from './get-model-path';
 import { googleFailedResponseHandler } from './google-error';

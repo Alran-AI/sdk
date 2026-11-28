@@ -1,4 +1,4 @@
-import { createGateway } from '@ai-sdk/gateway';
+import { createGateway } from '@alran/gateway';
 import { describe, expect, it, vi } from 'vitest';
 import { experimental_extract as extract } from '../extract';
 import { generateText } from '../generate-text';

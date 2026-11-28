@@ -1,5 +1,5 @@
-import { getHarnessErrorMessage } from '@ai-sdk/harness/agent';
-import { getErrorMessage } from '@ai-sdk/provider-utils';
+import { getHarnessErrorMessage } from '@alran/harness/agent';
+import { getErrorMessage } from '@alran/provider-utils';
 
 const genericHarnessErrorMessage = getHarnessErrorMessage(undefined);
 

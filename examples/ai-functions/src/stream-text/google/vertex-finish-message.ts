@@ -1,5 +1,5 @@
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { jsonSchema, streamText, tool } from 'ai';
+import { googleVertex } from '@alran/google-vertex';
+import { jsonSchema, streamText, tool } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

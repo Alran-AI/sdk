@@ -1,4 +1,4 @@
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { describe, it, expect, vi } from 'vitest';
 import { createGoogleVertex } from './google-vertex-provider-base';
 import { GoogleVertexTranscriptionModel } from './google-vertex-transcription-model';

@@ -1,11 +1,11 @@
 import type {
   LanguageModelV4StreamPart,
   LanguageModelV4Usage,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   convertArrayToReadableStream,
   convertAsyncIterableToArray,
-} from '@ai-sdk/provider-utils/test';
+} from '@alran/provider-utils/test';
 import { describe, expect, it } from 'vitest';
 import { generateText, Output, streamText } from '../generate-text';
 import { wrapLanguageModel } from '../middleware/wrap-language-model';

@@ -1,4 +1,4 @@
-import type { LanguageModelV4ToolCall } from '@ai-sdk/provider';
+import type { LanguageModelV4ToolCall } from '@alran/provider';
 import {
   asSchema,
   safeParseJSON,
@@ -6,7 +6,7 @@ import {
   type InferToolInput,
   type ModelMessage,
   type ToolSet,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { InvalidToolInputError } from '../error/invalid-tool-input-error';
 import { NoSuchToolError } from '../error/no-such-tool-error';
 import { ToolCallRepairError } from '../error/tool-call-repair-error';

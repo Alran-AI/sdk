@@ -1,6 +1,6 @@
 'use server';
 
-import { createStreamableUI, createStreamableValue } from '@ai-sdk/rsc';
+import { createStreamableUI, createStreamableValue } from '@alran/rsc';
 import { ClientInfo } from './client-utils';
 
 function sleep(ms = 0) {

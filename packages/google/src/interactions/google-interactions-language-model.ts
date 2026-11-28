@@ -6,7 +6,7 @@ import type {
   LanguageModelV4StreamResult,
   SharedV4ProviderMetadata,
   SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   combineHeaders,
   createEventSourceResponseHandler,
@@ -22,7 +22,7 @@ import {
   WORKFLOW_SERIALIZE,
   type FetchFunction,
   type Resolvable,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { googleFailedResponseHandler } from '../google-error';
 import { getGoogleLanguageModelEntry } from '../google-model-catalog';
 import { withGoogleInteractionsRequestRedaction } from '../redact-google-tool-credentials';

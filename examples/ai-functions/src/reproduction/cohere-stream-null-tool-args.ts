@@ -1,5 +1,5 @@
-import { createCohere } from '@ai-sdk/cohere';
-import { streamText, tool } from 'ai';
+import { createCohere } from '@alran/cohere';
+import { streamText, tool } from '@alran/sdk';
 import { z } from 'zod';
 import { print } from '../lib/print';
 import { run } from '../lib/run';

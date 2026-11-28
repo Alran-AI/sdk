@@ -1,8 +1,8 @@
 'use client';
 
 import { Response } from '@/components/ai-elements/response';
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 import { useRef, useState, type FormEvent } from 'react';
 
 const MAX_VIDEO_SIZE = 15 * 1024 * 1024;

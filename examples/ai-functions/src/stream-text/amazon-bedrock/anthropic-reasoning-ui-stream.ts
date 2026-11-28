@@ -1,8 +1,8 @@
 import {
   amazonBedrock,
   type AmazonBedrockLanguageModelChatOptions,
-} from '@ai-sdk/amazon-bedrock';
-import { streamText, toUIMessageStream } from 'ai';
+} from '@alran/amazon-bedrock';
+import { streamText, toUIMessageStream } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

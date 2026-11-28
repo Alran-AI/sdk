@@ -4,12 +4,12 @@ import {
   type JSONSchema7Definition,
   type LanguageModelV4CallOptions,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
-import { asSchema } from '@ai-sdk/provider-utils';
+} from '@alran/provider';
+import { asSchema } from '@alran/provider-utils';
 import {
   anthropicTools,
   prepareTools as prepareAnthropicTools,
-} from '@ai-sdk/anthropic/internal';
+} from '@alran/anthropic/internal';
 import {
   isAnthropicModel as detectAnthropicModel,
   supportsStrictTools,

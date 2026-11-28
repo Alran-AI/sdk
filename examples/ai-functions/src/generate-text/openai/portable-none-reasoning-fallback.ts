@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { generateText } from 'ai';
+import { openai } from '@alran/openai';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 // GPT-6 Astra cannot disable reasoning, so `reasoning: 'none'` is sent as the

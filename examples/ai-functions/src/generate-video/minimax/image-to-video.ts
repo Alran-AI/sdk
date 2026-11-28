@@ -1,5 +1,5 @@
-import { minimax, type MiniMaxVideoModelOptions } from '@ai-sdk/minimax';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { minimax, type MiniMaxVideoModelOptions } from '@alran/minimax';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 import fs from 'node:fs';
 import { presentVideos } from '../../lib/present-video';
 import { run } from '../../lib/run';

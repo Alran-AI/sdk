@@ -5,7 +5,7 @@ import {
   type Experimental_TranscriptionModelV4StreamOptions as TranscriptionModelV4StreamOptions,
   type SharedV4Warning,
   type TranscriptionModelV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolve,
   lazySchema,
@@ -26,7 +26,7 @@ import {
   WORKFLOW_DESERIALIZE,
   type WebSocketConnection,
   type WebSocketLike,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import type { ElevenLabsConfig } from './elevenlabs-config';
 import { elevenlabsFailedResponseHandler } from './elevenlabs-error';

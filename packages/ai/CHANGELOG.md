@@ -6,15 +6,15 @@
 
 - Updated dependencies [3d45b09]
 - Updated dependencies [c39dedf]
-  - @ai-sdk/gateway@4.0.157
+  - @alran/gateway@4.0.157
 
 ## 7.0.183
 
 ### Patch Changes
 
 - Updated dependencies [80d778a]
-  - @ai-sdk/provider-utils@5.0.85
-  - @ai-sdk/gateway@4.0.156
+  - @alran/provider-utils@5.0.85
+  - @alran/gateway@4.0.156
 
 ## 7.0.182
 
@@ -26,8 +26,8 @@
 
 - Updated dependencies [ff3b865]
 - Updated dependencies [aa7cb79]
-  - @ai-sdk/gateway@4.0.155
-  - @ai-sdk/provider-utils@5.0.84
+  - @alran/gateway@4.0.155
+  - @alran/provider-utils@5.0.84
 
 ## 7.0.181
 
@@ -38,14 +38,14 @@
 - 28d17e6: report why the run ended for steering messages sent after it, and count steering messages as delivered when prepareStep turns their text into parts or adds provider options
 - 797dc02: Strip provider options from text and file parts in extraction telemetry while preserving arbitrary JSON state and the options sent to the provider.
 - Updated dependencies [f2732a6]
-  - @ai-sdk/gateway@4.0.154
+  - @alran/gateway@4.0.154
 
 ## 7.0.180
 
 ### Patch Changes
 
 - Updated dependencies [83026e8]
-  - @ai-sdk/gateway@4.0.153
+  - @alran/gateway@4.0.153
 
 ## 7.0.179
 
@@ -59,7 +59,7 @@
 
 - Updated dependencies [7e55599]
 - Updated dependencies [beccad3]
-  - @ai-sdk/gateway@4.0.152
+  - @alran/gateway@4.0.152
 
 ## 7.0.178
 
@@ -77,8 +77,8 @@
 - Updated dependencies [1d2c2ff]
 - Updated dependencies [a51981c]
 - Updated dependencies [875de7b]
-  - @ai-sdk/provider-utils@5.0.83
-  - @ai-sdk/gateway@4.0.151
+  - @alran/provider-utils@5.0.83
+  - @alran/gateway@4.0.151
 
 ## 7.0.177
 
@@ -87,7 +87,7 @@
 - e403988: add an interrupt option to steering so a steer can cancel a model call that has not produced output yet
 - b792b56: feat(ai): ship the AI SDK skill in the package at `skills/ai-sdk` for pnpm agent skills
 - Updated dependencies [700089c]
-  - @ai-sdk/gateway@4.0.150
+  - @alran/gateway@4.0.150
 
 ## 7.0.176
 
@@ -95,14 +95,14 @@
 
 - Updated dependencies [f886264]
 - Updated dependencies [d03d74a]
-  - @ai-sdk/gateway@4.0.149
+  - @alran/gateway@4.0.149
 
 ## 7.0.175
 
 ### Patch Changes
 
 - Updated dependencies [ed981f8]
-  - @ai-sdk/gateway@4.0.148
+  - @alran/gateway@4.0.148
 
 ## 7.0.174
 
@@ -119,9 +119,9 @@
 - Updated dependencies [10ff0b1]
 - Updated dependencies [e878ab3]
 - Updated dependencies [d99098a]
-  - @ai-sdk/gateway@4.0.147
-  - @ai-sdk/provider@4.0.39
-  - @ai-sdk/provider-utils@5.0.82
+  - @alran/gateway@4.0.147
+  - @alran/provider@4.0.39
+  - @alran/provider-utils@5.0.82
 
 ## 7.0.173
 
@@ -143,7 +143,7 @@
   `generate()` and `stream()` accept `timeout: { totalMs, stepMs, firstChunkMs, chunkMs }` in addition to a number. `stepMs` limits each model call. In `stream()`, `firstChunkMs` and `chunkMs` limit the wait for model output. Invalid timeout values are rejected with an `InvalidArgumentError`. A timeout now also ends a model step when the provider stream ignores the abort signal.
 
 - Updated dependencies [9baa2d0]
-  - @ai-sdk/gateway@4.0.146
+  - @alran/gateway@4.0.146
 
 ## 7.0.172
 
@@ -151,8 +151,8 @@
 
 - 79d2004: Require an explicit `experimental_download` hook for remote file URLs in `experimental_extract` and `experimental_decide` instead of silently downloading through global fetch. Callers can use `createDownload({ fetch })` with a DNS-protected transport for untrusted URLs; inline file data continues to work without a hook.
 - Updated dependencies [6d50947]
-  - @ai-sdk/provider-utils@5.0.81
-  - @ai-sdk/gateway@4.0.145
+  - @alran/provider-utils@5.0.81
+  - @alran/gateway@4.0.145
 
 ## 7.0.171
 
@@ -177,9 +177,9 @@
 - Updated dependencies [4e43721]
 - Updated dependencies [2ebc78b]
 - Updated dependencies [cb4fa52]
-  - @ai-sdk/gateway@4.0.144
-  - @ai-sdk/provider-utils@5.0.80
-  - @ai-sdk/provider@4.0.38
+  - @alran/gateway@4.0.144
+  - @alran/provider-utils@5.0.80
+  - @alran/provider@4.0.38
 
 ## 7.0.170
 
@@ -188,7 +188,7 @@
 - 91a67c2: Fix excessive CPU usage when streaming long arrays with `Output.array` or `streamObject`. Parse and validate completed elements incrementally instead of repeatedly processing the entire accumulated array on every text chunk.
 - 84b1cb0: Cancel pending send-now operations when a later stop or dispose occurs, preventing an abandoned chat's queued messages and history from being sent through a replacement transport.
 - Updated dependencies [eaeb37e]
-  - @ai-sdk/gateway@4.0.143
+  - @alran/gateway@4.0.143
 
 ## 7.0.169
 
@@ -200,8 +200,8 @@
 - Updated dependencies [c160b74]
 - Updated dependencies [4311fa1]
 - Updated dependencies [838dd53]
-  - @ai-sdk/provider-utils@5.0.79
-  - @ai-sdk/gateway@4.0.142
+  - @alran/provider-utils@5.0.79
+  - @alran/gateway@4.0.142
 
 ## 7.0.168
 
@@ -211,8 +211,8 @@
 - 8585d7e: fix(ai): call `toUIMessageStream` `onError` once per invalid tool call
 - Updated dependencies [5497ff7]
 - Updated dependencies [88b9575]
-  - @ai-sdk/gateway@4.0.141
-  - @ai-sdk/provider-utils@5.0.78
+  - @alran/gateway@4.0.141
+  - @alran/provider-utils@5.0.78
 
 ## 7.0.167
 
@@ -224,15 +224,15 @@
 - Updated dependencies [6d65092]
 - Updated dependencies [9f37b45]
 - Updated dependencies [0e869b4]
-  - @ai-sdk/gateway@4.0.140
-  - @ai-sdk/provider-utils@5.0.77
+  - @alran/gateway@4.0.140
+  - @alran/provider-utils@5.0.77
 
 ## 7.0.166
 
 ### Patch Changes
 
 - Updated dependencies [44db225]
-  - @ai-sdk/gateway@4.0.139
+  - @alran/gateway@4.0.139
 
 ## 7.0.165
 
@@ -244,9 +244,9 @@
 - Updated dependencies [f608c05]
 - Updated dependencies [cab9c1f]
 - Updated dependencies [c70adf6]
-  - @ai-sdk/provider-utils@5.0.76
-  - @ai-sdk/provider@4.0.37
-  - @ai-sdk/gateway@4.0.138
+  - @alran/provider-utils@5.0.76
+  - @alran/provider@4.0.37
+  - @alran/gateway@4.0.138
 
 ## 7.0.164
 
@@ -255,7 +255,7 @@
 - Updated dependencies [bace553]
 - Updated dependencies [6737c77]
 - Updated dependencies [bb4e2d0]
-  - @ai-sdk/gateway@4.0.137
+  - @alran/gateway@4.0.137
 
 ## 7.0.163
 
@@ -322,9 +322,9 @@
 - Updated dependencies [9754014]
 - Updated dependencies [4bb73b0]
 - Updated dependencies [2e44144]
-  - @ai-sdk/gateway@4.0.136
-  - @ai-sdk/provider@4.0.36
-  - @ai-sdk/provider-utils@5.0.75
+  - @alran/gateway@4.0.136
+  - @alran/provider@4.0.36
+  - @alran/provider-utils@5.0.75
 
 ## 7.0.162
 
@@ -333,8 +333,8 @@
 - 857ca45: Restore server-defined tool metadata, dynamic status, and title when validating tool approval continuations so approval policies receive the same tool definition fields as new model calls.
 - 4d6d830: Support a single telemetry operation for durable `WorkflowAgent` runs, including the prompt, final output, steps, and tools. Events recorded in the workflow are reported on completion or suspension with their original timestamps. For OpenTelemetry, pass the same `OpenTelemetryIdGenerator` instance as the tracer provider's `idGenerator` and `sampler` and as `new OpenTelemetry({ durable })`. This explicit bridge carries parent trace context and sampling across steps, reports model spans live with provider requests nested beneath them, and reconstructs the enclosing `invoke_agent` tree when the run completes. Without the bridge, existing live per-model tracing is preserved. Add typed experimental durable context hooks for telemetry integrations; remove reliance on process-global ID-generator detection.
 - Updated dependencies [fa15312]
-  - @ai-sdk/provider-utils@5.0.74
-  - @ai-sdk/gateway@4.0.135
+  - @alran/provider-utils@5.0.74
+  - @alran/gateway@4.0.135
 
 ## 7.0.161
 
@@ -346,8 +346,8 @@
 - Updated dependencies [51ca5b7]
 - Updated dependencies [dc6f1c3]
 - Updated dependencies [4ae6986]
-  - @ai-sdk/provider-utils@5.0.73
-  - @ai-sdk/gateway@4.0.134
+  - @alran/provider-utils@5.0.73
+  - @alran/gateway@4.0.134
 
 ## 7.0.160
 
@@ -361,14 +361,14 @@
 
 - Updated dependencies [2099d45]
 - Updated dependencies [d05ff62]
-  - @ai-sdk/gateway@4.0.133
+  - @alran/gateway@4.0.133
 
 ## 7.0.159
 
 ### Patch Changes
 
 - Updated dependencies [cbc9ac0]
-  - @ai-sdk/gateway@4.0.132
+  - @alran/gateway@4.0.132
 
 ## 7.0.158
 
@@ -383,9 +383,9 @@
 - Updated dependencies [f850782]
 - Updated dependencies [5c247e9]
 - Updated dependencies [dcd2f8d]
-  - @ai-sdk/gateway@4.0.131
-  - @ai-sdk/provider-utils@5.0.72
-  - @ai-sdk/provider@4.0.35
+  - @alran/gateway@4.0.131
+  - @alran/provider-utils@5.0.72
+  - @alran/provider@4.0.35
 
 ## 7.0.157
 
@@ -396,15 +396,15 @@
 - eb768e2: Fix Next.js Edge Runtime warnings from Node.js runtime detection used by telemetry tracing.
 - Updated dependencies [9ca8bcf]
 - Updated dependencies [61a315e]
-  - @ai-sdk/gateway@4.0.130
-  - @ai-sdk/provider-utils@5.0.71
+  - @alran/gateway@4.0.130
+  - @alran/provider-utils@5.0.71
 
 ## 7.0.156
 
 ### Patch Changes
 
 - Updated dependencies [9f19c79]
-  - @ai-sdk/gateway@4.0.129
+  - @alran/gateway@4.0.129
 
 ## 7.0.155
 
@@ -417,8 +417,8 @@
 - Updated dependencies [57086ff]
 - Updated dependencies [01d7a03]
 - Updated dependencies [95348b3]
-  - @ai-sdk/provider-utils@5.0.70
-  - @ai-sdk/gateway@4.0.128
+  - @alran/provider-utils@5.0.70
+  - @alran/gateway@4.0.128
 
 ## 7.0.154
 
@@ -428,8 +428,8 @@
 - c8e8866: Add `aiVersion` to telemetry events so tracing-channel subscribers and telemetry integrations can identify the emitting `ai` package version, including in bundled applications and applications with multiple SDK versions.
 - 1cf95c6: add experimental steering to generateText, streamText and ToolLoopAgent
 - Updated dependencies [e64ed82]
-  - @ai-sdk/provider-utils@5.0.69
-  - @ai-sdk/gateway@4.0.127
+  - @alran/provider-utils@5.0.69
+  - @alran/gateway@4.0.127
 
 ## 7.0.153
 
@@ -438,23 +438,23 @@
 - 5475347: Fix non-streaming Responses API structured output failing when multiple assistant messages contain JSON. Providers can supply separate structured-output text for parsing, allowing OpenAI and Azure Responses models to select the last `final_answer` while preserving all generated content, annotations, conversation history, and token usage.
 - Updated dependencies [5475347]
 - Updated dependencies [e729d58]
-  - @ai-sdk/provider@4.0.34
-  - @ai-sdk/provider-utils@5.0.68
-  - @ai-sdk/gateway@4.0.126
+  - @alran/provider@4.0.34
+  - @alran/provider-utils@5.0.68
+  - @alran/gateway@4.0.126
 
 ## 7.0.152
 
 ### Patch Changes
 
 - Updated dependencies [a706678]
-  - @ai-sdk/gateway@4.0.125
+  - @alran/gateway@4.0.125
 
 ## 7.0.151
 
 ### Patch Changes
 
 - Updated dependencies [1bf6d85]
-  - @ai-sdk/gateway@4.0.124
+  - @alran/gateway@4.0.124
 
 ## 7.0.150
 
@@ -466,9 +466,9 @@
 
 - Updated dependencies [8202f5b]
 - Updated dependencies [85d84a1]
-  - @ai-sdk/gateway@4.0.123
-  - @ai-sdk/provider-utils@5.0.67
-  - @ai-sdk/provider@4.0.33
+  - @alran/gateway@4.0.123
+  - @alran/provider-utils@5.0.67
+  - @alran/provider@4.0.33
 
 ## 7.0.149
 
@@ -487,9 +487,9 @@
 - Updated dependencies [eb1f056]
 - Updated dependencies [10026d1]
 - Updated dependencies [5893e99]
-  - @ai-sdk/gateway@4.0.122
-  - @ai-sdk/provider@4.0.32
-  - @ai-sdk/provider-utils@5.0.66
+  - @alran/gateway@4.0.122
+  - @alran/provider@4.0.32
+  - @alran/provider-utils@5.0.66
 
 ## 7.0.148
 
@@ -498,8 +498,8 @@
 - Updated dependencies [b089ce8]
 - Updated dependencies [39a776b]
 - Updated dependencies [f1b550e]
-  - @ai-sdk/provider-utils@5.0.65
-  - @ai-sdk/gateway@4.0.121
+  - @alran/provider-utils@5.0.65
+  - @alran/gateway@4.0.121
 
 ## 7.0.147
 
@@ -507,7 +507,7 @@
 
 - 66e74dc: fix(ai): preserve repaired tool names in streamed UI message parts
 - Updated dependencies [9bec2c3]
-  - @ai-sdk/gateway@4.0.120
+  - @alran/gateway@4.0.120
 
 ## 7.0.146
 
@@ -519,16 +519,16 @@
 - Updated dependencies [9d13c4d]
 - Updated dependencies [0c2a9de]
 - Updated dependencies [200c47f]
-  - @ai-sdk/gateway@4.0.119
-  - @ai-sdk/provider@4.0.31
-  - @ai-sdk/provider-utils@5.0.64
+  - @alran/gateway@4.0.119
+  - @alran/provider@4.0.31
+  - @alran/provider-utils@5.0.64
 
 ## 7.0.145
 
 ### Patch Changes
 
 - Updated dependencies [1c47fee]
-  - @ai-sdk/gateway@4.0.118
+  - @alran/gateway@4.0.118
 
 ## 7.0.144
 
@@ -538,9 +538,9 @@
 - 0ed59e2: Fix `streamText` return types for reusable options and `ReturnType` by moving low-memory streaming to `experimental_streamTextLowMemory`. Replace experimental `streamText({ experimental_lowMemory: true, ...options })` calls with `experimental_streamTextLowMemory(options)`.
 - Updated dependencies [60cc252]
 - Updated dependencies [6b7fb8f]
-  - @ai-sdk/provider@4.0.30
-  - @ai-sdk/gateway@4.0.117
-  - @ai-sdk/provider-utils@5.0.63
+  - @alran/provider@4.0.30
+  - @alran/gateway@4.0.117
+  - @alran/provider-utils@5.0.63
 
 ## 7.0.143
 
@@ -550,9 +550,9 @@
 - 894e130: fix(ai): add `experimental_lowMemory: true` to `streamText` for single-consumer streaming without a replay buffer or retained final-content results, reducing memory retention.
 - 0957554: Add `box` decision question type with image bounds for TypeSafe AI.
 - Updated dependencies [0957554]
-  - @ai-sdk/provider@4.0.29
-  - @ai-sdk/provider-utils@5.0.62
-  - @ai-sdk/gateway@4.0.116
+  - @alran/provider@4.0.29
+  - @alran/provider-utils@5.0.62
+  - @alran/gateway@4.0.116
 
 ## 7.0.142
 
@@ -561,9 +561,9 @@
 - 130e871: Restore raw OpenAI custom-tool input deltas for consumers that forward them to Responses API clients. Mark streamed input with `inputEncoding: 'text'` so UI clients can display it progressively without JSON parsing. Preserve the encoding when partial UI messages are saved and resumed. Final provider tool-call inputs remain JSON-encoded.
 - Updated dependencies [130e871]
 - Updated dependencies [5bdb816]
-  - @ai-sdk/provider@4.0.28
-  - @ai-sdk/gateway@4.0.115
-  - @ai-sdk/provider-utils@5.0.61
+  - @alran/provider@4.0.28
+  - @alran/gateway@4.0.115
+  - @alran/provider-utils@5.0.61
 
 ## 7.0.141
 
@@ -572,8 +572,8 @@
 - 88ea0d7: fix(workflow): pass runtime context allowed by 'telemetry.includeRuntimeContext'
 - Updated dependencies [2e89fa4]
 - Updated dependencies [b658e85]
-  - @ai-sdk/provider-utils@5.0.60
-  - @ai-sdk/gateway@4.0.114
+  - @alran/provider-utils@5.0.60
+  - @alran/gateway@4.0.114
 
 ## 7.0.140
 
@@ -581,7 +581,7 @@
 
 - 9523eb0: feat(ai): add configurable tool call execution concurrency
 - Updated dependencies [42a2895]
-  - @ai-sdk/gateway@4.0.113
+  - @alran/gateway@4.0.113
 
 ## 7.0.139
 
@@ -590,7 +590,7 @@
 - Updated dependencies [685667c]
 - Updated dependencies [bdbeba3]
 - Updated dependencies [ec2af7b]
-  - @ai-sdk/gateway@4.0.112
+  - @alran/gateway@4.0.112
 
 ## 7.0.138
 
@@ -611,9 +611,9 @@
 - Updated dependencies [9667bf2]
 - Updated dependencies [e57803c]
 - Updated dependencies [81663cc]
-  - @ai-sdk/provider-utils@5.0.59
-  - @ai-sdk/provider@4.0.27
-  - @ai-sdk/gateway@4.0.111
+  - @alran/provider-utils@5.0.59
+  - @alran/provider@4.0.27
+  - @alran/gateway@4.0.111
 
 ## 7.0.137
 
@@ -627,7 +627,7 @@
 
 - 7b5497c: Fix streaming output timeouts: stop `chunkMs` and `firstChunkMs` when the model response ends, so long-running local tools do not trigger model output timeouts. Give each retry fresh output timeout budgets. `stepMs` continues to cover the complete step, including local tools.
 - Updated dependencies [e280aa1]
-  - @ai-sdk/gateway@4.0.110
+  - @alran/gateway@4.0.110
 
 ## 7.0.135
 
@@ -641,9 +641,9 @@
 - Updated dependencies [5cf13d2]
 - Updated dependencies [4dbc902]
 - Updated dependencies [908fd12]
-  - @ai-sdk/gateway@4.0.109
-  - @ai-sdk/provider@4.0.26
-  - @ai-sdk/provider-utils@5.0.58
+  - @alran/gateway@4.0.109
+  - @alran/provider@4.0.26
+  - @alran/provider-utils@5.0.58
 
 ## 7.0.134
 
@@ -667,9 +667,9 @@
   Preserve native JSON state in TypeSafe AI when state contains one JSON part. Label shared state in language-model decision prompts.
 
 - Updated dependencies [9184a35]
-  - @ai-sdk/provider@4.0.25
-  - @ai-sdk/provider-utils@5.0.57
-  - @ai-sdk/gateway@4.0.108
+  - @alran/provider@4.0.25
+  - @alran/provider-utils@5.0.57
+  - @alran/gateway@4.0.108
 
 ## 7.0.132
 
@@ -683,7 +683,7 @@
 
 - Updated dependencies [866e884]
 - Updated dependencies [04fdf5e]
-  - @ai-sdk/gateway@4.0.107
+  - @alran/gateway@4.0.107
 
 ## 7.0.130
 
@@ -692,9 +692,9 @@
 - 6f6b9c0: fix(ai): reject pending result promises and cancel the pending stream when the abort signal fires
 - d3bcad9: feat(provider): report decision refusals as refusal answers
 - Updated dependencies [d3bcad9]
-  - @ai-sdk/provider@4.0.24
-  - @ai-sdk/gateway@4.0.106
-  - @ai-sdk/provider-utils@5.0.56
+  - @alran/provider@4.0.24
+  - @alran/gateway@4.0.106
+  - @alran/provider-utils@5.0.56
 
 ## 7.0.129
 
@@ -727,9 +727,9 @@
 - Updated dependencies [0af2f7c]
 - Updated dependencies [ad64697]
 - Updated dependencies [0c82824]
-  - @ai-sdk/provider-utils@5.0.55
-  - @ai-sdk/gateway@4.0.105
-  - @ai-sdk/provider@4.0.23
+  - @alran/provider-utils@5.0.55
+  - @alran/gateway@4.0.105
+  - @alran/provider@4.0.23
 
 ## 7.0.128
 
@@ -745,9 +745,9 @@
 - Updated dependencies [2959d35]
 - Updated dependencies [59116e6]
 - Updated dependencies [6ac923a]
-  - @ai-sdk/gateway@4.0.104
-  - @ai-sdk/provider@4.0.22
-  - @ai-sdk/provider-utils@5.0.54
+  - @alran/gateway@4.0.104
+  - @alran/provider@4.0.22
+  - @alran/provider-utils@5.0.54
 
 ## 7.0.127
 
@@ -758,7 +758,7 @@
 - 284dc11: fix(ai): accept unchanged tool approval inputs created in another JavaScript realm
 - ba8afe9: feat(ai): add a configurable maxResults for number of tools returned in tool search
 - Updated dependencies [d1bb9e8]
-  - @ai-sdk/gateway@4.0.103
+  - @alran/gateway@4.0.103
 
 ## 7.0.126
 
@@ -782,9 +782,9 @@
 - Updated dependencies [e25994e]
 - Updated dependencies [527a163]
 - Updated dependencies [e74afc5]
-  - @ai-sdk/provider@4.0.21
-  - @ai-sdk/provider-utils@5.0.53
-  - @ai-sdk/gateway@4.0.102
+  - @alran/provider@4.0.21
+  - @alran/provider-utils@5.0.53
+  - @alran/gateway@4.0.102
 
 ## 7.0.123
 
@@ -797,9 +797,9 @@
 - 50a26d5: fix(ai): ignore pending tool approvals superseded by user messages
 - Updated dependencies [040033b]
 - Updated dependencies [ede5b89]
-  - @ai-sdk/gateway@4.0.101
-  - @ai-sdk/provider@4.0.20
-  - @ai-sdk/provider-utils@5.0.52
+  - @alran/gateway@4.0.101
+  - @alran/provider@4.0.20
+  - @alran/provider-utils@5.0.52
 
 ## 7.0.122
 
@@ -809,7 +809,7 @@
 - 27ab8d4: Encode chat IDs in default stream reconnection URLs so slashes, query delimiters, and fragments stay within the ID. Reject standalone `.` and `..` IDs before fetching. Custom URLs returned by `prepareReconnectToStreamRequest` remain unchanged.
 - Updated dependencies [870f509]
 - Updated dependencies [a75f1fd]
-  - @ai-sdk/gateway@4.0.100
+  - @alran/gateway@4.0.100
 
 ## 7.0.121
 
@@ -821,8 +821,8 @@
 - 9941f32: Prevent automatic chat resumption when completed tool output is followed by terminal text without a completed stream state, while preserving resumption after completed model text.
 - Updated dependencies [dbddb5b]
 - Updated dependencies [c2511c1]
-  - @ai-sdk/gateway@4.0.99
-  - @ai-sdk/provider-utils@5.0.51
+  - @alran/gateway@4.0.99
+  - @alran/provider-utils@5.0.51
 
 ## 7.0.120
 
@@ -831,7 +831,7 @@
 - b032d70: fix(ai): preserve tool metadata from tool output chunks
 - e21b98b: fix(ai): continue active UI message parts when resuming after a disconnect
 - Updated dependencies [e361d39]
-  - @ai-sdk/gateway@4.0.98
+  - @alran/gateway@4.0.98
 
 ## 7.0.119
 
@@ -852,9 +852,9 @@
 
 - Updated dependencies [e3605f6]
 - Updated dependencies [525efc5]
-  - @ai-sdk/provider-utils@5.0.50
-  - @ai-sdk/provider@4.0.19
-  - @ai-sdk/gateway@4.0.97
+  - @alran/provider-utils@5.0.50
+  - @alran/provider@4.0.19
+  - @alran/gateway@4.0.97
 
 ## 7.0.118
 
@@ -862,14 +862,14 @@
 
 - Updated dependencies [e6a7996]
 - Updated dependencies [e19f0fc]
-  - @ai-sdk/gateway@4.0.96
+  - @alran/gateway@4.0.96
 
 ## 7.0.117
 
 ### Patch Changes
 
 - Updated dependencies [b67b1b7]
-  - @ai-sdk/gateway@4.0.95
+  - @alran/gateway@4.0.95
 
 ## 7.0.116
 
@@ -879,8 +879,8 @@
 - bc49f78: Preserve original opaque URI strings in tagged file URLs during prompt conversion. Match explicit supported URL MIME types exactly so unsupported subtypes are not forwarded to providers.
 - Updated dependencies [af9597b]
 - Updated dependencies [bc49f78]
-  - @ai-sdk/provider-utils@5.0.49
-  - @ai-sdk/gateway@4.0.94
+  - @alran/provider-utils@5.0.49
+  - @alran/gateway@4.0.94
 
 ## 7.0.115
 
@@ -891,8 +891,8 @@
 - Updated dependencies [80b9100]
 - Updated dependencies [d3cc6ae]
 - Updated dependencies [be877ff]
-  - @ai-sdk/gateway@4.0.93
-  - @ai-sdk/provider-utils@5.0.48
+  - @alran/gateway@4.0.93
+  - @alran/provider-utils@5.0.48
 
 ## 7.0.114
 
@@ -901,7 +901,7 @@
 - b5679a7: fix(ai): filter tracing-channel context with telemetry allowlists
 - ca31b89: Clarify in the prompt validation code that `allowSystemInMessages` permits all system messages, including instruction text.
 - Updated dependencies [124b6ef]
-  - @ai-sdk/gateway@4.0.92
+  - @alran/gateway@4.0.92
 
 ## 7.0.113
 
@@ -926,8 +926,8 @@
 - Updated dependencies [2693319]
 - Updated dependencies [b73f2f9]
 - Updated dependencies [771e74b]
-  - @ai-sdk/provider-utils@5.0.47
-  - @ai-sdk/gateway@4.0.91
+  - @alran/provider-utils@5.0.47
+  - @alran/gateway@4.0.91
 
 ## 7.0.112
 
@@ -940,9 +940,9 @@
 - Updated dependencies [ed5a1d7]
 - Updated dependencies [ffb0e76]
 - Updated dependencies [618dc11]
-  - @ai-sdk/gateway@4.0.90
-  - @ai-sdk/provider@4.0.18
-  - @ai-sdk/provider-utils@5.0.46
+  - @alran/gateway@4.0.90
+  - @alran/provider@4.0.18
+  - @alran/provider-utils@5.0.46
 
 ## 7.0.111
 
@@ -956,7 +956,7 @@
 ### Patch Changes
 
 - Updated dependencies [49295bb]
-  - @ai-sdk/gateway@4.0.89
+  - @alran/gateway@4.0.89
 
 ## 7.0.109
 
@@ -979,7 +979,7 @@
 - Updated dependencies [c42576a]
 - Updated dependencies [d85dcf5]
 - Updated dependencies [fd9b3f3]
-  - @ai-sdk/gateway@4.0.88
+  - @alran/gateway@4.0.88
 
 ## 7.0.107
 
@@ -998,8 +998,8 @@
 - Updated dependencies [2973485]
 - Updated dependencies [a4db5ea]
 - Updated dependencies [2937ea2]
-  - @ai-sdk/provider-utils@5.0.45
-  - @ai-sdk/gateway@4.0.87
+  - @alran/provider-utils@5.0.45
+  - @alran/gateway@4.0.87
 
 ## 7.0.106
 
@@ -1020,8 +1020,8 @@
 - 2a5ed55: fix(ai): stream structured output from the final tool-loop step
 - Updated dependencies [4fdf51e]
 - Updated dependencies [0455398]
-  - @ai-sdk/gateway@4.0.86
-  - @ai-sdk/provider-utils@5.0.44
+  - @alran/gateway@4.0.86
+  - @alran/provider-utils@5.0.44
 
 ## 7.0.105
 
@@ -1030,7 +1030,7 @@
 - 6982e9d: Resolve evaluation model IDs through AI Gateway when no default provider is configured, including string aliases in custom providers.
 - Updated dependencies [6982e9d]
 - Updated dependencies [6982e9d]
-  - @ai-sdk/gateway@4.0.85
+  - @alran/gateway@4.0.85
 
 ## 7.0.104
 
@@ -1045,9 +1045,9 @@
 - Updated dependencies [a7dd893]
 - Updated dependencies [3456e2c]
 - Updated dependencies [c4e76de]
-  - @ai-sdk/provider-utils@5.0.43
-  - @ai-sdk/provider@4.0.17
-  - @ai-sdk/gateway@4.0.84
+  - @alran/provider-utils@5.0.43
+  - @alran/provider@4.0.17
+  - @alran/gateway@4.0.84
 
 ## 7.0.103
 
@@ -1064,9 +1064,9 @@
 - Updated dependencies [123d71f]
 - Updated dependencies [2fa5e0e]
 - Updated dependencies [2cce7da]
-  - @ai-sdk/provider-utils@5.0.42
-  - @ai-sdk/gateway@4.0.83
-  - @ai-sdk/provider@4.0.16
+  - @alran/provider-utils@5.0.42
+  - @alran/gateway@4.0.83
+  - @alran/provider@4.0.16
 
 ## 7.0.102
 
@@ -1094,9 +1094,9 @@
 
 - Updated dependencies [5c0054d]
 - Updated dependencies [39535af]
-  - @ai-sdk/provider@4.0.15
-  - @ai-sdk/gateway@4.0.82
-  - @ai-sdk/provider-utils@5.0.41
+  - @alran/provider@4.0.15
+  - @alran/gateway@4.0.82
+  - @alran/provider-utils@5.0.41
 
 ## 7.0.101
 
@@ -1110,7 +1110,7 @@
 
 - 6431635: feat(ai): expose typed AI SDK errors for UI transport and completion failures
 - Updated dependencies [23a0fff]
-  - @ai-sdk/gateway@4.0.81
+  - @alran/gateway@4.0.81
 
 ## 7.0.99
 
@@ -1118,7 +1118,7 @@
 
 - 615ac89: feat(ai): use InvalidArgumentError for utility input validation
 - Updated dependencies [7f76d83]
-  - @ai-sdk/gateway@4.0.80
+  - @alran/gateway@4.0.80
 
 ## 7.0.98
 
@@ -1136,9 +1136,9 @@
 - Updated dependencies [813bb36]
 - Updated dependencies [c43e4b7]
 - Updated dependencies [03f4e59]
-  - @ai-sdk/gateway@4.0.79
-  - @ai-sdk/provider@4.0.14
-  - @ai-sdk/provider-utils@5.0.40
+  - @alran/gateway@4.0.79
+  - @alran/provider@4.0.14
+  - @alran/provider-utils@5.0.40
 
 ## 7.0.97
 
@@ -1147,9 +1147,9 @@
 - ef3bac4: Observe video webhook receiver rejections before generation starts to prevent unhandled rejections during or after a failed start. Preserve start error precedence and assimilate custom receivers only once.
 - 9942196: feat: add batch cancel and list APIs
 - Updated dependencies [9942196]
-  - @ai-sdk/provider@4.0.13
-  - @ai-sdk/gateway@4.0.78
-  - @ai-sdk/provider-utils@5.0.39
+  - @alran/provider@4.0.13
+  - @alran/gateway@4.0.78
+  - @alran/provider-utils@5.0.39
 
 ## 7.0.96
 
@@ -1160,9 +1160,9 @@
 - Updated dependencies [912fb01]
 - Updated dependencies [aa4cc14]
 - Updated dependencies [f102e41]
-  - @ai-sdk/provider@4.0.12
-  - @ai-sdk/gateway@4.0.77
-  - @ai-sdk/provider-utils@5.0.38
+  - @alran/provider@4.0.12
+  - @alran/gateway@4.0.77
+  - @alran/provider-utils@5.0.38
 
 ## 7.0.95
 
@@ -1183,9 +1183,9 @@
 - Updated dependencies [56c004c]
 - Updated dependencies [9e1d1b2]
 - Updated dependencies [a495511]
-  - @ai-sdk/provider@4.0.11
-  - @ai-sdk/gateway@4.0.76
-  - @ai-sdk/provider-utils@5.0.37
+  - @alran/provider@4.0.11
+  - @alran/gateway@4.0.76
+  - @alran/provider-utils@5.0.37
 
 ## 7.0.93
 
@@ -1201,7 +1201,7 @@
 - fc8e8ac: fix(ai): preserve image call diagnostics when no image is generated
 - ee8391e: fix(ai): support abort signals when the global AbortSignal is not a constructor
 - Updated dependencies [3cfc1fc]
-  - @ai-sdk/gateway@4.0.75
+  - @alran/gateway@4.0.75
 
 ## 7.0.92
 
@@ -1212,7 +1212,7 @@
 - 84e5a79: fix(ai): skip `smoothStream` delays while the document is hidden
 - a8e8ad0: fix(ai): expose call ID and abort reason in streamText onAbort callbacks
 - Updated dependencies [a7e324b]
-  - @ai-sdk/gateway@4.0.74
+  - @alran/gateway@4.0.74
 
 ## 7.0.91
 
@@ -1222,7 +1222,7 @@
 - Updated dependencies [5484f27]
 - Updated dependencies [36eb7ee]
 - Updated dependencies [622fa7f]
-  - @ai-sdk/gateway@4.0.73
+  - @alran/gateway@4.0.73
 
 ## 7.0.90
 
@@ -1230,8 +1230,8 @@
 
 - Updated dependencies [4d25a08]
 - Updated dependencies [6bcc0f8]
-  - @ai-sdk/gateway@4.0.72
-  - @ai-sdk/provider-utils@5.0.36
+  - @alran/gateway@4.0.72
+  - @alran/provider-utils@5.0.36
 
 ## 7.0.89
 
@@ -1239,9 +1239,9 @@
 
 - 5190b67: feat(provider): extend the FilesV4 interface with optional `getFileMetadata`, `downloadFile` (streaming), and `deleteFile` operations, plus `abortSignal`/`headers` call options and a `{ type: 'stream' }` upload data variant; upload results now expose `byteSize`, `createdAt`, and `expiresAt` (also surfaced by the core `uploadFile()` helper, which now forwards `abortSignal`/`headers`); add `postMultipartStreamToApi` (streaming multipart uploads with deterministic part ordering and failure-path stream teardown), `deleteFromApi`, and `createBinaryStreamResponseHandler` to provider-utils
 - Updated dependencies [5190b67]
-  - @ai-sdk/provider@4.0.10
-  - @ai-sdk/provider-utils@5.0.35
-  - @ai-sdk/gateway@4.0.71
+  - @alran/provider@4.0.10
+  - @alran/provider-utils@5.0.35
+  - @alran/gateway@4.0.71
 
 ## 7.0.88
 
@@ -1262,7 +1262,7 @@
 
 - 11109ae: feat(ai): support signed tool approvals in WorkflowAgent
 - Updated dependencies [1329d5a]
-  - @ai-sdk/gateway@4.0.70
+  - @alran/gateway@4.0.70
 
 ## 7.0.85
 
@@ -1274,9 +1274,9 @@
 - cc29073: feat(ai): expose individual image generation calls
 - Updated dependencies [d2507af]
 - Updated dependencies [aa45741]
-  - @ai-sdk/gateway@4.0.69
-  - @ai-sdk/provider@4.0.9
-  - @ai-sdk/provider-utils@5.0.34
+  - @alran/gateway@4.0.69
+  - @alran/provider@4.0.9
+  - @alran/provider-utils@5.0.34
 
 ## 7.0.84
 
@@ -1287,8 +1287,8 @@
 - e604532: fix(ai): handle stateful and empty-match regular expressions in smoothStream
 - Updated dependencies [805bbfc]
 - Updated dependencies [90192f1]
-  - @ai-sdk/gateway@4.0.68
-  - @ai-sdk/provider-utils@5.0.33
+  - @alran/gateway@4.0.68
+  - @alran/provider-utils@5.0.33
 
 ## 7.0.83
 
@@ -1313,15 +1313,15 @@
   separately from an approver's response `reason`.
 - Updated dependencies [0e7994c]
 - Updated dependencies [3e125ba]
-  - @ai-sdk/gateway@4.0.67
-  - @ai-sdk/provider-utils@5.0.32
+  - @alran/gateway@4.0.67
+  - @alran/provider-utils@5.0.32
 
 ## 7.0.81
 
 ### Patch Changes
 
 - Updated dependencies [81bebaf]
-  - @ai-sdk/gateway@4.0.66
+  - @alran/gateway@4.0.66
 
 ## 7.0.80
 
@@ -1335,8 +1335,8 @@
 - Updated dependencies [5533946]
 - Updated dependencies [35841f5]
 - Updated dependencies [d2f3353]
-  - @ai-sdk/gateway@4.0.65
-  - @ai-sdk/provider-utils@5.0.31
+  - @alran/gateway@4.0.65
+  - @alran/provider-utils@5.0.31
 
 ## 7.0.79
 
@@ -1346,9 +1346,9 @@
 - 591d25b: feat: add batch completion webhooks. `experimental_startTextBatch` accepts a `webhookUrl`, and the gateway provider registers it through the batch `callbackUrl` contract and exports typed async-job metadata. Direct Anthropic and OpenAI batch providers return an unsupported warning when the option is provided.
 - 9de0baf: Parse structured generateText output when providers omit finishReason but return text.
 - Updated dependencies [591d25b]
-  - @ai-sdk/gateway@4.0.64
-  - @ai-sdk/provider@4.0.8
-  - @ai-sdk/provider-utils@5.0.30
+  - @alran/gateway@4.0.64
+  - @alran/provider@4.0.8
+  - @alran/provider-utils@5.0.30
 
 ## 7.0.78
 
@@ -1356,7 +1356,7 @@
 
 - 96970bb: Continue approved `generateText`, `streamText`, and `WorkflowAgent` turns with a model-visible tool error when revalidated tool input is invalid.
 - Updated dependencies [e12e068]
-  - @ai-sdk/gateway@4.0.63
+  - @alran/gateway@4.0.63
 
 ## 7.0.77
 
@@ -1364,8 +1364,8 @@
 
 - Updated dependencies [b74971f]
 - Updated dependencies [a371615]
-  - @ai-sdk/provider-utils@5.0.29
-  - @ai-sdk/gateway@4.0.62
+  - @alran/provider-utils@5.0.29
+  - @alran/gateway@4.0.62
 
 ## 7.0.76
 
@@ -1380,7 +1380,7 @@
 
 - 8978ad8: feat(ai): add `experimental_startVideo` and `experimental_videoStatus` — user-facing fire-and-forget wrappers over the video model `doStart`/`doStatus` spec methods, with the same sparse-options DX as `generateVideo`
 - Updated dependencies [dedac59]
-  - @ai-sdk/gateway@4.0.61
+  - @alran/gateway@4.0.61
 
 ## 7.0.74
 
@@ -1388,21 +1388,21 @@
 
 - Updated dependencies [5941bd6]
 - Updated dependencies [9a4337d]
-  - @ai-sdk/gateway@4.0.60
+  - @alran/gateway@4.0.60
 
 ## 7.0.73
 
 ### Patch Changes
 
 - Updated dependencies [f607a12]
-  - @ai-sdk/gateway@4.0.59
+  - @alran/gateway@4.0.59
 
 ## 7.0.72
 
 ### Patch Changes
 
 - Updated dependencies [fdcc814]
-  - @ai-sdk/gateway@4.0.58
+  - @alran/gateway@4.0.58
 
 ## 7.0.71
 
@@ -1410,7 +1410,7 @@
 
 - 9a37469: Prevent exceptions in streaming `onChunk` and `onError` callbacks from terminating the stream or masking provider errors.
 - Updated dependencies [936719b]
-  - @ai-sdk/gateway@4.0.57
+  - @alran/gateway@4.0.57
 
 ## 7.0.70
 
@@ -1422,29 +1422,29 @@
 - a828527: Prevent automatic tool execution when a model call ends with an unsafe finish reason.
 - d3cc3fe: Clear partial UI message parts when a WorkflowAgent model-call step is retried.
 - Updated dependencies [e6087c9]
-  - @ai-sdk/provider-utils@5.0.28
-  - @ai-sdk/gateway@4.0.56
+  - @alran/provider-utils@5.0.28
+  - @alran/gateway@4.0.56
 
 ## 7.0.69
 
 ### Patch Changes
 
 - Updated dependencies [1f7a464]
-  - @ai-sdk/gateway@4.0.55
+  - @alran/gateway@4.0.55
 
 ## 7.0.68
 
 ### Patch Changes
 
 - Updated dependencies [257632b]
-  - @ai-sdk/gateway@4.0.54
+  - @alran/gateway@4.0.54
 
 ## 7.0.67
 
 ### Patch Changes
 
 - Updated dependencies [a0b1ffc]
-  - @ai-sdk/gateway@4.0.53
+  - @alran/gateway@4.0.53
 
 ## 7.0.66
 
@@ -1462,7 +1462,7 @@
 - 72ec74f: Preserve root-level JSON Schema definitions when wrapping array output schemas.
 - c5b0515: Propagate errors thrown by the Chat `onFinish` callback to the initiating request.
 - Updated dependencies [16650e9]
-  - @ai-sdk/gateway@4.0.52
+  - @alran/gateway@4.0.52
 
 ## 7.0.64
 
@@ -1470,7 +1470,7 @@
 
 - Updated dependencies [ea75787]
 - Updated dependencies [b20de9e]
-  - @ai-sdk/gateway@4.0.51
+  - @alran/gateway@4.0.51
 
 ## 7.0.63
 
@@ -1479,7 +1479,7 @@
 - d0a5807: Preserve reasoning block IDs from UI message streams on reasoning UI parts.
 - dcf33e8: Allow providers without reranking model support to be assigned to `Provider`.
 - Updated dependencies [a4d386d]
-  - @ai-sdk/gateway@4.0.50
+  - @alran/gateway@4.0.50
 
 ## 7.0.62
 
@@ -1494,8 +1494,8 @@
 - 326054b: Prevent `resumeStream` from copying the previous assistant message into the resumed response.
 - 975bb28: Cancel messages that are still being prepared when a chat is stopped.
 - Updated dependencies [7fbfc6d]
-  - @ai-sdk/provider-utils@5.0.27
-  - @ai-sdk/gateway@4.0.49
+  - @alran/provider-utils@5.0.27
+  - @alran/gateway@4.0.49
 
 ## 7.0.60
 
@@ -1503,7 +1503,7 @@
 
 - 79c52ef: Align `ToolLoopAgent` `prepareCall` types with the settings available and honored at runtime.
 - Updated dependencies [3cc1bb6]
-  - @ai-sdk/gateway@4.0.48
+  - @alran/gateway@4.0.48
 
 ## 7.0.59
 
@@ -1511,8 +1511,8 @@
 
 - Updated dependencies [401a4ba]
 - Updated dependencies [7af9646]
-  - @ai-sdk/provider-utils@5.0.26
-  - @ai-sdk/gateway@4.0.47
+  - @alran/provider-utils@5.0.26
+  - @alran/gateway@4.0.47
 
 ## 7.0.58
 
@@ -1532,17 +1532,17 @@
 - Updated dependencies [c477556]
 - Updated dependencies [ad6a650]
 - Updated dependencies [81cd026]
-  - @ai-sdk/gateway@4.0.46
-  - @ai-sdk/provider@4.0.7
-  - @ai-sdk/provider-utils@5.0.25
+  - @alran/gateway@4.0.46
+  - @alran/provider@4.0.7
+  - @alran/provider-utils@5.0.25
 
 ## 7.0.57
 
 ### Patch Changes
 
 - Updated dependencies [1937bef]
-  - @ai-sdk/provider-utils@5.0.24
-  - @ai-sdk/gateway@4.0.45
+  - @alran/provider-utils@5.0.24
+  - @alran/gateway@4.0.45
 
 ## 7.0.56
 
@@ -1563,7 +1563,7 @@
   overlapping resumptions from applying stale updates.
 - Updated dependencies [89080c8]
 - Updated dependencies [89080c8]
-  - @ai-sdk/gateway@4.0.44
+  - @alran/gateway@4.0.44
 
 ## 7.0.55
 
@@ -1571,9 +1571,9 @@
 
 - 3469d0c: feat: add batch APIs
 - Updated dependencies [3469d0c]
-  - @ai-sdk/provider@4.0.6
-  - @ai-sdk/gateway@4.0.43
-  - @ai-sdk/provider-utils@5.0.23
+  - @alran/provider@4.0.6
+  - @alran/gateway@4.0.43
+  - @alran/provider-utils@5.0.23
 
 ## 7.0.54
 
@@ -1591,8 +1591,8 @@
 - a09fdef: Release async iterable stream reader locks when source reads fail.
 - Updated dependencies [7aeab10]
 - Updated dependencies [2b60826]
-  - @ai-sdk/gateway@4.0.42
-  - @ai-sdk/provider-utils@5.0.22
+  - @alran/gateway@4.0.42
+  - @alran/provider-utils@5.0.22
 
 ## 7.0.52
 
@@ -1602,16 +1602,16 @@
 - Updated dependencies [1bec07d]
 - Updated dependencies [53c326e]
 - Updated dependencies [d765f82]
-  - @ai-sdk/provider-utils@5.0.21
-  - @ai-sdk/gateway@4.0.41
+  - @alran/provider-utils@5.0.21
+  - @alran/gateway@4.0.41
 
 ## 7.0.51
 
 ### Patch Changes
 
 - Updated dependencies [160ccdb]
-  - @ai-sdk/provider-utils@5.0.20
-  - @ai-sdk/gateway@4.0.40
+  - @alran/provider-utils@5.0.20
+  - @alran/gateway@4.0.40
 
 ## 7.0.50
 
@@ -1628,23 +1628,23 @@
 
 - da64b51: feat(code-mode): simplify tool caller configuration
 - Updated dependencies [79e133c]
-  - @ai-sdk/provider@4.0.5
-  - @ai-sdk/gateway@4.0.39
-  - @ai-sdk/provider-utils@5.0.19
+  - @alran/provider@4.0.5
+  - @alran/gateway@4.0.39
+  - @alran/provider-utils@5.0.19
 
 ## 7.0.49
 
 ### Patch Changes
 
 - Updated dependencies [fb6d2f8]
-  - @ai-sdk/gateway@4.0.38
+  - @alran/gateway@4.0.38
 
 ## 7.0.48
 
 ### Patch Changes
 
 - Updated dependencies [bdd5e28]
-  - @ai-sdk/gateway@4.0.37
+  - @alran/gateway@4.0.37
 
 ## 7.0.47
 
@@ -1652,15 +1652,15 @@
 
 - Updated dependencies [5fc7da5]
 - Updated dependencies [93b2acd]
-  - @ai-sdk/provider-utils@5.0.18
-  - @ai-sdk/gateway@4.0.36
+  - @alran/provider-utils@5.0.18
+  - @alran/gateway@4.0.36
 
 ## 7.0.46
 
 ### Patch Changes
 
 - Updated dependencies [4f2e064]
-  - @ai-sdk/gateway@4.0.35
+  - @alran/gateway@4.0.35
 
 ## 7.0.45
 
@@ -1670,8 +1670,8 @@
 - fa95504: feat(ai): support experimental tool callers in ToolLoopAgent
 - 349afe7: Warn when `generateText` receives streaming-only `firstChunkMs` or `chunkMs` timeout settings.
 - Updated dependencies [fa95504]
-  - @ai-sdk/provider-utils@5.0.17
-  - @ai-sdk/gateway@4.0.34
+  - @alran/provider-utils@5.0.17
+  - @alran/gateway@4.0.34
 
 ## 7.0.44
 
@@ -1687,8 +1687,8 @@
 - Updated dependencies [d8210b6]
 - Updated dependencies [af3f400]
 - Updated dependencies [b192878]
-  - @ai-sdk/provider-utils@5.0.16
-  - @ai-sdk/gateway@4.0.33
+  - @alran/provider-utils@5.0.16
+  - @alran/gateway@4.0.33
 
 ## 7.0.42
 
@@ -1701,8 +1701,8 @@
 - Updated dependencies [1659cd5]
 - Updated dependencies [6a5bdff]
 - Updated dependencies [0012529]
-  - @ai-sdk/provider-utils@5.0.15
-  - @ai-sdk/gateway@4.0.32
+  - @alran/provider-utils@5.0.15
+  - @alran/gateway@4.0.32
 
 ## 7.0.41
 
@@ -1710,7 +1710,7 @@
 
 - 2e2224b: Route the warning system information banner to stderr so it does not corrupt application output written to stdout.
 - Updated dependencies [bf216b3]
-  - @ai-sdk/gateway@4.0.31
+  - @alran/gateway@4.0.31
 
 ## 7.0.40
 
@@ -1725,8 +1725,8 @@
 - 09a52cb: Promote the `repairText` option to stable on `generateObject` and `streamObject`, with a deprecated `experimental_repairText` alias for backwards compatibility.
 - Updated dependencies [0c464d9]
 - Updated dependencies [c49380c]
-  - @ai-sdk/provider-utils@5.0.14
-  - @ai-sdk/gateway@4.0.30
+  - @alran/provider-utils@5.0.14
+  - @alran/gateway@4.0.30
 
 ## 7.0.38
 
@@ -1736,16 +1736,16 @@
 - 1e2f324: feat: add experimental speech translation model specification (`Experimental_SpeechTranslationModelV4`) and `experimental_streamTranslate` for streaming speech-to-speech translation
 - Updated dependencies [d9d2a11]
 - Updated dependencies [1e2f324]
-  - @ai-sdk/gateway@4.0.29
-  - @ai-sdk/provider@4.0.4
-  - @ai-sdk/provider-utils@5.0.13
+  - @alran/gateway@4.0.29
+  - @alran/provider@4.0.4
+  - @alran/provider-utils@5.0.13
 
 ## 7.0.37
 
 ### Patch Changes
 
 - Updated dependencies [0a7c7f4]
-  - @ai-sdk/gateway@4.0.28
+  - @alran/gateway@4.0.28
 
 ## 7.0.36
 
@@ -1773,14 +1773,14 @@
 - 7f6650b: Return response piping promises so callers can catch stream read and write errors.
 - 106ea59: feat(ai): add per-step first content timeout for streaming generations
 - Updated dependencies [2112ff1]
-  - @ai-sdk/gateway@4.0.27
+  - @alran/gateway@4.0.27
 
 ## 7.0.34
 
 ### Patch Changes
 
 - Updated dependencies [7c16f21]
-  - @ai-sdk/gateway@4.0.26
+  - @alran/gateway@4.0.26
 
 ## 7.0.33
 
@@ -1791,8 +1791,8 @@
 - 33647d7: Preserve provider options when combining consecutive tool messages.
 - Updated dependencies [02ffdcb]
 - Updated dependencies [76cb673]
-  - @ai-sdk/provider-utils@5.0.12
-  - @ai-sdk/gateway@4.0.25
+  - @alran/provider-utils@5.0.12
+  - @alran/gateway@4.0.25
 
 ## 7.0.32
 
@@ -1803,7 +1803,7 @@
 - a4eb3f3: Propagate abort reasons when generation is cancelled during tool execution.
 - Updated dependencies [cefa3b1]
 - Updated dependencies [8fbb89c]
-  - @ai-sdk/gateway@4.0.24
+  - @alran/gateway@4.0.24
 
 ## 7.0.31
 
@@ -1812,8 +1812,8 @@
 - 70f18c3: fix(ai): emit denied tool output state for client-rejected approvals
 - cd06458: fix(ai): call `onInputStart` before `onInputAvailable` during non-streaming tool calls
 - Updated dependencies [cd06458]
-  - @ai-sdk/provider-utils@5.0.11
-  - @ai-sdk/gateway@4.0.23
+  - @alran/provider-utils@5.0.11
+  - @alran/gateway@4.0.23
 
 ## 7.0.30
 
@@ -1821,7 +1821,7 @@
 
 - Updated dependencies [341616a]
 - Updated dependencies [70fc45c]
-  - @ai-sdk/gateway@4.0.22
+  - @alran/gateway@4.0.22
 
 ## 7.0.29
 
@@ -1829,7 +1829,7 @@
 
 - Updated dependencies [7069785]
 - Updated dependencies [4bf9ac2]
-  - @ai-sdk/gateway@4.0.21
+  - @alran/gateway@4.0.21
 
 ## 7.0.28
 
@@ -1845,8 +1845,8 @@
 - 2696562: `experimental_streamTranscribe` result promises now resolve without consuming `fullStream`: accessing any result promise consumes the stream internally. Previously `await result.text` alone deadlocked on transform backpressure. Because live transcription streams can be unbounded, `fullStream` is explicitly single-consumer (no replay buffering): access it once, before any result promise, when both stream parts and final results are needed.
 - Updated dependencies [31c7be8]
 - Updated dependencies [4d096f6]
-  - @ai-sdk/provider-utils@5.0.10
-  - @ai-sdk/gateway@4.0.20
+  - @alran/provider-utils@5.0.10
+  - @alran/gateway@4.0.20
 
 ## 7.0.26
 
@@ -1864,8 +1864,8 @@
 - Updated dependencies [f8e82fd]
 - Updated dependencies [7805e4a]
 - Updated dependencies [cd12954]
-  - @ai-sdk/provider-utils@5.0.9
-  - @ai-sdk/gateway@4.0.19
+  - @alran/provider-utils@5.0.9
+  - @alran/gateway@4.0.19
 
 ## 7.0.24
 
@@ -1873,8 +1873,8 @@
 
 - e193290: Cancel the caller's `audio` stream when `experimental_streamTranscribe` fails before or during streaming. Previously, when the model's `doStream` rejected before a stream existed (e.g. missing API key or other auth failure), the audio stream was never consumed or cancelled, so an upstream producer piping into it would hang forever.
 - Updated dependencies [e193290]
-  - @ai-sdk/provider-utils@5.0.8
-  - @ai-sdk/gateway@4.0.18
+  - @alran/provider-utils@5.0.8
+  - @alran/gateway@4.0.18
 
 ## 7.0.23
 
@@ -1882,7 +1882,7 @@
 
 - 930f949: feat(ai): wrap embedMany in tracing channel context
 - Updated dependencies [867f80a]
-  - @ai-sdk/gateway@4.0.17
+  - @alran/gateway@4.0.17
 
 ## 7.0.22
 
@@ -1897,7 +1897,7 @@
 - 308a519: chore: enforce consistent imports from `zod/v4` instead of `zod`
 - Updated dependencies [308a519]
 - Updated dependencies [7fe53d2]
-  - @ai-sdk/gateway@4.0.16
+  - @alran/gateway@4.0.16
 
 ## 7.0.20
 
@@ -1914,7 +1914,7 @@
 - ee55a07: Preserve tool approval signatures when approvals transition to responded.
 - aad737d: Use own-property checks when resolving per-tool approvals so tool names and approval ids that match inherited object properties (e.g. `constructor`, `toString`, `valueOf`, `__proto__`) are treated as unconfigured/absent.
 
-  - `@ai-sdk/policy-opa`: `wrapMcpTools` builds its per-tool map with a null prototype and reads supplied approvals via an own-property check, and `shadow` guards its per-tool map lookup the same way.
+  - `@alran/policy-opa`: `wrapMcpTools` builds its per-tool map with a null prototype and reads supplied approvals via an own-property check, and `shadow` guards its per-tool map lookup the same way.
   - `ai`: tool and tool-context lookups keyed by a model- or client-supplied name now go through an own-property check (`getOwn`), so a name matching an inherited object property resolves to "no such tool"/"unconfigured" instead of a prototype value. This covers the approval path (per-tool approval resolution and replay re-validation) as well as tool-call parsing, execution, streaming callbacks, and UI message conversion/validation. The human-in-the-loop approval matching (`collectToolApprovals`) and streaming tool-name maps are built with a null prototype so a client-supplied id that matches an inherited property no longer slips past the "unknown approval" / "tool call not found" guards.
 
 - 0f93c57: feat (video): support video (not just image) reference inputs in `inputReferences` for reference-to-video generation
@@ -1923,24 +1923,24 @@
 - Updated dependencies [fdb6d5d]
 - Updated dependencies [0f93c57]
 - Updated dependencies [d25a084]
-  - @ai-sdk/gateway@4.0.15
-  - @ai-sdk/provider@4.0.3
-  - @ai-sdk/provider-utils@5.0.7
+  - @alran/gateway@4.0.15
+  - @alran/provider@4.0.3
+  - @alran/provider-utils@5.0.7
 
 ## 7.0.18
 
 ### Patch Changes
 
 - Updated dependencies [ac306ed]
-  - @ai-sdk/provider-utils@5.0.6
-  - @ai-sdk/gateway@4.0.14
+  - @alran/provider-utils@5.0.6
+  - @alran/gateway@4.0.14
 
 ## 7.0.17
 
 ### Patch Changes
 
 - Updated dependencies [cad8227]
-  - @ai-sdk/gateway@4.0.13
+  - @alran/gateway@4.0.13
 
 ## 7.0.16
 
@@ -1954,7 +1954,7 @@
 
 - Updated dependencies [0c3c7e4]
 - Updated dependencies [c8d2726]
-  - @ai-sdk/gateway@4.0.12
+  - @alran/gateway@4.0.12
 
 ## 7.0.14
 
@@ -1962,16 +1962,16 @@
 
 - 5c5c0f5: Add experimental streaming transcription support for transcription models, including OpenAI `gpt-realtime-whisper` and xAI WebSocket STT.
 - Updated dependencies [5c5c0f5]
-  - @ai-sdk/provider@4.0.2
-  - @ai-sdk/provider-utils@5.0.5
-  - @ai-sdk/gateway@4.0.11
+  - @alran/provider@4.0.2
+  - @alran/provider-utils@5.0.5
+  - @alran/gateway@4.0.11
 
 ## 7.0.13
 
 ### Patch Changes
 
 - Updated dependencies [31abef7]
-  - @ai-sdk/gateway@4.0.10
+  - @alran/gateway@4.0.10
 
 ## 7.0.12
 
@@ -1980,8 +1980,8 @@
 - ecfeb6f: Sort tool results by their tool call order when converting generation output to response messages.
 - a193137: Fix `extractJsonMiddleware` preserving leading whitespace in the final streamed text suffix when no markdown fence prefix was stripped.
 - Updated dependencies [c6f5e62]
-  - @ai-sdk/gateway@4.0.9
-  - @ai-sdk/provider-utils@5.0.4
+  - @alran/gateway@4.0.9
+  - @alran/provider-utils@5.0.4
 
 ## 7.0.11
 
@@ -1995,8 +1995,8 @@
 
 - 8c616f0: feat(mcp): add maxRetries option for failed mcp tool calls
 - Updated dependencies [8c616f0]
-  - @ai-sdk/provider-utils@5.0.3
-  - @ai-sdk/gateway@4.0.8
+  - @alran/provider-utils@5.0.3
+  - @alran/gateway@4.0.8
 
 ## 7.0.9
 
@@ -2004,7 +2004,7 @@
 
 - Updated dependencies [2edc641]
 - Updated dependencies [c18018c]
-  - @ai-sdk/gateway@4.0.7
+  - @alran/gateway@4.0.7
 
 ## 7.0.8
 
@@ -2012,9 +2012,9 @@
 
 - 0274f34: feat (video): add first-class `frameImages` and `inputReferences` call options for video generation
 - Updated dependencies [0274f34]
-  - @ai-sdk/provider@4.0.1
-  - @ai-sdk/gateway@4.0.6
-  - @ai-sdk/provider-utils@5.0.2
+  - @alran/provider@4.0.1
+  - @alran/gateway@4.0.6
+  - @alran/provider-utils@5.0.2
 
 ## 7.0.7
 
@@ -2028,7 +2028,7 @@
 
 - 989402d: Add ToolLoopAgent types for deprecated tool call callback aliases.
 - Updated dependencies [7e3c99e]
-  - @ai-sdk/gateway@4.0.5
+  - @alran/gateway@4.0.5
 
 ## 7.0.5
 
@@ -2043,22 +2043,22 @@
 ### Patch Changes
 
 - Updated dependencies [6a436e3]
-  - @ai-sdk/provider-utils@5.0.1
-  - @ai-sdk/gateway@4.0.4
+  - @alran/provider-utils@5.0.1
+  - @alran/gateway@4.0.4
 
 ## 7.0.3
 
 ### Patch Changes
 
 - Updated dependencies [728eaa0]
-  - @ai-sdk/gateway@4.0.3
+  - @alran/gateway@4.0.3
 
 ## 7.0.2
 
 ### Patch Changes
 
 - Updated dependencies [9dce0a7]
-  - @ai-sdk/gateway@4.0.2
+  - @alran/gateway@4.0.2
 
 ## 7.0.1
 
@@ -2066,7 +2066,7 @@
 
 - Updated dependencies [b2791b3]
 - Updated dependencies [330f6e2]
-  - @ai-sdk/gateway@4.0.1
+  - @alran/gateway@4.0.1
 
 ## 7.0.0
 
@@ -2102,7 +2102,7 @@
 - 5463d0d: feat(provider): align tool result output content file part types with top-level message file part types
 - 72223e7: chore(ai): remove deprecated isToolOrDynamicToolUIPart function
 - 57bf606: chore(ai): simplify unified telemetry creation
-- b3c9f6a: feat(ai): create new opentelemetry package (@ai-sdk/otel)
+- b3c9f6a: feat(ai): create new opentelemetry package (@alran/otel)
 - b9cf502: refactoring(ai): delay tool execution in stream text until model call is finished
 - 5b8c58f: feat(ai): decouple otel from core functions
 - 4e095b0: fix(ai): reject system messages in messages or prompt by default (opt-in)
@@ -2241,7 +2241,7 @@
 - 29d8cf4: feat(ai): rename the core-event types
 - 2e17091: fix(types): move shared tool set utility types into provider-utils
 
-  Moved `ToolSet`, `InferToolSetContext`, and `UnionToIntersection` into `@ai-sdk/provider-utils` and updated `ai` internals to import them directly from there. This keeps the shared tool typing utilities colocated with the core tool type definitions.
+  Moved `ToolSet`, `InferToolSetContext`, and `UnionToIntersection` into `@alran/provider-utils` and updated `ai` internals to import them directly from there. This keeps the shared tool typing utilities colocated with the core tool type definitions.
 
 - 210ed3d: feat(ai): pass result provider metadata across the stream
 - a3fd75b: feat(ai): expose Experimental_ModelCallStreamPart type
@@ -2295,12 +2295,12 @@
 
   Adds first-class support for realtime (speech-to-speech) APIs:
 
-  - `Experimental_RealtimeModelV4` spec in `@ai-sdk/provider` with normalized event types and factory
+  - `Experimental_RealtimeModelV4` spec in `@alran/provider` with normalized event types and factory
   - OpenAI, Google, and xAI realtime provider implementations
   - `openai.experimental_realtime()` / `google.experimental_realtime()` / `xai.experimental_realtime()` work in both server and browser
   - `.getToken()` static method on each provider for server-side ephemeral token creation
   - `experimental_getRealtimeToolDefinitions` helper for provider session tool definitions
-  - `experimental_useRealtime` hook in `@ai-sdk/react` returning `UIMessage[]` (aligned with `useChat`), with `onToolCall` and `addToolOutput` for client-driven tool execution
+  - `experimental_useRealtime` hook in `@alran/react` returning `UIMessage[]` (aligned with `useChat`), with `onToolCall` and `addToolOutput` for client-driven tool execution
   - `inputAudioTranscription` session config for showing transcribed user audio messages when supported by the provider
 
 - e3a0419: fix(ai): default missing embedding warnings to an empty array
@@ -2408,14 +2408,14 @@
 ### Patch Changes
 
 - Updated dependencies [77cc1af]
-  - @ai-sdk/gateway@4.0.0-beta.114
+  - @alran/gateway@4.0.0-beta.114
 
 ## 7.0.0-beta.186
 
 ### Patch Changes
 
 - Updated dependencies [eb024b6]
-  - @ai-sdk/gateway@4.0.0-beta.113
+  - @alran/gateway@4.0.0-beta.113
 
 ## 7.0.0-beta.185
 
@@ -2430,16 +2430,16 @@
 - 0416e3e: feat (video): add first-class `generateAudio` call option
 - Updated dependencies [a403276]
 - Updated dependencies [0416e3e]
-  - @ai-sdk/gateway@4.0.0-beta.112
-  - @ai-sdk/provider@4.0.0-beta.20
-  - @ai-sdk/provider-utils@5.0.0-beta.50
+  - @alran/gateway@4.0.0-beta.112
+  - @alran/provider@4.0.0-beta.20
+  - @alran/provider-utils@5.0.0-beta.50
 
 ## 7.0.0-beta.183
 
 ### Patch Changes
 
 - Updated dependencies [8e990ff]
-  - @ai-sdk/gateway@4.0.0-beta.111
+  - @alran/gateway@4.0.0-beta.111
 
 ## 7.0.0-beta.182
 
@@ -2464,7 +2464,7 @@
 ### Patch Changes
 
 - Updated dependencies [987d9e4]
-  - @ai-sdk/gateway@4.0.0-beta.110
+  - @alran/gateway@4.0.0-beta.110
 
 ## 7.0.0-beta.178
 
@@ -2472,7 +2472,7 @@
 
 - b097c52: feat(ai): use tracing channels to track parent-child context
 - Updated dependencies [15eb253]
-  - @ai-sdk/gateway@4.0.0-beta.109
+  - @alran/gateway@4.0.0-beta.109
 
 ## 7.0.0-beta.177
 
@@ -2480,16 +2480,16 @@
 
 - b8396f0: trigger initial beta release
 - Updated dependencies [b8396f0]
-  - @ai-sdk/gateway@4.0.0-beta.108
-  - @ai-sdk/provider-utils@5.0.0-beta.49
-  - @ai-sdk/provider@4.0.0-beta.19
+  - @alran/gateway@4.0.0-beta.108
+  - @alran/provider-utils@5.0.0-beta.49
+  - @alran/provider@4.0.0-beta.19
 
 ## 7.0.0-canary.176
 
 ### Patch Changes
 
 - Updated dependencies [d5b8263]
-  - @ai-sdk/gateway@4.0.0-canary.107
+  - @alran/gateway@4.0.0-canary.107
 
 ## 7.0.0-canary.175
 
@@ -2502,14 +2502,14 @@
 ### Patch Changes
 
 - Updated dependencies [ca2cf45]
-  - @ai-sdk/gateway@4.0.0-canary.106
+  - @alran/gateway@4.0.0-canary.106
 
 ## 7.0.0-canary.173
 
 ### Patch Changes
 
 - Updated dependencies [efec111]
-  - @ai-sdk/gateway@4.0.0-canary.105
+  - @alran/gateway@4.0.0-canary.105
 
 ## 7.0.0-canary.172
 
@@ -2542,8 +2542,8 @@
 - Updated dependencies [558777f]
 - Updated dependencies [375fdd7]
 - Updated dependencies [b4507d5]
-  - @ai-sdk/gateway@4.0.0-canary.104
-  - @ai-sdk/provider-utils@5.0.0-canary.48
+  - @alran/gateway@4.0.0-canary.104
+  - @alran/provider-utils@5.0.0-canary.48
 
 ## 7.0.0-canary.171
 
@@ -2568,8 +2568,8 @@
   `WorkflowAgent.stream` previously reconstructed approved tool calls with a copy of the core collection logic and validated them inline. Because the logic was duplicated, it could drift from the hardened `generateText`/`streamText` implementation. WorkflowAgent now collects approvals via the shared `collectToolApprovals` and re-validates each one through the shared `validateApprovedToolApprovals` (input-schema re-validation, HMAC signature verification when configured, and approval-policy re-resolution) in addition to its existing `needsApproval` guard, so a client-forged approval cannot execute a tool with unvalidated input. The duplicated collector was removed; `collectToolApprovals` and `validateApprovedToolApprovals` are now exported from `ai/internal`.
 
 - Updated dependencies [bae5e2b]
-  - @ai-sdk/provider-utils@5.0.0-canary.47
-  - @ai-sdk/gateway@4.0.0-canary.103
+  - @alran/provider-utils@5.0.0-canary.47
+  - @alran/gateway@4.0.0-canary.103
 
 ## 7.0.0-canary.169
 
@@ -2594,7 +2594,7 @@
   Internally exports the shared tool-result model-output helpers from `ai/internal`, and uses the shared `getErrorMessage` behavior for workflow tool error results.
 
 - Updated dependencies [a3bb04a]
-  - @ai-sdk/gateway@4.0.0-canary.102
+  - @alran/gateway@4.0.0-canary.102
 
 ## 7.0.0-canary.167
 
@@ -2607,7 +2607,7 @@
 
 - b79b6a8: fix(ai): add approval guard for denied tool outputs
 - Updated dependencies [6b4d325]
-  - @ai-sdk/gateway@4.0.0-canary.101
+  - @alran/gateway@4.0.0-canary.101
 
 ## 7.0.0-canary.166
 
@@ -2619,7 +2619,7 @@
 - Updated dependencies [24bb123]
 - Updated dependencies [c44fcc8]
 - Updated dependencies [97e480a]
-  - @ai-sdk/gateway@4.0.0-canary.100
+  - @alran/gateway@4.0.0-canary.100
 
 ## 7.0.0-canary.165
 
@@ -2629,25 +2629,25 @@
 
   Adds first-class support for realtime (speech-to-speech) APIs:
 
-  - `Experimental_RealtimeModelV4` spec in `@ai-sdk/provider` with normalized event types and factory
+  - `Experimental_RealtimeModelV4` spec in `@alran/provider` with normalized event types and factory
   - OpenAI, Google, and xAI realtime provider implementations
   - `openai.experimental_realtime()` / `google.experimental_realtime()` / `xai.experimental_realtime()` work in both server and browser
   - `.getToken()` static method on each provider for server-side ephemeral token creation
   - `experimental_getRealtimeToolDefinitions` helper for provider session tool definitions
-  - `experimental_useRealtime` hook in `@ai-sdk/react` returning `UIMessage[]` (aligned with `useChat`), with `onToolCall` and `addToolOutput` for client-driven tool execution
+  - `experimental_useRealtime` hook in `@alran/react` returning `UIMessage[]` (aligned with `useChat`), with `onToolCall` and `addToolOutput` for client-driven tool execution
   - `inputAudioTranscription` session config for showing transcribed user audio messages when supported by the provider
 
 - Updated dependencies [ce769dd]
-  - @ai-sdk/provider@4.0.0-canary.18
-  - @ai-sdk/gateway@4.0.0-canary.99
-  - @ai-sdk/provider-utils@5.0.0-canary.46
+  - @alran/provider@4.0.0-canary.18
+  - @alran/gateway@4.0.0-canary.99
+  - @alran/provider-utils@5.0.0-canary.46
 
 ## 7.0.0-canary.164
 
 ### Patch Changes
 
 - Updated dependencies [9876183]
-  - @ai-sdk/gateway@4.0.0-canary.98
+  - @alran/gateway@4.0.0-canary.98
 
 ## 7.0.0-canary.163
 
@@ -2657,29 +2657,29 @@
 - c907622: Add a `toolOrder` option to control the order in which tools are sent to provider APIs.
 - Updated dependencies [ee798eb]
 - Updated dependencies [daf6637]
-  - @ai-sdk/provider-utils@5.0.0-canary.45
-  - @ai-sdk/gateway@4.0.0-canary.97
+  - @alran/provider-utils@5.0.0-canary.45
+  - @alran/gateway@4.0.0-canary.97
 
 ## 7.0.0-canary.162
 
 ### Patch Changes
 
 - Updated dependencies [83877a1]
-  - @ai-sdk/gateway@4.0.0-canary.96
+  - @alran/gateway@4.0.0-canary.96
 
 ## 7.0.0-canary.161
 
 ### Patch Changes
 
 - Updated dependencies [a3261db]
-  - @ai-sdk/gateway@4.0.0-canary.95
+  - @alran/gateway@4.0.0-canary.95
 
 ## 7.0.0-canary.160
 
 ### Patch Changes
 
 - Updated dependencies [712873e]
-  - @ai-sdk/gateway@4.0.0-canary.94
+  - @alran/gateway@4.0.0-canary.94
 
 ## 7.0.0-canary.159
 
@@ -2706,7 +2706,7 @@
 ### Patch Changes
 
 - Updated dependencies [e02f041]
-  - @ai-sdk/gateway@4.0.0-canary.93
+  - @alran/gateway@4.0.0-canary.93
 
 ## 7.0.0-canary.156
 
@@ -2737,22 +2737,22 @@
 - 6c93e36: feat(provider-utils): add `spawnCommand` method to `Experimental_Sandbox` to allow for detached command execution
 - Updated dependencies [6c93e36]
 - Updated dependencies [f617ac2]
-  - @ai-sdk/provider-utils@5.0.0-canary.44
-  - @ai-sdk/gateway@4.0.0-canary.92
+  - @alran/provider-utils@5.0.0-canary.44
+  - @alran/gateway@4.0.0-canary.92
 
 ## 7.0.0-canary.152
 
 ### Patch Changes
 
 - Updated dependencies [d4d4a5e]
-  - @ai-sdk/gateway@4.0.0-canary.91
+  - @alran/gateway@4.0.0-canary.91
 
 ## 7.0.0-canary.151
 
 ### Patch Changes
 
 - Updated dependencies [8b811d8]
-  - @ai-sdk/gateway@4.0.0-canary.90
+  - @alran/gateway@4.0.0-canary.90
 
 ## 7.0.0-canary.150
 
@@ -2760,7 +2760,7 @@
 
 - Updated dependencies [bba5250]
 - Updated dependencies [94c6edc]
-  - @ai-sdk/gateway@4.0.0-canary.89
+  - @alran/gateway@4.0.0-canary.89
 
 ## 7.0.0-canary.149
 
@@ -2797,21 +2797,21 @@
 ### Patch Changes
 
 - Updated dependencies [accaca0]
-  - @ai-sdk/gateway@4.0.0-canary.88
+  - @alran/gateway@4.0.0-canary.88
 
 ## 7.0.0-canary.146
 
 ### Patch Changes
 
 - Updated dependencies [bf837fe]
-  - @ai-sdk/gateway@4.0.0-canary.87
+  - @alran/gateway@4.0.0-canary.87
 
 ## 7.0.0-canary.145
 
 ### Patch Changes
 
 - Updated dependencies [546cefe]
-  - @ai-sdk/gateway@4.0.0-canary.86
+  - @alran/gateway@4.0.0-canary.86
 
 ## 7.0.0-canary.144
 
@@ -2819,9 +2819,9 @@
 
 - 7fc6bd6: Raise minimum supported Node.js version to 22. Supported versions: 22, 24, and 26.
 - Updated dependencies [7fc6bd6]
-  - @ai-sdk/gateway@4.0.0-canary.85
-  - @ai-sdk/provider-utils@5.0.0-canary.43
-  - @ai-sdk/provider@4.0.0-canary.17
+  - @alran/gateway@4.0.0-canary.85
+  - @alran/provider-utils@5.0.0-canary.43
+  - @alran/provider@4.0.0-canary.17
 
 ## 7.0.0-canary.143
 
@@ -2830,8 +2830,8 @@
 - a6617c5: feat(provider-utils): add `readFile` and `writeFile` plus convenience wrappers to `Experimental_Sandbox` abstraction
 - Updated dependencies [a6617c5]
 - Updated dependencies [032c4a5]
-  - @ai-sdk/provider-utils@5.0.0-canary.42
-  - @ai-sdk/gateway@4.0.0-canary.84
+  - @alran/provider-utils@5.0.0-canary.42
+  - @alran/gateway@4.0.0-canary.84
 
 ## 7.0.0-canary.142
 
@@ -2850,7 +2850,7 @@
 ### Patch Changes
 
 - Updated dependencies [1d6fb7f]
-  - @ai-sdk/gateway@4.0.0-canary.83
+  - @alran/gateway@4.0.0-canary.83
 
 ## 7.0.0-canary.139
 
@@ -2861,15 +2861,15 @@
 - e93fa91: rename Sandbox.executeCommand to Sandbox.runCommand
 - Updated dependencies [28dfa06]
 - Updated dependencies [e93fa91]
-  - @ai-sdk/provider-utils@5.0.0-canary.41
-  - @ai-sdk/gateway@4.0.0-canary.82
+  - @alran/provider-utils@5.0.0-canary.41
+  - @alran/gateway@4.0.0-canary.82
 
 ## 7.0.0-canary.138
 
 ### Patch Changes
 
 - Updated dependencies [67c4011]
-  - @ai-sdk/gateway@4.0.0-canary.81
+  - @alran/gateway@4.0.0-canary.81
 
 ## 7.0.0-canary.137
 
@@ -2884,16 +2884,16 @@
 
 - a7de9c9: fix: make sandbox experimental
 - Updated dependencies [a7de9c9]
-  - @ai-sdk/provider-utils@5.0.0-canary.40
-  - @ai-sdk/gateway@4.0.0-canary.80
+  - @alran/provider-utils@5.0.0-canary.40
+  - @alran/gateway@4.0.0-canary.80
 
 ## 7.0.0-canary.135
 
 ### Patch Changes
 
 - Updated dependencies [105f95b]
-  - @ai-sdk/provider-utils@5.0.0-canary.39
-  - @ai-sdk/gateway@4.0.0-canary.79
+  - @alran/provider-utils@5.0.0-canary.39
+  - @alran/gateway@4.0.0-canary.79
 
 ## 7.0.0-canary.134
 
@@ -2916,7 +2916,7 @@
 - 6d76710: fix URL of hero animation in README
 - Updated dependencies [38ca8dc]
 - Updated dependencies [8b7af75]
-  - @ai-sdk/gateway@4.0.0-canary.78
+  - @alran/gateway@4.0.0-canary.78
 
 ## 7.0.0-canary.132
 
@@ -2933,15 +2933,15 @@
 - ca446f8: feat: flexible tool descriptions
 - bcacd48: fix(ai): accumulative properties on StreamTextResult, GenerateTextResult
 - Updated dependencies [ca446f8]
-  - @ai-sdk/provider-utils@5.0.0-canary.38
-  - @ai-sdk/gateway@4.0.0-canary.77
+  - @alran/provider-utils@5.0.0-canary.38
+  - @alran/gateway@4.0.0-canary.77
 
 ## 7.0.0-canary.130
 
 ### Patch Changes
 
 - Updated dependencies [5f380c0]
-  - @ai-sdk/gateway@4.0.0-canary.76
+  - @alran/gateway@4.0.0-canary.76
 
 ## 7.0.0-canary.129
 
@@ -2954,8 +2954,8 @@
 ### Patch Changes
 
 - Updated dependencies [d848405]
-  - @ai-sdk/provider-utils@5.0.0-canary.37
-  - @ai-sdk/gateway@4.0.0-canary.75
+  - @alran/provider-utils@5.0.0-canary.37
+  - @alran/gateway@4.0.0-canary.75
 
 ## 7.0.0-canary.127
 
@@ -2967,16 +2967,16 @@
 - d775a57: feat: introduce Instructions type
 - 538c12b: feat: use instructions on ToolCallRepairFunction, parseToolCall, and events
 - Updated dependencies [ca39020]
-  - @ai-sdk/provider-utils@5.0.0-canary.36
-  - @ai-sdk/gateway@4.0.0-canary.74
+  - @alran/provider-utils@5.0.0-canary.36
+  - @alran/gateway@4.0.0-canary.74
 
 ## 7.0.0-canary.126
 
 ### Patch Changes
 
 - Updated dependencies [f634bac]
-  - @ai-sdk/provider-utils@5.0.0-canary.35
-  - @ai-sdk/gateway@4.0.0-canary.73
+  - @alran/provider-utils@5.0.0-canary.35
+  - @alran/gateway@4.0.0-canary.73
 
 ## 7.0.0-canary.125
 
@@ -2996,8 +2996,8 @@
 - 7dbf992: feat(ai): allow prepareStep to override sandbox per step
 - Updated dependencies [69254e0]
 - Updated dependencies [3015fc3]
-  - @ai-sdk/provider-utils@5.0.0-canary.34
-  - @ai-sdk/gateway@4.0.0-canary.72
+  - @alran/provider-utils@5.0.0-canary.34
+  - @alran/gateway@4.0.0-canary.72
 
 ## 7.0.0-canary.124
 
@@ -3028,8 +3028,8 @@
 - 5588abd: feat(ai): add experimental_refineToolInput option to ToolLoopAgent, generateText, streamText
 - 6dd6b83: feat(ai): change sensitiveRuntimeContext to telemetry.includeRuntimeContext and make it opt-in
 - Updated dependencies [2427d88]
-  - @ai-sdk/provider-utils@5.0.0-canary.33
-  - @ai-sdk/gateway@4.0.0-canary.71
+  - @alran/provider-utils@5.0.0-canary.33
+  - @alran/gateway@4.0.0-canary.71
 
 ## 7.0.0-canary.120
 
@@ -3040,16 +3040,16 @@
 ### Patch Changes
 
 - Updated dependencies [5463d0d]
-  - @ai-sdk/provider-utils@5.0.0-canary.32
-  - @ai-sdk/provider@4.0.0-canary.16
-  - @ai-sdk/gateway@4.0.0-canary.70
+  - @alran/provider-utils@5.0.0-canary.32
+  - @alran/provider@4.0.0-canary.16
+  - @alran/gateway@4.0.0-canary.70
 
 ## 7.0.0-canary.119
 
 ### Patch Changes
 
 - Updated dependencies [8e53eb7]
-  - @ai-sdk/gateway@4.0.0-canary.69
+  - @alran/gateway@4.0.0-canary.69
 
 ## 7.0.0-canary.118
 
@@ -3065,16 +3065,16 @@
 
 - 0c4c275: trigger initial canary release
 - Updated dependencies [0c4c275]
-  - @ai-sdk/provider-utils@5.0.0-canary.31
-  - @ai-sdk/provider@4.0.0-canary.15
-  - @ai-sdk/gateway@4.0.0-canary.68
+  - @alran/provider-utils@5.0.0-canary.31
+  - @alran/provider@4.0.0-canary.15
+  - @alran/gateway@4.0.0-canary.68
 
 ## 7.0.0-beta.116
 
 ### Patch Changes
 
 - Updated dependencies [e7e8f42]
-  - @ai-sdk/gateway@4.0.0-beta.67
+  - @alran/gateway@4.0.0-beta.67
 
 ## 7.0.0-beta.115
 
@@ -3085,8 +3085,8 @@
 - Updated dependencies [08d2129]
 - Updated dependencies [04e9009]
 - Updated dependencies [be09425]
-  - @ai-sdk/provider-utils@5.0.0-beta.30
-  - @ai-sdk/gateway@4.0.0-beta.66
+  - @alran/provider-utils@5.0.0-beta.30
+  - @alran/gateway@4.0.0-beta.66
 
 ## 7.0.0-beta.114
 
@@ -3104,9 +3104,9 @@
 - Updated dependencies [9bd6512]
 - Updated dependencies [258c093]
 - Updated dependencies [b6783da]
-  - @ai-sdk/provider-utils@5.0.0-beta.29
-  - @ai-sdk/provider@4.0.0-beta.14
-  - @ai-sdk/gateway@4.0.0-beta.65
+  - @alran/provider-utils@5.0.0-beta.29
+  - @alran/provider@4.0.0-beta.14
+  - @alran/gateway@4.0.0-beta.65
 
 ## 7.0.0-beta.113
 
@@ -3114,9 +3114,9 @@
 
 - 9f0e36c: trigger release for all packages after provenance setup
 - Updated dependencies [9f0e36c]
-  - @ai-sdk/gateway@4.0.0-beta.64
-  - @ai-sdk/provider@4.0.0-beta.13
-  - @ai-sdk/provider-utils@5.0.0-beta.28
+  - @alran/gateway@4.0.0-beta.64
+  - @alran/provider@4.0.0-beta.13
+  - @alran/provider-utils@5.0.0-beta.28
 
 ## 7.0.0-beta.112
 
@@ -3165,8 +3165,8 @@
 - Updated dependencies [baa5f20]
 - Updated dependencies [fc92055]
 - Updated dependencies [f9acbc0]
-  - @ai-sdk/provider-utils@5.0.0-beta.27
-  - @ai-sdk/gateway@4.0.0-beta.63
+  - @alran/provider-utils@5.0.0-beta.27
+  - @alran/gateway@4.0.0-beta.63
 
 ## 7.0.0-beta.111
 
@@ -3186,8 +3186,8 @@
 - 876fd3e: fix(ai): limit tool execution time duration to actual tool execution
 - f32c750: refactoring(ai): simplify mergeAbortSignals
 - Updated dependencies [2e98477]
-  - @ai-sdk/provider-utils@5.0.0-beta.26
-  - @ai-sdk/gateway@4.0.0-beta.62
+  - @alran/provider-utils@5.0.0-beta.26
+  - @alran/gateway@4.0.0-beta.62
 
 ## 7.0.0-beta.110
 
@@ -3203,16 +3203,16 @@
 - eea8d98: refactoring: rename tool execution events
 - 75ef93e: remove the deprecated `experimental_output` alias and document the `output` migration for AI SDK 7
 - Updated dependencies [eea8d98]
-  - @ai-sdk/provider-utils@5.0.0-beta.25
-  - @ai-sdk/gateway@4.0.0-beta.61
+  - @alran/provider-utils@5.0.0-beta.25
+  - @alran/gateway@4.0.0-beta.61
 
 ## 7.0.0-beta.108
 
 ### Patch Changes
 
 - Updated dependencies [f807e45]
-  - @ai-sdk/provider-utils@5.0.0-beta.24
-  - @ai-sdk/gateway@4.0.0-beta.60
+  - @alran/provider-utils@5.0.0-beta.24
+  - @alran/gateway@4.0.0-beta.60
 
 ## 7.0.0-beta.107
 
@@ -3220,15 +3220,15 @@
 
 - 350ea38: refactoring: introduce Arrayable type
 - Updated dependencies [350ea38]
-  - @ai-sdk/provider-utils@5.0.0-beta.23
-  - @ai-sdk/gateway@4.0.0-beta.59
+  - @alran/provider-utils@5.0.0-beta.23
+  - @alran/gateway@4.0.0-beta.59
 
 ## 7.0.0-beta.106
 
 ### Patch Changes
 
 - Updated dependencies [03dc15c]
-  - @ai-sdk/gateway@4.0.0-beta.58
+  - @alran/gateway@4.0.0-beta.58
 
 ## 7.0.0-beta.105
 
@@ -3253,15 +3253,15 @@
 - c3d4019: chore(ai): rename 'TelemetrySettings' to 'TelemetryOptions'
 - 083947b: feat(ai): separate toolsContext from context
 - Updated dependencies [083947b]
-  - @ai-sdk/provider-utils@5.0.0-beta.22
-  - @ai-sdk/gateway@4.0.0-beta.57
+  - @alran/provider-utils@5.0.0-beta.22
+  - @alran/gateway@4.0.0-beta.57
 
 ## 7.0.0-beta.102
 
 ### Patch Changes
 
 - Updated dependencies [0d8f107]
-  - @ai-sdk/gateway@4.0.0-beta.56
+  - @alran/gateway@4.0.0-beta.56
 
 ## 7.0.0-beta.101
 
@@ -3275,8 +3275,8 @@
 
 - add1126: refactoring: executeTool uses tool as parameter
 - Updated dependencies [add1126]
-  - @ai-sdk/provider-utils@5.0.0-beta.21
-  - @ai-sdk/gateway@4.0.0-beta.55
+  - @alran/provider-utils@5.0.0-beta.21
+  - @alran/gateway@4.0.0-beta.55
 
 ## 7.0.0-beta.99
 
@@ -3289,7 +3289,7 @@
 ### Patch Changes
 
 - Updated dependencies [5df9b6f]
-  - @ai-sdk/gateway@4.0.0-beta.54
+  - @alran/gateway@4.0.0-beta.54
 
 ## 7.0.0-beta.97
 
@@ -3302,7 +3302,7 @@
 ### Patch Changes
 
 - Updated dependencies [0457e45]
-  - @ai-sdk/gateway@4.0.0-beta.53
+  - @alran/gateway@4.0.0-beta.53
 
 ## 7.0.0-beta.95
 
@@ -3327,14 +3327,14 @@
 ### Patch Changes
 
 - Updated dependencies [ba2e254]
-  - @ai-sdk/gateway@4.0.0-beta.52
+  - @alran/gateway@4.0.0-beta.52
 
 ## 7.0.0-beta.91
 
 ### Patch Changes
 
 - Updated dependencies [cdcdec2]
-  - @ai-sdk/gateway@4.0.0-beta.51
+  - @alran/gateway@4.0.0-beta.51
 
 ## 7.0.0-beta.90
 
@@ -3349,9 +3349,9 @@
 - ff5eba1: feat: roll `image-*` tool output types into their equivalent `file-*` types
 - Updated dependencies [b3976a2]
 - Updated dependencies [ff5eba1]
-  - @ai-sdk/provider-utils@5.0.0-beta.20
-  - @ai-sdk/gateway@4.0.0-beta.50
-  - @ai-sdk/provider@4.0.0-beta.12
+  - @alran/provider-utils@5.0.0-beta.20
+  - @alran/gateway@4.0.0-beta.50
+  - @alran/provider@4.0.0-beta.12
 
 ## 7.0.0-beta.88
 
@@ -3362,9 +3362,9 @@
 ### Patch Changes
 
 - Updated dependencies [ef992f8]
-  - @ai-sdk/gateway@4.0.0-beta.49
-  - @ai-sdk/provider@4.0.0-beta.11
-  - @ai-sdk/provider-utils@5.0.0-beta.19
+  - @alran/gateway@4.0.0-beta.49
+  - @alran/provider@4.0.0-beta.11
+  - @alran/provider-utils@5.0.0-beta.19
 
 ## 7.0.0-beta.87
 
@@ -3372,7 +3372,7 @@
 
 - Updated dependencies [bdbd322]
 - Updated dependencies [8f53ccf]
-  - @ai-sdk/gateway@4.0.0-beta.48
+  - @alran/gateway@4.0.0-beta.48
 
 ## 7.0.0-beta.86
 
@@ -3392,15 +3392,15 @@
 
 - 90e2d8a: chore: fix unused vars not being flagged by our lint tooling
 - Updated dependencies [90e2d8a]
-  - @ai-sdk/provider-utils@5.0.0-beta.18
-  - @ai-sdk/gateway@4.0.0-beta.47
+  - @alran/provider-utils@5.0.0-beta.18
+  - @alran/gateway@4.0.0-beta.47
 
 ## 7.0.0-beta.83
 
 ### Patch Changes
 
 - Updated dependencies [6b0a40d]
-  - @ai-sdk/gateway@4.0.0-beta.46
+  - @alran/gateway@4.0.0-beta.46
 
 ## 7.0.0-beta.82
 
@@ -3421,8 +3421,8 @@
 
 - 3ae1786: fix: better context type inference
 - Updated dependencies [3ae1786]
-  - @ai-sdk/provider-utils@5.0.0-beta.17
-  - @ai-sdk/gateway@4.0.0-beta.45
+  - @alran/provider-utils@5.0.0-beta.17
+  - @alran/gateway@4.0.0-beta.45
 
 ## 7.0.0-beta.79
 
@@ -3436,7 +3436,7 @@
 
 - f372547: fix(ai): fix `providerExecuted` tool approvals being passed to language model twice
 - Updated dependencies [7943a4b]
-  - @ai-sdk/gateway@4.0.0-beta.44
+  - @alran/gateway@4.0.0-beta.44
 
 ## 7.0.0-beta.77
 
@@ -3458,9 +3458,9 @@
 
 - 176466a: chore(provider): align V4 model return types to have their own definitions across all model interfaces
 - Updated dependencies [176466a]
-  - @ai-sdk/provider@4.0.0-beta.10
-  - @ai-sdk/gateway@4.0.0-beta.43
-  - @ai-sdk/provider-utils@5.0.0-beta.16
+  - @alran/provider@4.0.0-beta.10
+  - @alran/gateway@4.0.0-beta.43
+  - @alran/provider-utils@5.0.0-beta.16
 
 ## 7.0.0-beta.74
 
@@ -3468,16 +3468,16 @@
 
 - e311194: feat(ai): allow passing provider instance to `uploadFile` and `uploadSkill` as shorthand
 - Updated dependencies [e311194]
-  - @ai-sdk/provider@4.0.0-beta.9
-  - @ai-sdk/gateway@4.0.0-beta.42
-  - @ai-sdk/provider-utils@5.0.0-beta.15
+  - @alran/provider@4.0.0-beta.9
+  - @alran/gateway@4.0.0-beta.42
+  - @alran/provider-utils@5.0.0-beta.15
 
 ## 7.0.0-beta.73
 
 ### Patch Changes
 
 - Updated dependencies [1464561]
-  - @ai-sdk/gateway@4.0.0-beta.41
+  - @alran/gateway@4.0.0-beta.41
 
 ## 7.0.0-beta.72
 
@@ -3493,14 +3493,14 @@
 
 - e68be55: fix(ai): skip stringifying text when streaming partial text
 - Updated dependencies [939171f]
-  - @ai-sdk/gateway@4.0.0-beta.40
+  - @alran/gateway@4.0.0-beta.40
 
 ## 7.0.0-beta.70
 
 ### Patch Changes
 
 - Updated dependencies [0694029]
-  - @ai-sdk/gateway@4.0.0-beta.39
+  - @alran/gateway@4.0.0-beta.39
 
 ## 7.0.0-beta.69
 
@@ -3514,9 +3514,9 @@
 - 008271d: feat(openai-compatible): emit warning when using kebab-case instead of camelCase
 - Updated dependencies [34bd95d]
 - Updated dependencies [008271d]
-  - @ai-sdk/provider@4.0.0-beta.8
-  - @ai-sdk/gateway@4.0.0-beta.38
-  - @ai-sdk/provider-utils@5.0.0-beta.14
+  - @alran/provider@4.0.0-beta.8
+  - @alran/gateway@4.0.0-beta.38
+  - @alran/provider-utils@5.0.0-beta.14
 
 ## 7.0.0-beta.68
 
@@ -3529,8 +3529,8 @@
 - b0c2869: chore(ai): remove deprecated `media` type part from `ToolResultOutput`
 - Updated dependencies [b0c2869]
 - Updated dependencies [7e26e81]
-  - @ai-sdk/provider-utils@5.0.0-beta.13
-  - @ai-sdk/gateway@4.0.0-beta.37
+  - @alran/provider-utils@5.0.0-beta.13
+  - @alran/gateway@4.0.0-beta.37
 
 ## 7.0.0-beta.67
 
@@ -3544,22 +3544,22 @@
 
 - Updated dependencies [fb0c233]
 - Updated dependencies [d1f0d2b]
-  - @ai-sdk/gateway@4.0.0-beta.36
+  - @alran/gateway@4.0.0-beta.36
 
 ## 7.0.0-beta.65
 
 ### Patch Changes
 
 - Updated dependencies [46d1149]
-  - @ai-sdk/provider-utils@5.0.0-beta.12
-  - @ai-sdk/gateway@4.0.0-beta.35
+  - @alran/provider-utils@5.0.0-beta.12
+  - @alran/gateway@4.0.0-beta.35
 
 ## 7.0.0-beta.64
 
 ### Patch Changes
 
 - Updated dependencies [71b0e7d]
-  - @ai-sdk/gateway@4.0.0-beta.34
+  - @alran/gateway@4.0.0-beta.34
 
 ## 7.0.0-beta.63
 
@@ -3567,16 +3567,16 @@
 
 - 6fd51c0: fix(provider): preserve error type prefix in getErrorMessage
 - Updated dependencies [6fd51c0]
-  - @ai-sdk/provider-utils@5.0.0-beta.11
-  - @ai-sdk/provider@4.0.0-beta.7
-  - @ai-sdk/gateway@4.0.0-beta.33
+  - @alran/provider-utils@5.0.0-beta.11
+  - @alran/provider@4.0.0-beta.7
+  - @alran/gateway@4.0.0-beta.33
 
 ## 7.0.0-beta.62
 
 ### Patch Changes
 
 - Updated dependencies [11746ca]
-  - @ai-sdk/gateway@4.0.0-beta.32
+  - @alran/gateway@4.0.0-beta.32
 
 ## 7.0.0-beta.61
 
@@ -3584,9 +3584,9 @@
 
 - c29a26f: feat(provider): add support for provider references and uploading files as supported per provider
 - Updated dependencies [c29a26f]
-  - @ai-sdk/provider-utils@5.0.0-beta.10
-  - @ai-sdk/provider@4.0.0-beta.6
-  - @ai-sdk/gateway@4.0.0-beta.31
+  - @alran/provider-utils@5.0.0-beta.10
+  - @alran/provider@4.0.0-beta.6
+  - @alran/gateway@4.0.0-beta.31
 
 ## 7.0.0-beta.60
 
@@ -3599,7 +3599,7 @@
 ### Patch Changes
 
 - Updated dependencies [4552cbf]
-  - @ai-sdk/gateway@4.0.0-beta.30
+  - @alran/gateway@4.0.0-beta.30
 
 ## 7.0.0-beta.58
 
@@ -3607,11 +3607,11 @@
 
 - 2e17091: fix(types): move shared tool set utility types into provider-utils
 
-  Moved `ToolSet`, `InferToolSetContext`, and `UnionToIntersection` into `@ai-sdk/provider-utils` and updated `ai` internals to import them directly from there. This keeps the shared tool typing utilities colocated with the core tool type definitions.
+  Moved `ToolSet`, `InferToolSetContext`, and `UnionToIntersection` into `@alran/provider-utils` and updated `ai` internals to import them directly from there. This keeps the shared tool typing utilities colocated with the core tool type definitions.
 
 - Updated dependencies [2e17091]
-  - @ai-sdk/provider-utils@5.0.0-beta.9
-  - @ai-sdk/gateway@4.0.0-beta.29
+  - @alran/provider-utils@5.0.0-beta.9
+  - @alran/gateway@4.0.0-beta.29
 
 ## 7.0.0-beta.57
 
@@ -3626,21 +3626,21 @@
 
 - Updated dependencies [986c6fd]
 - Updated dependencies [493295c]
-  - @ai-sdk/provider-utils@5.0.0-beta.8
-  - @ai-sdk/gateway@4.0.0-beta.28
+  - @alran/provider-utils@5.0.0-beta.8
+  - @alran/gateway@4.0.0-beta.28
 
 ## 7.0.0-beta.56
 
 ### Patch Changes
 
 - Updated dependencies [70a9aae]
-  - @ai-sdk/gateway@4.0.0-beta.27
+  - @alran/gateway@4.0.0-beta.27
 
 ## 7.0.0-beta.55
 
 ### Major Changes
 
-- b3c9f6a: feat(ai): create new opentelemetry package (@ai-sdk/otel)
+- b3c9f6a: feat(ai): create new opentelemetry package (@alran/otel)
 
 ## 7.0.0-beta.54
 
@@ -3677,7 +3677,7 @@
 ### Patch Changes
 
 - Updated dependencies [294cbe7]
-  - @ai-sdk/gateway@4.0.0-beta.26
+  - @alran/gateway@4.0.0-beta.26
 
 ## 7.0.0-beta.48
 
@@ -3702,21 +3702,21 @@
 ### Patch Changes
 
 - Updated dependencies [435895b]
-  - @ai-sdk/gateway@4.0.0-beta.25
+  - @alran/gateway@4.0.0-beta.25
 
 ## 7.0.0-beta.44
 
 ### Patch Changes
 
 - Updated dependencies [d30466c]
-  - @ai-sdk/gateway@4.0.0-beta.24
+  - @alran/gateway@4.0.0-beta.24
 
 ## 7.0.0-beta.43
 
 ### Patch Changes
 
 - Updated dependencies [4ec78cd]
-  - @ai-sdk/gateway@4.0.0-beta.23
+  - @alran/gateway@4.0.0-beta.23
 
 ## 7.0.0-beta.42
 
@@ -3729,7 +3729,7 @@
 ### Patch Changes
 
 - Updated dependencies [7ceff62]
-  - @ai-sdk/gateway@4.0.0-beta.22
+  - @alran/gateway@4.0.0-beta.22
 
 ## 7.0.0-beta.40
 
@@ -3749,16 +3749,16 @@
 
 - 1f509d4: fix(ai): force template check on 'kind' param
 - Updated dependencies [1f509d4]
-  - @ai-sdk/provider-utils@5.0.0-beta.7
-  - @ai-sdk/provider@4.0.0-beta.5
-  - @ai-sdk/gateway@4.0.0-beta.21
+  - @alran/provider-utils@5.0.0-beta.7
+  - @alran/provider@4.0.0-beta.5
+  - @alran/gateway@4.0.0-beta.21
 
 ## 7.0.0-beta.37
 
 ### Patch Changes
 
 - Updated dependencies [4f91b5d]
-  - @ai-sdk/gateway@4.0.0-beta.20
+  - @alran/gateway@4.0.0-beta.20
 
 ## 7.0.0-beta.36
 
@@ -3777,7 +3777,7 @@
 ### Patch Changes
 
 - Updated dependencies [72889f8]
-  - @ai-sdk/gateway@4.0.0-beta.19
+  - @alran/gateway@4.0.0-beta.19
 
 ## 7.0.0-beta.33
 
@@ -3794,7 +3794,7 @@
 ### Patch Changes
 
 - Updated dependencies [165b97a]
-  - @ai-sdk/gateway@4.0.0-beta.18
+  - @alran/gateway@4.0.0-beta.18
 
 ## 7.0.0-beta.31
 
@@ -3826,9 +3826,9 @@
 
 - 3887c70: feat(provider): add new top-level reasoning parameter to spec and support it in `generateText` and `streamText`
 - Updated dependencies [3887c70]
-  - @ai-sdk/provider-utils@5.0.0-beta.6
-  - @ai-sdk/provider@4.0.0-beta.4
-  - @ai-sdk/gateway@4.0.0-beta.17
+  - @alran/provider-utils@5.0.0-beta.6
+  - @alran/provider@4.0.0-beta.4
+  - @alran/gateway@4.0.0-beta.17
 
 ## 7.0.0-beta.26
 
@@ -3851,9 +3851,9 @@
 ### Patch Changes
 
 - Updated dependencies [776b617]
-  - @ai-sdk/provider-utils@5.0.0-beta.5
-  - @ai-sdk/provider@4.0.0-beta.3
-  - @ai-sdk/gateway@4.0.0-beta.16
+  - @alran/provider-utils@5.0.0-beta.5
+  - @alran/provider@4.0.0-beta.3
+  - @alran/gateway@4.0.0-beta.16
 
 ## 7.0.0-beta.23
 
@@ -3861,15 +3861,15 @@
 
 - 80d4dde: fix(ai): include tool input on tool result for provider executed dynamic tools
 - Updated dependencies [61753c3]
-  - @ai-sdk/provider-utils@5.0.0-beta.4
-  - @ai-sdk/gateway@4.0.0-beta.15
+  - @alran/provider-utils@5.0.0-beta.4
+  - @alran/gateway@4.0.0-beta.15
 
 ## 7.0.0-beta.22
 
 ### Patch Changes
 
 - Updated dependencies [ead9144]
-  - @ai-sdk/gateway@4.0.0-beta.14
+  - @alran/gateway@4.0.0-beta.14
 
 ## 7.0.0-beta.21
 
@@ -3882,32 +3882,32 @@
 ### Patch Changes
 
 - Updated dependencies [2095655]
-  - @ai-sdk/gateway@4.0.0-beta.13
+  - @alran/gateway@4.0.0-beta.13
 
 ## 7.0.0-beta.19
 
 ### Patch Changes
 
 - Updated dependencies [f7d4f01]
-  - @ai-sdk/provider-utils@5.0.0-beta.3
-  - @ai-sdk/provider@4.0.0-beta.2
-  - @ai-sdk/gateway@4.0.0-beta.12
+  - @alran/provider-utils@5.0.0-beta.3
+  - @alran/provider@4.0.0-beta.2
+  - @alran/gateway@4.0.0-beta.12
 
 ## 7.0.0-beta.18
 
 ### Patch Changes
 
 - Updated dependencies [5c2a5a2]
-  - @ai-sdk/provider@4.0.0-beta.1
-  - @ai-sdk/gateway@4.0.0-beta.11
-  - @ai-sdk/provider-utils@5.0.0-beta.2
+  - @alran/provider@4.0.0-beta.1
+  - @alran/gateway@4.0.0-beta.11
+  - @alran/provider-utils@5.0.0-beta.2
 
 ## 7.0.0-beta.17
 
 ### Patch Changes
 
 - Updated dependencies [4d6ab9a]
-  - @ai-sdk/gateway@4.0.0-beta.10
+  - @alran/gateway@4.0.0-beta.10
 
 ## 7.0.0-beta.16
 
@@ -3921,14 +3921,14 @@
 
 - Updated dependencies [980f777]
 - Updated dependencies [7185ba2]
-  - @ai-sdk/gateway@4.0.0-beta.9
+  - @alran/gateway@4.0.0-beta.9
 
 ## 7.0.0-beta.14
 
 ### Patch Changes
 
 - Updated dependencies [4adc485]
-  - @ai-sdk/gateway@4.0.0-beta.8
+  - @alran/gateway@4.0.0-beta.8
 
 ## 7.0.0-beta.13
 
@@ -3941,21 +3941,21 @@
 ### Patch Changes
 
 - Updated dependencies [e046ea3]
-  - @ai-sdk/gateway@4.0.0-beta.7
+  - @alran/gateway@4.0.0-beta.7
 
 ## 7.0.0-beta.11
 
 ### Patch Changes
 
 - Updated dependencies [82288b0]
-  - @ai-sdk/gateway@4.0.0-beta.6
+  - @alran/gateway@4.0.0-beta.6
 
 ## 7.0.0-beta.10
 
 ### Patch Changes
 
 - Updated dependencies [aa5a583]
-  - @ai-sdk/gateway@4.0.0-beta.5
+  - @alran/gateway@4.0.0-beta.5
 
 ## 7.0.0-beta.9
 
@@ -3968,7 +3968,7 @@
 ### Patch Changes
 
 - Updated dependencies [f32d84a]
-  - @ai-sdk/gateway@4.0.0-beta.4
+  - @alran/gateway@4.0.0-beta.4
 
 ## 7.0.0-beta.7
 
@@ -3981,7 +3981,7 @@
 ### Patch Changes
 
 - Updated dependencies [c949e25]
-  - @ai-sdk/gateway@4.0.0-beta.3
+  - @alran/gateway@4.0.0-beta.3
 
 ## 7.0.0-beta.5
 
@@ -4004,8 +4004,8 @@
   Both `downloadBlob` and `download` now validate the final URL after following HTTP redirects, preventing attackers from bypassing SSRF protections via open redirects to internal/private addresses.
 
 - Updated dependencies [531251e]
-  - @ai-sdk/provider-utils@5.0.0-beta.1
-  - @ai-sdk/gateway@4.0.0-beta.2
+  - @alran/provider-utils@5.0.0-beta.1
+  - @alran/gateway@4.0.0-beta.2
 
 ## 7.0.0-beta.2
 
@@ -4013,7 +4013,7 @@
 
 - Updated dependencies [7afaece]
 - Updated dependencies [f16c103]
-  - @ai-sdk/gateway@4.0.0-beta.1
+  - @alran/gateway@4.0.0-beta.1
 
 ## 7.0.0-beta.1
 
@@ -4030,9 +4030,9 @@
 ### Patch Changes
 
 - Updated dependencies [8359612]
-  - @ai-sdk/gateway@4.0.0-beta.0
-  - @ai-sdk/provider@4.0.0-beta.0
-  - @ai-sdk/provider-utils@5.0.0-beta.0
+  - @alran/gateway@4.0.0-beta.0
+  - @alran/provider@4.0.0-beta.0
+  - @alran/provider-utils@5.0.0-beta.0
 
 ## 6.0.116
 
@@ -4040,16 +4040,16 @@
 
 - ad4cfc2: Add URL validation to `downloadBlob` and `download` to prevent blind SSRF attacks. Private/internal IP addresses, localhost, and non-HTTP protocols are now rejected before fetching.
 - Updated dependencies [ad4cfc2]
-  - @ai-sdk/provider-utils@4.0.19
-  - @ai-sdk/gateway@3.0.66
+  - @alran/provider-utils@4.0.19
+  - @alran/gateway@3.0.66
 
 ## 6.0.115
 
 ### Patch Changes
 
 - Updated dependencies [824b295]
-  - @ai-sdk/provider-utils@4.0.18
-  - @ai-sdk/gateway@3.0.65
+  - @alran/provider-utils@4.0.18
+  - @alran/gateway@3.0.65
 
 ## 6.0.114
 
@@ -4068,7 +4068,7 @@
 ### Patch Changes
 
 - Updated dependencies [db3d4ca]
-  - @ai-sdk/gateway@3.0.64
+  - @alran/gateway@3.0.64
 
 ## 6.0.111
 
@@ -4082,14 +4082,14 @@
 
 - Updated dependencies [1b01ec1]
 - Updated dependencies [8df8e11]
-  - @ai-sdk/gateway@3.0.63
+  - @alran/gateway@3.0.63
 
 ## 6.0.109
 
 ### Patch Changes
 
 - Updated dependencies [10bec50]
-  - @ai-sdk/gateway@3.0.62
+  - @alran/gateway@3.0.62
 
 ## 6.0.108
 
@@ -4102,44 +4102,44 @@
 ### Patch Changes
 
 - Updated dependencies [08336f1]
-  - @ai-sdk/provider-utils@4.0.17
-  - @ai-sdk/gateway@3.0.61
+  - @alran/provider-utils@4.0.17
+  - @alran/gateway@3.0.61
 
 ## 6.0.106
 
 ### Patch Changes
 
 - Updated dependencies [29e9f4d]
-  - @ai-sdk/gateway@3.0.60
+  - @alran/gateway@3.0.60
 
 ## 6.0.105
 
 ### Patch Changes
 
 - Updated dependencies [58bc42d]
-  - @ai-sdk/provider-utils@4.0.16
-  - @ai-sdk/gateway@3.0.59
+  - @alran/provider-utils@4.0.16
+  - @alran/gateway@3.0.59
 
 ## 6.0.104
 
 ### Patch Changes
 
 - Updated dependencies [1330f2f]
-  - @ai-sdk/gateway@3.0.58
+  - @alran/gateway@3.0.58
 
 ## 6.0.103
 
 ### Patch Changes
 
 - Updated dependencies [ba63bc2]
-  - @ai-sdk/gateway@3.0.57
+  - @alran/gateway@3.0.57
 
 ## 6.0.102
 
 ### Patch Changes
 
 - Updated dependencies [45f0a7f]
-  - @ai-sdk/gateway@3.0.56
+  - @alran/gateway@3.0.56
 
 ## 6.0.101
 
@@ -4158,14 +4158,14 @@
 ### Patch Changes
 
 - Updated dependencies [e8172b6]
-  - @ai-sdk/gateway@3.0.55
+  - @alran/gateway@3.0.55
 
 ## 6.0.98
 
 ### Patch Changes
 
 - Updated dependencies [0c9395b]
-  - @ai-sdk/gateway@3.0.54
+  - @alran/gateway@3.0.54
 
 ## 6.0.97
 
@@ -4184,14 +4184,14 @@
 ### Patch Changes
 
 - Updated dependencies [73b7e09]
-  - @ai-sdk/gateway@3.0.53
+  - @alran/gateway@3.0.53
 
 ## 6.0.94
 
 ### Patch Changes
 
 - Updated dependencies [363fa44]
-  - @ai-sdk/gateway@3.0.52
+  - @alran/gateway@3.0.52
 
 ## 6.0.93
 
@@ -4204,14 +4204,14 @@
 ### Patch Changes
 
 - Updated dependencies [765b013]
-  - @ai-sdk/gateway@3.0.51
+  - @alran/gateway@3.0.51
 
 ## 6.0.91
 
 ### Patch Changes
 
 - Updated dependencies [a433cd3]
-  - @ai-sdk/gateway@3.0.50
+  - @alran/gateway@3.0.50
 
 ## 6.0.90
 
@@ -4224,35 +4224,35 @@
 ### Patch Changes
 
 - Updated dependencies [5f693c8]
-  - @ai-sdk/gateway@3.0.49
+  - @alran/gateway@3.0.49
 
 ## 6.0.88
 
 ### Patch Changes
 
 - Updated dependencies [2a1c664]
-  - @ai-sdk/gateway@3.0.48
+  - @alran/gateway@3.0.48
 
 ## 6.0.87
 
 ### Patch Changes
 
 - Updated dependencies [6bbd05b]
-  - @ai-sdk/gateway@3.0.47
+  - @alran/gateway@3.0.47
 
 ## 6.0.86
 
 ### Patch Changes
 
 - Updated dependencies [f75f18c]
-  - @ai-sdk/gateway@3.0.46
+  - @alran/gateway@3.0.46
 
 ## 6.0.85
 
 ### Patch Changes
 
 - Updated dependencies [e858654]
-  - @ai-sdk/gateway@3.0.45
+  - @alran/gateway@3.0.45
 
 ## 6.0.84
 
@@ -4265,22 +4265,22 @@
   Added `download` option to `transcribe()` and `experimental_generateVideo()` for providing a custom download function. Use the new `createDownload({ maxBytes })` factory to configure download size limits.
 
 - Updated dependencies [4024a3a]
-  - @ai-sdk/provider-utils@4.0.15
-  - @ai-sdk/gateway@3.0.44
+  - @alran/provider-utils@4.0.15
+  - @alran/gateway@3.0.44
 
 ## 6.0.83
 
 ### Patch Changes
 
 - Updated dependencies [b424e50]
-  - @ai-sdk/gateway@3.0.43
+  - @alran/gateway@3.0.43
 
 ## 6.0.82
 
 ### Patch Changes
 
 - Updated dependencies [1819bc1]
-  - @ai-sdk/gateway@3.0.42
+  - @alran/gateway@3.0.42
 
 ## 6.0.81
 
@@ -4293,14 +4293,14 @@
 ### Patch Changes
 
 - Updated dependencies [99fbed8]
-  - @ai-sdk/gateway@3.0.41
+  - @alran/gateway@3.0.41
 
 ## 6.0.79
 
 ### Patch Changes
 
 - Updated dependencies [a2208a2]
-  - @ai-sdk/gateway@3.0.40
+  - @alran/gateway@3.0.40
 
 ## 6.0.78
 
@@ -4315,14 +4315,14 @@
 ### Patch Changes
 
 - Updated dependencies [eea5d30]
-  - @ai-sdk/gateway@3.0.39
+  - @alran/gateway@3.0.39
 
 ## 6.0.76
 
 ### Patch Changes
 
 - Updated dependencies [70028ab]
-  - @ai-sdk/gateway@3.0.38
+  - @alran/gateway@3.0.38
 
 ## 6.0.75
 
@@ -4330,9 +4330,9 @@
 
 - 7168375: feat (ai, provider): default global provider video model resolution
 - Updated dependencies [7168375]
-  - @ai-sdk/provider@3.0.8
-  - @ai-sdk/gateway@3.0.37
-  - @ai-sdk/provider-utils@4.0.14
+  - @alran/provider@3.0.8
+  - @alran/gateway@3.0.37
+  - @alran/provider-utils@4.0.14
 
 ## 6.0.74
 
@@ -4345,28 +4345,28 @@
 ### Patch Changes
 
 - Updated dependencies [9892c58]
-  - @ai-sdk/gateway@3.0.36
+  - @alran/gateway@3.0.36
 
 ## 6.0.72
 
 ### Patch Changes
 
 - Updated dependencies [8e2eaac]
-  - @ai-sdk/gateway@3.0.35
+  - @alran/gateway@3.0.35
 
 ## 6.0.71
 
 ### Patch Changes
 
 - Updated dependencies [4867635]
-  - @ai-sdk/gateway@3.0.34
+  - @alran/gateway@3.0.34
 
 ## 6.0.70
 
 ### Patch Changes
 
 - Updated dependencies [ae30443]
-  - @ai-sdk/gateway@3.0.33
+  - @alran/gateway@3.0.33
 
 ## 6.0.69
 
@@ -4386,24 +4386,24 @@
 
 - 53f6731: feat (ai, provider): experimental generate video support
 - Updated dependencies [53f6731]
-  - @ai-sdk/provider@3.0.7
-  - @ai-sdk/gateway@3.0.32
-  - @ai-sdk/provider-utils@4.0.13
+  - @alran/provider@3.0.7
+  - @alran/gateway@3.0.32
+  - @alran/provider-utils@4.0.13
 
 ## 6.0.66
 
 ### Patch Changes
 
 - Updated dependencies [96936e5]
-  - @ai-sdk/provider-utils@4.0.12
-  - @ai-sdk/gateway@3.0.31
+  - @alran/provider-utils@4.0.12
+  - @alran/gateway@3.0.31
 
 ## 6.0.65
 
 ### Patch Changes
 
 - Updated dependencies [1a74972]
-  - @ai-sdk/gateway@3.0.30
+  - @alran/gateway@3.0.30
 
 ## 6.0.64
 
@@ -4423,16 +4423,16 @@
 
 - 2810850: fix(ai): improve type validation error messages with field paths and entity identifiers
 - Updated dependencies [2810850]
-  - @ai-sdk/provider-utils@4.0.11
-  - @ai-sdk/provider@3.0.6
-  - @ai-sdk/gateway@3.0.29
+  - @alran/provider-utils@4.0.11
+  - @alran/provider@3.0.6
+  - @alran/gateway@3.0.29
 
 ## 6.0.61
 
 ### Patch Changes
 
 - Updated dependencies [1524271]
-  - @ai-sdk/gateway@3.0.28
+  - @alran/gateway@3.0.28
 
 ## 6.0.60
 
@@ -4445,14 +4445,14 @@
 ### Patch Changes
 
 - Updated dependencies [0acff64]
-  - @ai-sdk/gateway@3.0.27
+  - @alran/gateway@3.0.27
 
 ## 6.0.58
 
 ### Patch Changes
 
 - Updated dependencies [a8be296]
-  - @ai-sdk/gateway@3.0.26
+  - @alran/gateway@3.0.26
 
 ## 6.0.57
 
@@ -4465,7 +4465,7 @@
 ### Patch Changes
 
 - Updated dependencies [15a78c7]
-  - @ai-sdk/gateway@3.0.25
+  - @alran/gateway@3.0.25
 
 ## 6.0.55
 
@@ -4490,8 +4490,8 @@
 ### Patch Changes
 
 - Updated dependencies [462ad00]
-  - @ai-sdk/provider-utils@4.0.10
-  - @ai-sdk/gateway@3.0.24
+  - @alran/provider-utils@4.0.10
+  - @alran/gateway@3.0.24
 
 ## 6.0.51
 
@@ -4504,7 +4504,7 @@
 ### Patch Changes
 
 - Updated dependencies [cbf1704]
-  - @ai-sdk/gateway@3.0.23
+  - @alran/gateway@3.0.23
 
 ## 6.0.49
 
@@ -4518,37 +4518,37 @@
 
 - 4de5a1d: chore: excluded tests from src folder in npm package
 - Updated dependencies [4de5a1d]
-  - @ai-sdk/gateway@3.0.22
-  - @ai-sdk/provider@3.0.5
-  - @ai-sdk/provider-utils@4.0.9
+  - @alran/gateway@3.0.22
+  - @alran/provider@3.0.5
+  - @alran/provider-utils@4.0.9
 
 ## 6.0.47
 
 ### Patch Changes
 
 - Updated dependencies [2b8369d]
-  - @ai-sdk/gateway@3.0.21
+  - @alran/gateway@3.0.21
 
 ## 6.0.46
 
 ### Patch Changes
 
 - Updated dependencies [8dc54db]
-  - @ai-sdk/gateway@3.0.20
+  - @alran/gateway@3.0.20
 
 ## 6.0.45
 
 ### Patch Changes
 
 - Updated dependencies [c60fdd8]
-  - @ai-sdk/gateway@3.0.19
+  - @alran/gateway@3.0.19
 
 ## 6.0.44
 
 ### Patch Changes
 
 - Updated dependencies [7af4eb4]
-  - @ai-sdk/gateway@3.0.18
+  - @alran/gateway@3.0.18
 
 ## 6.0.43
 
@@ -4565,7 +4565,7 @@
 ### Patch Changes
 
 - Updated dependencies [66d78d5]
-  - @ai-sdk/gateway@3.0.17
+  - @alran/gateway@3.0.17
 
 ## 6.0.41
 
@@ -4592,9 +4592,9 @@
 ### Patch Changes
 
 - Updated dependencies [5c090e7]
-  - @ai-sdk/provider@3.0.4
-  - @ai-sdk/gateway@3.0.16
-  - @ai-sdk/provider-utils@4.0.8
+  - @alran/provider@3.0.4
+  - @alran/gateway@3.0.16
+  - @alran/provider-utils@4.0.8
 
 ## 6.0.37
 
@@ -4614,8 +4614,8 @@
 
 - 46f46e4: fix(provider-utils): improve tool type inference when using `inputExamples` with Zod schemas that use `.optional().default()` or `.refine()`.
 - Updated dependencies [46f46e4]
-  - @ai-sdk/provider-utils@4.0.7
-  - @ai-sdk/gateway@3.0.15
+  - @alran/provider-utils@4.0.7
+  - @alran/gateway@3.0.15
 
 ## 6.0.35
 
@@ -4629,9 +4629,9 @@
 
 - 1b11dcb: chore(ai): include sources in npm package
 - Updated dependencies [1b11dcb]
-  - @ai-sdk/provider-utils@4.0.6
-  - @ai-sdk/provider@3.0.3
-  - @ai-sdk/gateway@3.0.14
+  - @alran/provider-utils@4.0.6
+  - @alran/provider@3.0.3
+  - @alran/gateway@3.0.14
 
 ## 6.0.33
 
@@ -4650,21 +4650,21 @@
 ### Patch Changes
 
 - Updated dependencies [92b339b]
-  - @ai-sdk/gateway@3.0.13
+  - @alran/gateway@3.0.13
 
 ## 6.0.30
 
 ### Patch Changes
 
 - Updated dependencies [34d1c8a]
-  - @ai-sdk/provider-utils@4.0.5
-  - @ai-sdk/gateway@3.0.12
+  - @alran/provider-utils@4.0.5
+  - @alran/gateway@3.0.12
 
 ## 6.0.29
 
 ### Patch Changes
 
-- fdce123: docs: update README with usage example for @ai-sdk/anthropic
+- fdce123: docs: update README with usage example for @alran/anthropic
 
 ## 6.0.28
 
@@ -4677,7 +4677,7 @@
 ### Patch Changes
 
 - Updated dependencies [891a60a]
-  - @ai-sdk/gateway@3.0.11
+  - @alran/gateway@3.0.11
 
 ## 6.0.26
 
@@ -4729,7 +4729,7 @@
 ### Patch Changes
 
 - Updated dependencies [2696fd2]
-  - @ai-sdk/gateway@3.0.10
+  - @alran/gateway@3.0.10
 
 ## 6.0.18
 
@@ -4773,16 +4773,16 @@
 
 - d937c8f: Add Image model middleware support via `wrapImageModel` and `ImageModelV3Middleware`.
 - Updated dependencies [d937c8f]
-  - @ai-sdk/provider@3.0.2
-  - @ai-sdk/gateway@3.0.9
-  - @ai-sdk/provider-utils@4.0.4
+  - @alran/provider@3.0.2
+  - @alran/gateway@3.0.9
+  - @alran/provider-utils@4.0.4
 
 ## 6.0.11
 
 ### Patch Changes
 
 - Updated dependencies [8ec1984]
-  - @ai-sdk/gateway@3.0.8
+  - @alran/gateway@3.0.8
 
 ## 6.0.10
 
@@ -4801,22 +4801,22 @@
 ### Patch Changes
 
 - Updated dependencies [0b429d4]
-  - @ai-sdk/provider-utils@4.0.3
-  - @ai-sdk/gateway@3.0.7
+  - @alran/provider-utils@4.0.3
+  - @alran/gateway@3.0.7
 
 ## 6.0.7
 
 ### Patch Changes
 
 - Updated dependencies [74c0157]
-  - @ai-sdk/gateway@3.0.6
+  - @alran/gateway@3.0.6
 
 ## 6.0.6
 
 ### Patch Changes
 
 - Updated dependencies [7ee2d12]
-  - @ai-sdk/gateway@3.0.5
+  - @alran/gateway@3.0.5
 
 ## 6.0.5
 
@@ -4824,16 +4824,16 @@
 
 - 863d34f: fix: trigger release to update `@latest`
 - Updated dependencies [863d34f]
-  - @ai-sdk/gateway@3.0.4
-  - @ai-sdk/provider@3.0.1
-  - @ai-sdk/provider-utils@4.0.2
+  - @alran/gateway@3.0.4
+  - @alran/provider@3.0.1
+  - @alran/provider-utils@4.0.2
 
 ## 6.0.4
 
 ### Patch Changes
 
 - Updated dependencies [1dad057]
-  - @ai-sdk/gateway@3.0.3
+  - @alran/gateway@3.0.3
 
 ## 6.0.3
 
@@ -4841,8 +4841,8 @@
 
 - 29264a3: feat: add MCP tool approval
 - Updated dependencies [29264a3]
-  - @ai-sdk/provider-utils@4.0.1
-  - @ai-sdk/gateway@3.0.2
+  - @alran/provider-utils@4.0.1
+  - @alran/gateway@3.0.2
 
 ## 6.0.2
 
@@ -4853,14 +4853,14 @@
   Fixes #11392
 
 - Updated dependencies [c0c8a0e]
-  - @ai-sdk/gateway@3.0.1
+  - @alran/gateway@3.0.1
 
 ## 6.0.1
 
 ### Patch Changes
 
 - Updated dependencies [387980f]
-  - @ai-sdk/gateway@3.0.0
+  - @alran/gateway@3.0.0
 
 ## 6.0.0
 
@@ -4917,15 +4917,15 @@
   This change replaces
 
   ```ts
-  import { experimental_createMCPClient } from "ai";
+  import { experimental_createMCPClient } from "@alran/sdk";
   import { Experimental_StdioMCPTransport } from "ai/mcp-stdio";
   ```
 
   with
 
   ```ts
-  import { experimental_createMCPClient } from "@ai-sdk/mcp";
-  import { Experimental_StdioMCPTransport } from "@ai-sdk/mcp/mcp-stdio";
+  import { experimental_createMCPClient } from "@alran/mcp";
+  import { Experimental_StdioMCPTransport } from "@alran/mcp/mcp-stdio";
   ```
 
 - 90e5bdd: chore(ai): restructure agent files
@@ -4938,7 +4938,7 @@
 - e062079: chore(agent): move Agent.respond into createAgentStreamResponse function
 - 2b49dae: feat(agent): support UIMessageStreamOptions in createAgentStreamResponse
 - ee651d7: `https://v6.ai-sdk.dev` -> `https://ai-sdk.dev`
-- 5a4e732: Export `parseJsonEventStream` and `uiMessageChunkSchema` from "ai" package
+- 5a4e732: Export `parseJsonEventStream` and `uiMessageChunkSchema` from "@alran/sdk" package
 - f733285: fix(ai): only parse experimental_output in generateText when finishReason is stop
 - 9b83947: feat(ai): add convertDataPart option to convertToModelMessages
 
@@ -5033,16 +5033,16 @@
 - 3794514: feat: flexible tool output content support
 - cbf52cd: feat: expose raw finish reason
 - 14ca35d: feat: add support for v2 specs
-- 10c1322: fix: moved dependency `@ai-sdk/test-server` to devDependencies
+- 10c1322: fix: moved dependency `@alran/test-server` to devDependencies
 - dcdac8c: chore(ai): rename tool helpers
 - 960ec8f: chore: change argument of toModelOutput to parameter object
 - b59d924: feat(ai): support SystemModelMessage in system and instructions properties
 - 1bd7d32: feat: tool-specific strict mode
 - 95f65c2: chore: load zod schemas lazily
 - Updated dependencies
-  - @ai-sdk/provider@3.0.0
-  - @ai-sdk/gateway@2.0.0
-  - @ai-sdk/provider-utils@4.0.0
+  - @alran/provider@3.0.0
+  - @alran/gateway@2.0.0
+  - @alran/provider-utils@4.0.0
 
 ## 6.0.0-beta.169
 
@@ -5055,7 +5055,7 @@
 ### Patch Changes
 
 - Updated dependencies [7294355]
-  - @ai-sdk/gateway@2.0.0-beta.93
+  - @alran/gateway@2.0.0-beta.93
 
 ## 6.0.0-beta.167
 
@@ -5063,9 +5063,9 @@
 
 - 475189e: chore(specification): rename EmbeddingModelCallOptions
 - Updated dependencies [475189e]
-  - @ai-sdk/provider@3.0.0-beta.32
-  - @ai-sdk/gateway@2.0.0-beta.92
-  - @ai-sdk/provider-utils@4.0.0-beta.59
+  - @alran/provider@3.0.0-beta.32
+  - @alran/gateway@2.0.0-beta.92
+  - @alran/provider-utils@4.0.0-beta.59
 
 ## 6.0.0-beta.166
 
@@ -5079,9 +5079,9 @@
 
 - 2625a04: feat(openai); update spec for mcp approval
 - Updated dependencies [2625a04]
-  - @ai-sdk/provider@3.0.0-beta.31
-  - @ai-sdk/gateway@2.0.0-beta.91
-  - @ai-sdk/provider-utils@4.0.0-beta.58
+  - @alran/provider@3.0.0-beta.31
+  - @alran/gateway@2.0.0-beta.91
+  - @alran/provider-utils@4.0.0-beta.58
 
 ## 6.0.0-beta.164
 
@@ -5089,18 +5089,18 @@
 
 - cbf52cd: feat: expose raw finish reason
 - Updated dependencies [cbf52cd]
-  - @ai-sdk/provider@3.0.0-beta.30
-  - @ai-sdk/gateway@2.0.0-beta.90
-  - @ai-sdk/provider-utils@4.0.0-beta.57
+  - @alran/provider@3.0.0-beta.30
+  - @alran/gateway@2.0.0-beta.90
+  - @alran/provider-utils@4.0.0-beta.57
 
 ## 6.0.0-beta.163
 
 ### Patch Changes
 
 - Updated dependencies [9549c9e]
-  - @ai-sdk/provider@3.0.0-beta.29
-  - @ai-sdk/gateway@2.0.0-beta.89
-  - @ai-sdk/provider-utils@4.0.0-beta.56
+  - @alran/provider@3.0.0-beta.29
+  - @alran/gateway@2.0.0-beta.89
+  - @alran/provider-utils@4.0.0-beta.56
 
 ## 6.0.0-beta.162
 
@@ -5108,15 +5108,15 @@
 
 - 50b70d6: feat(anthropic): add programmatic tool calling
 - Updated dependencies [50b70d6]
-  - @ai-sdk/provider-utils@4.0.0-beta.55
-  - @ai-sdk/gateway@2.0.0-beta.88
+  - @alran/provider-utils@4.0.0-beta.55
+  - @alran/gateway@2.0.0-beta.88
 
 ## 6.0.0-beta.161
 
 ### Patch Changes
 
 - Updated dependencies [ee71658]
-  - @ai-sdk/gateway@2.0.0-beta.87
+  - @alran/gateway@2.0.0-beta.87
 
 ## 6.0.0-beta.160
 
@@ -5124,9 +5124,9 @@
 
 - 9061dc0: feat: image editing
 - Updated dependencies [9061dc0]
-  - @ai-sdk/provider-utils@4.0.0-beta.54
-  - @ai-sdk/provider@3.0.0-beta.28
-  - @ai-sdk/gateway@2.0.0-beta.86
+  - @alran/provider-utils@4.0.0-beta.54
+  - @alran/provider@3.0.0-beta.28
+  - @alran/gateway@2.0.0-beta.86
 
 ## 6.0.0-beta.159
 
@@ -5134,16 +5134,16 @@
 
 - 3071620: fix header loss when statusText is undefined in writeHead
 - Updated dependencies [870297d]
-  - @ai-sdk/gateway@2.0.0-beta.85
+  - @alran/gateway@2.0.0-beta.85
 
 ## 6.0.0-beta.158
 
 ### Patch Changes
 
 - Updated dependencies [366f50b]
-  - @ai-sdk/provider@3.0.0-beta.27
-  - @ai-sdk/gateway@2.0.0-beta.84
-  - @ai-sdk/provider-utils@4.0.0-beta.53
+  - @alran/provider@3.0.0-beta.27
+  - @alran/gateway@2.0.0-beta.84
+  - @alran/provider-utils@4.0.0-beta.53
 
 ## 6.0.0-beta.157
 
@@ -5151,8 +5151,8 @@
 
 - 763d04a: feat: Standard JSON Schema support
 - Updated dependencies [763d04a]
-  - @ai-sdk/provider-utils@4.0.0-beta.52
-  - @ai-sdk/gateway@2.0.0-beta.83
+  - @alran/provider-utils@4.0.0-beta.52
+  - @alran/gateway@2.0.0-beta.83
 
 ## 6.0.0-beta.156
 
@@ -5165,8 +5165,8 @@
 ### Patch Changes
 
 - Updated dependencies [c1efac4]
-  - @ai-sdk/provider-utils@4.0.0-beta.51
-  - @ai-sdk/gateway@2.0.0-beta.82
+  - @alran/provider-utils@4.0.0-beta.51
+  - @alran/gateway@2.0.0-beta.82
 
 ## 6.0.0-beta.154
 
@@ -5174,8 +5174,8 @@
 
 - 32223c8: feat: add toolCallId arg to toModelOutput
 - Updated dependencies [32223c8]
-  - @ai-sdk/provider-utils@4.0.0-beta.50
-  - @ai-sdk/gateway@2.0.0-beta.81
+  - @alran/provider-utils@4.0.0-beta.50
+  - @alran/gateway@2.0.0-beta.81
 
 ## 6.0.0-beta.153
 
@@ -5183,8 +5183,8 @@
 
 - 83e5744: feat: support async Tool.toModelOutput
 - Updated dependencies [83e5744]
-  - @ai-sdk/provider-utils@4.0.0-beta.49
-  - @ai-sdk/gateway@2.0.0-beta.80
+  - @alran/provider-utils@4.0.0-beta.49
+  - @alran/gateway@2.0.0-beta.80
 
 ## 6.0.0-beta.152
 
@@ -5192,8 +5192,8 @@
 
 - 960ec8f: chore: change argument of toModelOutput to parameter object
 - Updated dependencies [960ec8f]
-  - @ai-sdk/provider-utils@4.0.0-beta.48
-  - @ai-sdk/gateway@2.0.0-beta.79
+  - @alran/provider-utils@4.0.0-beta.48
+  - @alran/gateway@2.0.0-beta.79
 
 ## 6.0.0-beta.151
 
@@ -5218,7 +5218,7 @@
 ### Patch Changes
 
 - Updated dependencies [f18ef7f]
-  - @ai-sdk/gateway@2.0.0-beta.78
+  - @alran/gateway@2.0.0-beta.78
 
 ## 6.0.0-beta.147
 
@@ -5231,15 +5231,15 @@
 ### Patch Changes
 
 - Updated dependencies [e9e157f]
-  - @ai-sdk/provider-utils@4.0.0-beta.47
-  - @ai-sdk/gateway@2.0.0-beta.77
+  - @alran/provider-utils@4.0.0-beta.47
+  - @alran/gateway@2.0.0-beta.77
 
 ## 6.0.0-beta.145
 
 ### Patch Changes
 
 - Updated dependencies [34ee8d0]
-  - @ai-sdk/gateway@2.0.0-beta.76
+  - @alran/gateway@2.0.0-beta.76
 
 ## 6.0.0-beta.144
 
@@ -5253,8 +5253,8 @@
 
 - 81e29ab: feat(ai): allow modifying experimental context in prepareStep
 - Updated dependencies [81e29ab]
-  - @ai-sdk/provider-utils@4.0.0-beta.46
-  - @ai-sdk/gateway@2.0.0-beta.75
+  - @alran/provider-utils@4.0.0-beta.46
+  - @alran/gateway@2.0.0-beta.75
 
 ## 6.0.0-beta.142
 
@@ -5281,18 +5281,18 @@
 
 - 3bd2689: feat: extended token usage
 - Updated dependencies [3bd2689]
-  - @ai-sdk/provider@3.0.0-beta.26
-  - @ai-sdk/gateway@2.0.0-beta.74
-  - @ai-sdk/provider-utils@4.0.0-beta.45
+  - @alran/provider@3.0.0-beta.26
+  - @alran/gateway@2.0.0-beta.74
+  - @alran/provider-utils@4.0.0-beta.45
 
 ## 6.0.0-beta.138
 
 ### Patch Changes
 
 - Updated dependencies [53f3368]
-  - @ai-sdk/provider@3.0.0-beta.25
-  - @ai-sdk/gateway@2.0.0-beta.73
-  - @ai-sdk/provider-utils@4.0.0-beta.44
+  - @alran/provider@3.0.0-beta.25
+  - @alran/gateway@2.0.0-beta.73
+  - @alran/provider-utils@4.0.0-beta.44
 
 ## 6.0.0-beta.137
 
@@ -5324,9 +5324,9 @@
 
 - dce03c4: feat: tool input examples
 - Updated dependencies [dce03c4]
-  - @ai-sdk/provider-utils@4.0.0-beta.43
-  - @ai-sdk/provider@3.0.0-beta.24
-  - @ai-sdk/gateway@2.0.0-beta.72
+  - @alran/provider-utils@4.0.0-beta.43
+  - @alran/provider@3.0.0-beta.24
+  - @alran/gateway@2.0.0-beta.72
 
 ## 6.0.0-beta.132
 
@@ -5340,8 +5340,8 @@
 
 - 3ed5519: chore: rename ToolCallOptions to ToolExecutionOptions
 - Updated dependencies [3ed5519]
-  - @ai-sdk/provider-utils@4.0.0-beta.42
-  - @ai-sdk/gateway@2.0.0-beta.71
+  - @alran/provider-utils@4.0.0-beta.42
+  - @alran/gateway@2.0.0-beta.71
 
 ## 6.0.0-beta.130
 
@@ -5349,9 +5349,9 @@
 
 - 1bd7d32: feat: tool-specific strict mode
 - Updated dependencies [1bd7d32]
-  - @ai-sdk/provider-utils@4.0.0-beta.41
-  - @ai-sdk/provider@3.0.0-beta.23
-  - @ai-sdk/gateway@2.0.0-beta.70
+  - @alran/provider-utils@4.0.0-beta.41
+  - @alran/provider@3.0.0-beta.23
+  - @alran/gateway@2.0.0-beta.70
 
 ## 6.0.0-beta.129
 
@@ -5364,7 +5364,7 @@
 ### Patch Changes
 
 - Updated dependencies [b1624f0]
-  - @ai-sdk/gateway@2.0.0-beta.69
+  - @alran/gateway@2.0.0-beta.69
 
 ## 6.0.0-beta.127
 
@@ -5390,9 +5390,9 @@
 
 - 544d4e8: chore(specification): rename v3 provider defined tool to provider tool
 - Updated dependencies [544d4e8]
-  - @ai-sdk/provider-utils@4.0.0-beta.40
-  - @ai-sdk/provider@3.0.0-beta.22
-  - @ai-sdk/gateway@2.0.0-beta.68
+  - @alran/provider-utils@4.0.0-beta.40
+  - @alran/provider@3.0.0-beta.22
+  - @alran/gateway@2.0.0-beta.68
 
 ## 6.0.0-beta.123
 
@@ -5400,9 +5400,9 @@
 
 - 954c356: feat(openai): allow custom names for provider-defined tools
 - Updated dependencies [954c356]
-  - @ai-sdk/provider-utils@4.0.0-beta.39
-  - @ai-sdk/provider@3.0.0-beta.21
-  - @ai-sdk/gateway@2.0.0-beta.67
+  - @alran/provider-utils@4.0.0-beta.39
+  - @alran/provider@3.0.0-beta.21
+  - @alran/gateway@2.0.0-beta.67
 
 ## 6.0.0-beta.122
 
@@ -5410,15 +5410,15 @@
 
 - 03849b0: move DelayedPromise into provider utils
 - Updated dependencies [03849b0]
-  - @ai-sdk/provider-utils@4.0.0-beta.38
-  - @ai-sdk/gateway@2.0.0-beta.66
+  - @alran/provider-utils@4.0.0-beta.38
+  - @alran/gateway@2.0.0-beta.66
 
 ## 6.0.0-beta.121
 
 ### Patch Changes
 
 - Updated dependencies [cdd0bc2]
-  - @ai-sdk/gateway@2.0.0-beta.65
+  - @alran/gateway@2.0.0-beta.65
 
 ## 6.0.0-beta.120
 
@@ -5426,9 +5426,9 @@
 
 - 457318b: chore(provider,ai): switch to SharedV3Warning and unified warnings
 - Updated dependencies [457318b]
-  - @ai-sdk/provider@3.0.0-beta.20
-  - @ai-sdk/gateway@2.0.0-beta.64
-  - @ai-sdk/provider-utils@4.0.0-beta.37
+  - @alran/provider@3.0.0-beta.20
+  - @alran/gateway@2.0.0-beta.64
+  - @alran/provider-utils@4.0.0-beta.37
 
 ## 6.0.0-beta.119
 
@@ -5455,18 +5455,18 @@
   ```
 
 - Updated dependencies [8d9e8ad]
-  - @ai-sdk/provider@3.0.0-beta.19
-  - @ai-sdk/gateway@2.0.0-beta.63
-  - @ai-sdk/provider-utils@4.0.0-beta.36
+  - @alran/provider@3.0.0-beta.19
+  - @alran/gateway@2.0.0-beta.63
+  - @alran/provider-utils@4.0.0-beta.36
 
 ## 6.0.0-beta.117
 
 ### Patch Changes
 
 - Updated dependencies [10d819b]
-  - @ai-sdk/provider@3.0.0-beta.18
-  - @ai-sdk/gateway@2.0.0-beta.62
-  - @ai-sdk/provider-utils@4.0.0-beta.35
+  - @alran/provider@3.0.0-beta.18
+  - @alran/gateway@2.0.0-beta.62
+  - @alran/provider-utils@4.0.0-beta.35
 
 ## 6.0.0-beta.116
 
@@ -5503,7 +5503,7 @@
 ### Patch Changes
 
 - Updated dependencies [e8694af]
-  - @ai-sdk/gateway@2.0.0-beta.61
+  - @alran/gateway@2.0.0-beta.61
 
 ## 6.0.0-beta.110
 
@@ -5511,9 +5511,9 @@
 
 - db913bd: fix(google): add thought signature to gemini 3 pro image parts
 - Updated dependencies [db913bd]
-  - @ai-sdk/provider@3.0.0-beta.17
-  - @ai-sdk/gateway@2.0.0-beta.60
-  - @ai-sdk/provider-utils@4.0.0-beta.34
+  - @alran/provider@3.0.0-beta.17
+  - @alran/gateway@2.0.0-beta.60
+  - @alran/provider-utils@4.0.0-beta.34
 
 ## 6.0.0-beta.109
 
@@ -5526,7 +5526,7 @@
 ### Patch Changes
 
 - Updated dependencies [5dd4c6a]
-  - @ai-sdk/gateway@2.0.0-beta.59
+  - @alran/gateway@2.0.0-beta.59
 
 ## 6.0.0-beta.107
 
@@ -5539,14 +5539,14 @@
 ### Patch Changes
 
 - Updated dependencies [1425df5]
-  - @ai-sdk/gateway@2.0.0-beta.58
+  - @alran/gateway@2.0.0-beta.58
 
 ## 6.0.0-beta.105
 
 ### Patch Changes
 
 - Updated dependencies [bca7e61]
-  - @ai-sdk/gateway@2.0.0-beta.57
+  - @alran/gateway@2.0.0-beta.57
 
 ## 6.0.0-beta.104
 
@@ -5554,28 +5554,28 @@
 
 - 2d166e4: feat(provider/gateway): add support for image models
 - Updated dependencies [2d166e4]
-  - @ai-sdk/gateway@2.0.0-beta.56
+  - @alran/gateway@2.0.0-beta.56
 
 ## 6.0.0-beta.103
 
 ### Patch Changes
 
 - Updated dependencies [cc5170d]
-  - @ai-sdk/gateway@2.0.0-beta.55
+  - @alran/gateway@2.0.0-beta.55
 
 ## 6.0.0-beta.102
 
 ### Patch Changes
 
 - Updated dependencies [5f66123]
-  - @ai-sdk/gateway@2.0.0-beta.54
+  - @alran/gateway@2.0.0-beta.54
 
 ## 6.0.0-beta.101
 
 ### Patch Changes
 
 - Updated dependencies [3782645]
-  - @ai-sdk/gateway@2.0.0-beta.53
+  - @alran/gateway@2.0.0-beta.53
 
 ## 6.0.0-beta.100
 
@@ -5595,17 +5595,17 @@
 
 - b681d7d: feat: expose usage tokens for 'generateImage' function
 - Updated dependencies [b681d7d]
-  - @ai-sdk/provider@3.0.0-beta.16
-  - @ai-sdk/gateway@2.0.0-beta.52
-  - @ai-sdk/provider-utils@4.0.0-beta.33
+  - @alran/provider@3.0.0-beta.16
+  - @alran/gateway@2.0.0-beta.52
+  - @alran/provider-utils@4.0.0-beta.33
 
 ## 6.0.0-beta.97
 
 ### Patch Changes
 
 - Updated dependencies [32d8dbb]
-  - @ai-sdk/provider-utils@4.0.0-beta.32
-  - @ai-sdk/gateway@2.0.0-beta.51
+  - @alran/provider-utils@4.0.0-beta.32
+  - @alran/gateway@2.0.0-beta.51
 
 ## 6.0.0-beta.96
 
@@ -5630,9 +5630,9 @@
 ### Patch Changes
 
 - Updated dependencies [bb36798]
-  - @ai-sdk/provider@3.0.0-beta.15
-  - @ai-sdk/gateway@2.0.0-beta.50
-  - @ai-sdk/provider-utils@4.0.0-beta.31
+  - @alran/provider@3.0.0-beta.15
+  - @alran/gateway@2.0.0-beta.50
+  - @alran/provider-utils@4.0.0-beta.31
 
 ## 6.0.0-beta.92
 
@@ -5645,17 +5645,17 @@
 ### Patch Changes
 
 - Updated dependencies [4f16c37]
-  - @ai-sdk/provider-utils@4.0.0-beta.30
-  - @ai-sdk/gateway@2.0.0-beta.49
+  - @alran/provider-utils@4.0.0-beta.30
+  - @alran/gateway@2.0.0-beta.49
 
 ## 6.0.0-beta.90
 
 ### Patch Changes
 
 - Updated dependencies [af3780b]
-  - @ai-sdk/provider@3.0.0-beta.14
-  - @ai-sdk/gateway@2.0.0-beta.48
-  - @ai-sdk/provider-utils@4.0.0-beta.29
+  - @alran/provider@3.0.0-beta.14
+  - @alran/gateway@2.0.0-beta.48
+  - @alran/provider-utils@4.0.0-beta.29
 
 ## 6.0.0-beta.89
 
@@ -5686,15 +5686,15 @@
 ### Patch Changes
 
 - Updated dependencies [96322b7]
-  - @ai-sdk/gateway@2.0.0-beta.47
+  - @alran/gateway@2.0.0-beta.47
 
 ## 6.0.0-beta.84
 
 ### Patch Changes
 
 - Updated dependencies [016b111]
-  - @ai-sdk/provider-utils@4.0.0-beta.28
-  - @ai-sdk/gateway@2.0.0-beta.46
+  - @alran/provider-utils@4.0.0-beta.28
+  - @alran/gateway@2.0.0-beta.46
 
 ## 6.0.0-beta.83
 
@@ -5708,16 +5708,16 @@
 
 - 37c58a0: This release introduces `wrapEmbeddingModel`, a new helper that brings embedding model customization capabilities similar to `wrapLanguageModel`.
 - Updated dependencies [37c58a0]
-  - @ai-sdk/provider@3.0.0-beta.13
-  - @ai-sdk/gateway@2.0.0-beta.45
-  - @ai-sdk/provider-utils@4.0.0-beta.27
+  - @alran/provider@3.0.0-beta.13
+  - @alran/gateway@2.0.0-beta.45
+  - @alran/provider-utils@4.0.0-beta.27
 
 ## 6.0.0-beta.81
 
 ### Patch Changes
 
 - Updated dependencies [7d73922]
-  - @ai-sdk/gateway@2.0.0-beta.44
+  - @alran/gateway@2.0.0-beta.44
 
 ## 6.0.0-beta.80
 
@@ -5731,18 +5731,18 @@
 
 - d1bdadb: Added experimental_rerank support
 - Updated dependencies [d1bdadb]
-  - @ai-sdk/provider@3.0.0-beta.12
-  - @ai-sdk/gateway@2.0.0-beta.43
-  - @ai-sdk/provider-utils@4.0.0-beta.26
+  - @alran/provider@3.0.0-beta.12
+  - @alran/gateway@2.0.0-beta.43
+  - @alran/provider-utils@4.0.0-beta.26
 
 ## 6.0.0-beta.78
 
 ### Patch Changes
 
 - Updated dependencies [4c44a5b]
-  - @ai-sdk/provider@3.0.0-beta.11
-  - @ai-sdk/gateway@2.0.0-beta.42
-  - @ai-sdk/provider-utils@4.0.0-beta.25
+  - @alran/provider@3.0.0-beta.11
+  - @alran/gateway@2.0.0-beta.42
+  - @alran/provider-utils@4.0.0-beta.25
 
 ## 6.0.0-beta.77
 
@@ -5750,9 +5750,9 @@
 
 - 0c3b58b: fix(provider): add specificationVersion to ProviderV3
 - Updated dependencies [0c3b58b]
-  - @ai-sdk/provider@3.0.0-beta.10
-  - @ai-sdk/gateway@2.0.0-beta.41
-  - @ai-sdk/provider-utils@4.0.0-beta.24
+  - @alran/provider@3.0.0-beta.10
+  - @alran/gateway@2.0.0-beta.41
+  - @alran/provider-utils@4.0.0-beta.24
 
 ## 6.0.0-beta.76
 
@@ -5760,9 +5760,9 @@
 
 - a755db5: feat(ai): improve warnings with provider and model id
 - Updated dependencies [a755db5]
-  - @ai-sdk/provider@3.0.0-beta.9
-  - @ai-sdk/gateway@2.0.0-beta.40
-  - @ai-sdk/provider-utils@4.0.0-beta.23
+  - @alran/provider@3.0.0-beta.9
+  - @alran/gateway@2.0.0-beta.40
+  - @alran/provider-utils@4.0.0-beta.23
 
 ## 6.0.0-beta.75
 
@@ -5771,8 +5771,8 @@
 - 58920e0: fix(ai): do not drop custom headers in HttpChatTransport
 - 58920e0: refactor: consolidate header normalization across packages, remove duplicates, preserve custom headers
 - Updated dependencies [58920e0]
-  - @ai-sdk/provider-utils@4.0.0-beta.22
-  - @ai-sdk/gateway@2.0.0-beta.39
+  - @alran/provider-utils@4.0.0-beta.22
+  - @alran/gateway@2.0.0-beta.39
 
 ## 6.0.0-beta.74
 
@@ -5780,8 +5780,8 @@
 
 - 293a6b7: Added a title to the tools
 - Updated dependencies [293a6b7]
-  - @ai-sdk/provider-utils@4.0.0-beta.21
-  - @ai-sdk/gateway@2.0.0-beta.38
+  - @alran/provider-utils@4.0.0-beta.21
+  - @alran/gateway@2.0.0-beta.38
 
 ## 6.0.0-beta.73
 
@@ -5798,15 +5798,15 @@
   This change replaces
 
   ```ts
-  import { experimental_createMCPClient } from "ai";
+  import { experimental_createMCPClient } from "@alran/sdk";
   import { Experimental_StdioMCPTransport } from "ai/mcp-stdio";
   ```
 
   with
 
   ```ts
-  import { experimental_createMCPClient } from "@ai-sdk/mcp";
-  import { Experimental_StdioMCPTransport } from "@ai-sdk/mcp/mcp-stdio";
+  import { experimental_createMCPClient } from "@alran/mcp";
+  import { Experimental_StdioMCPTransport } from "@alran/mcp/mcp-stdio";
   ```
 
 ## 6.0.0-beta.71
@@ -5840,7 +5840,7 @@
 ### Patch Changes
 
 - Updated dependencies [2b6a848]
-  - @ai-sdk/gateway@2.0.0-beta.37
+  - @alran/gateway@2.0.0-beta.37
 
 ## 6.0.0-beta.66
 
@@ -5848,8 +5848,8 @@
 
 - fca786b: feat(agent): configurable call options
 - Updated dependencies [fca786b]
-  - @ai-sdk/provider-utils@4.0.0-beta.20
-  - @ai-sdk/gateway@2.0.0-beta.36
+  - @alran/provider-utils@4.0.0-beta.20
+  - @alran/gateway@2.0.0-beta.36
 
 ## 6.0.0-beta.65
 
@@ -5911,9 +5911,9 @@
 
 - 3794514: feat: flexible tool output content support
 - Updated dependencies [3794514]
-  - @ai-sdk/provider-utils@4.0.0-beta.19
-  - @ai-sdk/provider@3.0.0-beta.8
-  - @ai-sdk/gateway@2.0.0-beta.35
+  - @alran/provider-utils@4.0.0-beta.19
+  - @alran/provider@3.0.0-beta.8
+  - @alran/gateway@2.0.0-beta.35
 
 ## 6.0.0-beta.55
 
@@ -5932,14 +5932,14 @@
 ### Patch Changes
 
 - Updated dependencies [2f8b0c8]
-  - @ai-sdk/gateway@2.0.0-beta.34
+  - @alran/gateway@2.0.0-beta.34
 
 ## 6.0.0-beta.52
 
 ### Patch Changes
 
 - Updated dependencies [1890317]
-  - @ai-sdk/gateway@2.0.0-beta.33
+  - @alran/gateway@2.0.0-beta.33
 
 ## 6.0.0-beta.51
 
@@ -5954,9 +5954,9 @@
 - 4812235: fix(ai): add missing export for `LoadSettingError`
 - 81d4308: feat: provider-executed dynamic tools
 - Updated dependencies [81d4308]
-  - @ai-sdk/provider@3.0.0-beta.7
-  - @ai-sdk/gateway@2.0.0-beta.32
-  - @ai-sdk/provider-utils@4.0.0-beta.18
+  - @alran/provider@3.0.0-beta.7
+  - @alran/gateway@2.0.0-beta.32
+  - @alran/provider-utils@4.0.0-beta.18
 
 ## 6.0.0-beta.49
 
@@ -5964,8 +5964,8 @@
 
 - 703459a: feat: tool execution approval for dynamic tools
 - Updated dependencies [703459a]
-  - @ai-sdk/provider-utils@4.0.0-beta.17
-  - @ai-sdk/gateway@2.0.0-beta.31
+  - @alran/provider-utils@4.0.0-beta.17
+  - @alran/gateway@2.0.0-beta.31
 
 ## 6.0.0-beta.48
 
@@ -5984,7 +5984,7 @@
 ### Patch Changes
 
 - Updated dependencies [0a2ff8a]
-  - @ai-sdk/gateway@2.0.0-beta.30
+  - @alran/gateway@2.0.0-beta.30
 
 ## 6.0.0-beta.45
 
@@ -6009,24 +6009,24 @@
 ### Patch Changes
 
 - Updated dependencies [6306603]
-  - @ai-sdk/provider-utils@4.0.0-beta.16
-  - @ai-sdk/gateway@2.0.0-beta.29
+  - @alran/provider-utils@4.0.0-beta.16
+  - @alran/gateway@2.0.0-beta.29
 
 ## 6.0.0-beta.41
 
 ### Patch Changes
 
 - Updated dependencies [f0b2157]
-  - @ai-sdk/gateway@2.0.0-beta.28
-  - @ai-sdk/provider-utils@4.0.0-beta.15
+  - @alran/gateway@2.0.0-beta.28
+  - @alran/provider-utils@4.0.0-beta.15
 
 ## 6.0.0-beta.40
 
 ### Patch Changes
 
 - Updated dependencies [3b1d015]
-  - @ai-sdk/provider-utils@4.0.0-beta.14
-  - @ai-sdk/gateway@2.0.0-beta.27
+  - @alran/provider-utils@4.0.0-beta.14
+  - @alran/gateway@2.0.0-beta.27
 
 ## 6.0.0-beta.39
 
@@ -6039,30 +6039,30 @@
 ### Patch Changes
 
 - Updated dependencies [d116b4b]
-  - @ai-sdk/provider-utils@4.0.0-beta.13
-  - @ai-sdk/gateway@2.0.0-beta.26
+  - @alran/provider-utils@4.0.0-beta.13
+  - @alran/gateway@2.0.0-beta.26
 
 ## 6.0.0-beta.37
 
 ### Patch Changes
 
 - Updated dependencies [7e32fea]
-  - @ai-sdk/provider-utils@4.0.0-beta.12
-  - @ai-sdk/gateway@2.0.0-beta.25
+  - @alran/provider-utils@4.0.0-beta.12
+  - @alran/gateway@2.0.0-beta.25
 
 ## 6.0.0-beta.36
 
 ### Patch Changes
 
 - Updated dependencies [0e29b8b]
-  - @ai-sdk/gateway@2.0.0-beta.24
+  - @alran/gateway@2.0.0-beta.24
 
 ## 6.0.0-beta.35
 
 ### Patch Changes
 
 - Updated dependencies [acc14d8]
-  - @ai-sdk/gateway@2.0.0-beta.23
+  - @alran/gateway@2.0.0-beta.23
 
 ## 6.0.0-beta.34
 
@@ -6089,15 +6089,15 @@
 - 95f65c2: chore: use import \* from zod/v4
 - 95f65c2: chore: load zod schemas lazily
 - Updated dependencies
-  - @ai-sdk/provider-utils@4.0.0-beta.11
-  - @ai-sdk/gateway@2.0.0-beta.22
+  - @alran/provider-utils@4.0.0-beta.11
+  - @alran/gateway@2.0.0-beta.22
 
 ## 6.0.0-beta.30
 
 ### Patch Changes
 
 - Updated dependencies [7b1b1b1]
-  - @ai-sdk/gateway@2.0.0-beta.21
+  - @alran/gateway@2.0.0-beta.21
 
 ## 6.0.0-beta.29
 
@@ -6108,9 +6108,9 @@
 ### Patch Changes
 
 - Updated dependencies [dee8b05]
-  - @ai-sdk/gateway@2.0.0-beta.20
-  - @ai-sdk/provider@3.0.0-beta.6
-  - @ai-sdk/provider-utils@4.0.0-beta.10
+  - @alran/gateway@2.0.0-beta.20
+  - @alran/provider@3.0.0-beta.6
+  - @alran/provider-utils@4.0.0-beta.10
 
 ## 5.1.0-beta.28
 
@@ -6118,16 +6118,16 @@
 
 - 521c537: feat(ai): Tool.needsApproval can be a function
 - Updated dependencies [521c537]
-  - @ai-sdk/provider-utils@3.1.0-beta.9
-  - @ai-sdk/gateway@1.1.0-beta.19
+  - @alran/provider-utils@3.1.0-beta.9
+  - @alran/gateway@1.1.0-beta.19
 
 ## 5.1.0-beta.27
 
 ### Patch Changes
 
 - Updated dependencies [e06565c]
-  - @ai-sdk/provider-utils@3.1.0-beta.8
-  - @ai-sdk/gateway@1.1.0-beta.18
+  - @alran/provider-utils@3.1.0-beta.8
+  - @alran/gateway@1.1.0-beta.18
 
 ## 5.1.0-beta.26
 
@@ -6152,7 +6152,7 @@
 ### Patch Changes
 
 - Updated dependencies [1d8ea2c]
-  - @ai-sdk/gateway@1.1.0-beta.17
+  - @alran/gateway@1.1.0-beta.17
 
 ## 5.1.0-beta.22
 
@@ -6163,16 +6163,16 @@
 - a5e152d: fix(ai): back version support for V2 providers
 - 21e20c0: feat(provider): transcription model v3 spec
 - Updated dependencies
-  - @ai-sdk/provider@2.1.0-beta.5
-  - @ai-sdk/provider-utils@3.1.0-beta.7
-  - @ai-sdk/gateway@1.1.0-beta.16
+  - @alran/provider@2.1.0-beta.5
+  - @alran/provider-utils@3.1.0-beta.7
+  - @alran/gateway@1.1.0-beta.16
 
 ## 5.1.0-beta.21
 
 ### Patch Changes
 
 - Updated dependencies [ef62178]
-  - @ai-sdk/gateway@1.1.0-beta.15
+  - @alran/gateway@1.1.0-beta.15
 
 ## 5.1.0-beta.20
 
@@ -6180,7 +6180,7 @@
 
 - 846e80e: fix(ai): bind functions for v2 -> v3 adapter
 - Updated dependencies [a90dca6]
-  - @ai-sdk/gateway@1.1.0-beta.14
+  - @alran/gateway@1.1.0-beta.14
 
 ## 5.1.0-beta.19
 
@@ -6197,16 +6197,16 @@
 - 0adc679: feat(provider): shared spec v3
 - 9b8d17e: fix(agent): move provider options to main agent config
 - Updated dependencies
-  - @ai-sdk/provider-utils@3.1.0-beta.6
-  - @ai-sdk/provider@2.1.0-beta.4
-  - @ai-sdk/gateway@1.1.0-beta.13
+  - @alran/provider-utils@3.1.0-beta.6
+  - @alran/provider@2.1.0-beta.4
+  - @alran/gateway@1.1.0-beta.13
 
 ## 5.1.0-beta.17
 
 ### Patch Changes
 
 - Updated dependencies [e6bfe91]
-  - @ai-sdk/gateway@1.1.0-beta.12
+  - @alran/gateway@1.1.0-beta.12
 
 ## 5.1.0-beta.16
 
@@ -6214,14 +6214,14 @@
 
 - 14ca35d: feat: add support for v2 specs
 - Updated dependencies [636e614]
-  - @ai-sdk/gateway@1.1.0-beta.11
+  - @alran/gateway@1.1.0-beta.11
 
 ## 5.1.0-beta.15
 
 ### Patch Changes
 
 - Updated dependencies [9f6149e]
-  - @ai-sdk/gateway@1.1.0-beta.10
+  - @alran/gateway@1.1.0-beta.10
 
 ## 5.1.0-beta.14
 
@@ -6230,11 +6230,11 @@
 - 7c3c216: fixed docs and exported NoSpeechGeneratedError
 - 8dac895: feat: `LanguageModelV3`
 - e0d1ea9: fix(ai): align logic of text-end with reasoning-end
-- 10c1322: fix: moved dependency `@ai-sdk/test-server` to devDependencies
+- 10c1322: fix: moved dependency `@alran/test-server` to devDependencies
 - Updated dependencies [8dac895]
-  - @ai-sdk/provider-utils@3.1.0-beta.5
-  - @ai-sdk/provider@2.1.0-beta.3
-  - @ai-sdk/gateway@1.1.0-beta.9
+  - @alran/provider-utils@3.1.0-beta.5
+  - @alran/provider@2.1.0-beta.3
+  - @alran/gateway@1.1.0-beta.9
 
 ## 5.1.0-beta.13
 
@@ -6247,7 +6247,7 @@
 ### Patch Changes
 
 - Updated dependencies [c823faf]
-  - @ai-sdk/gateway@1.1.0-beta.8
+  - @alran/gateway@1.1.0-beta.8
 
 ## 5.1.0-beta.11
 
@@ -6255,8 +6255,8 @@
 
 - 4616b86: chore: update zod peer depenedency version
 - Updated dependencies [4616b86]
-  - @ai-sdk/provider-utils@3.1.0-beta.4
-  - @ai-sdk/gateway@1.1.0-beta.7
+  - @alran/provider-utils@3.1.0-beta.4
+  - @alran/gateway@1.1.0-beta.7
 
 ## 5.1.0-beta.10
 
@@ -6272,9 +6272,9 @@
 - 177b475: fix(ai): download files when intermediate file cannot be downloaded
 - 522f6b8: feat: `ImageModelV3`
 - Updated dependencies
-  - @ai-sdk/gateway@1.1.0-beta.6
-  - @ai-sdk/provider@2.1.0-beta.2
-  - @ai-sdk/provider-utils@3.1.0-beta.3
+  - @alran/gateway@1.1.0-beta.6
+  - @alran/provider@2.1.0-beta.2
+  - @alran/provider-utils@3.1.0-beta.3
 
 ## 5.1.0-beta.8
 
@@ -6286,7 +6286,7 @@
 
 ### Patch Changes
 
-- 5a4e732: Export `parseJsonEventStream` and `uiMessageChunkSchema` from "ai" package
+- 5a4e732: Export `parseJsonEventStream` and `uiMessageChunkSchema` from "@alran/sdk" package
 
 ## 5.1.0-beta.6
 
@@ -6294,39 +6294,39 @@
 
 - 0c4822d: feat: `EmbeddingModelV3`
 - Updated dependencies
-  - @ai-sdk/gateway@1.1.0-beta.5
-  - @ai-sdk/provider@2.1.0-beta.1
-  - @ai-sdk/provider-utils@3.1.0-beta.2
+  - @alran/gateway@1.1.0-beta.5
+  - @alran/provider@2.1.0-beta.1
+  - @alran/provider-utils@3.1.0-beta.2
 
 ## 5.1.0-beta.5
 
 ### Patch Changes
 
 - Updated dependencies
-  - @ai-sdk/gateway@1.1.0-beta.4
+  - @alran/gateway@1.1.0-beta.4
 
 ## 5.1.0-beta.4
 
 ### Patch Changes
 
 - Updated dependencies [ea9ca31]
-  - @ai-sdk/gateway@1.1.0-beta.3
+  - @alran/gateway@1.1.0-beta.3
 
 ## 5.1.0-beta.3
 
 ### Patch Changes
 
 - Updated dependencies
-  - @ai-sdk/gateway@1.1.0-beta.2
+  - @alran/gateway@1.1.0-beta.2
 
 ## 5.1.0-beta.2
 
 ### Patch Changes
 
 - Updated dependencies
-  - @ai-sdk/test-server@1.0.0-beta.0
-  - @ai-sdk/provider-utils@3.1.0-beta.1
-  - @ai-sdk/gateway@1.1.0-beta.1
+  - @alran/test-server@1.0.0-beta.0
+  - @alran/provider-utils@3.1.0-beta.1
+  - @alran/gateway@1.1.0-beta.1
 
 ## 5.1.0-beta.1
 
@@ -6343,9 +6343,9 @@
 ### Patch Changes
 
 - Updated dependencies [78928cb]
-  - @ai-sdk/gateway@1.1.0-beta.0
-  - @ai-sdk/provider@2.1.0-beta.0
-  - @ai-sdk/provider-utils@3.1.0-beta.0
+  - @alran/gateway@1.1.0-beta.0
+  - @alran/provider@2.1.0-beta.0
+  - @alran/provider-utils@3.1.0-beta.0
 
 ## 5.0.45
 
@@ -6360,16 +6360,16 @@
 ### Patch Changes
 
 - Updated dependencies [f49f924]
-  - @ai-sdk/gateway@1.0.23
+  - @alran/gateway@1.0.23
 
 ## 5.0.43
 
 ### Patch Changes
 
-- 0294b58: feat(ai): set `ai`, `@ai-sdk/provider-utils`, and runtime in `user-agent` header
+- 0294b58: feat(ai): set `ai`, `@alran/provider-utils`, and runtime in `user-agent` header
 - Updated dependencies [0294b58]
-  - @ai-sdk/provider-utils@3.0.9
-  - @ai-sdk/gateway@1.0.22
+  - @alran/provider-utils@3.0.9
+  - @alran/gateway@1.0.22
 
 ## 5.0.42
 
@@ -6388,7 +6388,7 @@
 ### Patch Changes
 
 - Updated dependencies [4ee3719]
-  - @ai-sdk/gateway@1.0.21
+  - @alran/gateway@1.0.21
 
 ## 5.0.39
 
@@ -6401,7 +6401,7 @@
 ### Patch Changes
 
 - Updated dependencies [350a328]
-  - @ai-sdk/gateway@1.0.20
+  - @alran/gateway@1.0.20
 
 ## 5.0.37
 
@@ -6426,29 +6426,29 @@
 ### Patch Changes
 
 - Updated dependencies
-  - @ai-sdk/gateway@1.0.19
+  - @alran/gateway@1.0.19
 
 ## 5.0.33
 
 ### Patch Changes
 
 - Updated dependencies [5d59a8c]
-  - @ai-sdk/gateway@1.0.18
+  - @alran/gateway@1.0.18
 
 ## 5.0.32
 
 ### Patch Changes
 
 - Updated dependencies [b6005cd]
-  - @ai-sdk/gateway@1.0.17
+  - @alran/gateway@1.0.17
 
 ## 5.0.31
 
 ### Patch Changes
 
 - Updated dependencies [99964ed]
-  - @ai-sdk/provider-utils@3.0.8
-  - @ai-sdk/gateway@1.0.16
+  - @alran/provider-utils@3.0.8
+  - @alran/gateway@1.0.16
 
 ## 5.0.30
 
@@ -6481,7 +6481,7 @@
 
 - 33cf848: feat(ai): pass messages to `useChat({ onFinish })`
 - Updated dependencies
-  - @ai-sdk/gateway@1.0.15
+  - @alran/gateway@1.0.15
 
 ## 5.0.25
 
@@ -6489,8 +6489,8 @@
 
 - ca65923: fix(ai): remove use of `expect()` from production code
 - Updated dependencies [886e7cd]
-  - @ai-sdk/provider-utils@3.0.7
-  - @ai-sdk/gateway@1.0.14
+  - @alran/provider-utils@3.0.7
+  - @alran/gateway@1.0.14
 
 ## 5.0.24
 
@@ -6501,8 +6501,8 @@
   Previously, onFinish was only called on normal stream completion. Now it's also called when the reader is cancelled (e.g., browser close, navigation), ensuring partial messages are persisted.
 
 - Updated dependencies
-  - @ai-sdk/provider-utils@3.0.6
-  - @ai-sdk/gateway@1.0.13
+  - @alran/provider-utils@3.0.6
+  - @alran/gateway@1.0.13
 
 ## 5.0.23
 
@@ -6511,14 +6511,14 @@
 - 5099b3d: fix(ai): make `chat.addToolResult()` compatible with dynamic tool calls
 - 7a2bf8d: fix(ai): support loop breaking behavior in async iterable stream
 - Updated dependencies
-  - @ai-sdk/gateway@1.0.12
+  - @alran/gateway@1.0.12
 
 ## 5.0.22
 
 ### Patch Changes
 
 - Updated dependencies
-  - @ai-sdk/gateway@1.0.11
+  - @alran/gateway@1.0.11
 
 ## 5.0.21
 
@@ -6527,8 +6527,8 @@
 - 581abea: fix(ai): call abort callback when stream is aborted during tool execution
 - 3c178ec: feat(ai): improved type checking for prompt/messages input
 - Updated dependencies [0857788]
-  - @ai-sdk/provider-utils@3.0.5
-  - @ai-sdk/gateway@1.0.10
+  - @alran/provider-utils@3.0.5
+  - @alran/gateway@1.0.10
 
 ## 5.0.20
 
@@ -6547,7 +6547,7 @@
 ### Patch Changes
 
 - Updated dependencies [8b96f99]
-  - @ai-sdk/gateway@1.0.9
+  - @alran/gateway@1.0.9
 
 ## 5.0.17
 
@@ -6561,8 +6561,8 @@
 ### Patch Changes
 
 - Updated dependencies [68751f9]
-  - @ai-sdk/provider-utils@3.0.4
-  - @ai-sdk/gateway@1.0.8
+  - @alran/provider-utils@3.0.4
+  - @alran/gateway@1.0.8
 
 ## 5.0.15
 
@@ -6570,7 +6570,7 @@
 
 - ca4f68f: feat(ai): add validateUIMessages function
 - Updated dependencies [28a4006]
-  - @ai-sdk/gateway@1.0.7
+  - @alran/gateway@1.0.7
 
 ## 5.0.14
 
@@ -6594,8 +6594,8 @@
 ### Patch Changes
 
 - Updated dependencies
-  - @ai-sdk/gateway@1.0.6
-  - @ai-sdk/provider-utils@3.0.3
+  - @alran/gateway@1.0.6
+  - @alran/provider-utils@3.0.3
 
 ## 5.0.11
 
@@ -6604,8 +6604,8 @@
 - 38ac190: feat(ai): preliminary tool results
 - e3a63cb: fix(ai): streamText promises reject when stream has errors
 - Updated dependencies
-  - @ai-sdk/provider-utils@3.0.2
-  - @ai-sdk/gateway@1.0.5
+  - @alran/provider-utils@3.0.2
+  - @alran/gateway@1.0.5
 
 ## 5.0.10
 
@@ -6624,7 +6624,7 @@
 ### Patch Changes
 
 - Updated dependencies [35f93ce]
-  - @ai-sdk/gateway@1.0.4
+  - @alran/gateway@1.0.4
 
 ## 5.0.7
 
@@ -6643,14 +6643,14 @@
 ### Patch Changes
 
 - Updated dependencies [893aed6]
-  - @ai-sdk/gateway@1.0.3
+  - @alran/gateway@1.0.3
 
 ## 5.0.4
 
 ### Patch Changes
 
 - Updated dependencies [444df49]
-  - @ai-sdk/gateway@1.0.2
+  - @alran/gateway@1.0.2
 
 ## 5.0.3
 
@@ -6658,8 +6658,8 @@
 
 - 90d212f: feat (ai): add experimental tool call context
 - Updated dependencies
-  - @ai-sdk/gateway@1.0.1
-  - @ai-sdk/provider-utils@3.0.1
+  - @alran/gateway@1.0.1
+  - @alran/provider-utils@3.0.1
 
 ## 5.0.2
 
@@ -6678,7 +6678,7 @@
 
 ### Major Changes
 
-- e1cbf8a: chore(@ai-sdk/rsc): extract to separate package
+- e1cbf8a: chore(@alran/rsc): extract to separate package
 - a847c3e: chore: rename reasoning to reasoningText etc
 - 13fef90: chore (ai): remove automatic conversion of UI messages to model messages
 - d964901: - remove setting temperature to `0` by default
@@ -6812,7 +6812,7 @@
 - 48378b9: fix (ai): send null as tool output when tools return undefined
 - 5d1e3ba: chore (ai): remove provider re-exports
 - 93d53a1: chore (ai): remove cli
-- e90d45d: chore (rsc): move HANGING_STREAM_WARNING_TIME constant into @ai-sdk/rsc package
+- e90d45d: chore (rsc): move HANGING_STREAM_WARNING_TIME constant into @alran/rsc package
 - b32c141: feat (ai): add array support to stopWhen
 - bc3109f: chore (ai): push stream-callbacks into langchain/llamaindex adapters
 - 0d9583c: fix (ai): use user-provided media type when available
@@ -6831,8 +6831,8 @@
   - `generateObject()`
   - `streamObject()`
   - `generateText()`
-  - `experimental_useObject()` from `@ai-sdk/react`
-  - `streamUI()` from `@ai-sdk/rsc`
+  - `experimental_useObject()` from `@alran/react`
+  - `streamUI()` from `@alran/rsc`
 
 - b1e3abd: feat (ai): expose ui message stream headers
 - 4f3e637: fix (ui): avoid caching globalThis.fetch in case it is patched by other libraries
@@ -7002,9 +7002,9 @@
 - f2c7f19: feat (ui): add Chat.clearError()
 - 7bd025b: fix (ai): fix sync tool execute with streamText
 - Updated dependencies
-  - @ai-sdk/provider-utils@3.0.0
-  - @ai-sdk/provider@2.0.0
-  - @ai-sdk/gateway@1.0.0
+  - @alran/provider-utils@3.0.0
+  - @alran/provider@2.0.0
+  - @alran/gateway@1.0.0
 
 ## 5.0.0-beta.34
 
@@ -7014,8 +7014,8 @@
 - 88a8ee5: fix (ai): support abort during retry waits
 - f2c7f19: feat (ui): add Chat.clearError()
 - Updated dependencies
-  - @ai-sdk/gateway@1.0.0-beta.19
-  - @ai-sdk/provider-utils@3.0.0-beta.10
+  - @alran/gateway@1.0.0-beta.19
+  - @alran/provider-utils@3.0.0-beta.10
 
 ## 5.0.0-beta.33
 
@@ -7025,9 +7025,9 @@
 - 93d53a1: chore (ai): remove cli
 - 27deb4d: feat (provider/gateway): Add providerMetadata to embeddings response
 - Updated dependencies [27deb4d]
-  - @ai-sdk/gateway@1.0.0-beta.18
-  - @ai-sdk/provider@2.0.0-beta.2
-  - @ai-sdk/provider-utils@3.0.0-beta.9
+  - @alran/gateway@1.0.0-beta.18
+  - @alran/provider@2.0.0-beta.2
+  - @alran/provider-utils@3.0.0-beta.9
 
 ## 5.0.0-beta.32
 
@@ -7047,15 +7047,15 @@
 - ee38081: Add support for audio/webm to detect-media-type
 - dd5fd43: feat (ai): support dynamic tools in Chat onToolCall
 - Updated dependencies [dd5fd43]
-  - @ai-sdk/provider-utils@3.0.0-beta.8
-  - @ai-sdk/gateway@1.0.0-beta.17
+  - @alran/provider-utils@3.0.0-beta.8
+  - @alran/gateway@1.0.0-beta.17
 
 ## 5.0.0-beta.30
 
 ### Patch Changes
 
 - Updated dependencies [fedb55e]
-  - @ai-sdk/gateway@1.0.0-beta.16
+  - @alran/gateway@1.0.0-beta.16
 
 ## 5.0.0-beta.29
 
@@ -7064,8 +7064,8 @@
 - e7fcc86: feat (ai): introduce dynamic tools
 - d92b9a8: fix(ai): add support for MCP protocol version 2025-06-18
 - Updated dependencies [e7fcc86]
-  - @ai-sdk/provider-utils@3.0.0-beta.7
-  - @ai-sdk/gateway@1.0.0-beta.15
+  - @alran/provider-utils@3.0.0-beta.7
+  - @alran/gateway@1.0.0-beta.15
 
 ## 5.0.0-beta.28
 
@@ -7074,8 +7074,8 @@
 - 84343eb: fix (ui): call sendAutomaticallyWhen with updated messages
 - a753b3a: feat (provider/anthropic): cache control for tools
 - Updated dependencies [ac34802]
-  - @ai-sdk/provider-utils@3.0.0-beta.6
-  - @ai-sdk/gateway@1.0.0-beta.14
+  - @alran/provider-utils@3.0.0-beta.6
+  - @alran/gateway@1.0.0-beta.14
 
 ## 5.0.0-beta.27
 
@@ -7083,7 +7083,7 @@
 
 - d5ae088: feat (ui): add sendAutomaticallyWhen to Chat
 - Updated dependencies
-  - @ai-sdk/gateway@1.0.0-beta.13
+  - @alran/gateway@1.0.0-beta.13
 
 ## 5.0.0-beta.26
 
@@ -7096,14 +7096,14 @@
 - 904fa5e: feat (ai/core): add terminateOnError option to readUIMessageStream
 - f81c720: chore(ai): bundle dependencies in CLI binary
 - Updated dependencies [70ebead]
-  - @ai-sdk/gateway@1.0.0-beta.12
+  - @alran/gateway@1.0.0-beta.12
 
 ## 5.0.0-beta.25
 
 ### Patch Changes
 
 - Updated dependencies
-  - @ai-sdk/gateway@1.0.0-beta.11
+  - @alran/gateway@1.0.0-beta.11
 
 ## 5.0.0-beta.24
 
@@ -7114,8 +7114,8 @@
 - e4c8647: feat (ui): allow asynchronous onFinish in createUIMessageStream
 - 383cbfa: feat (ai): add isAborted to onFinish callback for ui message streams
 - Updated dependencies
-  - @ai-sdk/provider-utils@3.0.0-beta.5
-  - @ai-sdk/gateway@1.0.0-beta.10
+  - @alran/provider-utils@3.0.0-beta.5
+  - @alran/gateway@1.0.0-beta.10
 
 ## 5.0.0-beta.23
 
@@ -7134,8 +7134,8 @@
 - 86293e5: fix (ai): use correct generateMessageId in streamText toUIMessageStream
 - 205077b: fix: improve Zod compatibility
 - Updated dependencies [205077b]
-  - @ai-sdk/provider-utils@3.0.0-beta.4
-  - @ai-sdk/gateway@1.0.0-beta.9
+  - @alran/provider-utils@3.0.0-beta.4
+  - @alran/gateway@1.0.0-beta.9
 
 ## 5.0.0-beta.21
 
@@ -7164,8 +7164,8 @@
 - 05d2819: feat: allow zod 4.x as peer dependency
 - db64cbe: fix (provider/openai): multi-step reasoning with tool calls
 - Updated dependencies [05d2819]
-  - @ai-sdk/provider-utils@3.0.0-beta.3
-  - @ai-sdk/gateway@1.0.0-beta.8
+  - @alran/provider-utils@3.0.0-beta.3
+  - @alran/gateway@1.0.0-beta.8
 
 ## 5.0.0-beta.18
 
@@ -7179,14 +7179,14 @@
 ### Patch Changes
 
 - Updated dependencies [c190907]
-  - @ai-sdk/gateway@1.0.0-beta.7
+  - @alran/gateway@1.0.0-beta.7
 
 ## 5.0.0-beta.16
 
 ### Patch Changes
 
 - Updated dependencies [9e16bfd]
-  - @ai-sdk/gateway@1.0.0-beta.6
+  - @alran/gateway@1.0.0-beta.6
 
 ## 5.0.0-beta.15
 
@@ -7199,7 +7199,7 @@
 ### Patch Changes
 
 - Updated dependencies [30ab1de]
-  - @ai-sdk/gateway@1.0.0-beta.5
+  - @alran/gateway@1.0.0-beta.5
 
 ## 5.0.0-beta.13
 
@@ -7250,7 +7250,7 @@
 - c8fce91: feat (ai): add experimental Agent abstraction
 - 9121250: Expose provider metadata as an attribute on exported OTEL spans
 - Updated dependencies [97fedf9]
-  - @ai-sdk/gateway@1.0.0-beta.4
+  - @alran/gateway@1.0.0-beta.4
 
 ## 5.0.0-beta.7
 
@@ -7284,7 +7284,7 @@
 ### Patch Changes
 
 - Updated dependencies
-  - @ai-sdk/gateway@1.0.0-beta.3
+  - @alran/gateway@1.0.0-beta.3
 
 ## 5.0.0-beta.2
 
@@ -7295,8 +7295,8 @@
 - cb3b9c9: fix (ai): catch errors in ui message stream
 - d1a034f: feature: using Zod 4 for internal stuff
 - Updated dependencies
-  - @ai-sdk/provider-utils@3.0.0-beta.2
-  - @ai-sdk/gateway@1.0.0-beta.2
+  - @alran/provider-utils@3.0.0-beta.2
+  - @alran/gateway@1.0.0-beta.2
 
 ## 5.0.0-beta.1
 
@@ -7316,9 +7316,9 @@
 - e862b5b: feat (ai): allow sync tool.execute
 - 7bd025b: fix (ai): fix sync tool execute with streamText
 - Updated dependencies
-  - @ai-sdk/provider@2.0.0-beta.1
-  - @ai-sdk/provider-utils@3.0.0-beta.1
-  - @ai-sdk/gateway@1.0.0-beta.1
+  - @alran/provider@2.0.0-beta.1
+  - @alran/provider-utils@3.0.0-beta.1
+  - @alran/gateway@1.0.0-beta.1
 
 ## 5.0.0-alpha.15
 
@@ -7336,9 +7336,9 @@
 - 142576e: feat (ui): support message replacement in chat via messageId param on sendMessage
 - 395c85e: feat (ai): add consumeSseStream option to UI message stream responses
 - Updated dependencies
-  - @ai-sdk/provider@2.0.0-alpha.15
-  - @ai-sdk/provider-utils@3.0.0-alpha.15
-  - @ai-sdk/gateway@1.0.0-alpha.15
+  - @alran/provider@2.0.0-alpha.15
+  - @alran/provider-utils@3.0.0-alpha.15
+  - @alran/gateway@1.0.0-alpha.15
 
 ## 5.0.0-alpha.14
 
@@ -7349,9 +7349,9 @@
 ### Patch Changes
 
 - Updated dependencies
-  - @ai-sdk/provider@2.0.0-alpha.14
-  - @ai-sdk/gateway@1.0.0-alpha.14
-  - @ai-sdk/provider-utils@3.0.0-alpha.14
+  - @alran/provider@2.0.0-alpha.14
+  - @alran/gateway@1.0.0-alpha.14
+  - @alran/provider-utils@3.0.0-alpha.14
 
 ## 5.0.0-alpha.13
 
@@ -7366,9 +7366,9 @@
 ### Patch Changes
 
 - Updated dependencies [68ecf2f]
-  - @ai-sdk/provider@2.0.0-alpha.13
-  - @ai-sdk/gateway@1.0.0-alpha.13
-  - @ai-sdk/provider-utils@3.0.0-alpha.13
+  - @alran/provider@2.0.0-alpha.13
+  - @alran/gateway@1.0.0-alpha.13
+  - @alran/provider-utils@3.0.0-alpha.13
 
 ## 5.0.0-alpha.12
 
@@ -7380,9 +7380,9 @@
 
 - da1e6f0: feat (ui): add generics to ui message stream parts
 - Updated dependencies [e2aceaf]
-  - @ai-sdk/gateway@1.0.0-alpha.12
-  - @ai-sdk/provider@2.0.0-alpha.12
-  - @ai-sdk/provider-utils@3.0.0-alpha.12
+  - @alran/gateway@1.0.0-alpha.12
+  - @alran/provider@2.0.0-alpha.12
+  - @alran/provider-utils@3.0.0-alpha.12
 
 ## 5.0.0-alpha.11
 
@@ -7393,9 +7393,9 @@
 ### Patch Changes
 
 - Updated dependencies [c1e6647]
-  - @ai-sdk/provider@2.0.0-alpha.11
-  - @ai-sdk/gateway@1.0.0-alpha.11
-  - @ai-sdk/provider-utils@3.0.0-alpha.11
+  - @alran/provider@2.0.0-alpha.11
+  - @alran/gateway@1.0.0-alpha.11
+  - @alran/provider-utils@3.0.0-alpha.11
 
 ## 5.0.0-alpha.10
 
@@ -7407,9 +7407,9 @@
 ### Patch Changes
 
 - Updated dependencies [c4df419]
-  - @ai-sdk/provider@2.0.0-alpha.10
-  - @ai-sdk/gateway@1.0.0-alpha.10
-  - @ai-sdk/provider-utils@3.0.0-alpha.10
+  - @alran/provider@2.0.0-alpha.10
+  - @alran/gateway@1.0.0-alpha.10
+  - @alran/provider-utils@3.0.0-alpha.10
 
 ## 5.0.0-alpha.9
 
@@ -7426,9 +7426,9 @@
   pull request: https://github.com/vercel/ai/pull/6609
 
 - Updated dependencies
-  - @ai-sdk/gateway@1.0.0-alpha.9
-  - @ai-sdk/provider@2.0.0-alpha.9
-  - @ai-sdk/provider-utils@3.0.0-alpha.9
+  - @alran/gateway@1.0.0-alpha.9
+  - @alran/provider@2.0.0-alpha.9
+  - @alran/provider-utils@3.0.0-alpha.9
 
 ## 5.0.0-alpha.8
 
@@ -7445,15 +7445,15 @@
   - `generateObject()`
   - `streamObject()`
   - `generateText()`
-  - `experimental_useObject()` from `@ai-sdk/react`
-  - `streamUI()` from `@ai-sdk/rsc`
+  - `experimental_useObject()` from `@alran/react`
+  - `streamUI()` from `@alran/rsc`
 
 - 6b1c55c: feat (ai): introduce GLOBAL_DEFAULT_PROVIDER
 - 2e4f9e4: feat (ai): improved error messages when using gateway
 - Updated dependencies
-  - @ai-sdk/provider-utils@3.0.0-alpha.8
-  - @ai-sdk/provider@2.0.0-alpha.8
-  - @ai-sdk/gateway@1.0.0-alpha.8
+  - @alran/provider-utils@3.0.0-alpha.8
+  - @alran/provider@2.0.0-alpha.8
+  - @alran/gateway@1.0.0-alpha.8
 
 ## 5.0.0-alpha.7
 
@@ -7466,9 +7466,9 @@
 
 - 9b0da33: fix (ai): do not send id with start unless specified
 - Updated dependencies [5c56081]
-  - @ai-sdk/provider@2.0.0-alpha.7
-  - @ai-sdk/gateway@1.0.0-alpha.7
-  - @ai-sdk/provider-utils@3.0.0-alpha.7
+  - @alran/provider@2.0.0-alpha.7
+  - @alran/gateway@1.0.0-alpha.7
+  - @alran/provider-utils@3.0.0-alpha.7
 
 ## 5.0.0-alpha.6
 
@@ -7477,9 +7477,9 @@
 - 0d2c085: feat (ai): support string model ids through gateway
 - 48a7606: feat (ai): support changing the system prompt in prepareSteps
 - Updated dependencies
-  - @ai-sdk/provider@2.0.0-alpha.6
-  - @ai-sdk/gateway@1.0.0-alpha.6
-  - @ai-sdk/provider-utils@3.0.0-alpha.6
+  - @alran/provider@2.0.0-alpha.6
+  - @alran/gateway@1.0.0-alpha.6
+  - @alran/provider-utils@3.0.0-alpha.6
 
 ## 5.0.0-alpha.5
 
@@ -7510,8 +7510,8 @@
 - 37a916d: feat (ai): add prepareSteps to streamText
 - 5f2b3d4: chore (ai): stable prepareStep
 - Updated dependencies [dc714f3]
-  - @ai-sdk/provider@2.0.0-alpha.4
-  - @ai-sdk/provider-utils@3.0.0-alpha.4
+  - @alran/provider@2.0.0-alpha.4
+  - @alran/provider-utils@3.0.0-alpha.4
 
 ## 5.0.0-alpha.3
 
@@ -7525,8 +7525,8 @@
 ### Patch Changes
 
 - Updated dependencies [6b98118]
-  - @ai-sdk/provider@2.0.0-alpha.3
-  - @ai-sdk/provider-utils@3.0.0-alpha.3
+  - @alran/provider@2.0.0-alpha.3
+  - @alran/provider-utils@3.0.0-alpha.3
 
 ## 5.0.0-alpha.2
 
@@ -7534,8 +7534,8 @@
 
 - 82aa95d: fix (ai): merge data ui stream parts correctly
 - Updated dependencies [26535e0]
-  - @ai-sdk/provider@2.0.0-alpha.2
-  - @ai-sdk/provider-utils@3.0.0-alpha.2
+  - @alran/provider@2.0.0-alpha.2
+  - @alran/provider-utils@3.0.0-alpha.2
 
 ## 5.0.0-alpha.1
 
@@ -7547,8 +7547,8 @@
 
 - b346545: feat (ai): add data ui part schemas
 - Updated dependencies [3f2f00c]
-  - @ai-sdk/provider@2.0.0-alpha.1
-  - @ai-sdk/provider-utils@3.0.0-alpha.1
+  - @alran/provider@2.0.0-alpha.1
+  - @alran/provider-utils@3.0.0-alpha.1
 
 ## 5.0.0-canary.24
 
@@ -7566,7 +7566,7 @@
 - cda32ba: fix (ai): send `start` part in correct position in stream (streamText)
 - 50f0362: fix (ai): fix experimental sendStart/sendFinish options in streamText
 - Updated dependencies [faf8446]
-  - @ai-sdk/provider-utils@3.0.0-canary.19
+  - @alran/provider-utils@3.0.0-canary.19
 
 ## 5.0.0-canary.23
 
@@ -7577,7 +7577,7 @@
 ### Patch Changes
 
 - Updated dependencies [40acf9b]
-  - @ai-sdk/provider-utils@3.0.0-canary.18
+  - @alran/provider-utils@3.0.0-canary.18
 
 ## 5.0.0-canary.22
 
@@ -7637,7 +7637,7 @@
 
 - 66af894: fix (ai): respect content order in toResponseMessages
 - Updated dependencies [ea7a7c9]
-  - @ai-sdk/provider-utils@3.0.0-canary.17
+  - @alran/provider-utils@3.0.0-canary.17
 
 ## 5.0.0-canary.20
 
@@ -7657,10 +7657,10 @@
 
 ### Patch Changes
 
-- e90d45d: chore (rsc): move HANGING_STREAM_WARNING_TIME constant into @ai-sdk/rsc package
+- e90d45d: chore (rsc): move HANGING_STREAM_WARNING_TIME constant into @alran/rsc package
 - bc3109f: chore (ai): push stream-callbacks into langchain/llamaindex adapters
 - Updated dependencies [87b828f]
-  - @ai-sdk/provider-utils@3.0.0-canary.16
+  - @alran/provider-utils@3.0.0-canary.16
 
 ## 5.0.0-canary.19
 
@@ -7692,8 +7692,8 @@
 - 332167b: chore (ai): move maxSteps into UseChatOptions
 - a8c8bd5: feat(embed-many): respect supportsParallelCalls & concurrency
 - Updated dependencies
-  - @ai-sdk/provider-utils@3.0.0-canary.15
-  - @ai-sdk/provider@2.0.0-canary.14
+  - @alran/provider-utils@3.0.0-canary.15
+  - @alran/provider@2.0.0-canary.14
 
 ## 5.0.0-canary.17
 
@@ -7731,8 +7731,8 @@
   ```
 
 - Updated dependencies
-  - @ai-sdk/provider-utils@3.0.0-canary.14
-  - @ai-sdk/provider@2.0.0-canary.13
+  - @alran/provider-utils@3.0.0-canary.14
+  - @alran/provider@2.0.0-canary.13
 
 ## 5.0.0-canary.16
 
@@ -7762,8 +7762,8 @@
 - ea27cc6: chore (ai): use JSONValue definition from provider
 - 0ff02bb: chore(provider-utils): move over jsonSchema
 - Updated dependencies
-  - @ai-sdk/provider@2.0.0-canary.12
-  - @ai-sdk/provider-utils@3.0.0-canary.13
+  - @alran/provider@2.0.0-canary.12
+  - @alran/provider-utils@3.0.0-canary.13
 
 ## 5.0.0-canary.14
 
@@ -7773,8 +7773,8 @@
 - 4617fab: chore(embedding-models): remove remaining settings
 - a76a62b: feat (ai): add experimental prepareStep callback to generateText
 - Updated dependencies
-  - @ai-sdk/provider@2.0.0-canary.11
-  - @ai-sdk/provider-utils@3.0.0-canary.12
+  - @alran/provider@2.0.0-canary.11
+  - @alran/provider-utils@3.0.0-canary.12
 
 ## 5.0.0-canary.13
 
@@ -7784,16 +7784,16 @@
 - 66962ed: fix(packages): export node10 compatible types
 - 9301f86: refactor (image-model): rename `ImageModelV1` to `ImageModelV2`
 - Updated dependencies
-  - @ai-sdk/provider-utils@3.0.0-canary.11
-  - @ai-sdk/provider@2.0.0-canary.10
+  - @alran/provider-utils@3.0.0-canary.11
+  - @alran/provider@2.0.0-canary.10
 
 ## 5.0.0-canary.12
 
 ### Patch Changes
 
 - Updated dependencies [e86be6f]
-  - @ai-sdk/provider@2.0.0-canary.9
-  - @ai-sdk/provider-utils@3.0.0-canary.10
+  - @alran/provider@2.0.0-canary.9
+  - @alran/provider-utils@3.0.0-canary.10
 
 ## 5.0.0-canary.11
 
@@ -7801,8 +7801,8 @@
 
 - 8e64e9c: feat (ai): allow using provider default temperature by specifying null
 - Updated dependencies
-  - @ai-sdk/provider@2.0.0-canary.8
-  - @ai-sdk/provider-utils@3.0.0-canary.9
+  - @alran/provider@2.0.0-canary.8
+  - @alran/provider-utils@3.0.0-canary.9
 
 ## 5.0.0-canary.10
 
@@ -7823,8 +7823,8 @@
 - cb9c9e4: remove deprecated `experimental_wrapLanguageModel`
 - 8aa9e20: feat: add speech with experimental_generateSpeech
 - Updated dependencies
-  - @ai-sdk/provider-utils@3.0.0-canary.8
-  - @ai-sdk/provider@2.0.0-canary.7
+  - @alran/provider-utils@3.0.0-canary.8
+  - @alran/provider@2.0.0-canary.7
 
 ## 5.0.0-canary.8
 
@@ -7849,8 +7849,8 @@
   ```
 
 - Updated dependencies
-  - @ai-sdk/provider@2.0.0-canary.6
-  - @ai-sdk/provider-utils@3.0.0-canary.7
+  - @alran/provider@2.0.0-canary.6
+  - @alran/provider-utils@3.0.0-canary.7
 
 ## 5.0.0-canary.7
 
@@ -7865,16 +7865,16 @@
 - 3e3b9df: fix (ai/mcp): better support for zero-argument MCP tools
 - f10304b: feat(tool-calling): don't require the user to have to pass parameters
 - Updated dependencies
-  - @ai-sdk/provider@2.0.0-canary.5
-  - @ai-sdk/provider-utils@3.0.0-canary.6
+  - @alran/provider@2.0.0-canary.5
+  - @alran/provider-utils@3.0.0-canary.6
 
 ## 5.0.0-canary.6
 
 ### Patch Changes
 
 - Updated dependencies [6f6bb89]
-  - @ai-sdk/provider@2.0.0-canary.4
-  - @ai-sdk/provider-utils@3.0.0-canary.5
+  - @alran/provider@2.0.0-canary.4
+  - @alran/provider-utils@3.0.0-canary.5
 
 ## 5.0.0-canary.5
 
@@ -7883,14 +7883,14 @@
 - b71fe8d: fix(ai): remove jsondiffpatch dependency
 - d91b50d: chore(ui-utils): merge into ai package
 - Updated dependencies [d1a1aa1]
-  - @ai-sdk/provider@2.0.0-canary.3
-  - @ai-sdk/provider-utils@3.0.0-canary.4
+  - @alran/provider@2.0.0-canary.3
+  - @alran/provider-utils@3.0.0-canary.4
 
 ## 5.0.0-canary.4
 
 ### Major Changes
 
-- e1cbf8a: chore(@ai-sdk/rsc): extract to separate package
+- e1cbf8a: chore(@alran/rsc): extract to separate package
 
 ### Patch Changes
 
@@ -7898,18 +7898,18 @@
 - a166433: feat: add transcription with experimental_transcribe
 - 0a87932: core (ai): change transcription model mimeType to mediaType
 - Updated dependencies
-  - @ai-sdk/provider-utils@3.0.0-canary.3
-  - @ai-sdk/provider@2.0.0-canary.2
-  - @ai-sdk/ui-utils@2.0.0-canary.3
+  - @alran/provider-utils@3.0.0-canary.3
+  - @alran/provider@2.0.0-canary.2
+  - @alran/ui-utils@2.0.0-canary.3
 
 ## 5.0.0-canary.3
 
 ### Patch Changes
 
 - Updated dependencies
-  - @ai-sdk/provider@2.0.0-canary.1
-  - @ai-sdk/provider-utils@3.0.0-canary.2
-  - @ai-sdk/ui-utils@2.0.0-canary.2
+  - @alran/provider@2.0.0-canary.1
+  - @alran/provider-utils@3.0.0-canary.2
+  - @alran/ui-utils@2.0.0-canary.2
 
 ## 5.0.0-canary.2
 
@@ -7928,8 +7928,8 @@
 - c22ad54: feat(smooth-stream): chunking callbacks
 - a4f3007: chore: remove ai/react
 - Updated dependencies
-  - @ai-sdk/provider-utils@3.0.0-canary.1
-  - @ai-sdk/ui-utils@2.0.0-canary.1
+  - @alran/provider-utils@3.0.0-canary.1
+  - @alran/ui-utils@2.0.0-canary.1
 
 ## 5.0.0-canary.0
 
@@ -7942,28 +7942,28 @@
 
 - 8026705: fix (core): send buffered text in smooth stream when stream parts change
 - Updated dependencies
-  - @ai-sdk/provider-utils@3.0.0-canary.0
-  - @ai-sdk/ui-utils@2.0.0-canary.0
-  - @ai-sdk/react@2.0.0-canary.0
-  - @ai-sdk/provider@2.0.0-canary.0
+  - @alran/provider-utils@3.0.0-canary.0
+  - @alran/ui-utils@2.0.0-canary.0
+  - @alran/react@2.0.0-canary.0
+  - @alran/provider@2.0.0-canary.0
 
 ## 4.2.10
 
 ### Patch Changes
 
 - Updated dependencies
-  - @ai-sdk/react@1.2.5
-  - @ai-sdk/provider-utils@2.2.3
-  - @ai-sdk/ui-utils@1.2.4
+  - @alran/react@1.2.5
+  - @alran/provider-utils@2.2.3
+  - @alran/ui-utils@1.2.4
 
 ## 4.2.9
 
 ### Patch Changes
 
 - Updated dependencies [b01120e]
-  - @ai-sdk/provider-utils@2.2.2
-  - @ai-sdk/react@1.2.4
-  - @ai-sdk/ui-utils@1.2.3
+  - @alran/provider-utils@2.2.2
+  - @alran/react@1.2.4
+  - @alran/ui-utils@1.2.3
 
 ## 4.2.8
 
@@ -7971,8 +7971,8 @@
 
 - 65243ce: fix (ui): introduce step start parts
 - Updated dependencies [65243ce]
-  - @ai-sdk/ui-utils@1.2.2
-  - @ai-sdk/react@1.2.3
+  - @alran/ui-utils@1.2.2
+  - @alran/react@1.2.3
 
 ## 4.2.7
 
@@ -7993,7 +7993,7 @@
 ### Patch Changes
 
 - Updated dependencies [d92fa29]
-  - @ai-sdk/react@1.2.2
+  - @alran/react@1.2.2
 
 ## 4.2.4
 
@@ -8013,9 +8013,9 @@
 
 - f10f0fa: fix (provider-utils): improve event source stream parsing performance
 - Updated dependencies [f10f0fa]
-  - @ai-sdk/provider-utils@2.2.1
-  - @ai-sdk/react@1.2.1
-  - @ai-sdk/ui-utils@1.2.1
+  - @alran/provider-utils@2.2.1
+  - @alran/react@1.2.1
+  - @alran/ui-utils@1.2.1
 
 ## 4.2.1
 
@@ -8033,10 +8033,10 @@
 ### Patch Changes
 
 - Updated dependencies [5bc638d]
-  - @ai-sdk/provider@1.1.0
-  - @ai-sdk/provider-utils@2.2.0
-  - @ai-sdk/react@1.2.0
-  - @ai-sdk/ui-utils@1.2.0
+  - @alran/provider@1.1.0
+  - @alran/provider-utils@2.2.0
+  - @alran/react@1.2.0
+  - @alran/ui-utils@1.2.0
 
 ## 4.1.66
 
@@ -8055,9 +8055,9 @@
 ### Patch Changes
 
 - Updated dependencies [d0c4659]
-  - @ai-sdk/provider-utils@2.1.15
-  - @ai-sdk/react@1.1.25
-  - @ai-sdk/ui-utils@1.1.21
+  - @alran/provider-utils@2.1.15
+  - @alran/react@1.1.25
+  - @alran/ui-utils@1.1.21
 
 ## 4.1.63
 
@@ -8065,10 +8065,10 @@
 
 - 0bd5bc6: feat (ai): support model-generated files
 - Updated dependencies [0bd5bc6]
-  - @ai-sdk/provider@1.0.12
-  - @ai-sdk/provider-utils@2.1.14
-  - @ai-sdk/ui-utils@1.1.20
-  - @ai-sdk/react@1.1.24
+  - @alran/provider@1.0.12
+  - @alran/provider-utils@2.1.14
+  - @alran/ui-utils@1.1.20
+  - @alran/react@1.1.24
 
 ## 4.1.62
 
@@ -8083,10 +8083,10 @@
 
 - 2e1101a: feat (provider/openai): pdf input support
 - Updated dependencies [2e1101a]
-  - @ai-sdk/provider@1.0.11
-  - @ai-sdk/provider-utils@2.1.13
-  - @ai-sdk/ui-utils@1.1.19
-  - @ai-sdk/react@1.1.23
+  - @alran/provider@1.0.11
+  - @alran/provider-utils@2.1.13
+  - @alran/ui-utils@1.1.19
+  - @alran/react@1.1.23
 
 ## 4.1.60
 
@@ -8125,9 +8125,9 @@
 
 - 1531959: feat (ai/core): add MCP client for using MCP tools
 - Updated dependencies [1531959]
-  - @ai-sdk/provider-utils@2.1.12
-  - @ai-sdk/react@1.1.22
-  - @ai-sdk/ui-utils@1.1.18
+  - @alran/provider-utils@2.1.12
+  - @alran/react@1.1.22
+  - @alran/ui-utils@1.1.18
 
 ## 4.1.54
 
@@ -8141,10 +8141,10 @@
 
 - e1d3d42: feat (ai): expose raw response body in generateText and generateObject
 - Updated dependencies [e1d3d42]
-  - @ai-sdk/provider@1.0.10
-  - @ai-sdk/provider-utils@2.1.11
-  - @ai-sdk/ui-utils@1.1.17
-  - @ai-sdk/react@1.1.21
+  - @alran/provider@1.0.10
+  - @alran/provider-utils@2.1.11
+  - @alran/ui-utils@1.1.17
+  - @alran/react@1.1.21
 
 ## 4.1.52
 
@@ -8175,14 +8175,14 @@
 ### Patch Changes
 
 - Updated dependencies [6255fbc]
-  - @ai-sdk/react@1.1.20
+  - @alran/react@1.1.20
 
 ## 4.1.47
 
 ### Patch Changes
 
 - Updated dependencies [da5c734]
-  - @ai-sdk/react@1.1.19
+  - @alran/react@1.1.19
 
 ## 4.1.46
 
@@ -8190,10 +8190,10 @@
 
 - ddf9740: feat (ai): add anthropic reasoning
 - Updated dependencies [ddf9740]
-  - @ai-sdk/provider@1.0.9
-  - @ai-sdk/ui-utils@1.1.16
-  - @ai-sdk/provider-utils@2.1.10
-  - @ai-sdk/react@1.1.18
+  - @alran/provider@1.0.9
+  - @alran/ui-utils@1.1.16
+  - @alran/provider-utils@2.1.10
+  - @alran/react@1.1.18
 
 ## 4.1.45
 
@@ -8218,24 +8218,24 @@
 ### Patch Changes
 
 - Updated dependencies [2761f06]
-  - @ai-sdk/provider@1.0.8
-  - @ai-sdk/provider-utils@2.1.9
-  - @ai-sdk/ui-utils@1.1.15
-  - @ai-sdk/react@1.1.17
+  - @alran/provider@1.0.8
+  - @alran/provider-utils@2.1.9
+  - @alran/ui-utils@1.1.15
+  - @alran/react@1.1.17
 
 ## 4.1.41
 
 ### Patch Changes
 
 - Updated dependencies [60c3220]
-  - @ai-sdk/react@1.1.16
+  - @alran/react@1.1.16
 
 ## 4.1.40
 
 ### Patch Changes
 
 - Updated dependencies [c43df41]
-  - @ai-sdk/react@1.1.15
+  - @alran/react@1.1.15
 
 ## 4.1.39
 
@@ -8250,9 +8250,9 @@
 - 4c9c194: chore (ai): add description to provider-defined tools for better accessibility
 - 2e898b4: chore (ai): move mockId test helper into provider utils
 - Updated dependencies [2e898b4]
-  - @ai-sdk/provider-utils@2.1.8
-  - @ai-sdk/react@1.1.14
-  - @ai-sdk/ui-utils@1.1.14
+  - @alran/provider-utils@2.1.8
+  - @alran/react@1.1.14
+  - @alran/ui-utils@1.1.14
 
 ## 4.1.37
 
@@ -8265,9 +8265,9 @@
 ### Patch Changes
 
 - Updated dependencies [3ff4ef8]
-  - @ai-sdk/provider-utils@2.1.7
-  - @ai-sdk/react@1.1.13
-  - @ai-sdk/ui-utils@1.1.13
+  - @alran/provider-utils@2.1.7
+  - @alran/react@1.1.13
+  - @alran/ui-utils@1.1.13
 
 ## 4.1.35
 
@@ -8275,8 +8275,8 @@
 
 - 166e09e: feat (ai/ui): forward source parts to useChat
 - Updated dependencies [166e09e]
-  - @ai-sdk/ui-utils@1.1.12
-  - @ai-sdk/react@1.1.12
+  - @alran/ui-utils@1.1.12
+  - @alran/react@1.1.12
 
 ## 4.1.34
 
@@ -8325,8 +8325,8 @@
 ### Patch Changes
 
 - Updated dependencies [318b351]
-  - @ai-sdk/ui-utils@1.1.11
-  - @ai-sdk/react@1.1.11
+  - @alran/ui-utils@1.1.11
+  - @alran/react@1.1.11
 
 ## 4.1.26
 
@@ -8370,16 +8370,16 @@
 
 - bcc61d4: feat (ui): introduce message parts for useChat
 - Updated dependencies [bcc61d4]
-  - @ai-sdk/ui-utils@1.1.10
-  - @ai-sdk/react@1.1.10
+  - @alran/ui-utils@1.1.10
+  - @alran/react@1.1.10
 
 ## 4.1.19
 
 ### Patch Changes
 
 - Updated dependencies [6b8cc14]
-  - @ai-sdk/ui-utils@1.1.9
-  - @ai-sdk/react@1.1.9
+  - @alran/ui-utils@1.1.9
+  - @alran/react@1.1.9
 
 ## 4.1.18
 
@@ -8407,10 +8407,10 @@
 - d89c3b9: feat (core): type ahead for model ids with custom provider
 - 08f54fc: chore (ai/core): move custom provider to stable
 - Updated dependencies [d89c3b9]
-  - @ai-sdk/provider@1.0.7
-  - @ai-sdk/provider-utils@2.1.6
-  - @ai-sdk/ui-utils@1.1.8
-  - @ai-sdk/react@1.1.8
+  - @alran/provider@1.0.7
+  - @alran/provider-utils@2.1.6
+  - @alran/ui-utils@1.1.8
+  - @alran/react@1.1.8
 
 ## 4.1.14
 
@@ -8430,8 +8430,8 @@
 
 - 0d2d9bf: fix (ui): single assistant message with multiple tool steps
 - Updated dependencies
-  - @ai-sdk/react@1.1.7
-  - @ai-sdk/ui-utils@1.1.7
+  - @alran/react@1.1.7
+  - @alran/ui-utils@1.1.7
 
 ## 4.1.11
 
@@ -8451,9 +8451,9 @@
 
 - 3a602ca: chore (core): rename CoreTool to Tool
 - Updated dependencies [3a602ca]
-  - @ai-sdk/provider-utils@2.1.5
-  - @ai-sdk/ui-utils@1.1.6
-  - @ai-sdk/react@1.1.6
+  - @alran/provider-utils@2.1.5
+  - @alran/ui-utils@1.1.6
+  - @alran/react@1.1.6
 
 ## 4.1.8
 
@@ -8467,18 +8467,18 @@
 
 - 066206e: feat (provider-utils): move delay to provider-utils from ai
 - Updated dependencies [066206e]
-  - @ai-sdk/provider-utils@2.1.4
-  - @ai-sdk/react@1.1.5
-  - @ai-sdk/ui-utils@1.1.5
+  - @alran/provider-utils@2.1.4
+  - @alran/react@1.1.5
+  - @alran/ui-utils@1.1.5
 
 ## 4.1.6
 
 ### Patch Changes
 
 - Updated dependencies [39e5c1f]
-  - @ai-sdk/provider-utils@2.1.3
-  - @ai-sdk/react@1.1.4
-  - @ai-sdk/ui-utils@1.1.4
+  - @alran/provider-utils@2.1.3
+  - @alran/react@1.1.4
+  - @alran/ui-utils@1.1.4
 
 ## 4.1.5
 
@@ -8486,8 +8486,8 @@
 
 - 9ce598c: feat (ai/ui): add reasoning support to useChat
 - Updated dependencies [9ce598c]
-  - @ai-sdk/ui-utils@1.1.3
-  - @ai-sdk/react@1.1.3
+  - @alran/ui-utils@1.1.3
+  - @alran/react@1.1.3
 
 ## 4.1.4
 
@@ -8510,10 +8510,10 @@
 - 3c5fafa: chore (ai/core): move streamText toolCallStreaming option to stable
 - 3a58a2e: feat (ai/core): throw NoImageGeneratedError from generateImage when no predictions are returned.
 - Updated dependencies
-  - @ai-sdk/provider-utils@2.1.2
-  - @ai-sdk/react@1.1.2
-  - @ai-sdk/provider@1.0.6
-  - @ai-sdk/ui-utils@1.1.2
+  - @alran/provider-utils@2.1.2
+  - @alran/react@1.1.2
+  - @alran/provider@1.0.6
+  - @alran/ui-utils@1.1.2
 
 ## 4.1.1
 
@@ -8521,10 +8521,10 @@
 
 - 0a699f1: feat: add reasoning token support
 - Updated dependencies
-  - @ai-sdk/ui-utils@1.1.1
-  - @ai-sdk/provider-utils@2.1.1
-  - @ai-sdk/provider@1.0.5
-  - @ai-sdk/react@1.1.1
+  - @alran/ui-utils@1.1.1
+  - @alran/provider-utils@2.1.1
+  - @alran/provider@1.0.5
+  - @alran/react@1.1.1
 
 ## 4.1.0
 
@@ -8535,16 +8535,16 @@
 ### Patch Changes
 
 - Updated dependencies [62ba5ad]
-  - @ai-sdk/provider-utils@2.1.0
-  - @ai-sdk/react@1.1.0
-  - @ai-sdk/ui-utils@1.1.0
+  - @alran/provider-utils@2.1.0
+  - @alran/react@1.1.0
+  - @alran/ui-utils@1.1.0
 
 ## 4.0.41
 
 ### Patch Changes
 
 - Updated dependencies [44f04d5]
-  - @ai-sdk/react@1.0.14
+  - @alran/react@1.0.14
 
 ## 4.0.40
 
@@ -8552,8 +8552,8 @@
 
 - 33592d2: fix (ai/core): switch to json schema 7 target for zod to json schema conversion
 - Updated dependencies [33592d2]
-  - @ai-sdk/ui-utils@1.0.12
-  - @ai-sdk/react@1.0.13
+  - @alran/ui-utils@1.0.12
+  - @alran/react@1.0.13
 
 ## 4.0.39
 
@@ -8562,9 +8562,9 @@
 - 00114c5: feat: expose IDGenerator and createIdGenerator
 - 00114c5: feat (ui): generate and forward message ids for response messages
 - Updated dependencies
-  - @ai-sdk/provider-utils@2.0.8
-  - @ai-sdk/ui-utils@1.0.11
-  - @ai-sdk/react@1.0.12
+  - @alran/provider-utils@2.0.8
+  - @alran/ui-utils@1.0.11
+  - @alran/react@1.0.12
 
 ## 4.0.38
 
@@ -8584,8 +8584,8 @@
 ### Patch Changes
 
 - Updated dependencies [37f4510]
-  - @ai-sdk/ui-utils@1.0.10
-  - @ai-sdk/react@1.0.11
+  - @alran/ui-utils@1.0.10
+  - @alran/react@1.0.11
 
 ## 4.0.35
 
@@ -8600,8 +8600,8 @@
 - 2495973: feat (ai/core): use openai compatible mode for json schema conversion
 - 2495973: fix (ai/core): duplicate instead of using reference in json schema
 - Updated dependencies
-  - @ai-sdk/ui-utils@1.0.9
-  - @ai-sdk/react@1.0.10
+  - @alran/ui-utils@1.0.9
+  - @alran/react@1.0.10
 
 ## 4.0.33
 
@@ -8620,9 +8620,9 @@
 ### Patch Changes
 
 - Updated dependencies
-  - @ai-sdk/provider-utils@2.0.7
-  - @ai-sdk/react@1.0.9
-  - @ai-sdk/ui-utils@1.0.8
+  - @alran/provider-utils@2.0.7
+  - @alran/react@1.0.9
+  - @alran/ui-utils@1.0.8
 
 ## 4.0.30
 
@@ -8644,10 +8644,10 @@
 - 6337688: feat: change image generation errors to warnings
 - 8b422ea: feat (ai/core): add caching to generated images
 - Updated dependencies
-  - @ai-sdk/provider@1.0.4
-  - @ai-sdk/provider-utils@2.0.6
-  - @ai-sdk/ui-utils@1.0.7
-  - @ai-sdk/react@1.0.8
+  - @alran/provider@1.0.4
+  - @alran/provider-utils@2.0.6
+  - @alran/ui-utils@1.0.7
+  - @alran/react@1.0.8
 
 ## 4.0.27
 
@@ -8687,10 +8687,10 @@
 ### Patch Changes
 
 - Updated dependencies [5ed5e45]
-  - @ai-sdk/provider-utils@2.0.5
-  - @ai-sdk/provider@1.0.3
-  - @ai-sdk/react@1.0.7
-  - @ai-sdk/ui-utils@1.0.6
+  - @alran/provider-utils@2.0.5
+  - @alran/provider@1.0.3
+  - @alran/react@1.0.7
+  - @alran/ui-utils@1.0.6
 
 ## 4.0.21
 
@@ -8744,10 +8744,10 @@
 
 - 09a9cab: feat (ai/core): add experimental generateImage function
 - Updated dependencies [09a9cab]
-  - @ai-sdk/provider@1.0.2
-  - @ai-sdk/provider-utils@2.0.4
-  - @ai-sdk/ui-utils@1.0.5
-  - @ai-sdk/react@1.0.6
+  - @alran/provider@1.0.2
+  - @alran/provider-utils@2.0.4
+  - @alran/ui-utils@1.0.5
+  - @alran/react@1.0.6
 
 ## 4.0.13
 
@@ -8762,17 +8762,17 @@
 - 5167bec: fix (ai/core): forward streamText errors as error parts
 - 0984f0b: feat (ai/core): add ToolExecutionError type
 - Updated dependencies [0984f0b]
-  - @ai-sdk/provider-utils@2.0.3
-  - @ai-sdk/react@1.0.5
-  - @ai-sdk/ui-utils@1.0.4
+  - @alran/provider-utils@2.0.3
+  - @alran/react@1.0.5
+  - @alran/ui-utils@1.0.4
 
 ## 4.0.11
 
 ### Patch Changes
 
 - Updated dependencies
-  - @ai-sdk/ui-utils@1.0.3
-  - @ai-sdk/react@1.0.4
+  - @alran/ui-utils@1.0.3
+  - @alran/react@1.0.4
 
 ## 4.0.10
 
@@ -8810,7 +8810,7 @@
 ### Patch Changes
 
 - Updated dependencies [630ac31]
-  - @ai-sdk/react@1.0.3
+  - @alran/react@1.0.3
 
 ## 4.0.4
 
@@ -8824,19 +8824,19 @@
 ### Patch Changes
 
 - Updated dependencies
-  - @ai-sdk/ui-utils@1.0.2
-  - @ai-sdk/provider@1.0.1
-  - @ai-sdk/react@1.0.2
-  - @ai-sdk/provider-utils@2.0.2
+  - @alran/ui-utils@1.0.2
+  - @alran/provider@1.0.1
+  - @alran/react@1.0.2
+  - @alran/provider-utils@2.0.2
 
 ## 4.0.2
 
 ### Patch Changes
 
 - Updated dependencies [c3ab5de]
-  - @ai-sdk/provider-utils@2.0.1
-  - @ai-sdk/react@1.0.1
-  - @ai-sdk/ui-utils@1.0.1
+  - @alran/provider-utils@2.0.1
+  - @alran/react@1.0.1
+  - @alran/ui-utils@1.0.1
 
 ## 4.0.1
 
@@ -8888,10 +8888,10 @@
 - f9bb30c: chore (ai): remove unnecessary dev dependencies
 - b053413: chore (ui): refactorings & README update
 - Updated dependencies
-  - @ai-sdk/react@1.0.0
-  - @ai-sdk/ui-utils@1.0.0
-  - @ai-sdk/provider-utils@2.0.0
-  - @ai-sdk/provider@1.0.0
+  - @alran/react@1.0.0
+  - @alran/ui-utils@1.0.0
+  - @alran/provider-utils@2.0.0
+  - @alran/provider@1.0.0
 
 ## 4.0.0-canary.13
 
@@ -8902,8 +8902,8 @@
 ### Patch Changes
 
 - Updated dependencies
-  - @ai-sdk/react@1.0.0-canary.9
-  - @ai-sdk/ui-utils@1.0.0-canary.9
+  - @alran/react@1.0.0-canary.9
+  - @alran/ui-utils@1.0.0-canary.9
 
 ## 4.0.0-canary.12
 
@@ -8911,8 +8911,8 @@
 
 - b053413: chore (ui): refactorings & README update
 - Updated dependencies [b053413]
-  - @ai-sdk/ui-utils@1.0.0-canary.8
-  - @ai-sdk/react@1.0.0-canary.8
+  - @alran/ui-utils@1.0.0-canary.8
+  - @alran/react@1.0.0-canary.8
 
 ## 4.0.0-canary.11
 
@@ -8930,8 +8930,8 @@
 ### Patch Changes
 
 - Updated dependencies [fe4f109]
-  - @ai-sdk/ui-utils@1.0.0-canary.7
-  - @ai-sdk/react@1.0.0-canary.7
+  - @alran/ui-utils@1.0.0-canary.7
+  - @alran/react@1.0.0-canary.7
 
 ## 4.0.0-canary.9
 
@@ -8948,8 +8948,8 @@
 ### Patch Changes
 
 - Updated dependencies [70f28f6]
-  - @ai-sdk/ui-utils@1.0.0-canary.6
-  - @ai-sdk/react@1.0.0-canary.6
+  - @alran/ui-utils@1.0.0-canary.6
+  - @alran/react@1.0.0-canary.6
 
 ## 4.0.0-canary.7
 
@@ -8987,9 +8987,9 @@
 ### Patch Changes
 
 - Updated dependencies
-  - @ai-sdk/ui-utils@1.0.0-canary.5
-  - @ai-sdk/react@1.0.0-canary.5
-  - @ai-sdk/provider-utils@2.0.0-canary.3
+  - @alran/ui-utils@1.0.0-canary.5
+  - @alran/react@1.0.0-canary.5
+  - @alran/provider-utils@2.0.0-canary.3
 
 ## 4.0.0-canary.4
 
@@ -9006,18 +9006,18 @@
 
 - dce4158: chore (dependencies): update eventsource-parser to 3.0.0
 - Updated dependencies
-  - @ai-sdk/provider-utils@2.0.0-canary.2
-  - @ai-sdk/react@1.0.0-canary.4
-  - @ai-sdk/ui-utils@1.0.0-canary.4
+  - @alran/provider-utils@2.0.0-canary.2
+  - @alran/react@1.0.0-canary.4
+  - @alran/ui-utils@1.0.0-canary.4
 
 ## 4.0.0-canary.3
 
 ### Patch Changes
 
 - Updated dependencies
-  - @ai-sdk/react@1.0.0-canary.3
-  - @ai-sdk/provider-utils@2.0.0-canary.1
-  - @ai-sdk/ui-utils@1.0.0-canary.3
+  - @alran/react@1.0.0-canary.3
+  - @alran/provider-utils@2.0.0-canary.1
+  - @alran/ui-utils@1.0.0-canary.3
 
 ## 4.0.0-canary.2
 
@@ -9029,10 +9029,10 @@
 ### Patch Changes
 
 - Updated dependencies
-  - @ai-sdk/react@1.0.0-canary.2
-  - @ai-sdk/provider-utils@2.0.0-canary.0
-  - @ai-sdk/provider@1.0.0-canary.0
-  - @ai-sdk/ui-utils@1.0.0-canary.2
+  - @alran/react@1.0.0-canary.2
+  - @alran/provider-utils@2.0.0-canary.0
+  - @alran/provider@1.0.0-canary.0
+  - @alran/ui-utils@1.0.0-canary.2
 
 ## 4.0.0-canary.1
 
@@ -9044,8 +9044,8 @@
 
 - 1c58337: chore (ai): remove 2.x prompt helpers
 - Updated dependencies [8bf5756]
-  - @ai-sdk/ui-utils@1.0.0-canary.1
-  - @ai-sdk/react@1.0.0-canary.1
+  - @alran/ui-utils@1.0.0-canary.1
+  - @alran/react@1.0.0-canary.1
 
 ## 4.0.0-canary.0
 
@@ -9058,8 +9058,8 @@
 - a7ad35a: chore: remove legacy providers & rsc render
 - 7e89ccb: chore: remove nanoid export
 - Updated dependencies
-  - @ai-sdk/react@1.0.0-canary.0
-  - @ai-sdk/ui-utils@1.0.0-canary.0
+  - @alran/react@1.0.0-canary.0
+  - @alran/ui-utils@1.0.0-canary.0
 
 ## 3.4.33
 
@@ -9078,18 +9078,18 @@
 ### Patch Changes
 
 - Updated dependencies [2dfb93e]
-  - @ai-sdk/react@0.0.70
+  - @alran/react@0.0.70
 
 ## 3.4.30
 
 ### Patch Changes
 
 - Updated dependencies [a85c965]
-  - @ai-sdk/ui-utils@0.0.50
-  - @ai-sdk/react@0.0.69
-  - @ai-sdk/solid@0.0.54
-  - @ai-sdk/svelte@0.0.57
-  - @ai-sdk/vue@0.0.59
+  - @alran/ui-utils@0.0.50
+  - @alran/react@0.0.69
+  - @alran/solid@0.0.54
+  - @alran/svelte@0.0.57
+  - @alran/vue@0.0.59
 
 ## 3.4.29
 
@@ -9127,7 +9127,7 @@
 
 - d92fd9f: feat (ui/svelte): support Svelte 5 peer dependency
 - Updated dependencies [d92fd9f]
-  - @ai-sdk/svelte@0.0.56
+  - @alran/svelte@0.0.56
 
 ## 3.4.23
 
@@ -9135,18 +9135,18 @@
 
 - 8301e41: fix (ai/react): update React peer dependency version to allow rc releases.
 - Updated dependencies [8301e41]
-  - @ai-sdk/react@0.0.68
+  - @alran/react@0.0.68
 
 ## 3.4.22
 
 ### Patch Changes
 
 - Updated dependencies [3bf8da0]
-  - @ai-sdk/ui-utils@0.0.49
-  - @ai-sdk/react@0.0.67
-  - @ai-sdk/solid@0.0.53
-  - @ai-sdk/svelte@0.0.55
-  - @ai-sdk/vue@0.0.58
+  - @alran/ui-utils@0.0.49
+  - @alran/react@0.0.67
+  - @alran/solid@0.0.53
+  - @alran/svelte@0.0.55
+  - @alran/vue@0.0.58
 
 ## 3.4.21
 
@@ -9165,13 +9165,13 @@
 - 7ceed77: feat (ai/core): expose response message for each step
 - 811a317: feat (ai/core): multi-part tool results (incl. images)
 - Updated dependencies
-  - @ai-sdk/provider-utils@1.0.22
-  - @ai-sdk/provider@0.0.26
-  - @ai-sdk/ui-utils@0.0.48
-  - @ai-sdk/svelte@0.0.54
-  - @ai-sdk/react@0.0.66
-  - @ai-sdk/vue@0.0.57
-  - @ai-sdk/solid@0.0.52
+  - @alran/provider-utils@1.0.22
+  - @alran/provider@0.0.26
+  - @alran/ui-utils@0.0.48
+  - @alran/svelte@0.0.54
+  - @alran/react@0.0.66
+  - @alran/vue@0.0.57
+  - @alran/solid@0.0.52
 
 ## 3.4.19
 
@@ -9179,13 +9179,13 @@
 
 - b9b0d7b: feat (ai): access raw request body
 - Updated dependencies [b9b0d7b]
-  - @ai-sdk/provider@0.0.25
-  - @ai-sdk/provider-utils@1.0.21
-  - @ai-sdk/ui-utils@0.0.47
-  - @ai-sdk/react@0.0.65
-  - @ai-sdk/solid@0.0.51
-  - @ai-sdk/svelte@0.0.53
-  - @ai-sdk/vue@0.0.56
+  - @alran/provider@0.0.25
+  - @alran/provider-utils@1.0.21
+  - @alran/ui-utils@0.0.47
+  - @alran/react@0.0.65
+  - @alran/solid@0.0.51
+  - @alran/svelte@0.0.53
+  - @alran/vue@0.0.56
 
 ## 3.4.18
 
@@ -9210,7 +9210,7 @@
 ### Patch Changes
 
 - Updated dependencies [98a3b08]
-  - @ai-sdk/react@0.0.64
+  - @alran/react@0.0.64
 
 ## 3.4.14
 
@@ -9236,10 +9236,10 @@
 
 - caedcda: feat (ai/ui): add setData helper to useChat
 - Updated dependencies [caedcda]
-  - @ai-sdk/svelte@0.0.52
-  - @ai-sdk/react@0.0.63
-  - @ai-sdk/solid@0.0.50
-  - @ai-sdk/vue@0.0.55
+  - @alran/svelte@0.0.52
+  - @alran/react@0.0.63
+  - @alran/solid@0.0.50
+  - @alran/vue@0.0.55
 
 ## 3.4.10
 
@@ -9259,7 +9259,7 @@
 ### Patch Changes
 
 - Updated dependencies [b5f577e]
-  - @ai-sdk/vue@0.0.54
+  - @alran/vue@0.0.54
 
 ## 3.4.7
 
@@ -9274,13 +9274,13 @@
 
 - d595d0d: feat (ai/core): file content parts
 - Updated dependencies [d595d0d]
-  - @ai-sdk/provider@0.0.24
-  - @ai-sdk/provider-utils@1.0.20
-  - @ai-sdk/ui-utils@0.0.46
-  - @ai-sdk/react@0.0.62
-  - @ai-sdk/solid@0.0.49
-  - @ai-sdk/svelte@0.0.51
-  - @ai-sdk/vue@0.0.53
+  - @alran/provider@0.0.24
+  - @alran/provider-utils@1.0.20
+  - @alran/ui-utils@0.0.46
+  - @alran/react@0.0.62
+  - @alran/solid@0.0.49
+  - @alran/svelte@0.0.51
+  - @alran/vue@0.0.53
 
 ## 3.4.5
 
@@ -9288,11 +9288,11 @@
 
 - cd77c5d: feat (ai/core): add isContinued to steps
 - Updated dependencies [cd77c5d]
-  - @ai-sdk/ui-utils@0.0.45
-  - @ai-sdk/react@0.0.61
-  - @ai-sdk/solid@0.0.48
-  - @ai-sdk/svelte@0.0.50
-  - @ai-sdk/vue@0.0.52
+  - @alran/ui-utils@0.0.45
+  - @alran/react@0.0.61
+  - @alran/solid@0.0.48
+  - @alran/svelte@0.0.50
+  - @alran/vue@0.0.52
 
 ## 3.4.4
 
@@ -9319,7 +9319,7 @@
 ### Patch Changes
 
 - Updated dependencies [7e7104f]
-  - @ai-sdk/react@0.0.60
+  - @alran/react@0.0.60
 
 ## 3.4.0
 
@@ -9332,7 +9332,7 @@
 ### Patch Changes
 
 - Updated dependencies [d3933e0]
-  - @ai-sdk/vue@0.0.51
+  - @alran/vue@0.0.51
 
 ## 3.3.43
 
@@ -9351,7 +9351,7 @@
 ### Patch Changes
 
 - Updated dependencies [692e265]
-  - @ai-sdk/vue@0.0.50
+  - @alran/vue@0.0.50
 
 ## 3.3.40
 
@@ -9377,12 +9377,12 @@
 ### Patch Changes
 
 - Updated dependencies [273f696]
-  - @ai-sdk/provider-utils@1.0.19
-  - @ai-sdk/react@0.0.59
-  - @ai-sdk/solid@0.0.47
-  - @ai-sdk/svelte@0.0.49
-  - @ai-sdk/ui-utils@0.0.44
-  - @ai-sdk/vue@0.0.49
+  - @alran/provider-utils@1.0.19
+  - @alran/react@0.0.59
+  - @alran/solid@0.0.47
+  - @alran/svelte@0.0.49
+  - @alran/ui-utils@0.0.44
+  - @alran/vue@0.0.49
 
 ## 3.3.36
 
@@ -9392,11 +9392,11 @@
 - 1f590ef: chore (ai): rename roundtrips to steps
 - 7e82d36: fix (ai/core): pass topK to providers
 - Updated dependencies
-  - @ai-sdk/react@0.0.58
-  - @ai-sdk/ui-utils@0.0.43
-  - @ai-sdk/solid@0.0.46
-  - @ai-sdk/svelte@0.0.48
-  - @ai-sdk/vue@0.0.48
+  - @alran/react@0.0.58
+  - @alran/ui-utils@0.0.43
+  - @alran/solid@0.0.46
+  - @alran/svelte@0.0.48
+  - @alran/vue@0.0.48
 
 ## 3.3.35
 
@@ -9404,11 +9404,11 @@
 
 - 14210d5: feat (ai/core): add sendUsage information to streamText data stream methods
 - Updated dependencies [14210d5]
-  - @ai-sdk/ui-utils@0.0.42
-  - @ai-sdk/react@0.0.57
-  - @ai-sdk/solid@0.0.45
-  - @ai-sdk/svelte@0.0.47
-  - @ai-sdk/vue@0.0.47
+  - @alran/ui-utils@0.0.42
+  - @alran/react@0.0.57
+  - @alran/solid@0.0.45
+  - @alran/svelte@0.0.47
+  - @alran/vue@0.0.47
 
 ## 3.3.34
 
@@ -9418,7 +9418,7 @@
 - 678449a: feat (ai/core): export test helpers
 - ff22fac: fix (ai/rsc): streamUI onFinish is called when tool calls have finished
 - Updated dependencies [a0403d6]
-  - @ai-sdk/react@0.0.56
+  - @alran/react@0.0.56
 
 ## 3.3.33
 
@@ -9463,20 +9463,20 @@
 - 03313cd: feat (ai): expose response id, response model, response timestamp in telemetry and api
 - 3be7c1c: fix (provider/anthropic): support prompt caching on assistant messages
 - Updated dependencies
-  - @ai-sdk/provider-utils@1.0.18
-  - @ai-sdk/provider@0.0.23
-  - @ai-sdk/react@0.0.55
-  - @ai-sdk/solid@0.0.44
-  - @ai-sdk/svelte@0.0.46
-  - @ai-sdk/ui-utils@0.0.41
-  - @ai-sdk/vue@0.0.46
+  - @alran/provider-utils@1.0.18
+  - @alran/provider@0.0.23
+  - @alran/react@0.0.55
+  - @alran/solid@0.0.44
+  - @alran/svelte@0.0.46
+  - @alran/ui-utils@0.0.41
+  - @alran/vue@0.0.46
 
 ## 3.3.26
 
 ### Patch Changes
 
 - Updated dependencies [4ab883f]
-  - @ai-sdk/react@0.0.54
+  - @alran/react@0.0.54
 
 ## 3.3.25
 
@@ -9509,11 +9509,11 @@
 
 - aa2dc58: feat (ai/core): add maxToolRoundtrips to streamText
 - Updated dependencies [aa2dc58]
-  - @ai-sdk/ui-utils@0.0.40
-  - @ai-sdk/react@0.0.53
-  - @ai-sdk/solid@0.0.43
-  - @ai-sdk/svelte@0.0.45
-  - @ai-sdk/vue@0.0.45
+  - @alran/ui-utils@0.0.40
+  - @alran/react@0.0.53
+  - @alran/solid@0.0.43
+  - @alran/svelte@0.0.45
+  - @alran/vue@0.0.45
 
 ## 3.3.20
 
@@ -9534,13 +9534,13 @@
 - 9e3b5a5: feat (ai/core): add experimental_customProvider
 - 26515cb: feat (ai/provider): introduce ProviderV1 specification
 - Updated dependencies [26515cb]
-  - @ai-sdk/provider@0.0.22
-  - @ai-sdk/provider-utils@1.0.17
-  - @ai-sdk/ui-utils@0.0.39
-  - @ai-sdk/react@0.0.52
-  - @ai-sdk/solid@0.0.42
-  - @ai-sdk/svelte@0.0.44
-  - @ai-sdk/vue@0.0.44
+  - @alran/provider@0.0.22
+  - @alran/provider-utils@1.0.17
+  - @alran/ui-utils@0.0.39
+  - @alran/react@0.0.52
+  - @alran/solid@0.0.42
+  - @alran/svelte@0.0.44
+  - @alran/vue@0.0.44
 
 ## 3.3.17
 
@@ -9548,11 +9548,11 @@
 
 - d151349: feat (ai/core): array output for generateObject / streamObject
 - Updated dependencies [d151349]
-  - @ai-sdk/ui-utils@0.0.38
-  - @ai-sdk/react@0.0.51
-  - @ai-sdk/solid@0.0.41
-  - @ai-sdk/svelte@0.0.43
-  - @ai-sdk/vue@0.0.43
+  - @alran/ui-utils@0.0.38
+  - @alran/react@0.0.51
+  - @alran/solid@0.0.41
+  - @alran/svelte@0.0.43
+  - @alran/vue@0.0.43
 
 ## 3.3.16
 
@@ -9560,12 +9560,12 @@
 
 - 09f895f: feat (ai/core): no-schema output for generateObject / streamObject
 - Updated dependencies [09f895f]
-  - @ai-sdk/provider-utils@1.0.16
-  - @ai-sdk/react@0.0.50
-  - @ai-sdk/solid@0.0.40
-  - @ai-sdk/svelte@0.0.42
-  - @ai-sdk/ui-utils@0.0.37
-  - @ai-sdk/vue@0.0.42
+  - @alran/provider-utils@1.0.16
+  - @alran/react@0.0.50
+  - @alran/solid@0.0.40
+  - @alran/svelte@0.0.42
+  - @alran/ui-utils@0.0.37
+  - @alran/vue@0.0.42
 
 ## 3.3.15
 
@@ -9573,23 +9573,23 @@
 
 - b5a82b7: chore (ai): update zod-to-json-schema to 3.23.2
 - Updated dependencies [b5a82b7]
-  - @ai-sdk/ui-utils@0.0.36
-  - @ai-sdk/react@0.0.49
-  - @ai-sdk/solid@0.0.39
-  - @ai-sdk/svelte@0.0.41
-  - @ai-sdk/vue@0.0.41
+  - @alran/ui-utils@0.0.36
+  - @alran/react@0.0.49
+  - @alran/solid@0.0.39
+  - @alran/svelte@0.0.41
+  - @alran/vue@0.0.41
 
 ## 3.3.14
 
 ### Patch Changes
 
 - Updated dependencies [d67fa9c]
-  - @ai-sdk/provider-utils@1.0.15
-  - @ai-sdk/react@0.0.48
-  - @ai-sdk/solid@0.0.38
-  - @ai-sdk/svelte@0.0.40
-  - @ai-sdk/ui-utils@0.0.35
-  - @ai-sdk/vue@0.0.40
+  - @alran/provider-utils@1.0.15
+  - @alran/react@0.0.48
+  - @alran/solid@0.0.38
+  - @alran/svelte@0.0.40
+  - @alran/ui-utils@0.0.35
+  - @alran/vue@0.0.40
 
 ## 3.3.13
 
@@ -9603,13 +9603,13 @@
 
 - f2c025e: feat (ai/core): prompt validation
 - Updated dependencies [f2c025e]
-  - @ai-sdk/provider@0.0.21
-  - @ai-sdk/provider-utils@1.0.14
-  - @ai-sdk/ui-utils@0.0.34
-  - @ai-sdk/react@0.0.47
-  - @ai-sdk/solid@0.0.37
-  - @ai-sdk/svelte@0.0.39
-  - @ai-sdk/vue@0.0.39
+  - @alran/provider@0.0.21
+  - @alran/provider-utils@1.0.14
+  - @alran/ui-utils@0.0.34
+  - @alran/react@0.0.47
+  - @alran/solid@0.0.37
+  - @alran/svelte@0.0.39
+  - @alran/vue@0.0.39
 
 ## 3.3.11
 
@@ -9618,14 +9618,14 @@
 - 03eb0f4: feat (ai/core): add "ai.operationId" telemetry attribute
 - 099db96: feat (ai/core): add msToFirstChunk telemetry data
 - Updated dependencies [b6c1dee]
-  - @ai-sdk/react@0.0.46
+  - @alran/react@0.0.46
 
 ## 3.3.10
 
 ### Patch Changes
 
 - Updated dependencies [04084a3]
-  - @ai-sdk/vue@0.0.38
+  - @alran/vue@0.0.38
 
 ## 3.3.9
 
@@ -9634,25 +9634,25 @@
 - 6ac355e: feat (provider/anthropic): add cache control support
 - b56dee1: chore (ai): deprecate prompt helpers
 - Updated dependencies [6ac355e]
-  - @ai-sdk/provider@0.0.20
-  - @ai-sdk/provider-utils@1.0.13
-  - @ai-sdk/ui-utils@0.0.33
-  - @ai-sdk/react@0.0.45
-  - @ai-sdk/solid@0.0.36
-  - @ai-sdk/svelte@0.0.38
-  - @ai-sdk/vue@0.0.37
+  - @alran/provider@0.0.20
+  - @alran/provider-utils@1.0.13
+  - @alran/ui-utils@0.0.33
+  - @alran/react@0.0.45
+  - @alran/solid@0.0.36
+  - @alran/svelte@0.0.38
+  - @alran/vue@0.0.37
 
 ## 3.3.8
 
 ### Patch Changes
 
 - Updated dependencies [dd712ac]
-  - @ai-sdk/provider-utils@1.0.12
-  - @ai-sdk/ui-utils@0.0.32
-  - @ai-sdk/react@0.0.44
-  - @ai-sdk/solid@0.0.35
-  - @ai-sdk/svelte@0.0.37
-  - @ai-sdk/vue@0.0.36
+  - @alran/provider-utils@1.0.12
+  - @alran/ui-utils@0.0.32
+  - @alran/react@0.0.44
+  - @alran/solid@0.0.35
+  - @alran/svelte@0.0.37
+  - @alran/vue@0.0.36
 
 ## 3.3.7
 
@@ -9660,13 +9660,13 @@
 
 - eccbd8e: feat (ai/core): add onChunk callback to streamText
 - Updated dependencies [dd4a0f5]
-  - @ai-sdk/provider@0.0.19
-  - @ai-sdk/provider-utils@1.0.11
-  - @ai-sdk/ui-utils@0.0.31
-  - @ai-sdk/react@0.0.43
-  - @ai-sdk/solid@0.0.34
-  - @ai-sdk/svelte@0.0.36
-  - @ai-sdk/vue@0.0.35
+  - @alran/provider@0.0.19
+  - @alran/provider-utils@1.0.11
+  - @alran/ui-utils@0.0.31
+  - @alran/react@0.0.43
+  - @alran/solid@0.0.34
+  - @alran/svelte@0.0.36
+  - @alran/vue@0.0.35
 
 ## 3.3.6
 
@@ -9675,13 +9675,13 @@
 - e9c891d: feat (ai/react): useObject supports non-Zod schemas
 - 3719e8a: chore (ai/core): provider registry code improvements
 - Updated dependencies
-  - @ai-sdk/ui-utils@0.0.30
-  - @ai-sdk/react@0.0.42
-  - @ai-sdk/provider-utils@1.0.10
-  - @ai-sdk/provider@0.0.18
-  - @ai-sdk/solid@0.0.33
-  - @ai-sdk/svelte@0.0.35
-  - @ai-sdk/vue@0.0.34
+  - @alran/ui-utils@0.0.30
+  - @alran/react@0.0.42
+  - @alran/provider-utils@1.0.10
+  - @alran/provider@0.0.18
+  - @alran/solid@0.0.33
+  - @alran/svelte@0.0.35
+  - @alran/vue@0.0.34
 
 ## 3.3.5
 
@@ -9689,11 +9689,11 @@
 
 - 9ada023: feat (ai/core): mask data stream error messages with streamText
 - Updated dependencies [e5b58f3]
-  - @ai-sdk/ui-utils@0.0.29
-  - @ai-sdk/react@0.0.41
-  - @ai-sdk/solid@0.0.32
-  - @ai-sdk/svelte@0.0.34
-  - @ai-sdk/vue@0.0.33
+  - @alran/ui-utils@0.0.29
+  - @alran/react@0.0.41
+  - @alran/solid@0.0.32
+  - @alran/svelte@0.0.34
+  - @alran/vue@0.0.33
 
 ## 3.3.4
 
@@ -9703,13 +9703,13 @@
 - 3806c0c: chore (ai/ui): increase stream data warning timeout to 15 seconds
 - db0118a: feat (ai/core): export Schema type
 - Updated dependencies [029af4c]
-  - @ai-sdk/provider@0.0.17
-  - @ai-sdk/provider-utils@1.0.9
-  - @ai-sdk/ui-utils@0.0.28
-  - @ai-sdk/react@0.0.40
-  - @ai-sdk/solid@0.0.31
-  - @ai-sdk/svelte@0.0.33
-  - @ai-sdk/vue@0.0.32
+  - @alran/provider@0.0.17
+  - @alran/provider-utils@1.0.9
+  - @alran/ui-utils@0.0.28
+  - @alran/react@0.0.40
+  - @alran/solid@0.0.31
+  - @alran/svelte@0.0.33
+  - @alran/vue@0.0.32
 
 ## 3.3.3
 
@@ -9717,26 +9717,26 @@
 
 - d58517b: feat (ai/openai): structured outputs
 - Updated dependencies [d58517b]
-  - @ai-sdk/provider@0.0.16
-  - @ai-sdk/provider-utils@1.0.8
-  - @ai-sdk/ui-utils@0.0.27
-  - @ai-sdk/react@0.0.39
-  - @ai-sdk/solid@0.0.30
-  - @ai-sdk/svelte@0.0.32
-  - @ai-sdk/vue@0.0.31
+  - @alran/provider@0.0.16
+  - @alran/provider-utils@1.0.8
+  - @alran/ui-utils@0.0.27
+  - @alran/react@0.0.39
+  - @alran/solid@0.0.30
+  - @alran/svelte@0.0.32
+  - @alran/vue@0.0.31
 
 ## 3.3.2
 
 ### Patch Changes
 
 - Updated dependencies [96aed25]
-  - @ai-sdk/provider@0.0.15
-  - @ai-sdk/provider-utils@1.0.7
-  - @ai-sdk/ui-utils@0.0.26
-  - @ai-sdk/react@0.0.38
-  - @ai-sdk/solid@0.0.29
-  - @ai-sdk/svelte@0.0.31
-  - @ai-sdk/vue@0.0.30
+  - @alran/provider@0.0.15
+  - @alran/provider-utils@1.0.7
+  - @alran/ui-utils@0.0.26
+  - @alran/react@0.0.38
+  - @alran/solid@0.0.29
+  - @alran/svelte@0.0.31
+  - @alran/vue@0.0.30
 
 ## 3.3.1
 
@@ -9745,12 +9745,12 @@
 - 9614584: fix (ai/core): use Symbol.for
 - 0762a22: feat (ai/core): support zod transformers in generateObject & streamObject
 - Updated dependencies
-  - @ai-sdk/provider-utils@1.0.6
-  - @ai-sdk/react@0.0.37
-  - @ai-sdk/solid@0.0.28
-  - @ai-sdk/svelte@0.0.30
-  - @ai-sdk/ui-utils@0.0.25
-  - @ai-sdk/vue@0.0.29
+  - @alran/provider-utils@1.0.6
+  - @alran/react@0.0.37
+  - @alran/solid@0.0.28
+  - @alran/svelte@0.0.30
+  - @alran/ui-utils@0.0.25
+  - @alran/vue@0.0.29
 
 ## 3.3.0
 
@@ -9767,25 +9767,25 @@
 ### Patch Changes
 
 - Updated dependencies [5be25124]
-  - @ai-sdk/ui-utils@0.0.24
-  - @ai-sdk/react@0.0.36
-  - @ai-sdk/solid@0.0.27
-  - @ai-sdk/svelte@0.0.29
-  - @ai-sdk/vue@0.0.28
+  - @alran/ui-utils@0.0.24
+  - @alran/react@0.0.36
+  - @alran/solid@0.0.27
+  - @alran/svelte@0.0.29
+  - @alran/vue@0.0.28
 
 ## 3.2.44
 
 ### Patch Changes
 
 - Updated dependencies [a147d040]
-  - @ai-sdk/react@0.0.35
+  - @alran/react@0.0.35
 
 ## 3.2.43
 
 ### Patch Changes
 
 - Updated dependencies [b68fae4f]
-  - @ai-sdk/react@0.0.34
+  - @alran/react@0.0.34
 
 ## 3.2.42
 
@@ -9793,11 +9793,11 @@
 
 - f63c99e7: feat (ai/core): record OpenTelemetry gen_ai attributes
 - Updated dependencies [fea7b604]
-  - @ai-sdk/ui-utils@0.0.23
-  - @ai-sdk/react@0.0.33
-  - @ai-sdk/solid@0.0.26
-  - @ai-sdk/svelte@0.0.28
-  - @ai-sdk/vue@0.0.27
+  - @alran/ui-utils@0.0.23
+  - @alran/react@0.0.33
+  - @alran/solid@0.0.26
+  - @alran/svelte@0.0.28
+  - @alran/vue@0.0.27
 
 ## 3.2.41
 
@@ -9805,11 +9805,11 @@
 
 - a12044c7: feat (ai/core): add recordInputs / recordOutputs setting to telemetry options
 - Updated dependencies [1d93d716]
-  - @ai-sdk/ui-utils@0.0.22
-  - @ai-sdk/react@0.0.32
-  - @ai-sdk/solid@0.0.25
-  - @ai-sdk/svelte@0.0.27
-  - @ai-sdk/vue@0.0.26
+  - @alran/ui-utils@0.0.22
+  - @alran/react@0.0.32
+  - @alran/solid@0.0.25
+  - @alran/svelte@0.0.27
+  - @alran/vue@0.0.26
 
 ## 3.2.40
 
@@ -9823,7 +9823,7 @@
 
 - b694f2f9: feat (ai/svelte): add tool calling support to useChat
 - Updated dependencies [b694f2f9]
-  - @ai-sdk/svelte@0.0.26
+  - @alran/svelte@0.0.26
 
 ## 3.2.38
 
@@ -9834,11 +9834,11 @@
 - e4a1719f: chore (ai/ui): rename streamMode to streamProtocol
 - 10158bf2: fix (ai/core): generateObject.doGenerate sets object telemetry attribute
 - Updated dependencies
-  - @ai-sdk/ui-utils@0.0.21
-  - @ai-sdk/svelte@0.0.25
-  - @ai-sdk/react@0.0.31
-  - @ai-sdk/solid@0.0.24
-  - @ai-sdk/vue@0.0.25
+  - @alran/ui-utils@0.0.21
+  - @alran/svelte@0.0.25
+  - @alran/react@0.0.31
+  - @alran/solid@0.0.24
+  - @alran/vue@0.0.25
 
 ## 3.2.37
 
@@ -9846,9 +9846,9 @@
 
 - b2bee4c5: fix (ai/ui): send data, body, headers in useChat().reload
 - Updated dependencies [b2bee4c5]
-  - @ai-sdk/svelte@0.0.24
-  - @ai-sdk/react@0.0.30
-  - @ai-sdk/solid@0.0.23
+  - @alran/svelte@0.0.24
+  - @alran/react@0.0.30
+  - @alran/solid@0.0.23
 
 ## 3.2.36
 
@@ -9858,13 +9858,13 @@
 - cfa360a8: feat (ai/core): add telemetry support to embedMany function.
 - 49808ca5: feat (ai/core): add telemetry to streamObject
 - Updated dependencies [a8d1c9e9]
-  - @ai-sdk/provider-utils@1.0.5
-  - @ai-sdk/provider@0.0.14
-  - @ai-sdk/react@0.0.29
-  - @ai-sdk/svelte@0.0.23
-  - @ai-sdk/ui-utils@0.0.20
-  - @ai-sdk/vue@0.0.24
-  - @ai-sdk/solid@0.0.22
+  - @alran/provider-utils@1.0.5
+  - @alran/provider@0.0.14
+  - @alran/react@0.0.29
+  - @alran/svelte@0.0.23
+  - @alran/ui-utils@0.0.20
+  - @alran/vue@0.0.24
+  - @alran/solid@0.0.22
 
 ## 3.2.35
 
@@ -9874,12 +9874,12 @@
 - 4f88248f: feat (core): support json schema
 - 0d545231: chore (ai/svelte): change sswr into optional peer dependency
 - Updated dependencies [4f88248f]
-  - @ai-sdk/provider-utils@1.0.4
-  - @ai-sdk/react@0.0.28
-  - @ai-sdk/svelte@0.0.22
-  - @ai-sdk/ui-utils@0.0.19
-  - @ai-sdk/vue@0.0.23
-  - @ai-sdk/solid@0.0.21
+  - @alran/provider-utils@1.0.4
+  - @alran/react@0.0.28
+  - @alran/svelte@0.0.22
+  - @alran/ui-utils@0.0.19
+  - @alran/vue@0.0.23
+  - @alran/solid@0.0.21
 
 ## 3.2.34
 
@@ -9891,13 +9891,13 @@
 - 13b27ec6: chore (ai/core): remove grammar mode
 - 644f6582: feat (ai/core): add telemetry to generateObject
 - Updated dependencies
-  - @ai-sdk/provider@0.0.13
-  - @ai-sdk/provider-utils@1.0.3
-  - @ai-sdk/react@0.0.27
-  - @ai-sdk/svelte@0.0.21
-  - @ai-sdk/ui-utils@0.0.18
-  - @ai-sdk/solid@0.0.20
-  - @ai-sdk/vue@0.0.22
+  - @alran/provider@0.0.13
+  - @alran/provider-utils@1.0.3
+  - @alran/react@0.0.27
+  - @alran/svelte@0.0.21
+  - @alran/ui-utils@0.0.18
+  - @alran/solid@0.0.20
+  - @alran/vue@0.0.22
 
 ## 3.2.33
 
@@ -9906,22 +9906,22 @@
 - 4b2c09d9: feat (ai/ui): add mutator function support to useChat / setMessages
 - 281e7662: chore: add description to ai package
 - Updated dependencies
-  - @ai-sdk/ui-utils@0.0.17
-  - @ai-sdk/svelte@0.0.20
-  - @ai-sdk/react@0.0.26
-  - @ai-sdk/solid@0.0.19
-  - @ai-sdk/vue@0.0.21
+  - @alran/ui-utils@0.0.17
+  - @alran/svelte@0.0.20
+  - @alran/react@0.0.26
+  - @alran/solid@0.0.19
+  - @alran/vue@0.0.21
 
 ## 3.2.32
 
 ### Patch Changes
 
 - Updated dependencies [5b7b3bbe]
-  - @ai-sdk/ui-utils@0.0.16
-  - @ai-sdk/react@0.0.25
-  - @ai-sdk/solid@0.0.18
-  - @ai-sdk/svelte@0.0.19
-  - @ai-sdk/vue@0.0.20
+  - @alran/ui-utils@0.0.16
+  - @alran/react@0.0.25
+  - @alran/solid@0.0.18
+  - @alran/svelte@0.0.19
+  - @alran/vue@0.0.20
 
 ## 3.2.31
 
@@ -9934,8 +9934,8 @@
 ### Patch Changes
 
 - Updated dependencies [19c3d50f]
-  - @ai-sdk/react@0.0.24
-  - @ai-sdk/vue@0.0.19
+  - @alran/react@0.0.24
+  - @alran/vue@0.0.19
 
 ## 3.2.29
 
@@ -9952,11 +9952,11 @@
 - f0bc1e79: feat (ai/ui): add system message support to convertToCoreMessages
 - 1f67fe49: feat (ai/ui): stream tool calls with streamText and useChat
 - Updated dependencies [1f67fe49]
-  - @ai-sdk/ui-utils@0.0.15
-  - @ai-sdk/react@0.0.23
-  - @ai-sdk/solid@0.0.17
-  - @ai-sdk/svelte@0.0.18
-  - @ai-sdk/vue@0.0.18
+  - @alran/ui-utils@0.0.15
+  - @alran/react@0.0.23
+  - @alran/solid@0.0.17
+  - @alran/svelte@0.0.18
+  - @alran/vue@0.0.18
 
 ## 3.2.27
 
@@ -9976,11 +9976,11 @@
 
 - 99ddbb74: feat (ai/react): add experimental support for managing attachments to useChat
 - Updated dependencies [99ddbb74]
-  - @ai-sdk/ui-utils@0.0.14
-  - @ai-sdk/react@0.0.22
-  - @ai-sdk/solid@0.0.16
-  - @ai-sdk/svelte@0.0.17
-  - @ai-sdk/vue@0.0.17
+  - @alran/ui-utils@0.0.14
+  - @alran/react@0.0.22
+  - @alran/solid@0.0.16
+  - @alran/svelte@0.0.17
+  - @alran/vue@0.0.17
 
 ## 3.2.24
 
@@ -9994,11 +9994,11 @@
 
 - a6cb2c8b: feat (ai/ui): add keepLastMessageOnError option to useChat
 - Updated dependencies [a6cb2c8b]
-  - @ai-sdk/ui-utils@0.0.13
-  - @ai-sdk/svelte@0.0.16
-  - @ai-sdk/react@0.0.21
-  - @ai-sdk/solid@0.0.15
-  - @ai-sdk/vue@0.0.16
+  - @alran/ui-utils@0.0.13
+  - @alran/svelte@0.0.16
+  - @alran/react@0.0.21
+  - @alran/solid@0.0.15
+  - @alran/vue@0.0.16
 
 ## 3.2.22
 
@@ -10007,7 +10007,7 @@
 - 53fccf1c: fix (ai/core): report error on controller
 - dd0d854e: feat (ai/vue): add useAssistant
 - Updated dependencies [dd0d854e]
-  - @ai-sdk/vue@0.0.15
+  - @alran/vue@0.0.15
 
 ## 3.2.21
 
@@ -10015,11 +10015,11 @@
 
 - 56bbc2a7: feat (ai/ui): set body and headers directly on options for handleSubmit and append
 - Updated dependencies [56bbc2a7]
-  - @ai-sdk/ui-utils@0.0.12
-  - @ai-sdk/svelte@0.0.15
-  - @ai-sdk/react@0.0.20
-  - @ai-sdk/solid@0.0.14
-  - @ai-sdk/vue@0.0.14
+  - @alran/ui-utils@0.0.12
+  - @alran/svelte@0.0.15
+  - @alran/react@0.0.20
+  - @alran/solid@0.0.14
+  - @alran/vue@0.0.14
 
 ## 3.2.20
 
@@ -10034,20 +10034,20 @@
 - b7290943: chore (ai/core): rename TokenUsage type to CompletionTokenUsage
 - b7290943: feat (ai/core): add token usage to embed and embedMany
 - Updated dependencies [b7290943]
-  - @ai-sdk/provider@0.0.12
-  - @ai-sdk/provider-utils@1.0.2
-  - @ai-sdk/react@0.0.19
-  - @ai-sdk/svelte@0.0.14
-  - @ai-sdk/ui-utils@0.0.11
-  - @ai-sdk/solid@0.0.13
-  - @ai-sdk/vue@0.0.13
+  - @alran/provider@0.0.12
+  - @alran/provider-utils@1.0.2
+  - @alran/react@0.0.19
+  - @alran/svelte@0.0.14
+  - @alran/ui-utils@0.0.11
+  - @alran/solid@0.0.13
+  - @alran/vue@0.0.13
 
 ## 3.2.18
 
 ### Patch Changes
 
 - Updated dependencies [70d18003]
-  - @ai-sdk/react@0.0.18
+  - @alran/react@0.0.18
 
 ## 3.2.17
 
@@ -10057,19 +10057,19 @@
 - abb22602: feat (ai): verify that system messages have string content
 - 5c1f0bd3: fix unclosed streamable value console message
 - Updated dependencies
-  - @ai-sdk/react@0.0.17
-  - @ai-sdk/svelte@0.0.13
-  - @ai-sdk/solid@0.0.12
-  - @ai-sdk/vue@0.0.12
-  - @ai-sdk/provider-utils@1.0.1
-  - @ai-sdk/ui-utils@0.0.10
+  - @alran/react@0.0.17
+  - @alran/svelte@0.0.13
+  - @alran/solid@0.0.12
+  - @alran/vue@0.0.12
+  - @alran/provider-utils@1.0.1
+  - @alran/ui-utils@0.0.10
 
 ## 3.2.16
 
 ### Patch Changes
 
 - Updated dependencies [3f756a6b]
-  - @ai-sdk/react@0.0.16
+  - @alran/react@0.0.16
 
 ## 3.2.15
 
@@ -10077,18 +10077,18 @@
 
 - 6c99581e: fix (ai/react): stop() on useObject does not throw error and clears isLoading
 - Updated dependencies [6c99581e]
-  - @ai-sdk/react@0.0.15
+  - @alran/react@0.0.15
 
 ## 3.2.14
 
 ### Patch Changes
 
 - Updated dependencies
-  - @ai-sdk/react@0.0.14
-  - @ai-sdk/ui-utils@0.0.9
-  - @ai-sdk/solid@0.0.11
-  - @ai-sdk/svelte@0.0.12
-  - @ai-sdk/vue@0.0.11
+  - @alran/react@0.0.14
+  - @alran/ui-utils@0.0.9
+  - @alran/solid@0.0.11
+  - @alran/svelte@0.0.12
+  - @alran/vue@0.0.11
 
 ## 3.2.13
 
@@ -10096,11 +10096,11 @@
 
 - d3100b9c: feat (ai/ui): support custom fetch function in useChat, useCompletion, useAssistant, useObject
 - Updated dependencies [d3100b9c]
-  - @ai-sdk/ui-utils@0.0.8
-  - @ai-sdk/svelte@0.0.11
-  - @ai-sdk/react@0.0.13
-  - @ai-sdk/solid@0.0.10
-  - @ai-sdk/vue@0.0.10
+  - @alran/ui-utils@0.0.8
+  - @alran/svelte@0.0.11
+  - @alran/react@0.0.13
+  - @alran/solid@0.0.10
+  - @alran/vue@0.0.10
 
 ## 3.2.12
 
@@ -10108,13 +10108,13 @@
 
 - 5edc6110: feat (ai/core): add custom request header support
 - Updated dependencies
-  - @ai-sdk/provider@0.0.11
-  - @ai-sdk/provider-utils@1.0.0
-  - @ai-sdk/react@0.0.12
-  - @ai-sdk/svelte@0.0.10
-  - @ai-sdk/ui-utils@0.0.7
-  - @ai-sdk/solid@0.0.9
-  - @ai-sdk/vue@0.0.9
+  - @alran/provider@0.0.11
+  - @alran/provider-utils@1.0.0
+  - @alran/react@0.0.12
+  - @alran/svelte@0.0.10
+  - @alran/ui-utils@0.0.7
+  - @alran/solid@0.0.9
+  - @alran/vue@0.0.9
 
 ## 3.2.11
 
@@ -10123,16 +10123,16 @@
 - c908f741: chore (ui/solid): update solidjs useChat and useCompletion to feature parity with React
 - 827ef450: feat (ai/ui): improve error handling in useAssistant
 - Updated dependencies
-  - @ai-sdk/solid@0.0.8
-  - @ai-sdk/svelte@0.0.9
-  - @ai-sdk/react@0.0.11
+  - @alran/solid@0.0.8
+  - @alran/svelte@0.0.9
+  - @alran/react@0.0.11
 
 ## 3.2.10
 
 ### Patch Changes
 
 - Updated dependencies
-  - @ai-sdk/react@0.0.10
+  - @alran/react@0.0.10
 
 ## 3.2.9
 
@@ -10140,9 +10140,9 @@
 
 - 82d9c8de: feat (ai/ui): make event in useAssistant submitMessage optional
 - Updated dependencies
-  - @ai-sdk/svelte@0.0.8
-  - @ai-sdk/react@0.0.9
-  - @ai-sdk/vue@0.0.8
+  - @alran/svelte@0.0.8
+  - @alran/react@0.0.9
+  - @alran/vue@0.0.8
 
 ## 3.2.8
 
@@ -10150,11 +10150,11 @@
 
 - 54bf4083: feat (ai/react): control request body in useChat
 - Updated dependencies [54bf4083]
-  - @ai-sdk/ui-utils@0.0.6
-  - @ai-sdk/react@0.0.8
-  - @ai-sdk/solid@0.0.7
-  - @ai-sdk/svelte@0.0.7
-  - @ai-sdk/vue@0.0.7
+  - @alran/ui-utils@0.0.6
+  - @alran/react@0.0.8
+  - @alran/solid@0.0.7
+  - @alran/svelte@0.0.7
+  - @alran/vue@0.0.7
 
 ## 3.2.7
 
@@ -10162,10 +10162,10 @@
 
 - d42b8907: feat (ui): make event in handleSubmit optional
 - Updated dependencies [d42b8907]
-  - @ai-sdk/svelte@0.0.6
-  - @ai-sdk/react@0.0.7
-  - @ai-sdk/solid@0.0.6
-  - @ai-sdk/vue@0.0.6
+  - @alran/svelte@0.0.6
+  - @alran/react@0.0.7
+  - @alran/solid@0.0.6
+  - @alran/vue@0.0.6
 
 ## 3.2.6
 
@@ -10184,7 +10184,7 @@
 ### Patch Changes
 
 - Updated dependencies [3cb103bc]
-  - @ai-sdk/react@0.0.6
+  - @alran/react@0.0.6
 
 ## 3.2.3
 
@@ -10192,12 +10192,12 @@
 
 - 89b7552b: chore (ai): remove deprecation from ai/react imports, add experimental_useObject
 - Updated dependencies [02f6a088]
-  - @ai-sdk/provider-utils@0.0.16
-  - @ai-sdk/react@0.0.5
-  - @ai-sdk/svelte@0.0.5
-  - @ai-sdk/ui-utils@0.0.5
-  - @ai-sdk/solid@0.0.5
-  - @ai-sdk/vue@0.0.5
+  - @alran/provider-utils@0.0.16
+  - @alran/react@0.0.5
+  - @alran/svelte@0.0.5
+  - @alran/ui-utils@0.0.5
+  - @alran/solid@0.0.5
+  - @alran/vue@0.0.5
 
 ## 3.2.2
 
@@ -10212,11 +10212,11 @@
 - 008725ec: feat (ai): add textStream, toTextStreamResponse(), and pipeTextStreamToResponse() to streamObject
 - 520fb2d5: feat (rsc): add streamUI onFinish callback
 - Updated dependencies
-  - @ai-sdk/react@0.0.4
-  - @ai-sdk/ui-utils@0.0.4
-  - @ai-sdk/solid@0.0.4
-  - @ai-sdk/svelte@0.0.4
-  - @ai-sdk/vue@0.0.4
+  - @alran/react@0.0.4
+  - @alran/ui-utils@0.0.4
+  - @alran/solid@0.0.4
+  - @alran/svelte@0.0.4
+  - @alran/vue@0.0.4
 
 ## 3.2.0
 
@@ -10232,14 +10232,14 @@
 
 ### Patch Changes
 
-- 85712895: chore (@ai-sdk/provider-utils): move test helper to provider utils
+- 85712895: chore (@alran/provider-utils): move test helper to provider utils
 - Updated dependencies
-  - @ai-sdk/provider-utils@0.0.15
-  - @ai-sdk/react@0.0.3
-  - @ai-sdk/svelte@0.0.3
-  - @ai-sdk/ui-utils@0.0.3
-  - @ai-sdk/solid@0.0.3
-  - @ai-sdk/vue@0.0.3
+  - @alran/provider-utils@0.0.15
+  - @alran/react@0.0.3
+  - @alran/svelte@0.0.3
+  - @alran/ui-utils@0.0.3
+  - @alran/solid@0.0.3
+  - @alran/vue@0.0.3
 
 ## 3.1.36
 
@@ -10248,12 +10248,12 @@
 - 4728c37f: feat (core): add text embedding model support to provider registry
 - 8c49166e: chore (core): rename experimental_createModelRegistry to experimental_createProviderRegistry
 - Updated dependencies [7910ae84]
-  - @ai-sdk/provider-utils@0.0.14
-  - @ai-sdk/react@0.0.2
-  - @ai-sdk/svelte@0.0.2
-  - @ai-sdk/ui-utils@0.0.2
-  - @ai-sdk/solid@0.0.2
-  - @ai-sdk/vue@0.0.2
+  - @alran/provider-utils@0.0.14
+  - @alran/react@0.0.2
+  - @alran/svelte@0.0.2
+  - @alran/ui-utils@0.0.2
+  - @alran/solid@0.0.2
+  - @alran/vue@0.0.2
 
 ## 3.1.35
 
@@ -10288,11 +10288,11 @@
 - 85f209a4: chore: extracted ui library support into separate modules
 - 85f209a4: removed (streams): experimental_StreamingReactResponse was removed. Please use AI SDK RSC instead.
 - Updated dependencies [85f209a4]
-  - @ai-sdk/ui-utils@0.0.1
-  - @ai-sdk/svelte@0.0.1
-  - @ai-sdk/react@0.0.1
-  - @ai-sdk/solid@0.0.1
-  - @ai-sdk/vue@0.0.1
+  - @alran/ui-utils@0.0.1
+  - @alran/svelte@0.0.1
+  - @alran/react@0.0.1
+  - @alran/solid@0.0.1
+  - @alran/vue@0.0.1
 
 ## 3.1.30
 
@@ -10312,8 +10312,8 @@
 
 - 102ca22f: feat (core): add object promise to streamObject result
 - Updated dependencies [102ca22f]
-  - @ai-sdk/provider@0.0.10
-  - @ai-sdk/provider-utils@0.0.13
+  - @alran/provider@0.0.10
+  - @alran/provider-utils@0.0.13
 
 ## 3.1.27
 
@@ -10321,8 +10321,8 @@
 
 - c9198d4d: feat (ui): send annotation and data fields in useChat when sendExtraMessageFields is true
 - Updated dependencies
-  - @ai-sdk/provider@0.0.9
-  - @ai-sdk/provider-utils@0.0.12
+  - @alran/provider@0.0.9
+  - @alran/provider-utils@0.0.12
 
 ## 3.1.26
 
@@ -10396,8 +10396,8 @@
 
 - f39c0dd2: feat (core, rsc): add toolChoice setting
 - Updated dependencies [f39c0dd2]
-  - @ai-sdk/provider@0.0.8
-  - @ai-sdk/provider-utils@0.0.11
+  - @alran/provider@0.0.8
+  - @alran/provider-utils@0.0.11
 
 ## 3.1.15
 
@@ -10406,8 +10406,8 @@
 - 8e780288: feat (ai/core): add onFinish callback to streamText
 - 8e780288: feat (ai/core): add text, toolCalls, and toolResults promises to StreamTextResult (matching the generateText result API with async methods)
 - Updated dependencies [8e780288]
-  - @ai-sdk/provider@0.0.7
-  - @ai-sdk/provider-utils@0.0.10
+  - @alran/provider@0.0.7
+  - @alran/provider-utils@0.0.10
 
 ## 3.1.14
 
@@ -10421,8 +10421,8 @@
 
 - 60117c9: dependencies (ai/ui): add React 18.3 and 19 support (peer dependency)
 - Updated dependencies
-  - @ai-sdk/provider@0.0.6
-  - @ai-sdk/provider-utils@0.0.9
+  - @alran/provider@0.0.6
+  - @alran/provider-utils@0.0.9
 
 ## 3.1.12
 
@@ -10454,8 +10454,8 @@
 
 - 0f6bc4e: feat (ai/core): add embed function
 - Updated dependencies [0f6bc4e]
-  - @ai-sdk/provider@0.0.5
-  - @ai-sdk/provider-utils@0.0.8
+  - @alran/provider@0.0.5
+  - @alran/provider-utils@0.0.8
 
 ## 3.1.7
 
@@ -10471,8 +10471,8 @@
 - 8439884: ai/rsc: make RSC streamable utils chainable
 - 325ca55: feat (ai/core): improve image content part error message
 - Updated dependencies [325ca55]
-  - @ai-sdk/provider@0.0.4
-  - @ai-sdk/provider-utils@0.0.7
+  - @alran/provider@0.0.4
+  - @alran/provider-utils@0.0.7
 
 ## 3.1.5
 
@@ -10494,7 +10494,7 @@
 - 970a099: fix (ai/core): streamObject fixes partial json with empty objects correctly
 - 1ac2390: feat (ai/core): add usage and finishReason to streamText result.
 - Updated dependencies [276f22b]
-  - @ai-sdk/provider-utils@0.0.6
+  - @alran/provider-utils@0.0.6
 
 ## 3.1.2
 
@@ -10521,8 +10521,8 @@
 - 41d5736: ai/core: re-expose language model types.
 - b4c68ec: ai/rsc: ReadableStream as provider for createStreamableValue; add .append() method
 - Updated dependencies [41d5736]
-  - @ai-sdk/provider@0.0.3
-  - @ai-sdk/provider-utils@0.0.5
+  - @alran/provider@0.0.3
+  - @alran/provider-utils@0.0.5
 
 ## 3.0.34
 
@@ -10536,7 +10536,7 @@
 
 - 56ef84a: ai/core: fix abort handling in transformation stream
 - Updated dependencies [56ef84a]
-  - @ai-sdk/provider-utils@0.0.4
+  - @alran/provider-utils@0.0.4
 
 ## 3.0.32
 
@@ -10569,8 +10569,8 @@
 - d6431ae: ai/core: add logprobs support (thanks @SamStenner for the contribution)
 - 25f3350: ai/core: add support for getting raw response headers.
 - Updated dependencies
-  - @ai-sdk/provider@0.0.2
-  - @ai-sdk/provider-utils@0.0.3
+  - @alran/provider@0.0.2
+  - @alran/provider-utils@0.0.3
 
 ## 3.0.27
 
@@ -10578,8 +10578,8 @@
 
 - eb150a6: ai/core: remove scaling of setting values (breaking change). If you were using the temperature, frequency penalty, or presence penalty settings, you need to update the providers and adjust the setting values.
 - Updated dependencies [eb150a6]
-  - @ai-sdk/provider-utils@0.0.2
-  - @ai-sdk/provider@0.0.1
+  - @alran/provider-utils@0.0.2
+  - @alran/provider@0.0.1
 
 ## 3.0.26
 
@@ -10606,20 +10606,20 @@
 
 - 66b5892: Add streamMode parameter to useChat and useCompletion.
 - Updated dependencies [7b8791d]
-  - @ai-sdk/provider-utils@0.0.1
+  - @alran/provider-utils@0.0.1
 
 ## 3.0.22
 
 ### Patch Changes
 
-- d544886: Breaking change: extract experimental AI core provider packages. They can now be imported with e.g. import { openai } from '@ai-sdk/openai' after adding them to a project.
+- d544886: Breaking change: extract experimental AI core provider packages. They can now be imported with e.g. import { openai } from '@alran/openai' after adding them to a project.
 - ea6b0e1: Expose formatStreamPart, parseStreamPart, and readDataStream helpers.
 
 ## 3.0.21
 
 ### Patch Changes
 
-- 87d3db5: Extracted @ai-sdk/provider package
+- 87d3db5: Extracted @alran/provider package
 - 8c40f8c: ai/core: Fix openai provider streamObject for gpt-4-turbo
 - 5cd29bd: ai/core: add toTextStreamResponse() method to streamText result
 

@@ -1,18 +1,18 @@
 import { createBedrockMantle } from './bedrock-mantle-provider';
-import { NoSuchModelError } from '@ai-sdk/provider';
+import { NoSuchModelError } from '@alran/provider';
 import {
   OpenAIChatLanguageModel,
   OpenAIResponsesLanguageModel,
-} from '@ai-sdk/openai/internal';
-import type * as ProviderUtilsModule from '@ai-sdk/provider-utils';
-import { resolve } from '@ai-sdk/provider-utils';
+} from '@alran/openai/internal';
+import type * as ProviderUtilsModule from '@alran/provider-utils';
+import { resolve } from '@alran/provider-utils';
 import {
   createApiKeyFetchFunction,
   createSigV4FetchFunction,
 } from '../amazon-bedrock-sigv4-fetch';
 import { vi, describe, beforeEach, it, expect } from 'vitest';
 
-vi.mock('@ai-sdk/provider-utils', async importOriginal => {
+vi.mock('@alran/provider-utils', async importOriginal => {
   const actual = await importOriginal<typeof ProviderUtilsModule>();
   return {
     ...actual,
@@ -37,8 +37,8 @@ vi.mock('@ai-sdk/provider-utils', async importOriginal => {
   };
 });
 
-vi.mock('@ai-sdk/openai/internal', async () => {
-  const originalModule = await vi.importActual('@ai-sdk/openai/internal');
+vi.mock('@alran/openai/internal', async () => {
+  const originalModule = await vi.importActual('@alran/openai/internal');
   return {
     ...originalModule,
     OpenAIChatLanguageModel: vi.fn(),

@@ -7,7 +7,7 @@ description: Identify decision questions that a model declined to answer.
 
 This experimental error identifies questions that a decision model declined to
 answer, such as a question the provider's safety policy refuses. It is exported
-from `ai` and `@ai-sdk/provider` as `Experimental_DecisionRefusalError`.
+from `ai` and `@alran/provider` as `Experimental_DecisionRefusalError`.
 
 Decision models report a refusal as an answer with `type: 'refusal'`.
 `experimental_decide` throws this error when any answer is a refusal, after the
@@ -25,7 +25,7 @@ provider call and without retrying it.
 Use the marker-based `isInstance` check, which works across package copies:
 
 ```typescript
-import { Experimental_DecisionRefusalError as DecisionRefusalError } from 'ai';
+import { Experimental_DecisionRefusalError as DecisionRefusalError } from '@alran/sdk';
 
 if (DecisionRefusalError.isInstance(error)) {
   console.log(error.questionIds, error.modelId);

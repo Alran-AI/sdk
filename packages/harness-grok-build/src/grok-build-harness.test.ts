@@ -1,6 +1,6 @@
 import { posix } from 'node:path';
-import type { ACPHarnessSettings } from '@ai-sdk/harness-acp';
-import type { Experimental_SandboxSession } from '@ai-sdk/provider-utils';
+import type { ACPHarnessSettings } from '@alran/harness-acp';
+import type { Experimental_SandboxSession } from '@alran/provider-utils';
 import { parse } from '@iarna/toml';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { createGrokBuild } from './grok-build-harness';
@@ -10,7 +10,7 @@ const mocks = vi.hoisted(() => ({
   createACP: vi.fn(),
 }));
 
-vi.mock('@ai-sdk/harness-acp', () => ({
+vi.mock('@alran/harness-acp', () => ({
   createACP: mocks.createACP,
 }));
 

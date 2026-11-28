@@ -1,16 +1,16 @@
-import { createJustBashNetworkSandboxSession } from '@ai-sdk/sandbox-just-bash';
+import { createJustBashNetworkSandboxSession } from '@alran/sandbox-just-bash';
 import { execFileSync } from 'node:child_process';
 import {
   createVercelSandboxSessionFromNativeSandbox,
   type VercelNativeSandboxSession,
-} from '@ai-sdk/sandbox-vercel';
+} from '@alran/sandbox-vercel';
 import {
   generateText,
   InvalidArgumentError,
   isStepCount,
   type Experimental_SandboxSession as SandboxSession,
-} from 'ai';
-import { MockLanguageModelV4 } from 'ai/test';
+} from '@alran/sdk';
+import { MockLanguageModelV4 } from '@alran/sdk/test';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { createBashTool } from './bash-tool';
 

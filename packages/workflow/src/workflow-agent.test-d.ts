@@ -9,7 +9,7 @@ import {
   type ModelMessage,
   type ToolSet,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 import type { ModelCallStreamPart } from './do-stream-step.js';
 import type {
   WorkflowAgentTimeoutConfiguration,

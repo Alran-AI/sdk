@@ -6,14 +6,14 @@ provides web-grounded decisions with typed answers, probabilities, and citations
 ## Setup
 
 ```sh
-npm i ai @ai-sdk/parallel
+npm i ai @alran/parallel
 ```
 
 ## Usage
 
 ```ts
-import { parallel } from '@ai-sdk/parallel';
-import { experimental_decide as decide } from 'ai';
+import { parallel } from '@alran/parallel';
+import { experimental_decide as decide } from '@alran/sdk';
 
 const result = await decide({
   model: parallel.decisionModel('fast'),

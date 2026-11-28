@@ -1,5 +1,5 @@
-import { xai, type XaiLanguageModelResponsesOptions } from '@ai-sdk/xai';
-import { generateText } from 'ai';
+import { xai, type XaiLanguageModelResponsesOptions } from '@alran/xai';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

@@ -1,6 +1,6 @@
-import { openai } from '@ai-sdk/openai';
-import { generateText, NoSuchToolError, Output, tool } from 'ai';
-import { MockLanguageModelV3 } from 'ai/test';
+import { openai } from '@alran/openai';
+import { generateText, NoSuchToolError, Output, tool } from '@alran/sdk';
+import { MockLanguageModelV3 } from '@alran/sdk/test';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

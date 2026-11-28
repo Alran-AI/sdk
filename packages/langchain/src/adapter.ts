@@ -8,7 +8,7 @@ import {
   type UIMessage,
   type UIMessageChunk,
   type ModelMessage,
-} from 'ai';
+} from '@alran/sdk';
 import {
   convertToolResultPart,
   convertAssistantContent,
@@ -57,7 +57,7 @@ export interface ToUIMessageStreamOptions<
  *
  * @example
  * ```ts
- * import { toBaseMessages } from '@ai-sdk/langchain';
+ * import { toBaseMessages } from '@alran/langchain';
  *
  * const langchainMessages = await toBaseMessages(uiMessages);
  *

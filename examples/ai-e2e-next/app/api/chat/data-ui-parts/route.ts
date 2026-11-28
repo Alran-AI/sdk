@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { delay } from '@ai-sdk/provider-utils';
+import { openai } from '@alran/openai';
+import { delay } from '@alran/provider-utils';
 import {
   convertToModelMessages,
   createUIMessageStream,
@@ -7,7 +7,7 @@ import {
   isStepCount,
   streamText,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 import { z } from 'zod';
 
 export async function POST(req: Request) {

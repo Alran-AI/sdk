@@ -10,8 +10,8 @@ import {
   openaiImageModelGenerationOptionsShape,
   openaiSpeechModelOptionsShape,
   openAITranscriptionModelOptionsShape,
-} from '@ai-sdk/openai/internal';
-import { DeepSeekChatLanguageModel } from '@ai-sdk/deepseek/internal';
+} from '@alran/openai/internal';
+import { DeepSeekChatLanguageModel } from '@alran/deepseek/internal';
 import {
   InvalidArgumentError,
   UnsupportedFunctionalityError,
@@ -23,7 +23,7 @@ import {
   type SharedV4Warning,
   type SpeechModelV4,
   type TranscriptionModelV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   isValidHostnamePart,
   loadApiKey,
@@ -39,7 +39,7 @@ import {
   type FetchFunction,
   type Resolvable,
   type WebSocketConstructor,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   azureImageModelOptions,
   isMAIImageModel,

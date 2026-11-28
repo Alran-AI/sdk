@@ -1,5 +1,5 @@
 {
-  "name": "@ai-sdk/amazon-bedrock",
+  "name": "@alran/amazon-bedrock",
   "version": "5.0.150",
   "type": "module",
   "license": "Apache-2.0",
@@ -54,16 +54,16 @@
     }
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "workspace:*",
-    "@ai-sdk/openai": "workspace:*",
-    "@ai-sdk/provider": "workspace:*",
-    "@ai-sdk/provider-utils": "workspace:*",
+    "@alran/anthropic": "workspace:*",
+    "@alran/openai": "workspace:*",
+    "@alran/provider": "workspace:*",
+    "@alran/provider-utils": "workspace:*",
     "@smithy/eventstream-codec": "^4.3.3",
     "@smithy/util-utf8": "^4.3.3",
     "aws4fetch": "^1.0.20"
   },
   "devDependencies": {
-    "@ai-sdk/test-server": "workspace:*",
+    "@alran/test-server": "workspace:*",
     "@types/node": "22.19.19",
     "@vercel/ai-tsconfig": "workspace:*",
     "@vercel/ai-tsdown-config": "workspace:*",
@@ -81,14 +81,14 @@
     "access": "public",
     "provenance": true
   },
-  "homepage": "https://ai-sdk.dev/docs",
+  "homepage": "https://github.com/Alran-AI/sdk#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/vercel/ai",
+    "url": "https://github.com/Alran-AI/sdk.git",
     "directory": "packages/amazon-bedrock"
   },
   "bugs": {
-    "url": "https://github.com/vercel/ai/issues"
+    "url": "https://github.com/Alran-AI/sdk/issues"
   },
   "keywords": [
     "ai"

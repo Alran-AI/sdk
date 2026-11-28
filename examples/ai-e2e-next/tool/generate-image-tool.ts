@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { tool, generateImage, type UIToolInvocation } from 'ai';
+import { openai } from '@alran/openai';
+import { tool, generateImage, type UIToolInvocation } from '@alran/sdk';
 import { z } from 'zod';
 
 export const generateImageTool = tool({

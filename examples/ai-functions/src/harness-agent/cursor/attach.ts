@@ -9,12 +9,12 @@
 import {
   HarnessAgent,
   type HarnessAgentResumeSessionState,
-} from '@ai-sdk/harness/agent';
+} from '@alran/harness/agent';
 import { createCursor } from './_create';
 import {
   createVercelNetworkSandboxSession,
   resumeVercelNetworkSandboxSession,
-} from '@ai-sdk/sandbox-vercel';
+} from '@alran/sandbox-vercel';
 import { printFullStream } from '../../lib/print-full-stream';
 import { run } from '../../lib/run';
 

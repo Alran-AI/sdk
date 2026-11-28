@@ -1,5 +1,5 @@
-import { typeSafeAi } from '@ai-sdk/typesafe-ai';
-import { experimental_decide } from 'ai';
+import { typeSafeAi } from '@alran/typesafe-ai';
+import { experimental_decide } from '@alran/sdk';
 import { readFileSync } from 'node:fs';
 import { run } from '../../lib/run';
 

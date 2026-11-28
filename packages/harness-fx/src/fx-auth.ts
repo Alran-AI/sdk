@@ -1,8 +1,8 @@
-import type { HarnessV1Authentication } from '@ai-sdk/harness';
+import type { HarnessV1Authentication } from '@alran/harness';
 import {
   getAiGatewayAuthFromEnv,
   isHarnessAuthenticationEnvironment,
-} from '@ai-sdk/harness/utils';
+} from '@alran/harness/utils';
 
 export type FxAuthenticationMode = HarnessV1Authentication;
 

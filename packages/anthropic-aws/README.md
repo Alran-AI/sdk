@@ -8,14 +8,14 @@ AWS-provisioned API key.
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/anthropic-aws
+npm i ai @alran/anthropic-aws
 ```
 
 ## Usage
 
 ```ts
-import { createAnthropicAws } from '@ai-sdk/anthropic-aws';
-import { generateText } from 'ai';
+import { createAnthropicAws } from '@alran/anthropic-aws';
+import { generateText } from '@alran/sdk';
 
 const anthropicAws = createAnthropicAws();
 

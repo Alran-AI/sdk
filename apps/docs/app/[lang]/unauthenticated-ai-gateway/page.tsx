@@ -60,7 +60,7 @@ export default function UnauthenticatedAiGatewayPage() {
           , so you can use a <code>creator/model</code> string without importing
           a provider package.
         </p>
-        {code(`import { generateText } from 'ai';
+        {code(`import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: 'anthropic/claude-sonnet-4.5',
@@ -75,8 +75,8 @@ const { text } = await generateText({
           </Link>
           , OpenAI-compatible providers, and community providers directly.
         </p>
-        <Snippet text="pnpm add @ai-sdk/anthropic" />
-        {code(`import { anthropic } from '@ai-sdk/anthropic';
+        <Snippet text="pnpm add @alran/anthropic" />
+        {code(`import { anthropic } from '@alran/anthropic';
 
 model: anthropic('claude-sonnet-4-5');`)}
 

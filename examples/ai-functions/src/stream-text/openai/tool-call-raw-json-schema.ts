@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { jsonSchema, streamText, tool } from 'ai';
+import { openai } from '@alran/openai';
+import { jsonSchema, streamText, tool } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

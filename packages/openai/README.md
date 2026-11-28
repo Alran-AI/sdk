@@ -8,7 +8,7 @@ contains language model support for the OpenAI chat and completion APIs and embe
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/openai
+npm i ai @alran/openai
 ```
 
 ## Skill for Coding Agents
@@ -22,8 +22,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { openai } from '@ai-sdk/openai';
-import { generateText } from 'ai';
+import { openai } from '@alran/openai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: openai('gpt-6-luna'),

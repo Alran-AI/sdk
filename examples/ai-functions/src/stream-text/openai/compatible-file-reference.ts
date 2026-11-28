@@ -1,6 +1,6 @@
-import { openai } from '@ai-sdk/openai';
-import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
-import { streamText, uploadFile } from 'ai';
+import { openai } from '@alran/openai';
+import { createOpenAICompatible } from '@alran/openai-compatible';
+import { streamText, uploadFile } from '@alran/sdk';
 import { readFile } from 'node:fs/promises';
 import { printFullStream } from '../../lib/print-full-stream';
 import { run } from '../../lib/run';

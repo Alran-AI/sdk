@@ -1,5 +1,5 @@
-import { cohere } from '@ai-sdk/cohere';
-import { generateText } from 'ai';
+import { cohere } from '@alran/cohere';
+import { generateText } from '@alran/sdk';
 import fs from 'node:fs';
 import { run } from '../../lib/run';
 

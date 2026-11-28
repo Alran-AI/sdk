@@ -3,7 +3,7 @@ import {
   experimental_getBatchStatus as getBatchStatus,
   experimental_startBatch as startBatch,
   Output,
-} from 'ai';
+} from '@alran/sdk';
 import { setTimeout } from 'node:timers/promises';
 import { z } from 'zod';
 import { print } from '../../lib/print';

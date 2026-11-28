@@ -1,5 +1,5 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { generateText, tool } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { generateText, tool } from '@alran/sdk';
 import { z } from 'zod';
 import { weatherTool } from '../../tools/weather-tool';
 import { run } from '../../lib/run';

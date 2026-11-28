@@ -7,4 +7,4 @@ export {
   anthropicModelCatalog as anthropicAwsModelCatalog,
   anthropicProviderOptions as anthropicAwsProviderOptions,
   getAnthropicLanguageModelEntry as getAnthropicAwsLanguageModelEntry,
-} from '@ai-sdk/anthropic/internal';
+} from '@alran/anthropic/internal';

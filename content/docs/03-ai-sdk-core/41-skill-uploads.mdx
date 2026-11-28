@@ -18,11 +18,11 @@ This concept is used for other provider-specific asset references too, such as
 uploaded media files.
 
 ```ts
-import { uploadSkill, generateText } from 'ai';
+import { uploadSkill, generateText } from '@alran/sdk';
 import {
   anthropic,
   type AnthropicLanguageModelOptions,
-} from '@ai-sdk/anthropic';
+} from '@alran/anthropic';
 import { readFileSync } from 'fs';
 
 const { providerReference } = await uploadSkill({

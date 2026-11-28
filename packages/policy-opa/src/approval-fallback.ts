@@ -1,4 +1,4 @@
-import type { ToolApprovalStatus } from 'ai';
+import type { ToolApprovalStatus } from '@alran/sdk';
 
 /**
  * A literal approval status that a caller can use as the fallback for tool

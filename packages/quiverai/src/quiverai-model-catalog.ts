@@ -2,7 +2,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { QuiverAILanguageModelOptions } from './quiverai-language-model-options';
 import type { QuiverAIImageModelOptions } from './quiverai-image-model-options';
 

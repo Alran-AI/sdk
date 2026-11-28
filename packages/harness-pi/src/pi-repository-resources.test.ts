@@ -1,4 +1,4 @@
-import { createJustBashNetworkSandboxSession } from '@ai-sdk/sandbox-just-bash';
+import { createJustBashNetworkSandboxSession } from '@alran/sandbox-just-bash';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { loadPiRepositoryResources } from './pi-repository-resources';
 

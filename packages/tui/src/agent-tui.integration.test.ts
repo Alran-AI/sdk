@@ -2,9 +2,9 @@ import { describe, expect, it } from 'vitest';
 import { AgentTUIRunner } from './agent-tui-runner';
 import { MockScreen, MockUserInput } from './test/mock-terminal';
 import { createDeferred } from './util/deferred';
-import type { LanguageModelV4StreamPart } from '@ai-sdk/provider';
-import { MockLanguageModelV4 } from 'ai/test';
-import { simulateReadableStream, ToolLoopAgent, tool } from 'ai';
+import type { LanguageModelV4StreamPart } from '@alran/provider';
+import { MockLanguageModelV4 } from '@alran/sdk/test';
+import { simulateReadableStream, ToolLoopAgent, tool } from '@alran/sdk';
 import { z } from 'zod/v4';
 
 describe('AgentTUIRunner integration', () => {

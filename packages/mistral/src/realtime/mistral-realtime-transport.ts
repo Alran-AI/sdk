@@ -4,8 +4,8 @@ import {
   type Experimental_RealtimeModelV4ServerEvent as ServerEvent,
   type Experimental_RealtimeModelV4Transport as RealtimeTransport,
   type Experimental_RealtimeModelV4TransportOptions as TransportOptions,
-} from '@ai-sdk/provider';
-import { safeParseJSON } from '@ai-sdk/provider-utils';
+} from '@alran/provider';
+import { safeParseJSON } from '@alran/provider-utils';
 import type {
   LocalAudioTrack,
   RemoteParticipant,

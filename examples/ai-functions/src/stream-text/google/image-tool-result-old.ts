@@ -1,5 +1,5 @@
-import { google } from '@ai-sdk/google';
-import { isStepCount, streamText, tool } from 'ai';
+import { google } from '@alran/google';
+import { isStepCount, streamText, tool } from '@alran/sdk';
 import { z } from 'zod';
 import * as fs from 'fs';
 import * as path from 'path';

@@ -1,5 +1,5 @@
-import { azure } from '@ai-sdk/azure';
-import { isStepCount, streamText } from 'ai';
+import { azure } from '@alran/azure';
+import { isStepCount, streamText } from '@alran/sdk';
 import { resolve } from 'node:path';
 import { executeShellCommand } from '../../lib/shell-executor';
 import { run } from '../../lib/run';

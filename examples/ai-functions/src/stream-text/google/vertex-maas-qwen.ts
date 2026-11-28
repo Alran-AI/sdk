@@ -1,6 +1,6 @@
 import { run } from '../../lib/run';
-import { vertexMaas } from '@ai-sdk/google-vertex/maas';
-import { streamText } from 'ai';
+import { vertexMaas } from '@alran/google-vertex/maas';
+import { streamText } from '@alran/sdk';
 
 run(async () => {
   const result = streamText({

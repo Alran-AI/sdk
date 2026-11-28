@@ -7,7 +7,7 @@ import {
   withUserAgentSuffix,
   getRuntimeEnvironmentUserAgent,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { VERSION } from '../../version';
 
 /**

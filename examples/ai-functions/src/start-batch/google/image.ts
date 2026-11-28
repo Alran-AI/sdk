@@ -1,9 +1,9 @@
-import { google } from '@ai-sdk/google';
+import { google } from '@alran/google';
 import {
   experimental_getBatchResults as getBatchResults,
   experimental_getBatchStatus as getBatchStatus,
   experimental_startBatch as startBatch,
-} from 'ai';
+} from '@alran/sdk';
 import { setTimeout } from 'node:timers/promises';
 import { presentImages } from '../../lib/present-image';
 import { print } from '../../lib/print';

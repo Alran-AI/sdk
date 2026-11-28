@@ -6,10 +6,10 @@ description: Learn how to use DeepInfra with AI Gateway and the direct provider.
 # DeepInfra Provider
 
 The [DeepInfra](https://deepinfra.com) provider contains support for state-of-the-art models through the DeepInfra API, including Llama 3, Mixtral, Qwen, and many other popular open-source models.
-Start with [AI Gateway](/providers/ai-sdk-providers/ai-gateway) for models in its catalog (recommended), or use `@ai-sdk/deepinfra` to connect directly to DeepInfra.
+Start with [AI Gateway](/providers/ai-sdk-providers/ai-gateway) for models in its catalog (recommended), or use `@alran/deepinfra` to connect directly to DeepInfra.
 
 ```ts provider="deepinfra" model="meta/llama-4-scout"
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { text } = await generateText({
@@ -40,11 +40,11 @@ The example sets `providerOptions.gateway.order` to `['deepinfra']`. This sends 
 
 The dropdown lists models served by DeepInfra through Gateway with a corresponding direct-provider example. Provider availability depends on the model and your team's [Provider Allowlist](https://vercel.com/docs/ai-gateway/models-and-providers/provider-filtering-and-ordering).
 
-## Using `@ai-sdk/deepinfra`
+## Using `@alran/deepinfra`
 
-For direct access to DeepInfra, install `ai` and `@ai-sdk/deepinfra`:
+For direct access to DeepInfra, install `ai` and `@alran/deepinfra`:
 
-<InstallPackages packages="ai @ai-sdk/deepinfra" />
+<InstallPackages packages="ai @alran/deepinfra" />
 
 Set your DeepInfra API credential in the `DEEPINFRA_API_KEY` environment variable:
 
@@ -52,26 +52,26 @@ Set your DeepInfra API credential in the `DEEPINFRA_API_KEY` environment variabl
 export DEEPINFRA_API_KEY=your_api_key_here
 ```
 
-AI Gateway does not expose every API in `@ai-sdk/deepinfra`. Use the direct provider for provider-specific APIs or custom connection settings.
+AI Gateway does not expose every API in `@alran/deepinfra`. Use the direct provider for provider-specific APIs or custom connection settings.
 
 <Note>
-  The following sections document the direct `@ai-sdk/deepinfra` provider,
+  The following sections document the direct `@alran/deepinfra` provider,
   including its model factories and settings. Gateway model and feature
   availability can differ.
 </Note>
 
 ## Provider Instance
 
-You can import the default provider instance `deepInfra` from `@ai-sdk/deepinfra`:
+You can import the default provider instance `deepInfra` from `@alran/deepinfra`:
 
 ```ts
-import { deepInfra } from '@ai-sdk/deepinfra';
+import { deepInfra } from '@alran/deepinfra';
 ```
 
-If you need a customized setup, you can import `createDeepInfra` from `@ai-sdk/deepinfra` and create a provider instance with your settings:
+If you need a customized setup, you can import `createDeepInfra` from `@alran/deepinfra` and create a provider instance with your settings:
 
 ```ts
-import { createDeepInfra } from '@ai-sdk/deepinfra';
+import { createDeepInfra } from '@alran/deepinfra';
 
 const deepInfra = createDeepInfra({
   apiKey: process.env.DEEPINFRA_API_KEY ?? '',
@@ -112,8 +112,8 @@ You can use the following optional settings to customize the DeepInfra provider 
 You can create language models using a provider instance. The first argument is the model ID, for example:
 
 ```ts
-import { deepInfra } from '@ai-sdk/deepinfra';
-import { generateText } from 'ai';
+import { deepInfra } from '@alran/deepinfra';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: deepInfra('meta-llama/Meta-Llama-3.1-70B-Instruct'),
@@ -168,8 +168,8 @@ You can create DeepInfra image models using the `.image()` factory method.
 For more on image generation with the AI SDK see [generateImage()](/docs/reference/ai-sdk-core/generate-image).
 
 ```ts
-import { deepInfra, type DeepInfraImageModelOptions } from '@ai-sdk/deepinfra';
-import { generateImage } from 'ai';
+import { deepInfra, type DeepInfraImageModelOptions } from '@alran/deepinfra';
+import { generateImage } from '@alran/sdk';
 
 const { image } = await generateImage({
   model: deepInfra.image('stabilityai/sd3.5'),
@@ -190,8 +190,8 @@ const { image } = await generateImage({
 You can pass model-specific parameters using the `providerOptions.deepinfra` field:
 
 ```ts
-import { deepInfra } from '@ai-sdk/deepinfra';
-import { generateImage } from 'ai';
+import { deepInfra } from '@alran/deepinfra';
+import { generateImage } from '@alran/sdk';
 
 const { image } = await generateImage({
   model: deepInfra.image('stabilityai/sd3.5'),
@@ -352,8 +352,8 @@ You can create DeepInfra embedding models using the `.embeddingModel()` factory 
 For more on embedding models with the AI SDK see [embed()](/docs/reference/ai-sdk-core/embed).
 
 ```ts
-import { deepInfra } from '@ai-sdk/deepinfra';
-import { embed } from 'ai';
+import { deepInfra } from '@alran/deepinfra';
+import { embed } from '@alran/sdk';
 
 const { embedding } = await embed({
   model: deepInfra.embeddingModel('BAAI/bge-large-en-v1.5'),

@@ -2,8 +2,8 @@ import {
   azure,
   type AzureResponsesReasoningProviderMetadata,
   type OpenAILanguageModelResponsesOptions,
-} from '@ai-sdk/azure';
-import { streamText } from 'ai';
+} from '@alran/azure';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

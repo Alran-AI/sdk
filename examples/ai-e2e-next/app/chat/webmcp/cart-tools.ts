@@ -1,7 +1,7 @@
 import type {
   Experimental_WebMCPModelContext as WebMCPModelContext,
   Experimental_WebMCPTool as WebMCPTool,
-} from '@ai-sdk/mcp';
+} from '@alran/mcp';
 import { z } from 'zod/v4';
 
 export const products = [

@@ -1,4 +1,4 @@
-import type { Experimental_RealtimeModelV4ClientEvent as RealtimeClientEvent } from '@ai-sdk/provider';
+import type { Experimental_RealtimeModelV4ClientEvent as RealtimeClientEvent } from '@alran/provider';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { GatewayAuthenticationError } from './errors';
 import {

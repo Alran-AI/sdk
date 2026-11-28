@@ -1,4 +1,4 @@
-import type { ModelMessage } from 'ai';
+import type { ModelMessage } from '@alran/sdk';
 import {
   assertCodeModeApprovalResponse,
   CODE_MODE_TOOL_APPROVAL_KIND,

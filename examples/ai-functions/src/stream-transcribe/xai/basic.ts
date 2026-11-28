@@ -1,9 +1,9 @@
-import { openai } from '@ai-sdk/openai';
-import { createXai, type XaiProviderSettings } from '@ai-sdk/xai';
+import { openai } from '@alran/openai';
+import { createXai, type XaiProviderSettings } from '@alran/xai';
 import {
   experimental_streamTranscribe as streamTranscribe,
   generateSpeech,
-} from 'ai';
+} from '@alran/sdk';
 import { WebSocket } from 'ws';
 import { run } from '../../lib/run';
 

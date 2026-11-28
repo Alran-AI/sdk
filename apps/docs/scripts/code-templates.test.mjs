@@ -11,7 +11,7 @@ import {
   remarkCodeTemplates,
 } from '../lib/geistdocs/code-templates.mjs';
 
-const template = `import { generateText } from 'ai';
+const template = `import { generateText } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { text } = await generateText({
@@ -29,7 +29,7 @@ test('renders usable default code while retaining the template and fence metadat
   // Fences can be nested in lists, quotes, and MDX components.
   const tree = { type: 'root', children: [{ type: 'blockquote', children: [code] }] };
   remarkCodeTemplates()(tree);
-  assert.equal(code.value, `import { generateText } from 'ai';
+  assert.equal(code.value, `import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: "anthropic/claude-sonnet-5.5",
@@ -95,7 +95,7 @@ test('provider-scoped samples keep a runnable Google default in Markdown and the
   assert.deepEqual(options, { provider: 'google', defaultModelId: 'google/gemini-4-argon' });
   const node = { type: 'code', lang: 'ts', meta, value: template };
   remarkCodeTemplates()({ type: 'root', children: [node] });
-  assert.equal(node.value, `import { generateText } from 'ai';
+  assert.equal(node.value, `import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: "google/gemini-4-argon",

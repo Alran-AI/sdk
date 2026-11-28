@@ -2,8 +2,8 @@ import {
   commonTool,
   HARNESS_V1_BUILTIN_TOOLS,
   type HarnessV1,
-} from '@ai-sdk/harness';
-import { tool } from '@ai-sdk/provider-utils';
+} from '@alran/harness';
+import { tool } from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import type { FxAuthenticationMode } from './fx-auth';
 import { fxResumeStateSchema } from './fx-resume-state';

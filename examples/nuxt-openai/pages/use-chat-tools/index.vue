@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { Chat } from '@ai-sdk/vue';
-import { DefaultChatTransport } from 'ai';
+import { Chat } from '@alran/vue';
+import { DefaultChatTransport } from '@alran/sdk';
 import { computed, ref } from 'vue';
 
 const chat = new Chat({

@@ -1,5 +1,5 @@
 import { openaiSteeringAgent } from '@/agent/openai/steering-agent';
-import { createAgentUIStreamResponse } from 'ai';
+import { createAgentUIStreamResponse } from '@alran/sdk';
 import { endSteering, startSteering } from './steering-store';
 
 export async function POST(req: Request) {

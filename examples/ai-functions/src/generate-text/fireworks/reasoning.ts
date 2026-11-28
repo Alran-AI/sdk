@@ -1,9 +1,9 @@
-import { fireworks } from '@ai-sdk/fireworks';
+import { fireworks } from '@alran/fireworks';
 import {
   extractReasoningMiddleware,
   generateText,
   wrapLanguageModel,
-} from 'ai';
+} from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

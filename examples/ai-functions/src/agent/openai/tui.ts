@@ -1,6 +1,6 @@
-import { openai } from '@ai-sdk/openai';
-import { runAgentTUI } from '@ai-sdk/tui';
-import { ToolLoopAgent } from 'ai';
+import { openai } from '@alran/openai';
+import { runAgentTUI } from '@alran/tui';
+import { ToolLoopAgent } from '@alran/sdk';
 import { run } from '../../lib/run';
 import { weatherTool } from '../../tools/weather-tool';
 

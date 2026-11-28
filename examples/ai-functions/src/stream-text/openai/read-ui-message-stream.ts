@@ -1,4 +1,4 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import {
   readUIMessageStream,
   isStepCount,
@@ -6,7 +6,7 @@ import {
   toUIMessageStream,
   tool,
   type Tool,
-} from 'ai';
+} from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

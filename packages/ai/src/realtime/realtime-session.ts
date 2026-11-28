@@ -1,7 +1,7 @@
 import {
   UnsupportedFunctionalityError,
   type Experimental_RealtimeModelV4Transport as RealtimeModelTransport,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type {
   RealtimeClientEvent,
   RealtimeModel,

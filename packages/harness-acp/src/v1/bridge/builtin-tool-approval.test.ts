@@ -1,5 +1,5 @@
 import type { SessionUpdate } from '@agentclientprotocol/sdk';
-import type { HarnessV1StreamPart } from '@ai-sdk/harness';
+import type { HarnessV1StreamPart } from '@alran/harness';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import type { ACPToolCall } from '../../acp-tool-call';
 import { createEmitStreamEvent } from './create-emit-stream-event';

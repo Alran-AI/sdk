@@ -1,5 +1,5 @@
-import { generateText, type ModelMessage } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText, type ModelMessage } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 export async function POST(req: Request) {
   const { messages }: { messages: ModelMessage[] } = await req.json();

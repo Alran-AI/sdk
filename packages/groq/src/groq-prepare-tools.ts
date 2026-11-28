@@ -2,7 +2,7 @@ import {
   UnsupportedFunctionalityError,
   type LanguageModelV4CallOptions,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import { getGroqLanguageModelEntry } from './groq-model-catalog';
 import type { GroqChatModelId } from './groq-chat-language-model-options';
 

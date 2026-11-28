@@ -1,5 +1,5 @@
-import { createOpenResponses } from '@ai-sdk/open-responses';
-import { streamText } from 'ai';
+import { createOpenResponses } from '@alran/open-responses';
+import { streamText } from '@alran/sdk';
 import { weatherTool } from '../../tools/weather-tool';
 import { run } from '../../lib/run';
 

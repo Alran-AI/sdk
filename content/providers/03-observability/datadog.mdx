@@ -29,7 +29,7 @@ On top of these setup steps, there are no changes necessary when using the `ai` 
 
 ### OpenTelemetry
 
-Datadog accepts spans that follow the [OpenTelemetry GenAI semantic conventions](https://docs.datadoghq.com/llm_observability/instrument/otel_instrumentation/). Use the AI SDK's `OpenTelemetry` integration from `@ai-sdk/otel`.
+Datadog accepts spans that follow the [OpenTelemetry GenAI semantic conventions](https://docs.datadoghq.com/llm_observability/instrument/otel_instrumentation/). Use the AI SDK's `OpenTelemetry` integration from `@alran/otel`.
 
 <Tabs items={["Next.js", "Node.js"]}>
 
@@ -38,14 +38,14 @@ Datadog accepts spans that follow the [OpenTelemetry GenAI semantic conventions]
 Install the OpenTelemetry packages:
 
 ```bash
-npm install @ai-sdk/otel @opentelemetry/api @vercel/otel
+npm install @alran/otel @opentelemetry/api @vercel/otel
 ```
 
 Register the OpenTelemetry provider before the AI SDK OpenTelemetry integration:
 
 ```ts filename="instrumentation.ts"
-import { OpenTelemetry } from '@ai-sdk/otel';
-import { registerTelemetry } from 'ai';
+import { OpenTelemetry } from '@alran/otel';
+import { registerTelemetry } from '@alran/sdk';
 import { OTLPHttpProtoTraceExporter, registerOTel } from '@vercel/otel';
 
 export function register() {
@@ -75,16 +75,16 @@ export function register() {
 Install the OpenTelemetry SDK and HTTP/protobuf exporter:
 
 ```bash
-npm install @ai-sdk/otel @opentelemetry/api @opentelemetry/sdk-node @opentelemetry/exporter-trace-otlp-proto
+npm install @alran/otel @opentelemetry/api @opentelemetry/sdk-node @opentelemetry/exporter-trace-otlp-proto
 ```
 
 Create an instrumentation module that starts the Node.js OpenTelemetry SDK before registering the AI SDK integration:
 
 ```js filename="instrumentation.mjs"
-import { OpenTelemetry } from '@ai-sdk/otel';
+import { OpenTelemetry } from '@alran/otel';
 import { OTLPTraceExporter } from '@opentelemetry/exporter-trace-otlp-proto';
 import { NodeSDK } from '@opentelemetry/sdk-node';
-import { registerTelemetry } from 'ai';
+import { registerTelemetry } from '@alran/sdk';
 
 const ddSite = process.env.DD_SITE || 'datadoghq.com';
 

@@ -1,4 +1,4 @@
-import { logDefaultStopConditionWarning } from 'ai/internal';
+import { logDefaultStopConditionWarning } from '@alran/sdk/internal';
 
 /**
  * Logs the warning for the default step limit. The step body runs once, so

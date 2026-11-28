@@ -31,7 +31,7 @@ Start with a basic chat implementation using the `useChat` hook:
 ```tsx filename="app/page.tsx"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import { useState } from 'react';
 
 export default function Page() {
@@ -83,7 +83,7 @@ import {
   streamText,
   toUIMessageStream,
   UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 export async function POST(request: Request) {
@@ -111,7 +111,7 @@ Before enhancing your chat interface with dynamic UI elements, you need to creat
 Create a new file called `ai/tools.ts` with the following content:
 
 ```ts filename="ai/tools.ts"
-import { tool as createTool } from 'ai';
+import { tool as createTool } from '@alran/sdk';
 import { z } from 'zod';
 
 export const weatherTool = createTool({
@@ -144,7 +144,7 @@ import {
   streamText,
   toUIMessageStream,
   UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 __PROVIDER_IMPORT__;
 import { tools } from '@/ai/tools';
 
@@ -202,7 +202,7 @@ Update your `page.tsx` file:
 ```tsx filename="app/page.tsx" highlight="4,9,14-15,19-46"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import { useState } from 'react';
 import { Weather } from '@/components/weather';
 
@@ -325,7 +325,7 @@ Finally, update your `page.tsx` file to include the new Stock component:
 ```tsx
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import { useState } from 'react';
 import { Weather } from '@/components/weather';
 import { Stock } from '@/components/stock';

@@ -1,5 +1,5 @@
-import { createGoogleVertexAnthropic } from '@ai-sdk/google-vertex/anthropic';
-import { generateText, Output } from 'ai';
+import { createGoogleVertexAnthropic } from '@alran/google-vertex/anthropic';
+import { generateText, Output } from '@alran/sdk';
 import { z } from 'zod/v4';
 import { run } from '../../lib/run';
 

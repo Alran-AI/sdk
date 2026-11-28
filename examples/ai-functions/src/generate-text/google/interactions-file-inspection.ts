@@ -1,5 +1,5 @@
-import { google, type GoogleInteractionsFileOptions } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google, type GoogleInteractionsFileOptions } from '@alran/google';
+import { generateText } from '@alran/sdk';
 import fs from 'node:fs';
 import { run } from '../../lib/run';
 

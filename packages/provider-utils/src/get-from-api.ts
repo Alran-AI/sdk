@@ -1,4 +1,4 @@
-import { APICallError } from '@ai-sdk/provider';
+import { APICallError } from '@alran/provider';
 import { extractResponseHeaders } from './extract-response-headers';
 import { fetchWithValidatedRedirects } from './fetch-with-validated-redirects';
 import type { FetchFunction } from './fetch-function';

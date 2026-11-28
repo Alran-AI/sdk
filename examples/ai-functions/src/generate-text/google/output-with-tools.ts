@@ -1,5 +1,11 @@
-import { google } from '@ai-sdk/google';
-import { generateText, isStepCount, Output, streamText, tool } from 'ai';
+import { google } from '@alran/google';
+import {
+  generateText,
+  isStepCount,
+  Output,
+  streamText,
+  tool,
+} from '@alran/sdk';
 import * as z from 'zod/v4';
 import { run } from '../../lib/run';
 

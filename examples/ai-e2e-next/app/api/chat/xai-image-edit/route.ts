@@ -1,11 +1,11 @@
-import { xai } from '@ai-sdk/xai';
+import { xai } from '@alran/xai';
 import {
   convertToModelMessages,
   createUIMessageStream,
   createUIMessageStreamResponse,
   generateImage,
   type ModelMessage,
-} from 'ai';
+} from '@alran/sdk';
 type DataContent = string | Uint8Array | ArrayBuffer | Buffer;
 
 export const maxDuration = 60;

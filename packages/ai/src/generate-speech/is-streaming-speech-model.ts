@@ -1,7 +1,7 @@
 import type {
   Experimental_StreamingSpeechModelV4,
   SpeechModelV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 
 /**
  * Whether a resolved speech model implements the experimental streaming

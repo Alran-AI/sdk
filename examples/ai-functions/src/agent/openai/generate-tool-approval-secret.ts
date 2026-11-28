@@ -1,10 +1,10 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import {
   ToolLoopAgent,
   tool,
   type ModelMessage,
   type ToolApprovalResponse,
-} from 'ai';
+} from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

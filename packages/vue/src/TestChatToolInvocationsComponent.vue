@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { isStaticToolUIPart } from 'ai';
+import { isStaticToolUIPart } from '@alran/sdk';
 import { Chat } from './chat.vue';
 
 const chat = new Chat({});

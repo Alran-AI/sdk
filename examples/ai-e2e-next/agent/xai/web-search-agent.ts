@@ -1,5 +1,5 @@
-import { xai } from '@ai-sdk/xai';
-import { ToolLoopAgent, type InferAgentUIMessage } from 'ai';
+import { xai } from '@alran/xai';
+import { ToolLoopAgent, type InferAgentUIMessage } from '@alran/sdk';
 export const xaiWebSearchAgent = new ToolLoopAgent({
   model: xai.responses('grok-4-fast-reasoning'),
   tools: {

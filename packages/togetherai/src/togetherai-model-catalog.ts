@@ -2,13 +2,13 @@ import type {
   OpenAICompatibleLanguageModelChatOptions,
   OpenAICompatibleLanguageModelCompletionOptions,
   OpenAICompatibleEmbeddingModelOptions,
-} from '@ai-sdk/openai-compatible';
+} from '@alran/openai-compatible';
 import type {
   ModelCapabilities,
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { TogetherAIImageModelOptions } from './togetherai-image-model-options';
 import type { TogetherAIRerankingModelOptions } from './reranking/togetherai-reranking-model-options';
 const imageEditingDetails: Partial<

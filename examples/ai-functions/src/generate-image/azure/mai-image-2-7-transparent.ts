@@ -1,5 +1,5 @@
-import { createAzure, type AzureImageModelOptions } from '@ai-sdk/azure';
-import { generateImage } from 'ai';
+import { createAzure, type AzureImageModelOptions } from '@alran/azure';
+import { generateImage } from '@alran/sdk';
 import { presentImages } from '../../lib/present-image';
 import { run } from '../../lib/run';
 

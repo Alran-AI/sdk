@@ -1,4 +1,4 @@
-import { secureJsonParse } from '@ai-sdk/provider-utils';
+import { secureJsonParse } from '@alran/provider-utils';
 import {
   Experimental_AbstractRealtimeSession as AbstractRealtimeSession,
   type Experimental_RealtimeServerEvent as RealtimeServerEvent,
@@ -6,7 +6,7 @@ import {
   type Experimental_RealtimeState as RealtimeState,
   type Experimental_RealtimeStatus as RealtimeStatus,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 import {
   useCallback,
   useEffect,

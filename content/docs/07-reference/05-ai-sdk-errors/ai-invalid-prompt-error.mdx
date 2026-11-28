@@ -15,7 +15,7 @@ AI SDK functions reject system messages in the `prompt` or `messages` fields to 
 Pass system instructions with the `instructions` option instead:
 
 ```typescript
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   // ...
@@ -54,7 +54,7 @@ The error message describes the provider requirement that wasn't met.
 You can check if an error is an instance of `AI_InvalidPromptError` using:
 
 ```typescript
-import { InvalidPromptError } from 'ai';
+import { InvalidPromptError } from '@alran/sdk';
 
 if (InvalidPromptError.isInstance(error)) {
   // Handle the error

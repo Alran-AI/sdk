@@ -1,6 +1,6 @@
-import type { EmbeddingModelV4Embedding } from '@ai-sdk/provider';
-import { EXPERIMENTAL_EMBEDDING_MODEL_PROVIDER_OPTIONS_TRANSFORMER } from '@ai-sdk/provider-utils';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import type { EmbeddingModelV4Embedding } from '@alran/provider';
+import { EXPERIMENTAL_EMBEDDING_MODEL_PROVIDER_OPTIONS_TRANSFORMER } from '@alran/provider-utils';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { GoogleEmbeddingModel } from './google-embedding-model';
 import { createGoogle } from './google-provider';
 import { describe, it, expect, vi } from 'vitest';

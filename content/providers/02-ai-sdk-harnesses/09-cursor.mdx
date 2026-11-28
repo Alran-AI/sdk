@@ -8,7 +8,7 @@ description: Learn how to use the Cursor harness adapter.
 The Cursor harness adapter connects `HarnessAgent` to
 [Cursor CLI](https://cursor.com/cli) through the Agent Client Protocol (ACP).
 The adapter delegates ACP sessions, streaming, tools, and lifecycle management
-to `@ai-sdk/harness-acp`.
+to `@alran/harness-acp`.
 
 <Note>
   Harness packages are **experimental**. Expect breaking changes between
@@ -17,7 +17,7 @@ to `@ai-sdk/harness-acp`.
 
 ## Setup
 
-<InstallPackages packages="@ai-sdk/harness @ai-sdk/harness-cursor @ai-sdk/sandbox-vercel" />
+<InstallPackages packages="@alran/harness @alran/harness-cursor @alran/sandbox-vercel" />
 
 Create a Cursor user API key and set `CURSOR_API_KEY`. The key authenticates
 Cursor CLI in the sandbox regardless of how Cursor authenticates to the model
@@ -29,7 +29,7 @@ install command when the first session starts.
 ## Import
 
 ```ts
-import { createCursor, cursor } from '@ai-sdk/harness-cursor';
+import { createCursor, cursor } from '@alran/harness-cursor';
 ```
 
 `cursor` is equivalent to `createCursor()` with its default configuration.
@@ -37,9 +37,9 @@ import { createCursor, cursor } from '@ai-sdk/harness-cursor';
 ## Basic Usage
 
 ```ts
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { cursor } from '@ai-sdk/harness-cursor';
-import { createVercelNetworkSandboxSession } from '@ai-sdk/sandbox-vercel';
+import { HarnessAgent } from '@alran/harness/agent';
+import { cursor } from '@alran/harness-cursor';
+import { createVercelNetworkSandboxSession } from '@alran/sandbox-vercel';
 
 const agent = new HarnessAgent({
   harness: cursor,
@@ -164,9 +164,9 @@ settings still control model-provider routing.
 
 ## Sandbox
 
-Cursor runs inside the sandbox through `@ai-sdk/harness-acp`. It requires a
+Cursor runs inside the sandbox through `@alran/harness-acp`. It requires a
 network sandbox with at least one exposed port, such as
-`@ai-sdk/sandbox-vercel`:
+`@alran/sandbox-vercel`:
 
 ```ts
 const sandboxSession = await createVercelNetworkSandboxSession({

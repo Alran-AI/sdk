@@ -1,9 +1,9 @@
 'use client';
 
 import { Response } from '@/components/ai-elements/response';
-import type { OpenaiResponsesTextProviderMetadata } from '@ai-sdk/openai';
-import type { AzureResponsesTextProviderMetadata } from '@ai-sdk/azure';
-import type { TextUIPart } from 'ai';
+import type { OpenaiResponsesTextProviderMetadata } from '@alran/openai';
+import type { AzureResponsesTextProviderMetadata } from '@alran/azure';
+import type { TextUIPart } from '@alran/sdk';
 
 type ResponsesOutputTextProviderMetadata =
   | OpenaiResponsesTextProviderMetadata

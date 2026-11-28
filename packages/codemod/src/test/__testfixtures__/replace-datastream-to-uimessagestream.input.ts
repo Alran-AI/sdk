@@ -3,7 +3,7 @@ import {
   createDataStreamResponse,
   createDataStream,
   DataStreamWriter,
-} from 'ai';
+} from '@alran/sdk';
 
 async function handler() {
   const stream = await createDataStream();

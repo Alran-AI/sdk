@@ -1,8 +1,8 @@
 import {
   createOpenResponses,
   type Experimental_OpenResponsesExtension,
-} from '@ai-sdk/open-responses';
-import { generateText, tool, type ModelMessage } from 'ai';
+} from '@alran/open-responses';
+import { generateText, tool, type ModelMessage } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

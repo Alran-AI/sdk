@@ -1,8 +1,8 @@
 import {
   google,
   type GoogleLanguageModelInteractionsOptions,
-} from '@ai-sdk/google';
-import { streamText } from 'ai';
+} from '@alran/google';
+import { streamText } from '@alran/sdk';
 import { cancelOnSigint } from '../../lib/cancel-on-sigint';
 import { run } from '../../lib/run';
 

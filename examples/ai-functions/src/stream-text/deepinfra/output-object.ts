@@ -1,5 +1,5 @@
-import { deepInfra } from '@ai-sdk/deepinfra';
-import { Output, streamText } from 'ai';
+import { deepInfra } from '@alran/deepinfra';
+import { Output, streamText } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

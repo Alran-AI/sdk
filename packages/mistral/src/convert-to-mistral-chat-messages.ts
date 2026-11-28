@@ -2,7 +2,7 @@ import {
   UnsupportedFunctionalityError,
   type LanguageModelV4FilePart,
   type LanguageModelV4Prompt,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type {
   MistralAssistantMessageContent,
   MistralPrompt,
@@ -13,7 +13,7 @@ import {
   convertToBase64,
   getTopLevelMediaType,
   resolveFullMediaType,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 
 function formatFileUrl({ part }: { part: LanguageModelV4FilePart }): string {
   if (part.data.type === 'url') {

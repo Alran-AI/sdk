@@ -1,5 +1,5 @@
-import { createFal, type FalVideoModelOptions } from '@ai-sdk/fal';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { createFal, type FalVideoModelOptions } from '@alran/fal';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 import { createWebhook, getWritable, sleep } from 'workflow';
 
 const MAX_GITHUB_SEARCH_PAGES = 10;

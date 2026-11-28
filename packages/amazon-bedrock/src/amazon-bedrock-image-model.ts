@@ -3,7 +3,7 @@ import type {
   ImageModelV4,
   ImageModelV4File,
   SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   lazySchema,
   zodSchema,
@@ -18,7 +18,7 @@ import {
   WORKFLOW_DESERIALIZE,
   type FetchFunction,
   type Resolvable,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { type AmazonBedrockImageModelId } from './amazon-bedrock-image-settings';
 import { amazonBedrockImageModelOptionsSchema } from './amazon-bedrock-image-model-options';
 import { amazonBedrockFailedResponseHandler } from './amazon-bedrock-error';

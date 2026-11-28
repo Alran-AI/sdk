@@ -953,7 +953,7 @@ const legacyRedirectData = [
     '/docs/reference/stream-helpers/replicate-stream',
     true,
   ],
-  ['/repo', 'https://github.com/vercel/ai', false],
+  ['/repo', 'https://github.com/Alran-AI/sdk', false],
   ['/rsc-demo', '/docs/ai-sdk-rsc/overview', true],
   ['/stream-data', '/docs/reference/ai-sdk-ui/stream-data', true],
   ['/demoXXXX', '/', true],

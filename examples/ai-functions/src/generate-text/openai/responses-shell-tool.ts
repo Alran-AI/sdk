@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { generateText, isStepCount } from 'ai';
+import { openai } from '@alran/openai';
+import { generateText, isStepCount } from '@alran/sdk';
 import { executeShellCommand } from '../../lib/shell-executor';
 import { run } from '../../lib/run';
 

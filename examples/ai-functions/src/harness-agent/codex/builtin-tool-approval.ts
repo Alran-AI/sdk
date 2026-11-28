@@ -1,4 +1,4 @@
-import { HarnessAgent } from '@ai-sdk/harness/agent';
+import { HarnessAgent } from '@alran/harness/agent';
 import { createCodex } from './_create';
 import { run } from '../../lib/run';
 

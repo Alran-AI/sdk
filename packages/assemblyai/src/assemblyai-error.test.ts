@@ -1,4 +1,4 @@
-import { safeParseJSON } from '@ai-sdk/provider-utils';
+import { safeParseJSON } from '@alran/provider-utils';
 import {
   assemblyaiErrorDataSchema,
   assemblyaiFailedResponseHandler,

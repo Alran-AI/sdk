@@ -115,7 +115,7 @@ The Slack adapter and the Redis state adapter read these variables automatically
 Create the agent in `lib/agent.ts`. It uses the AI SDK's [`ToolLoopAgent`](/docs/agents/building-agents) with a weather tool, so it can call the tool and then answer with the result:
 
 ```ts filename="lib/agent.ts"
-import { ToolLoopAgent, tool } from 'ai';
+import { ToolLoopAgent, tool } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 import { z } from 'zod';
 

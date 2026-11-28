@@ -1,5 +1,5 @@
 import type { ModelRegistry } from '@earendil-works/pi-coding-agent';
-import { getAiGatewayAuthFromEnv } from '@ai-sdk/harness/utils';
+import { getAiGatewayAuthFromEnv } from '@alran/harness/utils';
 
 type PiModel = ReturnType<ModelRegistry['getAll']>[number];
 

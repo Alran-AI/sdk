@@ -4,11 +4,11 @@ import {
   generateText,
   isStepCount,
   pruneMessages,
-} from 'ai';
+} from '@alran/sdk';
 import { run } from '../../lib/run';
-import { anthropic } from '@ai-sdk/anthropic';
-import { createJustBashNetworkSandboxSession } from '@ai-sdk/sandbox-just-bash';
-import { openai } from '@ai-sdk/openai';
+import { anthropic } from '@alran/anthropic';
+import { createJustBashNetworkSandboxSession } from '@alran/sandbox-just-bash';
+import { openai } from '@alran/openai';
 
 const COMPACTION_THRESHOLD = 8000;
 const estimateTokens = (messages: ModelMessage[]) => {

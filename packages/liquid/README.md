@@ -5,14 +5,14 @@ The **[Liquid provider](https://ai-sdk.dev/providers/ai-sdk-providers/liquid)** 
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/liquid
+npm i ai @alran/liquid
 ```
 
 ## Usage
 
 ```ts
-import { liquid } from '@ai-sdk/liquid';
-import { experimental_decide } from 'ai';
+import { liquid } from '@alran/liquid';
+import { experimental_decide } from '@alran/sdk';
 
 // Set LIQUID_API_KEY in your environment.
 const result = await experimental_decide({

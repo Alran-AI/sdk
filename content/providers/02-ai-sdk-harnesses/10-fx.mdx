@@ -17,7 +17,7 @@ No bridge process runs inside the sandbox.
 
 ## Setup
 
-<InstallPackages packages="@ai-sdk/harness @ai-sdk/harness-fx @ai-sdk/sandbox-vercel" />
+<InstallPackages packages="@alran/harness @alran/harness-fx @alran/sandbox-vercel" />
 
 libfx is installed with the adapter. No fx executable is downloaded or
 installed inside the sandbox when a session starts.
@@ -25,7 +25,7 @@ installed inside the sandbox when a session starts.
 ## Import
 
 ```ts
-import { createFx, fx } from '@ai-sdk/harness-fx';
+import { createFx, fx } from '@alran/harness-fx';
 ```
 
 `fx` is equivalent to `createFx()` with its default configuration.
@@ -33,9 +33,9 @@ import { createFx, fx } from '@ai-sdk/harness-fx';
 ## Basic Usage
 
 ```ts
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { fx } from '@ai-sdk/harness-fx';
-import { createVercelNetworkSandboxSession } from '@ai-sdk/sandbox-vercel';
+import { HarnessAgent } from '@alran/harness/agent';
+import { fx } from '@alran/harness-fx';
+import { createVercelNetworkSandboxSession } from '@alran/sandbox-vercel';
 
 const agent = new HarnessAgent({
   harness: fx,
@@ -217,7 +217,7 @@ entry. Each entry's `data` is opaque JSON; the harness checks each entry when
 it reads it.
 
 ```ts
-import { createFx, type FxSessionStorage } from '@ai-sdk/harness-fx';
+import { createFx, type FxSessionStorage } from '@alran/harness-fx';
 
 const storage: FxSessionStorage = {
   append: async ({ sessionId, entry }) => {

@@ -1,5 +1,5 @@
-import type { LanguageModelV4Prompt } from '@ai-sdk/provider';
-import type { ModelMessage, ProviderOptions } from '@ai-sdk/provider-utils';
+import type { LanguageModelV4Prompt } from '@alran/provider';
+import type { ModelMessage, ProviderOptions } from '@alran/provider-utils';
 import type { Instructions } from '../prompt';
 import type {
   CallWarning,

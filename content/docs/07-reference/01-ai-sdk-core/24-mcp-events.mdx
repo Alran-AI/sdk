@@ -13,7 +13,7 @@ handler, and their public types. Create the client with
 ## Setup
 
 ```ts
-import { createMCPClient } from '@ai-sdk/mcp';
+import { createMCPClient } from '@alran/mcp';
 import { eventStore } from './event-store';
 
 const client = await createMCPClient({
@@ -100,13 +100,13 @@ for the definition fields. Pagination is explicit; this method does not fetch al
 
 Configure `experimental_events: { adapter }` to delegate subscription lifecycle
 operations to a backend. The `adapter` configuration requires an
-`Experimental_MCPEventAdapter` from `@ai-sdk/mcp`. Its
+`Experimental_MCPEventAdapter` from `@alran/mcp`. Its
 `createAdapter({ transport })` method returns `Experimental_MCPEventOperations` bound
 to the authorized account, endpoint and destination by your application or
 integration package.
 
 ```ts
-import { createMCPClient } from '@ai-sdk/mcp';
+import { createMCPClient } from '@alran/mcp';
 import { authenticatedTransport, eventsAdapter } from '@/lib/mcp';
 
 const client = await createMCPClient({
@@ -152,7 +152,7 @@ directly. Pass the helper's result as `adapter`; you do not need another object
 wrapper or an inline `createAdapter` callback:
 
 ```ts
-import { createMCPClient } from '@ai-sdk/mcp';
+import { createMCPClient } from '@alran/mcp';
 import { createBackendEventsAdapter } from './my-events-adapter';
 
 const client = await createMCPClient({
@@ -177,7 +177,7 @@ for the MCP transport and the backend's subscription operations.
 Backend integration authors implement `createAdapter` inside their helper:
 
 ```ts filename="my-events-adapter.ts"
-import type { Experimental_MCPEventAdapter } from '@ai-sdk/mcp';
+import type { Experimental_MCPEventAdapter } from '@alran/mcp';
 import { createBackendEventOperations } from './my-events-backend';
 
 type BackendEventsConfig = {
@@ -264,7 +264,7 @@ there. Receiving the transport URL does not grant that authorization.
 ### Managed Operations Contract
 
 ```ts
-import type { JSONObject } from '@ai-sdk/provider';
+import type { JSONObject } from '@alran/provider';
 
 type ManagedSubscription = {
   id: string;
@@ -679,14 +679,14 @@ It verifies callback challenges and event signatures using subscriptions saved b
 ### Import
 
 <Snippet
-  text={`import { experimental_createMCPEventWebhook } from "@ai-sdk/mcp"`}
+  text={`import { experimental_createMCPEventWebhook } from "@alran/mcp"`}
   prompt={false}
 />
 
 ### Example
 
 ```ts filename="app/api/mcp-events/route.ts"
-import { experimental_createMCPEventWebhook } from '@ai-sdk/mcp';
+import { experimental_createMCPEventWebhook } from '@alran/mcp';
 import { eventStore } from '@/lib/event-store';
 
 export const POST = experimental_createMCPEventWebhook({
@@ -828,7 +828,7 @@ An event's name must match the subscription.
 
 ## Event Types
 
-The following types are exported from `@ai-sdk/mcp` and are experimental.
+The following types are exported from `@alran/mcp` and are experimental.
 
 ```ts
 import type {
@@ -844,12 +844,12 @@ import type {
   Experimental_MCPEventSubscriptionInfo,
   Experimental_MCPEventStore,
   Experimental_MCPEventWebhookOptions,
-} from '@ai-sdk/mcp';
+} from '@alran/mcp';
 ```
 
-The shapes below use `JSONObject` from `@ai-sdk/provider` for JSON-compatible
+The shapes below use `JSONObject` from `@alran/provider` for JSON-compatible
 filter objects. Request settings are written inline because `RequestOptions`
-is not exported from `@ai-sdk/mcp`.
+is not exported from `@alran/mcp`.
 
 ### Webhook Controls
 

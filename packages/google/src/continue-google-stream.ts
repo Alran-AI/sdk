@@ -1,4 +1,4 @@
-import type { ParseResult } from '@ai-sdk/provider-utils';
+import type { ParseResult } from '@alran/provider-utils';
 
 export type GoogleStreamPart<T> =
   | ParseResult<T>

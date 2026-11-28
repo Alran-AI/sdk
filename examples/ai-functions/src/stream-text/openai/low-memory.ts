@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { experimental_streamTextLowMemory } from 'ai';
+import { openai } from '@alran/openai';
+import { experimental_streamTextLowMemory } from '@alran/sdk';
 import { print } from '../../lib/print';
 import { run } from '../../lib/run';
 

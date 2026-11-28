@@ -1,5 +1,5 @@
 import { xaiMcpServerAgent } from '@/agent/xai/mcp-server-agent';
-import { createAgentUIStreamResponse } from 'ai';
+import { createAgentUIStreamResponse } from '@alran/sdk';
 
 export async function POST(req: Request) {
   const { messages } = await req.json();

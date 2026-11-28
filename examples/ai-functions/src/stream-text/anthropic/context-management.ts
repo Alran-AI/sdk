@@ -1,8 +1,8 @@
 import {
   anthropic,
   type AnthropicLanguageModelOptions,
-} from '@ai-sdk/anthropic';
-import { streamText, tool } from 'ai';
+} from '@alran/anthropic';
+import { streamText, tool } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

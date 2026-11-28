@@ -12,8 +12,8 @@ import {
   type HarnessV1StreamPart,
   type HarnessV1ToolSpec,
   harnessStateDirectoryPath,
-} from '@ai-sdk/harness';
-import { HarnessBridgeCapabilityUnsupportedError } from '@ai-sdk/harness/bridge';
+} from '@alran/harness';
+import { HarnessBridgeCapabilityUnsupportedError } from '@alran/harness/bridge';
 import {
   applyCredentialForwarding,
   BRIDGE_AUTH_PUBLIC_KEY_ENV,
@@ -39,14 +39,14 @@ import {
   writeInstructions,
   writeSkills,
   type SandboxChannelReconnectOptions,
-} from '@ai-sdk/harness/utils';
+} from '@alran/harness/utils';
 import {
   asSchema,
   type Experimental_SandboxProcess,
   type Experimental_SandboxSession as SandboxSession,
   type ToolResultPart,
   type ToolSet,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { WebSocket } from 'ws';
 import {
   createACPAuthenticationProfileIdentity,

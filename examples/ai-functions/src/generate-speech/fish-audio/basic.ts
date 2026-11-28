@@ -1,5 +1,5 @@
-import { fishAudio } from '@ai-sdk/fish-audio';
-import { generateSpeech } from 'ai';
+import { fishAudio } from '@alran/fish-audio';
+import { generateSpeech } from '@alran/sdk';
 import { run } from '../../lib/run';
 import { saveAudioFile } from '../../lib/save-audio';
 

@@ -22,11 +22,11 @@ OTEL_EXPORTER_OTLP_ENDPOINT=https://api.traceloop.com
 OTEL_EXPORTER_OTLP_HEADERS="Authorization=Bearer <Your API Key>"
 ```
 
-Install `@ai-sdk/otel` and register the `LegacyOpenTelemetry` in your `instrumentation.ts` file:
+Install `@alran/otel` and register the `LegacyOpenTelemetry` in your `instrumentation.ts` file:
 
 ```typescript filename="instrumentation.ts"
-import { registerTelemetry } from 'ai';
-import { LegacyOpenTelemetry } from '@ai-sdk/otel';
+import { registerTelemetry } from '@alran/sdk';
+import { LegacyOpenTelemetry } from '@alran/otel';
 
 registerTelemetry(new LegacyOpenTelemetry());
 ```
@@ -34,8 +34,8 @@ registerTelemetry(new LegacyOpenTelemetry());
 You can then use the `telemetry` option to enable telemetry on supported AI SDK function calls:
 
 ```typescript highlight="7-12"
-import { generateText } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 const result = await generateText({
   model: openai('gpt-6-luna'),

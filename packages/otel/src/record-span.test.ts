@@ -1,6 +1,6 @@
-import { APICallError } from '@ai-sdk/provider';
+import { APICallError } from '@alran/provider';
 import type { Span } from '@opentelemetry/api';
-import { RetryError } from 'ai';
+import { RetryError } from '@alran/sdk';
 import { describe, it, expect, beforeEach } from 'vitest';
 import { recordSpan, recordErrorOnSpan } from './record-span';
 import { MockTracer } from './mock-tracer';

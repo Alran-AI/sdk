@@ -1,5 +1,5 @@
-import type { GatewayProviderOptions } from '@ai-sdk/gateway';
-import { isStepCount, streamText } from 'ai';
+import type { GatewayProviderOptions } from '@alran/gateway';
+import { isStepCount, streamText } from '@alran/sdk';
 import { printFullStream } from '../../lib/print-full-stream';
 import { run } from '../../lib/run';
 import { weatherTool } from '../../tools/weather-tool';

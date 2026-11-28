@@ -1,5 +1,5 @@
-import { experimental_codeModeTool as codeModeTool } from '@ai-sdk/code-mode';
-import { ToolLoopAgent, tool, type InferAgentUIMessage } from 'ai';
+import { experimental_codeModeTool as codeModeTool } from '@alran/code-mode';
+import { ToolLoopAgent, tool, type InferAgentUIMessage } from '@alran/sdk';
 import { z } from 'zod';
 
 const getInventory = tool({

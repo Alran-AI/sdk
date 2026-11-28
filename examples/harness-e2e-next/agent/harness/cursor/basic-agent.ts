@@ -2,10 +2,10 @@ import {
   HarnessAgent,
   createFileReporter,
   createTraceTreeReporter,
-} from '@ai-sdk/harness/agent';
-import { cursor } from '@ai-sdk/harness-cursor';
+} from '@alran/harness/agent';
+import { cursor } from '@alran/harness-cursor';
 import { getUserNameTool } from '@/lib/tools/get-user-name-tool';
-import type { InferUITools, UIMessage } from 'ai';
+import type { InferUITools, UIMessage } from '@alran/sdk';
 
 export const cursorHarnessAgent = new HarnessAgent({
   harness: cursor,

@@ -2,12 +2,12 @@ import {
   type Experimental_SpeechModelV4StreamTextPart as SpeechModelV4StreamTextPart,
   InvalidArgumentError,
   UnsupportedFunctionalityError,
-} from '@ai-sdk/provider';
-import type { WebSocketConstructor } from '@ai-sdk/provider-utils';
+} from '@alran/provider';
+import type { WebSocketConstructor } from '@alran/provider-utils';
 import {
   convertArrayToReadableStream,
   convertReadableStreamToArray,
-} from '@ai-sdk/provider-utils/test';
+} from '@alran/provider-utils/test';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { createElevenLabs } from './elevenlabs-provider';
 import {

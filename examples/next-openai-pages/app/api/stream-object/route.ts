@@ -1,5 +1,10 @@
-import { openai } from '@ai-sdk/openai';
-import { createTextStreamResponse, Output, streamText, toTextStream } from 'ai';
+import { openai } from '@alran/openai';
+import {
+  createTextStreamResponse,
+  Output,
+  streamText,
+  toTextStream,
+} from '@alran/sdk';
 import { z } from 'zod';
 
 export const maxDuration = 30;

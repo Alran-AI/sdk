@@ -16,7 +16,7 @@ export default createTransformer((fileInfo, api, options, context) => {
   const { j, root } = context;
 
   root.find(j.ImportDeclaration).forEach(path => {
-    if (path.node.source.value !== '@ai-sdk/google') return;
+    if (path.node.source.value !== '@alran/google') return;
 
     path.node.specifiers = path.node.specifiers?.map(specifier => {
       if (
@@ -43,7 +43,7 @@ export default createTransformer((fileInfo, api, options, context) => {
   });
 
   root.find(j.ExportNamedDeclaration).forEach(path => {
-    if (path.node.source?.value !== '@ai-sdk/google') return;
+    if (path.node.source?.value !== '@alran/google') return;
 
     path.node.specifiers = path.node.specifiers?.map(specifier => {
       if (

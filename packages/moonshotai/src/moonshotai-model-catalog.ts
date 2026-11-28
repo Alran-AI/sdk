@@ -7,7 +7,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 
 /** Known options accepted under providerOptions; open-ended extension keys remain undeclared. */
 export const moonshotAIProviderOptions = {

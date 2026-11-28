@@ -1,6 +1,6 @@
 // @ts-nocheck
-import { generateText, stepCountIs } from 'ai';
-import { useChat } from '@ai-sdk/react';
+import { generateText, stepCountIs } from '@alran/sdk';
+import { useChat } from '@alran/react';
 
 async function foo() {
   const result = await generateText({

@@ -1,7 +1,7 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { streamText, ToolLoopAgent, registerTelemetry } from 'ai';
-import { LegacyOpenTelemetry } from '@ai-sdk/otel';
-import { DevToolsTelemetry } from '@ai-sdk/devtools';
+import { anthropic } from '@alran/anthropic';
+import { streamText, ToolLoopAgent, registerTelemetry } from '@alran/sdk';
+import { LegacyOpenTelemetry } from '@alran/otel';
+import { DevToolsTelemetry } from '@alran/devtools';
 import { LangfuseSpanProcessor } from '@langfuse/otel';
 import { NodeSDK } from '@opentelemetry/sdk-node';
 import { printFullStream } from '../../lib/print-full-stream';

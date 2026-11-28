@@ -1,9 +1,9 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import {
   createProviderRegistry,
   customProvider,
   experimental_extract,
-} from 'ai';
+} from '@alran/sdk';
 import { run } from '../../lib/run';
 
 const registry = createProviderRegistry({

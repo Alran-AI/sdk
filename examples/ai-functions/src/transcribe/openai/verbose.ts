@@ -1,5 +1,5 @@
-import { openai, type OpenAITranscriptionModelOptions } from '@ai-sdk/openai';
-import { transcribe } from 'ai';
+import { openai, type OpenAITranscriptionModelOptions } from '@alran/openai';
+import { transcribe } from '@alran/sdk';
 import { readFile } from 'fs/promises';
 import { run } from '../../lib/run';
 

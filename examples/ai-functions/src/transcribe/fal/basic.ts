@@ -1,5 +1,5 @@
-import { fal } from '@ai-sdk/fal';
-import { transcribe } from 'ai';
+import { fal } from '@alran/fal';
+import { transcribe } from '@alran/sdk';
 import { readFile } from 'fs/promises';
 import { run } from '../../lib/run';
 

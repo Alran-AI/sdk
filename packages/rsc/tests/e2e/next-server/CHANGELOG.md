@@ -5,14 +5,14 @@
 ### Patch Changes
 
 - ai@7.0.184
-- @ai-sdk/rsc@3.0.184
+- @alran/rsc@3.0.184
 
 ## 0.0.1
 
 ### Patch Changes
 
 - ai@7.0.183
-- @ai-sdk/rsc@3.0.183
+- @alran/rsc@3.0.183
 
 ## 0.0.1
 
@@ -20,7 +20,7 @@
 
 - Updated dependencies [ac22e59]
   - ai@7.0.182
-  - @ai-sdk/rsc@3.0.182
+  - @alran/rsc@3.0.182
 
 ## 0.0.1
 
@@ -31,14 +31,14 @@
 - Updated dependencies [28d17e6]
 - Updated dependencies [797dc02]
   - ai@7.0.181
-  - @ai-sdk/rsc@3.0.181
+  - @alran/rsc@3.0.181
 
 ## 0.0.1
 
 ### Patch Changes
 
 - ai@7.0.180
-- @ai-sdk/rsc@3.0.180
+- @alran/rsc@3.0.180
 
 ## 0.0.1
 
@@ -46,7 +46,7 @@
 
 - Updated dependencies [7e55599]
   - ai@7.0.179
-  - @ai-sdk/rsc@3.0.179
+  - @alran/rsc@3.0.179
 
 ## 0.0.1
 
@@ -59,7 +59,7 @@
 - Updated dependencies [2613bb4]
 - Updated dependencies [63593a7]
   - ai@7.0.178
-  - @ai-sdk/rsc@3.0.178
+  - @alran/rsc@3.0.178
 
 ## 0.0.1
 
@@ -68,21 +68,21 @@
 - Updated dependencies [e403988]
 - Updated dependencies [b792b56]
   - ai@7.0.177
-  - @ai-sdk/rsc@3.0.177
+  - @alran/rsc@3.0.177
 
 ## 0.0.1
 
 ### Patch Changes
 
 - ai@7.0.176
-- @ai-sdk/rsc@3.0.176
+- @alran/rsc@3.0.176
 
 ## 0.0.1
 
 ### Patch Changes
 
 - ai@7.0.175
-- @ai-sdk/rsc@3.0.175
+- @alran/rsc@3.0.175
 
 ## 0.0.1
 
@@ -95,7 +95,7 @@
 - Updated dependencies [718824c]
 - Updated dependencies [d99098a]
   - ai@7.0.174
-  - @ai-sdk/rsc@3.0.174
+  - @alran/rsc@3.0.174
 
 ## 0.0.1
 
@@ -108,7 +108,7 @@
 - Updated dependencies [2559173]
 - Updated dependencies [f1de9cb]
   - ai@7.0.173
-  - @ai-sdk/rsc@3.0.173
+  - @alran/rsc@3.0.173
 
 ## 0.0.1
 
@@ -116,7 +116,7 @@
 
 - Updated dependencies [79d2004]
   - ai@7.0.172
-  - @ai-sdk/rsc@3.0.172
+  - @alran/rsc@3.0.172
 
 ## 0.0.1
 
@@ -128,7 +128,7 @@
 - Updated dependencies [ceeee29]
 - Updated dependencies [1a94af3]
   - ai@7.0.171
-  - @ai-sdk/rsc@3.0.171
+  - @alran/rsc@3.0.171
 
 ## 0.0.1
 
@@ -137,7 +137,7 @@
 - Updated dependencies [91a67c2]
 - Updated dependencies [84b1cb0]
   - ai@7.0.170
-  - @ai-sdk/rsc@3.0.170
+  - @alran/rsc@3.0.170
 
 ## 0.0.1
 
@@ -146,7 +146,7 @@
 - Updated dependencies [4311fa1]
 - Updated dependencies [4311fa1]
 - Updated dependencies [d9dd2b7]
-  - @ai-sdk/rsc@3.0.169
+  - @alran/rsc@3.0.169
   - ai@7.0.169
 
 ## 0.0.1
@@ -156,7 +156,7 @@
 - Updated dependencies [65aa669]
 - Updated dependencies [8585d7e]
   - ai@7.0.168
-  - @ai-sdk/rsc@3.0.168
+  - @alran/rsc@3.0.168
 
 ## 0.0.1
 
@@ -165,14 +165,14 @@
 - Updated dependencies [9f37b45]
 - Updated dependencies [404ce3b]
   - ai@7.0.167
-  - @ai-sdk/rsc@3.0.167
+  - @alran/rsc@3.0.167
 
 ## 0.0.1
 
 ### Patch Changes
 
 - ai@7.0.166
-- @ai-sdk/rsc@3.0.166
+- @alran/rsc@3.0.166
 
 ## 0.0.1
 
@@ -181,14 +181,14 @@
 - Updated dependencies [883fcde]
 - Updated dependencies [6d21e8e]
   - ai@7.0.165
-  - @ai-sdk/rsc@3.0.165
+  - @alran/rsc@3.0.165
 
 ## 0.0.1
 
 ### Patch Changes
 
 - ai@7.0.164
-- @ai-sdk/rsc@3.0.164
+- @alran/rsc@3.0.164
 
 ## 0.0.1
 
@@ -208,7 +208,7 @@
 - Updated dependencies [9754014]
 - Updated dependencies [2e44144]
   - ai@7.0.163
-  - @ai-sdk/rsc@3.0.163
+  - @alran/rsc@3.0.163
 
 ## 0.0.1
 
@@ -217,7 +217,7 @@
 - Updated dependencies [857ca45]
 - Updated dependencies [4d6d830]
   - ai@7.0.162
-  - @ai-sdk/rsc@3.0.162
+  - @alran/rsc@3.0.162
 
 ## 0.0.1
 
@@ -227,7 +227,7 @@
 - Updated dependencies [51ca5b7]
 - Updated dependencies [51ca5b7]
   - ai@7.0.161
-  - @ai-sdk/rsc@3.0.161
+  - @alran/rsc@3.0.161
 
 ## 0.0.1
 
@@ -237,14 +237,14 @@
 - Updated dependencies [cf27969]
 - Updated dependencies [17b6923]
   - ai@7.0.160
-  - @ai-sdk/rsc@3.0.160
+  - @alran/rsc@3.0.160
 
 ## 0.0.1
 
 ### Patch Changes
 
 - ai@7.0.159
-- @ai-sdk/rsc@3.0.159
+- @alran/rsc@3.0.159
 
 ## 0.0.1
 
@@ -253,7 +253,7 @@
 - Updated dependencies [8ba3a5c]
 - Updated dependencies [5c247e9]
   - ai@7.0.158
-  - @ai-sdk/rsc@3.0.158
+  - @alran/rsc@3.0.158
 
 ## 0.0.1
 
@@ -263,14 +263,14 @@
 - Updated dependencies [077cfb3]
 - Updated dependencies [eb768e2]
   - ai@7.0.157
-  - @ai-sdk/rsc@3.0.157
+  - @alran/rsc@3.0.157
 
 ## 0.0.1
 
 ### Patch Changes
 
 - ai@7.0.156
-- @ai-sdk/rsc@3.0.156
+- @alran/rsc@3.0.156
 
 ## 0.0.1
 
@@ -278,7 +278,7 @@
 
 - Updated dependencies [b6b9dca]
   - ai@7.0.155
-  - @ai-sdk/rsc@3.0.155
+  - @alran/rsc@3.0.155
 
 ## 0.0.1
 
@@ -288,7 +288,7 @@
 - Updated dependencies [c8e8866]
 - Updated dependencies [1cf95c6]
   - ai@7.0.154
-  - @ai-sdk/rsc@3.0.154
+  - @alran/rsc@3.0.154
 
 ## 0.0.1
 
@@ -297,21 +297,21 @@
 - Updated dependencies [5475347]
 - Updated dependencies [e729d58]
   - ai@7.0.153
-  - @ai-sdk/rsc@3.0.153
+  - @alran/rsc@3.0.153
 
 ## 0.0.1
 
 ### Patch Changes
 
 - ai@7.0.152
-- @ai-sdk/rsc@3.0.152
+- @alran/rsc@3.0.152
 
 ## 0.0.1
 
 ### Patch Changes
 
 - ai@7.0.151
-- @ai-sdk/rsc@3.0.151
+- @alran/rsc@3.0.151
 
 ## 0.0.1
 
@@ -319,7 +319,7 @@
 
 - Updated dependencies [8e18d59]
   - ai@7.0.150
-  - @ai-sdk/rsc@3.0.150
+  - @alran/rsc@3.0.150
 
 ## 0.0.1
 
@@ -329,14 +329,14 @@
 - Updated dependencies [0a5d0e7]
 - Updated dependencies [10026d1]
   - ai@7.0.149
-  - @ai-sdk/rsc@3.0.149
+  - @alran/rsc@3.0.149
 
 ## 0.0.1
 
 ### Patch Changes
 
 - ai@7.0.148
-- @ai-sdk/rsc@3.0.148
+- @alran/rsc@3.0.148
 
 ## 0.0.1
 
@@ -344,7 +344,7 @@
 
 - Updated dependencies [66e74dc]
   - ai@7.0.147
-  - @ai-sdk/rsc@3.0.147
+  - @alran/rsc@3.0.147
 
 ## 0.0.1
 
@@ -354,14 +354,14 @@
 - Updated dependencies [3785b2e]
 - Updated dependencies [ab8eb61]
   - ai@7.0.146
-  - @ai-sdk/rsc@3.0.146
+  - @alran/rsc@3.0.146
 
 ## 0.0.1
 
 ### Patch Changes
 
 - ai@7.0.145
-- @ai-sdk/rsc@3.0.145
+- @alran/rsc@3.0.145
 
 ## 0.0.1
 
@@ -370,7 +370,7 @@
 - Updated dependencies [60cc252]
 - Updated dependencies [0ed59e2]
   - ai@7.0.144
-  - @ai-sdk/rsc@3.0.144
+  - @alran/rsc@3.0.144
 
 ## 0.0.1
 
@@ -380,7 +380,7 @@
 - Updated dependencies [894e130]
 - Updated dependencies [0957554]
   - ai@7.0.143
-  - @ai-sdk/rsc@3.0.143
+  - @alran/rsc@3.0.143
 
 ## 0.0.1
 
@@ -388,7 +388,7 @@
 
 - Updated dependencies [130e871]
   - ai@7.0.142
-  - @ai-sdk/rsc@3.0.142
+  - @alran/rsc@3.0.142
 
 ## 0.0.1
 
@@ -396,7 +396,7 @@
 
 - Updated dependencies [88ea0d7]
   - ai@7.0.141
-  - @ai-sdk/rsc@3.0.141
+  - @alran/rsc@3.0.141
 
 ## 0.0.1
 
@@ -404,14 +404,14 @@
 
 - Updated dependencies [9523eb0]
   - ai@7.0.140
-  - @ai-sdk/rsc@3.0.140
+  - @alran/rsc@3.0.140
 
 ## 0.0.1
 
 ### Patch Changes
 
 - ai@7.0.139
-- @ai-sdk/rsc@3.0.139
+- @alran/rsc@3.0.139
 
 ## 0.0.1
 
@@ -427,7 +427,7 @@
 - Updated dependencies [9aef724]
 - Updated dependencies [7d0458b]
   - ai@7.0.138
-  - @ai-sdk/rsc@3.0.138
+  - @alran/rsc@3.0.138
 
 ## 0.0.1
 
@@ -435,7 +435,7 @@
 
 - Updated dependencies [e27cc64]
   - ai@7.0.137
-  - @ai-sdk/rsc@3.0.137
+  - @alran/rsc@3.0.137
 
 ## 0.0.1
 
@@ -443,7 +443,7 @@
 
 - Updated dependencies [7b5497c]
   - ai@7.0.136
-  - @ai-sdk/rsc@3.0.136
+  - @alran/rsc@3.0.136
 
 ## 0.0.1
 
@@ -455,7 +455,7 @@
 - Updated dependencies [ff18b73]
 - Updated dependencies [9be846c]
   - ai@7.0.135
-  - @ai-sdk/rsc@3.0.135
+  - @alran/rsc@3.0.135
 
 ## 0.0.1
 
@@ -464,7 +464,7 @@
 - Updated dependencies [8281ec4]
 - Updated dependencies [46c2b05]
   - ai@7.0.134
-  - @ai-sdk/rsc@3.0.134
+  - @alran/rsc@3.0.134
 
 ## 0.0.1
 
@@ -472,7 +472,7 @@
 
 - Updated dependencies [9184a35]
   - ai@7.0.133
-  - @ai-sdk/rsc@3.0.133
+  - @alran/rsc@3.0.133
 
 ## 0.0.1
 
@@ -480,14 +480,14 @@
 
 - Updated dependencies [3ebefff]
   - ai@7.0.132
-  - @ai-sdk/rsc@3.0.132
+  - @alran/rsc@3.0.132
 
 ## 0.0.1
 
 ### Patch Changes
 
 - ai@7.0.131
-- @ai-sdk/rsc@3.0.131
+- @alran/rsc@3.0.131
 
 ## 0.0.1
 
@@ -496,7 +496,7 @@
 - Updated dependencies [6f6b9c0]
 - Updated dependencies [d3bcad9]
   - ai@7.0.130
-  - @ai-sdk/rsc@3.0.130
+  - @alran/rsc@3.0.130
 
 ## 0.0.1
 
@@ -513,7 +513,7 @@
 - Updated dependencies [0af2f7c]
 - Updated dependencies [4c6979c]
   - ai@7.0.129
-  - @ai-sdk/rsc@3.0.129
+  - @alran/rsc@3.0.129
 
 ## 0.0.1
 
@@ -526,7 +526,7 @@
 - Updated dependencies [ed6e72d]
 - Updated dependencies [2136151]
   - ai@7.0.128
-  - @ai-sdk/rsc@3.0.128
+  - @alran/rsc@3.0.128
 
 ## 0.0.1
 
@@ -537,7 +537,7 @@
 - Updated dependencies [284dc11]
 - Updated dependencies [ba8afe9]
   - ai@7.0.127
-  - @ai-sdk/rsc@3.0.127
+  - @alran/rsc@3.0.127
 
 ## 0.0.1
 
@@ -545,7 +545,7 @@
 
 - Updated dependencies [4f3d236]
   - ai@7.0.126
-  - @ai-sdk/rsc@3.0.126
+  - @alran/rsc@3.0.126
 
 ## 0.0.1
 
@@ -553,7 +553,7 @@
 
 - Updated dependencies [ff3dcef]
   - ai@7.0.125
-  - @ai-sdk/rsc@3.0.125
+  - @alran/rsc@3.0.125
 
 ## 0.0.1
 
@@ -561,7 +561,7 @@
 
 - Updated dependencies [8c65988]
   - ai@7.0.124
-  - @ai-sdk/rsc@3.0.124
+  - @alran/rsc@3.0.124
 
 ## 0.0.1
 
@@ -573,7 +573,7 @@
 - Updated dependencies [2a625cf]
 - Updated dependencies [50a26d5]
   - ai@7.0.123
-  - @ai-sdk/rsc@3.0.123
+  - @alran/rsc@3.0.123
 
 ## 0.0.1
 
@@ -582,7 +582,7 @@
 - Updated dependencies [f3575f8]
 - Updated dependencies [27ab8d4]
   - ai@7.0.122
-  - @ai-sdk/rsc@3.0.122
+  - @alran/rsc@3.0.122
 
 ## 0.0.1
 
@@ -593,7 +593,7 @@
 - Updated dependencies [119536f]
 - Updated dependencies [9941f32]
   - ai@7.0.121
-  - @ai-sdk/rsc@3.0.121
+  - @alran/rsc@3.0.121
 
 ## 0.0.1
 
@@ -602,7 +602,7 @@
 - Updated dependencies [b032d70]
 - Updated dependencies [e21b98b]
   - ai@7.0.120
-  - @ai-sdk/rsc@3.0.120
+  - @alran/rsc@3.0.120
 
 ## 0.0.1
 
@@ -613,21 +613,21 @@
 - Updated dependencies [def4df8]
 - Updated dependencies [525efc5]
   - ai@7.0.119
-  - @ai-sdk/rsc@3.0.119
+  - @alran/rsc@3.0.119
 
 ## 0.0.1
 
 ### Patch Changes
 
 - ai@7.0.118
-- @ai-sdk/rsc@3.0.118
+- @alran/rsc@3.0.118
 
 ## 0.0.1
 
 ### Patch Changes
 
 - ai@7.0.117
-- @ai-sdk/rsc@3.0.117
+- @alran/rsc@3.0.117
 
 ## 0.0.1
 
@@ -636,7 +636,7 @@
 - Updated dependencies [af9597b]
 - Updated dependencies [bc49f78]
   - ai@7.0.116
-  - @ai-sdk/rsc@3.0.116
+  - @alran/rsc@3.0.116
 
 ## 0.0.1
 
@@ -644,7 +644,7 @@
 
 - Updated dependencies [be877ff]
   - ai@7.0.115
-  - @ai-sdk/rsc@3.0.115
+  - @alran/rsc@3.0.115
 
 ## 0.0.1
 
@@ -653,7 +653,7 @@
 - Updated dependencies [b5679a7]
 - Updated dependencies [ca31b89]
   - ai@7.0.114
-  - @ai-sdk/rsc@3.0.114
+  - @alran/rsc@3.0.114
 
 ## 0.0.1
 
@@ -668,7 +668,7 @@
 - Updated dependencies [c93ee90]
 - Updated dependencies [771e74b]
   - ai@7.0.113
-  - @ai-sdk/rsc@3.0.113
+  - @alran/rsc@3.0.113
 
 ## 0.0.1
 
@@ -679,7 +679,7 @@
 - Updated dependencies [ffb0e76]
 - Updated dependencies [fde0d66]
   - ai@7.0.112
-  - @ai-sdk/rsc@3.0.112
+  - @alran/rsc@3.0.112
 
 ## 0.0.1
 
@@ -688,14 +688,14 @@
 - Updated dependencies [31d24ce]
 - Updated dependencies [a65bfd9]
   - ai@7.0.111
-  - @ai-sdk/rsc@3.0.111
+  - @alran/rsc@3.0.111
 
 ## 0.0.1
 
 ### Patch Changes
 
 - ai@7.0.110
-- @ai-sdk/rsc@3.0.110
+- @alran/rsc@3.0.110
 
 ## 0.0.1
 
@@ -705,7 +705,7 @@
 - Updated dependencies [2b105fa]
 - Updated dependencies [125f493]
   - ai@7.0.109
-  - @ai-sdk/rsc@3.0.109
+  - @alran/rsc@3.0.109
 
 ## 0.0.1
 
@@ -716,7 +716,7 @@
 - Updated dependencies [3cb2dcd]
 - Updated dependencies [ccf98e7]
   - ai@7.0.108
-  - @ai-sdk/rsc@3.0.108
+  - @alran/rsc@3.0.108
 
 ## 0.0.1
 
@@ -733,7 +733,7 @@
 - Updated dependencies [611d301]
 - Updated dependencies [c415657]
   - ai@7.0.107
-  - @ai-sdk/rsc@3.0.107
+  - @alran/rsc@3.0.107
 
 ## 0.0.1
 
@@ -753,7 +753,7 @@
 - Updated dependencies [2d53a5d]
 - Updated dependencies [2a5ed55]
   - ai@7.0.106
-  - @ai-sdk/rsc@3.0.106
+  - @alran/rsc@3.0.106
 
 ## 0.0.1
 
@@ -761,7 +761,7 @@
 
 - Updated dependencies [6982e9d]
   - ai@7.0.105
-  - @ai-sdk/rsc@3.0.105
+  - @alran/rsc@3.0.105
 
 ## 0.0.1
 
@@ -772,7 +772,7 @@
 - Updated dependencies [3456e2c]
 - Updated dependencies [c4e76de]
   - ai@7.0.104
-  - @ai-sdk/rsc@3.0.104
+  - @alran/rsc@3.0.104
 
 ## 0.0.1
 
@@ -783,7 +783,7 @@
 - Updated dependencies [2cd80b3]
 - Updated dependencies [123d71f]
   - ai@7.0.103
-  - @ai-sdk/rsc@3.0.103
+  - @alran/rsc@3.0.103
 
 ## 0.0.1
 
@@ -795,7 +795,7 @@
 - Updated dependencies [4b306c2]
 - Updated dependencies [4b306c2]
   - ai@7.0.102
-  - @ai-sdk/rsc@3.0.102
+  - @alran/rsc@3.0.102
 
 ## 0.0.1
 
@@ -803,7 +803,7 @@
 
 - Updated dependencies [6aa7c54]
   - ai@7.0.101
-  - @ai-sdk/rsc@3.0.101
+  - @alran/rsc@3.0.101
 
 ## 0.0.1
 
@@ -811,7 +811,7 @@
 
 - Updated dependencies [6431635]
   - ai@7.0.100
-  - @ai-sdk/rsc@3.0.100
+  - @alran/rsc@3.0.100
 
 ## 0.0.1
 
@@ -819,7 +819,7 @@
 
 - Updated dependencies [615ac89]
   - ai@7.0.99
-  - @ai-sdk/rsc@3.0.99
+  - @alran/rsc@3.0.99
 
 ## 0.0.1
 
@@ -832,7 +832,7 @@
 - Updated dependencies [bc5cb7a]
 - Updated dependencies [a5f449a]
   - ai@7.0.98
-  - @ai-sdk/rsc@3.0.98
+  - @alran/rsc@3.0.98
 
 ## 0.0.1
 

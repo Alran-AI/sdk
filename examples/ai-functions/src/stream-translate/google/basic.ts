@@ -1,9 +1,9 @@
-import { google } from '@ai-sdk/google';
-import { openai } from '@ai-sdk/openai';
+import { google } from '@alran/google';
+import { openai } from '@alran/openai';
 import {
   experimental_streamTranslate as streamTranslate,
   generateSpeech,
-} from 'ai';
+} from '@alran/sdk';
 import { run } from '../../lib/run';
 import { resamplePcm16Mono } from './resample-pcm16-mono';
 

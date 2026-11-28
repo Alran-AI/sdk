@@ -1,4 +1,4 @@
-import { DownloadError, withTelemetryRedaction } from '@ai-sdk/provider-utils';
+import { DownloadError, withTelemetryRedaction } from '@alran/provider-utils';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { VERSION } from '../version';
 import { createTelemetryDispatcher } from './create-telemetry-dispatcher';

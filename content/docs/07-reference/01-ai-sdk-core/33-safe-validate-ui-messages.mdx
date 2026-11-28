@@ -15,7 +15,7 @@ arrays, retaining its path in the returned error.
 Simple validation without custom schemas:
 
 ```typescript
-import { safeValidateUIMessages } from 'ai';
+import { safeValidateUIMessages } from '@alran/sdk';
 
 const messages = [
   {
@@ -53,7 +53,7 @@ the next major version.
 Comprehensive validation with custom metadata, data parts, and tools:
 
 ```typescript
-import { safeValidateUIMessages, tool } from 'ai';
+import { safeValidateUIMessages, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 // Define schemas

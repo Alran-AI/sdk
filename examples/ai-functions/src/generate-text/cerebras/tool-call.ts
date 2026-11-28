@@ -1,5 +1,5 @@
-import { cerebras } from '@ai-sdk/cerebras';
-import { generateText, tool } from 'ai';
+import { cerebras } from '@alran/cerebras';
+import { generateText, tool } from '@alran/sdk';
 import { z } from 'zod';
 import { weatherTool } from '../../tools/weather-tool';
 import { run } from '../../lib/run';

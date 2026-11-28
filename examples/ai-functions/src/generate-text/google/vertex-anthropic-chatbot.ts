@@ -1,5 +1,5 @@
-import { vertexAnthropic } from '@ai-sdk/google-vertex/anthropic';
-import { generateText, type ModelMessage } from 'ai';
+import { vertexAnthropic } from '@alran/google-vertex/anthropic';
+import { generateText, type ModelMessage } from '@alran/sdk';
 import * as readline from 'node:readline/promises';
 import { weatherTool } from '../../tools/weather-tool';
 import { run } from '../../lib/run';

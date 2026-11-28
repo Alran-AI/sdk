@@ -1,5 +1,5 @@
-import { DefaultGeneratedFile } from 'ai';
-import { DefaultStepResult } from 'ai/internal';
+import { DefaultGeneratedFile } from '@alran/sdk';
+import { DefaultStepResult } from '@alran/sdk/internal';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import {
   createWorkflowAgentTelemetryRecorder,

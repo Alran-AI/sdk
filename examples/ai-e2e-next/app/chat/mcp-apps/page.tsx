@@ -9,8 +9,8 @@ import {
   type MCPAppRendererProps,
   type MCPAppResource,
   type MCPAppSandboxConfig,
-} from '@ai-sdk/react';
-import { DefaultChatTransport, isToolUIPart } from 'ai';
+} from '@alran/react';
+import { DefaultChatTransport, isToolUIPart } from '@alran/sdk';
 
 const chatTransport = new DefaultChatTransport({ api: '/chat/mcp-apps/chat' });
 

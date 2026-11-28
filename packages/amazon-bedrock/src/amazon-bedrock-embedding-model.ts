@@ -2,7 +2,7 @@ import { getAmazonBedrockEmbeddingModelFamily } from './amazon-bedrock-model-cat
 import {
   TooManyEmbeddingValuesForCallError,
   type EmbeddingModelV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   lazySchema,
   zodSchema,
@@ -16,7 +16,7 @@ import {
   WORKFLOW_DESERIALIZE,
   type FetchFunction,
   type Resolvable,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   amazonBedrockEmbeddingModelOptionsSchema,
   type AmazonBedrockEmbeddingModelId,

@@ -1,4 +1,4 @@
-import type { ToolSet, UIMessageChunk } from 'ai';
+import type { ToolSet, UIMessageChunk } from '@alran/sdk';
 import type { ModelCallStreamPart } from './do-stream-step.js';
 
 /**

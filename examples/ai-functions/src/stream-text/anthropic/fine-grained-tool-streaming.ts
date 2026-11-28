@@ -1,5 +1,5 @@
-import { createAnthropic } from '@ai-sdk/anthropic';
-import { streamText } from 'ai';
+import { createAnthropic } from '@alran/anthropic';
+import { streamText } from '@alran/sdk';
 import 'dotenv/config';
 import { z } from 'zod';
 

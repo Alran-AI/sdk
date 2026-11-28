@@ -1,4 +1,4 @@
-import { OpenTelemetry, OpenTelemetryIdGenerator } from '@ai-sdk/otel';
+import { OpenTelemetry, OpenTelemetryIdGenerator } from '@alran/otel';
 import { context, trace, type Context } from '@opentelemetry/api';
 import {
   AlwaysOffSampler,
@@ -7,7 +7,7 @@ import {
   InMemorySpanExporter,
   SimpleSpanProcessor,
 } from '@opentelemetry/sdk-trace-base';
-import { MockLanguageModelV4 } from 'ai/test';
+import { MockLanguageModelV4 } from '@alran/sdk/test';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { buildModelStepResult } from './build-model-step-result.js';
 import { doGenerateStep } from './do-generate-step.js';

@@ -1,8 +1,12 @@
 'use client';
 
 import ChatInput from '@/components/chat-input';
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport, type FinishReason, type UIMessage } from 'ai';
+import { useChat } from '@alran/react';
+import {
+  DefaultChatTransport,
+  type FinishReason,
+  type UIMessage,
+} from '@alran/sdk';
 import { useState } from 'react';
 import { z } from 'zod';
 

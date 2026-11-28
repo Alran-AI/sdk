@@ -7,7 +7,7 @@ description: Identify extraction fields that a model declined to extract.
 
 This experimental error identifies fields that an extraction model declined to
 extract, such as a field the provider's safety policy refuses. It is exported
-from `ai` and `@ai-sdk/provider` as `Experimental_ExtractionRefusalError`.
+from `ai` and `@alran/provider` as `Experimental_ExtractionRefusalError`.
 
 Extraction models report a refusal as an answer with `type: 'refusal'`.
 `experimental_extract` throws this error when any answer is a refusal, after the
@@ -25,7 +25,7 @@ provider call and without retrying it.
 Use the marker-based `isInstance` check, which works across package copies:
 
 ```typescript
-import { Experimental_ExtractionRefusalError as ExtractionRefusalError } from 'ai';
+import { Experimental_ExtractionRefusalError as ExtractionRefusalError } from '@alran/sdk';
 
 if (ExtractionRefusalError.isInstance(error)) {
   console.log(error.fieldIds, error.modelId);

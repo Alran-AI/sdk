@@ -1,5 +1,5 @@
-import type { HarnessV1StreamPart } from '@ai-sdk/harness';
-import type { BridgeTurn } from '@ai-sdk/harness/bridge';
+import type { HarnessV1StreamPart } from '@alran/harness';
+import type { BridgeTurn } from '@alran/harness/bridge';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { createFixtureHostToolCallResolver } from './__fixtures__/fixture-host-tool-call-resolver';
 import { loadWeatherApprovalFixture } from './__fixtures__/weather-approval-fixture';

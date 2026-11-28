@@ -2,7 +2,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { HumeSpeechModelOptions } from './hume-speech-model-options';
 
 export const humeProviderOptions = {

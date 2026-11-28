@@ -1,5 +1,5 @@
-import { xai } from '@ai-sdk/xai';
-import { transcribe } from 'ai';
+import { xai } from '@alran/xai';
+import { transcribe } from '@alran/sdk';
 import { readFile } from 'fs/promises';
 import { run } from '../../lib/run';
 

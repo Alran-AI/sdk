@@ -1,4 +1,4 @@
-import type { ReasoningUIPart } from 'ai';
+import type { ReasoningUIPart } from '@alran/sdk';
 import {
   Reasoning,
   ReasoningContent,

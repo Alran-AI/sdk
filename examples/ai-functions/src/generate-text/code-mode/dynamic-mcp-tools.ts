@@ -1,9 +1,9 @@
 import {
   experimental_codeModeTool as codeModeTool,
   type CodeModeToolSet,
-} from '@ai-sdk/code-mode';
-import { createMCPClient } from '@ai-sdk/mcp';
-import { generateText, isStepCount, type ModelMessage } from 'ai';
+} from '@alran/code-mode';
+import { createMCPClient } from '@alran/mcp';
+import { generateText, isStepCount, type ModelMessage } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 const model = 'moonshotai/kimi-k3';

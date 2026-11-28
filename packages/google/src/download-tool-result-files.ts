@@ -1,14 +1,14 @@
 import type {
   LanguageModelV4Prompt,
   LanguageModelV4ToolResultOutput,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   type FetchFunction,
   detectMediaType,
   downloadBlob,
   isFullMediaType,
   isUrlSupported,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 
 /**
  * Download tool result file URLs that Vertex cannot reference directly before

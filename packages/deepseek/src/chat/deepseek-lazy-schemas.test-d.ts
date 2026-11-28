@@ -1,4 +1,4 @@
-import { type InferSchema } from '@ai-sdk/provider-utils';
+import { type InferSchema } from '@alran/provider-utils';
 import { expectTypeOf, it } from 'vitest';
 import type { DeepSeekErrorData } from '../index';
 import type {

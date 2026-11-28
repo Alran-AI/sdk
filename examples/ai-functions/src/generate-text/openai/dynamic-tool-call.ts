@@ -1,5 +1,10 @@
-import { openai } from '@ai-sdk/openai';
-import { dynamicTool, generateText, isStepCount, type ToolSet } from 'ai';
+import { openai } from '@alran/openai';
+import {
+  dynamicTool,
+  generateText,
+  isStepCount,
+  type ToolSet,
+} from '@alran/sdk';
 import { z } from 'zod';
 import { weatherTool } from '../../tools/weather-tool';
 import { run } from '../../lib/run';

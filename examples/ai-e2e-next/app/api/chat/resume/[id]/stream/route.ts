@@ -1,5 +1,5 @@
 import { loadStreams } from '@/util/chat-store';
-import { createUIMessageStream, JsonToSseTransformStream } from 'ai';
+import { createUIMessageStream, JsonToSseTransformStream } from '@alran/sdk';
 import { after } from 'next/server';
 import { createResumableStreamContext } from 'resumable-stream';
 

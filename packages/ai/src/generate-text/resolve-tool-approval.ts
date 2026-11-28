@@ -4,7 +4,7 @@ import type {
   InferToolSetContext,
   ModelMessage,
   ToolSet,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type {
   ToolApprovalConfiguration,
   ToolApprovalStatus,

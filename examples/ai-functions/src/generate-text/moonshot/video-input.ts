@@ -1,5 +1,5 @@
-import { moonshotai } from '@ai-sdk/moonshotai';
-import { generateText } from 'ai';
+import { moonshotai } from '@alran/moonshotai';
+import { generateText } from '@alran/sdk';
 import fs from 'node:fs';
 import { run } from '../../lib/run';
 

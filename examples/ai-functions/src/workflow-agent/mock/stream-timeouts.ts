@@ -1,6 +1,6 @@
-import type { LanguageModelV4StreamPart } from '@ai-sdk/provider';
-import { WorkflowAgent } from '@ai-sdk/workflow';
-import { MockLanguageModelV4 } from 'ai/test';
+import type { LanguageModelV4StreamPart } from '@alran/provider';
+import { WorkflowAgent } from '@alran/workflow';
+import { MockLanguageModelV4 } from '@alran/sdk/test';
 import { run } from '../../lib/run';
 
 // Sends one text delta and then goes quiet, like a provider stream that stalls.

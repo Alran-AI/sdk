@@ -1,4 +1,4 @@
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 import fs from 'node:fs';
 import { run } from '../../lib/run';
 

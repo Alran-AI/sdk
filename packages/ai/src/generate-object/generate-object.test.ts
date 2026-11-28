@@ -2,9 +2,9 @@ import {
   JSONParseError,
   TypeValidationError,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
-import { jsonSchema } from '@ai-sdk/provider-utils';
-import { convertReadableStreamToArray } from '@ai-sdk/provider-utils/test';
+} from '@alran/provider';
+import { jsonSchema } from '@alran/provider-utils';
+import { convertReadableStreamToArray } from '@alran/provider-utils/test';
 import assert, { fail } from 'node:assert';
 import {
   afterEach,

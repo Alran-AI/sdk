@@ -1,5 +1,8 @@
-import type { openai } from '@ai-sdk/openai';
-import type { ChatAddToolApproveResponseFunction, UIToolInvocation } from 'ai';
+import type { openai } from '@alran/openai';
+import type {
+  ChatAddToolApproveResponseFunction,
+  UIToolInvocation,
+} from '@alran/sdk';
 
 export default function ShellView({
   invocation,

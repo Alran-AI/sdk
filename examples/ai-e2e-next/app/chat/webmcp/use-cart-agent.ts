@@ -4,12 +4,12 @@ import {
   createMCPClient,
   Experimental_WebMCPTransport as WebMCPTransport,
   type MCPClient,
-} from '@ai-sdk/mcp';
-import { useChat } from '@ai-sdk/react';
+} from '@alran/mcp';
+import { useChat } from '@alran/react';
 import {
   DefaultChatTransport,
   lastAssistantMessageIsCompleteWithToolCalls,
-} from 'ai';
+} from '@alran/sdk';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import {
   getCartSnapshot,

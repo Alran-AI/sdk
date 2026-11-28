@@ -1,10 +1,10 @@
-import { anthropic } from '@ai-sdk/anthropic';
+import { anthropic } from '@alran/anthropic';
 import {
   experimental_cancelBatch as cancelBatch,
   experimental_getBatchStatus as getBatchStatus,
   experimental_listBatches as listBatches,
   experimental_startBatch as startBatch,
-} from 'ai';
+} from '@alran/sdk';
 import { print } from '../../lib/print';
 import { run } from '../../lib/run';
 

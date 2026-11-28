@@ -5,7 +5,7 @@ import {
   type TranscriptionModelV4,
   type SpeechModelV4,
   type ProviderV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolveWith,
   type Resolvable,
@@ -13,7 +13,7 @@ import {
   withUserAgentSuffix,
   type FetchFunction,
   type WebSocketConstructor,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { CartesiaTranscriptionModel } from './cartesia-transcription-model';
 import type { CartesiaTranscriptionModelId } from './cartesia-transcription-options';
 import { CartesiaSpeechModel } from './cartesia-speech-model';

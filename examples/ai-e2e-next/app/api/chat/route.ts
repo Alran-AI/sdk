@@ -1,4 +1,4 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import {
   consumeStream,
   convertToModelMessages,
@@ -6,7 +6,7 @@ import {
   streamText,
   toUIMessageStream,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 export const maxDuration = 30;
 
 export async function POST(req: Request) {

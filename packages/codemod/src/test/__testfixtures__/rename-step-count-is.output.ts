@@ -1,3 +1,3 @@
-import { isStepCount } from 'ai';
+import { isStepCount } from '@alran/sdk';
 
 const stop = isStepCount(3);

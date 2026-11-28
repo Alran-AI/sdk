@@ -2,7 +2,7 @@ import type {
   Experimental_SpeechModelV4StreamPart as SpeechModelV4StreamPart,
   JSONObject,
   SharedV4AudioFormat,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import { isRecord } from './is-record';
 import { secureJsonParse } from './secure-json-parse';
 import { convertUint8ArrayToBase64 } from './uint8-utils';
@@ -10,7 +10,7 @@ import { convertUint8ArrayToBase64 } from './uint8-utils';
 /**
  * Experimental speech-stream WebSocket envelope (v1): the standard
  * serialization of `Experimental_StreamingSpeechModelV4.doStream` over a WebSocket. Clients (e.g.
- * the `@ai-sdk/gateway` provider) encode with this module and servers (e.g.
+ * the `@alran/gateway` provider) encode with this module and servers (e.g.
  * AI Gateway) decode with it, so the two sides cannot drift.
  *
  * Envelope rules:

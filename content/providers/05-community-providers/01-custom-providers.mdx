@@ -411,7 +411,7 @@ The V4 specification emphasizes robust error handling:
 To implement a custom language model provider, you'll need to install the required packages:
 
 ```bash
-npm install @ai-sdk/provider @ai-sdk/provider-utils
+npm install @alran/provider @alran/provider-utils
 ```
 
 Implementing a custom language model provider involves several steps:
@@ -437,8 +437,8 @@ import {
   generateId,
   loadApiKey,
   withoutTrailingSlash,
-} from '@ai-sdk/provider-utils';
-import { NoSuchModelError, ProviderV4 } from '@ai-sdk/provider';
+} from '@alran/provider-utils';
+import { NoSuchModelError, ProviderV4 } from '@alran/provider';
 import { CustomChatLanguageModel } from './custom-chat-language-model';
 
 // Define your provider interface extending ProviderV4
@@ -527,8 +527,8 @@ const custom = createCustom();
 Create a `custom-chat-language-model.ts` file that implements `LanguageModelV4`:
 
 ```ts filename="custom-chat-language-model.ts"
-import { LanguageModelV4, LanguageModelV4CallOptions } from '@ai-sdk/provider';
-import { postJsonToApi } from '@ai-sdk/provider-utils';
+import { LanguageModelV4, LanguageModelV4CallOptions } from '@alran/provider';
+import { postJsonToApi } from '@alran/provider-utils';
 
 class CustomChatLanguageModel implements LanguageModelV4 {
   readonly specificationVersion = 'v4';
@@ -762,7 +762,7 @@ import {
   APICallError,
   InvalidResponseDataError,
   TooManyRequestsError,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 
 private handleError(error: unknown): never {
   if (error instanceof Response) {
@@ -811,7 +811,7 @@ import {
   deserializeModel,
   WORKFLOW_SERIALIZE,
   WORKFLOW_DESERIALIZE,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 
 class CustomChatLanguageModel implements LanguageModelV4 {
   // Note: classId is generated automatically by the workflow SWC compiler at build time
@@ -855,4 +855,4 @@ headers: combineHeaders(this.config.headers?.(), options.headers),
 - Check out the [Mistral provider](https://github.com/vercel/ai/tree/main/packages/mistral) reference implementation
 - Check out [provider utilities](https://github.com/vercel/ai/tree/main/packages/provider-utils) for helpful functions
 - Test your provider with the AI SDK's built-in examples
-- Explore the V4 types in detail at [`@ai-sdk/provider`](https://github.com/vercel/ai/tree/main/packages/provider/src/language-model/v4)
+- Explore the V4 types in detail at [`@alran/provider`](https://github.com/vercel/ai/tree/main/packages/provider/src/language-model/v4)

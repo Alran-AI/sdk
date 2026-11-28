@@ -1,4 +1,4 @@
-import type { HarnessV1StreamPart } from '@ai-sdk/harness';
+import type { HarnessV1StreamPart } from '@alran/harness';
 import type { AgentRuntimeEvent, AgentToolResult } from '@cline/agents';
 import {
   mapModelFinishReason,

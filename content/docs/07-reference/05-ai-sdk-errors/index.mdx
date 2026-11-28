@@ -11,19 +11,19 @@ modes without matching error message strings.
 
 ## Importing Errors
 
-The application package is named `ai`, not `@ai-sdk/ai`. It re-exports common
-provider-level errors from `@ai-sdk/provider` together with the higher-level
+The application package is named `ai`, not `@alran/ai`. It re-exports common
+provider-level errors from `@alran/provider` together with the higher-level
 errors raised by AI SDK Core:
 
 ```typescript
-import { APICallError, NoObjectGeneratedError } from 'ai';
+import { APICallError, NoObjectGeneratedError } from '@alran/sdk';
 ```
 
-Provider implementations that depend directly on `@ai-sdk/provider` can import
+Provider implementations that depend directly on `@alran/provider` can import
 its provider-level errors from that package instead:
 
 ```typescript
-import { APICallError, InvalidResponseDataError } from '@ai-sdk/provider';
+import { APICallError, InvalidResponseDataError } from '@alran/provider';
 ```
 
 ## Migrating to Typed Error Handling
@@ -33,7 +33,7 @@ most specific static `isInstance` guard available. Check `AISDKError` last when
 you need a fallback for any AI SDK error:
 
 ```typescript
-import { AISDKError, APICallError, generateText } from 'ai';
+import { AISDKError, APICallError, generateText } from '@alran/sdk';
 
 try {
   await generateText({

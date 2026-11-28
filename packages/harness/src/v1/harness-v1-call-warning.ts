@@ -21,7 +21,7 @@ export type HarnessV1CallWarning =
       message: string;
     };
 
-declare module 'ai' {
+declare module '@alran/sdk' {
   interface CallWarningRegistry {
     harnessV1: HarnessV1CallWarning;
   }

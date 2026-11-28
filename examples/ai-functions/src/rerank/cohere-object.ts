@@ -1,5 +1,5 @@
-import { cohere, type CohereRerankingModelOptions } from '@ai-sdk/cohere';
-import { rerank } from 'ai';
+import { cohere, type CohereRerankingModelOptions } from '@alran/cohere';
+import { rerank } from '@alran/sdk';
 import { run } from '../lib/run';
 import { print } from '../lib/print';
 import { documents } from './documents';

@@ -11,7 +11,7 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { execPath, kill } from 'node:process';
 import { promisify } from 'node:util';
-import type { Experimental_SandboxSession } from '@ai-sdk/provider-utils';
+import type { Experimental_SandboxSession } from '@alran/provider-utils';
 import { afterEach, describe, expect, it } from 'vitest';
 import { stopPreviousBridge } from './stop-previous-bridge';
 

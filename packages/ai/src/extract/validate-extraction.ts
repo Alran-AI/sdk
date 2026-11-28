@@ -2,7 +2,7 @@ import {
   InvalidResponseDataError,
   type Experimental_DecisionModelV4State as DecisionModelV4State,
   type Experimental_ExtractionModelV4Field as ExtractionField,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { DecisionState } from '../decide/decision-state';
 import {
   hasExactKeys,

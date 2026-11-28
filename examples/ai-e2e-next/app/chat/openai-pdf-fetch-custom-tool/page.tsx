@@ -2,8 +2,8 @@
 
 import ChatInput from '@/components/chat-input';
 import FetchPDFView from '@/components/tool/fetch-pdf-view';
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 import type { OpenAIFetchPdfCustomToolMessage } from '@/agent/openai/fetch-pdf-custom-tool-agent';
 
 export default function TestOpenAIFileGenerationPDF() {

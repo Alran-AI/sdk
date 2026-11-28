@@ -1,4 +1,4 @@
-import type { ModelEntry } from '@ai-sdk/provider';
+import type { ModelEntry } from '@alran/provider';
 
 // These adapter limits apply to custom IDs as well as catalog models.
 export const liquidDecisionModelLimits = {

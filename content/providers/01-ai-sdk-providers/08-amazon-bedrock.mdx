@@ -6,10 +6,10 @@ description: Learn how to use Amazon Bedrock with AI Gateway and the direct prov
 # Amazon Bedrock Provider
 
 The Amazon Bedrock provider for the [AI SDK](/docs) contains language model support for the [Amazon Bedrock](https://aws.amazon.com/bedrock) APIs.
-Start with [AI Gateway](/providers/ai-sdk-providers/ai-gateway) for models in its catalog (recommended), or use `@ai-sdk/amazon-bedrock` to connect directly to Amazon Bedrock.
+Start with [AI Gateway](/providers/ai-sdk-providers/ai-gateway) for models in its catalog (recommended), or use `@alran/amazon-bedrock` to connect directly to Amazon Bedrock.
 
 ```ts provider="amazon" model="amazon/nova-pro"
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { text } = await generateText({
@@ -40,11 +40,11 @@ The example sets `providerOptions.gateway.order` to `['bedrock']`. This sends th
 
 The dropdown lists models served by Amazon Bedrock through Gateway with a corresponding direct-provider example. Provider availability depends on the model and your team's [Provider Allowlist](https://vercel.com/docs/ai-gateway/models-and-providers/provider-filtering-and-ordering).
 
-## Using `@ai-sdk/amazon-bedrock`
+## Using `@alran/amazon-bedrock`
 
-For direct access to Amazon Bedrock, install `ai` and `@ai-sdk/amazon-bedrock`:
+For direct access to Amazon Bedrock, install `ai` and `@alran/amazon-bedrock`:
 
-<InstallPackages packages="ai @ai-sdk/amazon-bedrock" />
+<InstallPackages packages="ai @alran/amazon-bedrock" />
 
 Set your Amazon Bedrock API credential in the `AWS_BEARER_TOKEN_BEDROCK` environment variable:
 
@@ -56,7 +56,7 @@ export AWS_REGION=us-east-1
 Use the direct provider for AWS authentication, account-specific inference profiles, or Bedrock-specific APIs. Gateway and Bedrock use different model IDs.
 
 <Note>
-  The following sections document the direct `@ai-sdk/amazon-bedrock` provider,
+  The following sections document the direct `@alran/amazon-bedrock` provider,
   including its model factories and settings. Gateway model and feature
   availability can differ.
 </Note>
@@ -84,7 +84,7 @@ AWS_BEARER_TOKEN_BEDROCK=your-api-key-here
 or pass it directly to `createAmazonBedrock`:
 
 ```ts
-import { createAmazonBedrock } from '@ai-sdk/amazon-bedrock';
+import { createAmazonBedrock } from '@alran/amazon-bedrock';
 
 const amazonBedrock = createAmazonBedrock({
   apiKey: 'your-api-key-here',
@@ -147,7 +147,7 @@ _Usage:_
 <InstallPackages packages="@aws-sdk/credential-providers" />
 
 ```ts
-import { createAmazonBedrock } from '@ai-sdk/amazon-bedrock';
+import { createAmazonBedrock } from '@alran/amazon-bedrock';
 import { fromNodeProviderChain } from '@aws-sdk/credential-providers';
 
 const amazonBedrock = createAmazonBedrock({
@@ -158,16 +158,16 @@ const amazonBedrock = createAmazonBedrock({
 
 ## Provider Instance
 
-You can import the default provider instance `amazonBedrock` from `@ai-sdk/amazon-bedrock`:
+You can import the default provider instance `amazonBedrock` from `@alran/amazon-bedrock`:
 
 ```ts
-import { amazonBedrock } from '@ai-sdk/amazon-bedrock';
+import { amazonBedrock } from '@alran/amazon-bedrock';
 ```
 
-If you need a customized setup, you can import `createAmazonBedrock` from `@ai-sdk/amazon-bedrock` and create a provider instance with your settings:
+If you need a customized setup, you can import `createAmazonBedrock` from `@alran/amazon-bedrock` and create a provider instance with your settings:
 
 ```ts
-import { createAmazonBedrock } from '@ai-sdk/amazon-bedrock';
+import { createAmazonBedrock } from '@alran/amazon-bedrock';
 
 const amazonBedrock = createAmazonBedrock({
   region: 'us-east-1',
@@ -273,8 +273,8 @@ Documentation for additional settings based on the selected model can be found w
 You can use Amazon Bedrock language models to generate text with the `generateText` function:
 
 ```ts
-import { amazonBedrock } from '@ai-sdk/amazon-bedrock';
-import { generateText } from 'ai';
+import { amazonBedrock } from '@alran/amazon-bedrock';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: amazonBedrock('meta.llama3-70b-instruct-v1:0'),
@@ -316,8 +316,8 @@ the fallback for any model:
 import {
   amazonBedrock,
   type AmazonBedrockLanguageModelChatOptions,
-} from '@ai-sdk/amazon-bedrock';
-import { generateText, Output } from 'ai';
+} from '@alran/amazon-bedrock';
+import { generateText, Output } from '@alran/sdk';
 import { z } from 'zod';
 
 const { output } = await generateText({
@@ -347,7 +347,7 @@ provider. It uses Bedrock's native InvokeModel API, which accepts application
 inference profile ARNs, and identifies the model as Anthropic automatically:
 
 ```ts
-import { bedrockAnthropic } from '@ai-sdk/amazon-bedrock/anthropic';
+import { bedrockAnthropic } from '@alran/amazon-bedrock/anthropic';
 
 const profileArn =
   'arn:aws:bedrock:us-east-1:123456789012:application-inference-profile/qibm5eutlkcy';
@@ -356,7 +356,7 @@ const model = bedrockAnthropic(profileArn);
 ```
 
 Use `modelFamily: 'anthropic'` only when you need to use the generic
-`@ai-sdk/amazon-bedrock` provider, which uses Bedrock's Converse API (for
+`@alran/amazon-bedrock` provider, which uses Bedrock's Converse API (for
 example, when IAM permits Converse but not InvokeModel). Application inference
 profile ARNs do not identify their underlying model, so declaring the family
 allows Anthropic-specific features, including native structured output:
@@ -365,7 +365,7 @@ allows Anthropic-specific features, including native structured output:
 import {
   amazonBedrock,
   type AmazonBedrockChatModelSettings,
-} from '@ai-sdk/amazon-bedrock';
+} from '@alran/amazon-bedrock';
 
 const profileArn =
   'arn:aws:bedrock:us-east-1:123456789012:application-inference-profile/qibm5eutlkcy';
@@ -388,8 +388,8 @@ output, set `structuredOutputMode` to `"jsonTool"`.
 The Amazon Bedrock provider supports file inputs, e.g. PDF files.
 
 ```ts
-import { amazonBedrock } from '@ai-sdk/amazon-bedrock';
-import { generateText } from 'ai';
+import { amazonBedrock } from '@alran/amazon-bedrock';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: amazonBedrock('us.anthropic.claude-haiku-5-5'),
@@ -414,7 +414,7 @@ const result = await generateText({
 You can use the `bedrock` provider options to utilize [Amazon Bedrock Guardrails](https://aws.amazon.com/bedrock/guardrails/):
 
 ```ts
-import { type AmazonBedrockLanguageModelChatOptions } from '@ai-sdk/amazon-bedrock';
+import { type AmazonBedrockLanguageModelChatOptions } from '@alran/amazon-bedrock';
 
 const result = await generateText({
   model: amazonBedrock('anthropic.claude-3-sonnet-20240229-v1:0'),
@@ -527,8 +527,8 @@ Amazon Bedrock supports citations for document-based inputs across compatible mo
 - Models can cite specific parts of documents you provide, making it easier to trace information back to its source (the AI SDK does not return citation data in results yet)
 
 ```ts
-import { amazonBedrock } from '@ai-sdk/amazon-bedrock';
-import { generateText, Output } from 'ai';
+import { amazonBedrock } from '@alran/amazon-bedrock';
+import { generateText, Output } from '@alran/sdk';
 import { z } from 'zod';
 import fs from 'fs';
 
@@ -601,8 +601,8 @@ Cache usage information is returned in the `providerMetadata` object. See exampl
 </Note>
 
 ```ts
-import { amazonBedrock } from '@ai-sdk/amazon-bedrock';
-import { generateText } from 'ai';
+import { amazonBedrock } from '@alran/amazon-bedrock';
+import { generateText } from '@alran/sdk';
 
 const cyberpunkAnalysis =
   '... literary analysis of cyberpunk themes and concepts ...';
@@ -637,8 +637,8 @@ console.log(result.providerMetadata?.bedrock?.usage);
 Cache points also work with streaming responses:
 
 ```ts
-import { amazonBedrock } from '@ai-sdk/amazon-bedrock';
-import { streamText } from 'ai';
+import { amazonBedrock } from '@alran/amazon-bedrock';
+import { streamText } from '@alran/sdk';
 
 const cyberpunkAnalysis =
   '... literary analysis of cyberpunk themes and concepts ...';
@@ -733,8 +733,8 @@ with a warning.
 import {
   amazonBedrock,
   type AmazonBedrockLanguageModelChatOptions,
-} from '@ai-sdk/amazon-bedrock';
-import { generateText } from 'ai';
+} from '@alran/amazon-bedrock';
+import { generateText } from '@alran/sdk';
 
 // Anthropic example
 const anthropicResult = await generateText({
@@ -781,8 +781,8 @@ Amazon Bedrock supports selecting an inference service tier per request via the 
 import {
   amazonBedrock,
   type AmazonBedrockLanguageModelChatOptions,
-} from '@ai-sdk/amazon-bedrock';
-import { generateText } from 'ai';
+} from '@alran/amazon-bedrock';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: amazonBedrock('us.anthropic.claude-sonnet-4-20250514-v1:0'),
@@ -812,8 +812,8 @@ Claude Sonnet 4 models on Amazon Bedrock support an extended context window of u
 import {
   amazonBedrock,
   type AmazonBedrockLanguageModelChatOptions,
-} from '@ai-sdk/amazon-bedrock';
-import { generateText } from 'ai';
+} from '@alran/amazon-bedrock';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: amazonBedrock('us.anthropic.claude-sonnet-4-20250514-v1:0'),
@@ -1080,9 +1080,9 @@ Bedrock Titan embedding model amazon.titan-embed-text-v2:0 supports several addi
 You can pass them as an options argument:
 
 ```ts
-import { amazonBedrock } from '@ai-sdk/amazon-bedrock';
-import { type AmazonBedrockEmbeddingModelOptions } from '@ai-sdk/amazon-bedrock';
-import { embed } from 'ai';
+import { amazonBedrock } from '@alran/amazon-bedrock';
+import { type AmazonBedrockEmbeddingModelOptions } from '@alran/amazon-bedrock';
+import { embed } from '@alran/sdk';
 
 const model = amazonBedrock.embedding('amazon.titan-embed-text-v2:0');
 
@@ -1113,9 +1113,9 @@ The following optional provider options are available for Bedrock Titan embeddin
 Amazon Nova embedding models support additional provider options:
 
 ```ts
-import { amazonBedrock } from '@ai-sdk/amazon-bedrock';
-import { type AmazonBedrockEmbeddingModelOptions } from '@ai-sdk/amazon-bedrock';
-import { embed } from 'ai';
+import { amazonBedrock } from '@alran/amazon-bedrock';
+import { type AmazonBedrockEmbeddingModelOptions } from '@alran/amazon-bedrock';
+import { embed } from '@alran/sdk';
 
 const { embedding } = await embed({
   model: amazonBedrock.embedding('amazon.nova-embed-text-v2:0'),
@@ -1149,9 +1149,9 @@ The following optional provider options are available for Nova embedding models:
 Cohere embedding models on Bedrock require an `inputType` and support truncation:
 
 ```ts
-import { amazonBedrock } from '@ai-sdk/amazon-bedrock';
-import { type AmazonBedrockEmbeddingModelOptions } from '@ai-sdk/amazon-bedrock';
-import { embed } from 'ai';
+import { amazonBedrock } from '@alran/amazon-bedrock';
+import { type AmazonBedrockEmbeddingModelOptions } from '@alran/amazon-bedrock';
+import { embed } from '@alran/sdk';
 
 const { embedding } = await embed({
   model: amazonBedrock.embedding('cohere.embed-english-v3'),
@@ -1185,8 +1185,8 @@ the correct request format and batch size:
 import {
   amazonBedrock,
   type AmazonBedrockEmbeddingModelSettings,
-} from '@ai-sdk/amazon-bedrock';
-import { embedMany } from 'ai';
+} from '@alran/amazon-bedrock';
+import { embedMany } from '@alran/sdk';
 
 const profileArn =
   'arn:aws:bedrock:us-east-1:123456789012:application-inference-profile/qibm5eutlkcy';
@@ -1226,8 +1226,8 @@ const model = amazonBedrock.reranking('cohere.rerank-v3-5:0');
 You can use Amazon Bedrock reranking models to rerank documents with the `rerank` function:
 
 ```ts
-import { amazonBedrock } from '@ai-sdk/amazon-bedrock';
-import { rerank } from 'ai';
+import { amazonBedrock } from '@alran/amazon-bedrock';
+import { rerank } from '@alran/sdk';
 
 const documents = [
   'sunny day at the beach',
@@ -1252,8 +1252,8 @@ console.log(ranking);
 Amazon Bedrock reranking models support additional provider options that can be passed via `providerOptions.bedrock`:
 
 ```ts
-import { amazonBedrock } from '@ai-sdk/amazon-bedrock';
-import { rerank } from 'ai';
+import { amazonBedrock } from '@alran/amazon-bedrock';
+import { rerank } from '@alran/sdk';
 
 const { ranking } = await rerank({
   model: amazonBedrock.reranking('cohere.rerank-v3-5:0'),
@@ -1308,8 +1308,8 @@ const model = amazonBedrock.image('amazon.nova-canvas-v1:0');
 You can then generate images with the `generateImage` function:
 
 ```ts
-import { amazonBedrock } from '@ai-sdk/amazon-bedrock';
-import { generateImage } from 'ai';
+import { amazonBedrock } from '@alran/amazon-bedrock';
+import { generateImage } from '@alran/sdk';
 
 const { image } = await generateImage({
   model: amazonBedrock.image('amazon.nova-canvas-v1:0'),
@@ -1325,8 +1325,8 @@ You can also pass the `providerOptions` object to the `generateImage` function t
 import {
   amazonBedrock,
   type AmazonBedrockImageModelOptions,
-} from '@ai-sdk/amazon-bedrock';
-import { generateImage } from 'ai';
+} from '@alran/amazon-bedrock';
+import { generateImage } from '@alran/sdk';
 
 const { image } = await generateImage({
   model: amazonBedrock.image('amazon.nova-canvas-v1:0'),
@@ -1562,8 +1562,8 @@ The Amazon Bedrock provider will return the response headers associated with
 network requests made of the Bedrock servers.
 
 ```ts
-import { amazonBedrock } from '@ai-sdk/amazon-bedrock';
-import { generateText } from 'ai';
+import { amazonBedrock } from '@alran/amazon-bedrock';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: amazonBedrock('meta.llama3-70b-instruct-v1:0'),
@@ -1589,8 +1589,8 @@ be useful for correlating Bedrock API calls with requests made by the AI SDK:
 This information is also available with `streamText`:
 
 ```ts
-import { amazonBedrock } from '@ai-sdk/amazon-bedrock';
-import { streamText } from 'ai';
+import { amazonBedrock } from '@alran/amazon-bedrock';
+import { streamText } from '@alran/sdk';
 
 const result = streamText({
   model: amazonBedrock('meta.llama3-70b-instruct-v1:0'),
@@ -1622,16 +1622,16 @@ For more information on Claude models available on Amazon Bedrock, see [Claude o
 
 ### Provider Instance
 
-You can import the default provider instance `bedrockAnthropic` from `@ai-sdk/amazon-bedrock/anthropic`:
+You can import the default provider instance `bedrockAnthropic` from `@alran/amazon-bedrock/anthropic`:
 
 ```typescript
-import { bedrockAnthropic } from '@ai-sdk/amazon-bedrock/anthropic';
+import { bedrockAnthropic } from '@alran/amazon-bedrock/anthropic';
 ```
 
-If you need a customized setup, you can import `createBedrockAnthropic` from `@ai-sdk/amazon-bedrock/anthropic` and create a provider instance with your settings:
+If you need a customized setup, you can import `createBedrockAnthropic` from `@alran/amazon-bedrock/anthropic` and create a provider instance with your settings:
 
 ```typescript
-import { createBedrockAnthropic } from '@ai-sdk/amazon-bedrock/anthropic';
+import { createBedrockAnthropic } from '@alran/amazon-bedrock/anthropic';
 
 const bedrockAnthropic = createBedrockAnthropic({
   region: 'us-east-1', // optional
@@ -1715,8 +1715,8 @@ const model = bedrockAnthropic('us.anthropic.claude-sonnet-5-5');
 You can use Bedrock Anthropic language models to generate text with the `generateText` function:
 
 ```ts
-import { bedrockAnthropic } from '@ai-sdk/amazon-bedrock/anthropic';
-import { generateText } from 'ai';
+import { bedrockAnthropic } from '@alran/amazon-bedrock/anthropic';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: bedrockAnthropic('us.anthropic.claude-sonnet-5-5'),
@@ -1739,8 +1739,8 @@ In the messages and message parts, you can use the `providerOptions` property to
 You need to set the `anthropic` property in the `providerOptions` object to `{ cacheControl: { type: 'ephemeral' } }` to set a cache control breakpoint.
 
 ```ts
-import { bedrockAnthropic } from '@ai-sdk/amazon-bedrock/anthropic';
-import { generateText } from 'ai';
+import { bedrockAnthropic } from '@alran/amazon-bedrock/anthropic';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: bedrockAnthropic('us.anthropic.claude-sonnet-5-5'),
@@ -1785,8 +1785,8 @@ They are available via the `tools` property of the provider instance.
 #### Bash Tool
 
 ```ts
-import { bedrockAnthropic } from '@ai-sdk/amazon-bedrock/anthropic';
-import { generateText, isStepCount } from 'ai';
+import { bedrockAnthropic } from '@alran/amazon-bedrock/anthropic';
+import { generateText, isStepCount } from '@alran/sdk';
 
 const result = await generateText({
   model: bedrockAnthropic('us.anthropic.claude-sonnet-4-5-20250929-v1:0'),
@@ -1806,8 +1806,8 @@ const result = await generateText({
 #### Text Editor Tool
 
 ```ts
-import { bedrockAnthropic } from '@ai-sdk/amazon-bedrock/anthropic';
-import { generateText, isStepCount } from 'ai';
+import { bedrockAnthropic } from '@alran/amazon-bedrock/anthropic';
+import { generateText, isStepCount } from '@alran/sdk';
 
 const result = await generateText({
   model: bedrockAnthropic('us.anthropic.claude-sonnet-4-5-20250929-v1:0'),
@@ -1827,8 +1827,8 @@ const result = await generateText({
 #### Computer Tool
 
 ```ts
-import { bedrockAnthropic } from '@ai-sdk/amazon-bedrock/anthropic';
-import { generateText, isStepCount } from 'ai';
+import { bedrockAnthropic } from '@alran/amazon-bedrock/anthropic';
+import { generateText, isStepCount } from '@alran/sdk';
 import fs from 'fs';
 
 const result = await generateText({
@@ -1889,8 +1889,8 @@ Anthropic has reasoning support for Claude 3.7 and Claude 4 models on Bedrock, i
 You can enable it using the `thinking` provider option and specifying a thinking budget in tokens.
 
 ```ts
-import { bedrockAnthropic } from '@ai-sdk/amazon-bedrock/anthropic';
-import { generateText } from 'ai';
+import { bedrockAnthropic } from '@alran/amazon-bedrock/anthropic';
+import { generateText } from '@alran/sdk';
 
 const { text, reasoningText, reasoning } = await generateText({
   model: bedrockAnthropic('us.anthropic.claude-sonnet-4-5-20250929-v1:0'),
@@ -1952,16 +1952,16 @@ The Bedrock Mantle provider offers access to OpenAI-compatible models through Am
 
 ### Provider Instance
 
-You can import the default provider instance `bedrockMantle` from `@ai-sdk/amazon-bedrock/mantle`:
+You can import the default provider instance `bedrockMantle` from `@alran/amazon-bedrock/mantle`:
 
 ```typescript
-import { bedrockMantle } from '@ai-sdk/amazon-bedrock/mantle';
+import { bedrockMantle } from '@alran/amazon-bedrock/mantle';
 ```
 
-If you need a customized setup, you can import `createBedrockMantle` from `@ai-sdk/amazon-bedrock/mantle` and create a provider instance with your settings:
+If you need a customized setup, you can import `createBedrockMantle` from `@alran/amazon-bedrock/mantle` and create a provider instance with your settings:
 
 ```typescript
-import { createBedrockMantle } from '@ai-sdk/amazon-bedrock/mantle';
+import { createBedrockMantle } from '@alran/amazon-bedrock/mantle';
 
 const bedrockMantle = createBedrockMantle({
   region: 'us-east-1', // optional
@@ -2050,8 +2050,8 @@ Note that not all Mantle models support the Responses API. See the model capabil
 You can use Bedrock Mantle language models to generate text with the `generateText` function:
 
 ```ts
-import { bedrockMantle } from '@ai-sdk/amazon-bedrock/mantle';
-import { generateText } from 'ai';
+import { bedrockMantle } from '@alran/amazon-bedrock/mantle';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: bedrockMantle('openai.gpt-oss-120b'),
@@ -2062,8 +2062,8 @@ const { text } = await generateText({
 Or stream text with the `streamText` function:
 
 ```ts
-import { bedrockMantle } from '@ai-sdk/amazon-bedrock/mantle';
-import { streamText } from 'ai';
+import { bedrockMantle } from '@alran/amazon-bedrock/mantle';
+import { streamText } from '@alran/sdk';
 
 const result = streamText({
   model: bedrockMantle('openai.gpt-oss-120b'),
@@ -2080,8 +2080,8 @@ for await (const textPart of result.textStream) {
 Since the Mantle API is OpenAI-compatible, provider options are passed under the `openai` namespace:
 
 ```ts
-import { bedrockMantle } from '@ai-sdk/amazon-bedrock/mantle';
-import { generateText } from 'ai';
+import { bedrockMantle } from '@alran/amazon-bedrock/mantle';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: bedrockMantle('openai.gpt-oss-120b'),
@@ -2114,7 +2114,7 @@ const { text } = await generateText({
   discover all available models.
 </Note>
 
-## Migrating to `@ai-sdk/amazon-bedrock` 2.x
+## Migrating to `@alran/amazon-bedrock` 2.x
 
 The Amazon Bedrock provider was rewritten in version 2.x to remove the
 dependency on the `@aws-sdk/client-bedrock-runtime` package.

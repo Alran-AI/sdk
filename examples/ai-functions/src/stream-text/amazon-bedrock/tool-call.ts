@@ -1,10 +1,10 @@
-import { amazonBedrock } from '@ai-sdk/amazon-bedrock';
+import { amazonBedrock } from '@alran/amazon-bedrock';
 import {
   streamText,
   type ModelMessage,
   type ToolCallPart,
   type ToolResultPart,
-} from 'ai';
+} from '@alran/sdk';
 import { weatherTool } from '../../tools/weather-tool';
 import { run } from '../../lib/run';
 

@@ -3,8 +3,8 @@ import { expect } from 'vitest';
 import {
   togetherai as provider,
   type TogetherAIErrorData,
-} from '@ai-sdk/togetherai';
-import type { APICallError } from 'ai';
+} from '@alran/togetherai';
+import type { APICallError } from '@alran/sdk';
 import {
   createEmbeddingModelWithCapabilities,
   createFeatureTestSuite,

@@ -1,5 +1,5 @@
-import { gateway } from '@ai-sdk/gateway';
-import { experimental_extract } from 'ai';
+import { gateway } from '@alran/gateway';
+import { experimental_extract } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

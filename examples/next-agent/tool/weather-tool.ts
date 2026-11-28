@@ -1,4 +1,4 @@
-import { tool, type UIToolInvocation } from 'ai';
+import { tool, type UIToolInvocation } from '@alran/sdk';
 import { z } from 'zod';
 
 export const weatherTool = tool({

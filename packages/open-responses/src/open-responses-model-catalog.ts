@@ -2,7 +2,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { OpenResponsesLanguageModelOptions } from './responses/open-responses-language-model-options';
 /** Options are declared by the adapter; support depends on the configured backend. */
 export const openResponsesProviderOptions = {

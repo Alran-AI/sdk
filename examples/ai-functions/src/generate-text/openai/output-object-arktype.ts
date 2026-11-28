@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { generateText, Output } from 'ai';
+import { openai } from '@alran/openai';
+import { generateText, Output } from '@alran/sdk';
 import { type } from 'arktype';
 import { print } from '../../lib/print';
 import { run } from '../../lib/run';

@@ -4,7 +4,7 @@ import {
   zodSchema,
   type InferSchema,
   createJsonErrorResponseHandler,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 
 export const humeErrorDataSchema = lazySchema(() =>
   zodSchema(

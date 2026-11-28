@@ -1,4 +1,4 @@
-import type { BridgeEvent } from '@ai-sdk/harness/bridge';
+import type { BridgeEvent } from '@alran/harness/bridge';
 
 type Emit = (msg: BridgeEvent) => void;
 

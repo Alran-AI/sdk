@@ -1,4 +1,4 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import {
   convertToModelMessages,
   createUIMessageStreamResponse,
@@ -9,8 +9,11 @@ import {
   type InferUITools,
   type UIDataTypes,
   type UIMessage,
-} from 'ai';
-import { convertArrayToReadableStream, MockLanguageModelV3 } from 'ai/test';
+} from '@alran/sdk';
+import {
+  convertArrayToReadableStream,
+  MockLanguageModelV3,
+} from '@alran/sdk/test';
 import { z } from 'zod';
 
 // Allow streaming responses up to 30 seconds

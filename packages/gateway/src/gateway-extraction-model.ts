@@ -4,7 +4,7 @@ import {
   type Experimental_ExtractionModelV4 as ExtractionModelV4,
   type Experimental_ExtractionModelV4Result as ExtractionModelV4Result,
   type SharedV4ProviderMetadata,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   combineHeaders,
   createJsonErrorResponseHandler,
@@ -16,7 +16,7 @@ import {
   safeValidateTypes,
   zodSchema,
   type Resolvable,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from './zod';
 import { asGatewayError } from './errors';
 import { extractApiCallResponse } from './errors/extract-api-call-response';

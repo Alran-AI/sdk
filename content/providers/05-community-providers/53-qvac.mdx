@@ -7,7 +7,7 @@ description: Learn how to use the QVAC provider.
 
 [QVAC](https://qvac.tether.io) is an open-source, cross-platform runtime for local-first, peer-to-peer AI — LLMs, embeddings, transcription, translation, speech, and image generation, all running on the user's own hardware.
 
-[`@qvac/ai-sdk-provider`](https://www.npmjs.com/package/@qvac/ai-sdk-provider) is a branded wrapper around [`@ai-sdk/openai-compatible`](https://www.npmjs.com/package/@ai-sdk/openai-compatible) that points at a local `qvac serve openai` HTTP server and re-exports QVAC's typed model metadata.
+[`@qvac/ai-sdk-provider`](https://www.npmjs.com/package/@qvac/ai-sdk-provider) is a branded wrapper around [`@alran/openai-compatible`](https://www.npmjs.com/package/@alran/openai-compatible) that points at a local `qvac serve openai` HTTP server and re-exports QVAC's typed model metadata.
 
 <Note>
   This provider talks to a local OpenAI-compatible server. Install
@@ -22,31 +22,31 @@ The QVAC provider is available in the `@qvac/ai-sdk-provider` module. You can in
 <Tabs items={['pnpm', 'npm', 'yarn', 'bun']}>
   <Tab>
     <Snippet
-      text="pnpm add @qvac/ai-sdk-provider ai @ai-sdk/openai-compatible"
+      text="pnpm add @qvac/ai-sdk-provider ai @alran/openai-compatible"
       dark
     />
   </Tab>
   <Tab>
     <Snippet
-      text="npm install @qvac/ai-sdk-provider ai @ai-sdk/openai-compatible"
+      text="npm install @qvac/ai-sdk-provider ai @alran/openai-compatible"
       dark
     />
   </Tab>
   <Tab>
     <Snippet
-      text="yarn add @qvac/ai-sdk-provider ai @ai-sdk/openai-compatible"
+      text="yarn add @qvac/ai-sdk-provider ai @alran/openai-compatible"
       dark
     />
   </Tab>
   <Tab>
     <Snippet
-      text="bun add @qvac/ai-sdk-provider ai @ai-sdk/openai-compatible"
+      text="bun add @qvac/ai-sdk-provider ai @alran/openai-compatible"
       dark
     />
   </Tab>
 </Tabs>
 
-`ai` and `@ai-sdk/openai-compatible` are peer dependencies — install them alongside.
+`ai` and `@alran/openai-compatible` are peer dependencies — install them alongside.
 
 ## Provider Instance
 
@@ -67,7 +67,7 @@ You can create models by passing a `qvac serve` alias to the provider instance:
 
 ```ts
 import { createQvac } from '@qvac/ai-sdk-provider';
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const qvac = createQvac({
   baseURL: 'http://127.0.0.1:11434/v1',

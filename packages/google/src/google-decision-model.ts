@@ -6,7 +6,7 @@ import {
   type Experimental_DecisionModelV4 as DecisionModelV4,
   type Experimental_DecisionModelV4Answer as DecisionModelV4Answer,
   type Experimental_DecisionModelV4Input as DecisionModelV4Input,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   combineHeaders,
   convertUint8ArrayToBase64,
@@ -18,7 +18,7 @@ import {
   WORKFLOW_SERIALIZE,
   type FetchFunction,
   type Resolvable,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { googleDecisionResponseSchema } from './google-decision-api';
 import type { GoogleDecisionModelId } from './google-decision-model-options';
 import { googleFailedResponseHandler } from './google-error';

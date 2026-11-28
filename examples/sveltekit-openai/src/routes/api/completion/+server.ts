@@ -1,9 +1,9 @@
-import { createOpenAI } from '@ai-sdk/openai';
+import { createOpenAI } from '@alran/openai';
 import {
   createUIMessageStreamResponse,
   streamText,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 import { OPENAI_API_KEY } from '$app/env/private';
 
 const openai = createOpenAI({

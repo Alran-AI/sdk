@@ -12,8 +12,8 @@ The AI SDK provides the [`generateSpeech`](/docs/reference/ai-sdk-core/generate-
 function to generate speech from text using a speech model.
 
 ```ts
-import { generateSpeech } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateSpeech } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 const result = await generateSpeech({
   model: openai.speech('gpt-4o-mini-tts'),
@@ -60,8 +60,8 @@ synthesized, or when the text itself arrives incrementally (for example from
 `streamText`). The function uses speech models with streaming support.
 
 ```ts
-import { elevenLabs } from '@ai-sdk/elevenlabs';
-import { experimental_streamSpeech as streamSpeech, streamText } from 'ai';
+import { elevenLabs } from '@alran/elevenlabs';
+import { experimental_streamSpeech as streamSpeech, streamText } from '@alran/sdk';
 
 const { textStream } = streamText({
   model: 'openai/gpt-5-mini',
@@ -123,8 +123,8 @@ the stream internally.
 You can set model-specific settings with the `providerOptions` parameter.
 
 ```ts highlight="7-11"
-import { generateSpeech } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateSpeech } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 const audio = await generateSpeech({
   model: openai.speech('gpt-4o-mini-tts'),
@@ -144,8 +144,8 @@ type [`AbortSignal`](https://developer.mozilla.org/en-US/docs/Web/API/AbortSigna
 that you can use to abort the speech generation process or set a timeout.
 
 ```ts highlight="7"
-import { openai } from '@ai-sdk/openai';
-import { generateSpeech } from 'ai';
+import { openai } from '@alran/openai';
+import { generateSpeech } from '@alran/sdk';
 
 const audio = await generateSpeech({
   model: openai.speech('gpt-4o-mini-tts'),
@@ -160,8 +160,8 @@ const audio = await generateSpeech({
 that you can use to add custom headers to the speech generation request.
 
 ```ts highlight="7"
-import { openai } from '@ai-sdk/openai';
-import { generateSpeech } from 'ai';
+import { openai } from '@alran/openai';
+import { generateSpeech } from '@alran/sdk';
 
 const audio = await generateSpeech({
   model: openai.speech('gpt-4o-mini-tts'),
@@ -175,8 +175,8 @@ const audio = await generateSpeech({
 Warnings (e.g. unsupported parameters) are available on the `warnings` property.
 
 ```ts
-import { openai } from '@ai-sdk/openai';
-import { generateSpeech } from 'ai';
+import { openai } from '@alran/openai';
+import { generateSpeech } from '@alran/sdk';
 
 const audio = await generateSpeech({
   model: openai.speech('gpt-4o-mini-tts'),
@@ -201,8 +201,8 @@ The error preserves the following information to help you log the issue:
 - `cause`: The cause of the error. You can use this for more detailed error handling.
 
 ```ts
-import { generateSpeech, NoSpeechGeneratedError } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateSpeech, NoSpeechGeneratedError } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 try {
   await generateSpeech({

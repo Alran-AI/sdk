@@ -9,9 +9,9 @@ import {
   HarnessAgent,
   createFileReporter,
   createTraceTreeReporter,
-} from '@ai-sdk/harness/agent';
-import { pi } from '@ai-sdk/harness-pi';
-import type { InferUITools, UIMessage } from 'ai';
+} from '@alran/harness/agent';
+import { pi } from '@alran/harness-pi';
+import type { InferUITools, UIMessage } from '@alran/sdk';
 
 export const weatherApprovalPiHarnessAgent = new HarnessAgent({
   harness: pi,

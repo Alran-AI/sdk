@@ -1,7 +1,7 @@
 /**
  * Integration test workflows for the WorkflowAgent default step limit.
  */
-import { tool } from 'ai';
+import { tool } from '@alran/sdk';
 import { z } from 'zod/v4';
 import { mockSequenceModel } from '../providers/mock.js';
 import { WorkflowAgent } from '../workflow-agent.js';

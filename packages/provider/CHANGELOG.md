@@ -1,4 +1,4 @@
-# @ai-sdk/provider
+# @alran/provider
 
 ## 4.0.39
 
@@ -342,12 +342,12 @@
 
   Adds first-class support for realtime (speech-to-speech) APIs:
 
-  - `Experimental_RealtimeModelV4` spec in `@ai-sdk/provider` with normalized event types and factory
+  - `Experimental_RealtimeModelV4` spec in `@alran/provider` with normalized event types and factory
   - OpenAI, Google, and xAI realtime provider implementations
   - `openai.experimental_realtime()` / `google.experimental_realtime()` / `xai.experimental_realtime()` work in both server and browser
   - `.getToken()` static method on each provider for server-side ephemeral token creation
   - `experimental_getRealtimeToolDefinitions` helper for provider session tool definitions
-  - `experimental_useRealtime` hook in `@ai-sdk/react` returning `UIMessage[]` (aligned with `useChat`), with `onToolCall` and `addToolOutput` for client-driven tool execution
+  - `experimental_useRealtime` hook in `@alran/react` returning `UIMessage[]` (aligned with `useChat`), with `onToolCall` and `addToolOutput` for client-driven tool execution
   - `inputAudioTranscription` session config for showing transcribed user audio messages when supported by the provider
 
 - e311194: feat(ai): allow passing provider instance to `uploadFile` and `uploadSkill` as shorthand
@@ -376,12 +376,12 @@
 
   Adds first-class support for realtime (speech-to-speech) APIs:
 
-  - `Experimental_RealtimeModelV4` spec in `@ai-sdk/provider` with normalized event types and factory
+  - `Experimental_RealtimeModelV4` spec in `@alran/provider` with normalized event types and factory
   - OpenAI, Google, and xAI realtime provider implementations
   - `openai.experimental_realtime()` / `google.experimental_realtime()` / `xai.experimental_realtime()` work in both server and browser
   - `.getToken()` static method on each provider for server-side ephemeral token creation
   - `experimental_getRealtimeToolDefinitions` helper for provider session tool definitions
-  - `experimental_useRealtime` hook in `@ai-sdk/react` returning `UIMessage[]` (aligned with `useChat`), with `onToolCall` and `addToolOutput` for client-driven tool execution
+  - `experimental_useRealtime` hook in `@alran/react` returning `UIMessage[]` (aligned with `useChat`), with `onToolCall` and `addToolOutput` for client-driven tool execution
   - `inputAudioTranscription` session config for showing transcribed user audio messages when supported by the provider
 
 ## 4.0.0-canary.17
@@ -885,7 +885,7 @@
   Before
 
   ```ts
-  import { convertUint8ArrayToBase64 } from "@ai-sdk/provider-utils";
+  import { convertUint8ArrayToBase64 } from "@alran/provider-utils";
 
   // Had to manually convert binary data to base64
   const fileData = new Uint8Array([0, 1, 2, 3]);
@@ -1418,13 +1418,13 @@
 
 ### Patch Changes
 
-- 102ca22f: fix (@ai-sdk/provider): fix TypeValidationError.isTypeValidationError
+- 102ca22f: fix (@alran/provider): fix TypeValidationError.isTypeValidationError
 
 ## 0.0.9
 
 ### Patch Changes
 
-- 09295e2e: feat (@ai-sdk/provider): add DownloadError
+- 09295e2e: feat (@alran/provider): add DownloadError
 
 ## 0.0.8
 

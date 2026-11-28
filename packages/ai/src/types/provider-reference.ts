@@ -1,3 +1,3 @@
-import type { SharedV4ProviderReference } from '@ai-sdk/provider';
+import type { SharedV4ProviderReference } from '@alran/provider';
 
 export type ProviderReference = SharedV4ProviderReference;

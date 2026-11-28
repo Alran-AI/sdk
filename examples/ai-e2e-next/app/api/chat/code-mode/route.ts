@@ -1,5 +1,5 @@
 import { codeModeAgent } from '@/agent/code-mode/code-mode-agent';
-import { createAgentUIStreamResponse } from 'ai';
+import { createAgentUIStreamResponse } from '@alran/sdk';
 
 export const runtime = 'nodejs';
 

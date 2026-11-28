@@ -1,5 +1,5 @@
-import type { JSONSchema7, JSONSchema7Definition } from '@ai-sdk/provider';
-import { isRecord } from '@ai-sdk/provider-utils';
+import type { JSONSchema7, JSONSchema7Definition } from '@alran/provider';
+import { isRecord } from '@alran/provider-utils';
 
 const SUPPORTED_STRING_FORMATS = new Set([
   'date-time',

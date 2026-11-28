@@ -120,16 +120,16 @@ Where reasonable, replace references to the older or preview model with the new 
 ### Step 7: Run Tests
 
 ```bash
-pnpm --filter @ai-sdk/<provider> test
-pnpm --filter @ai-sdk/gateway test
+pnpm --filter @alran/<provider> test
+pnpm --filter @alran/gateway test
 ```
 
 Also run tests for any other affected packages:
 
 ```bash
-pnpm --filter @ai-sdk/openai-compatible test  # if snapshots/tests were updated
-pnpm --filter @ai-sdk/amazon-bedrock test     # if Bedrock options were updated
-pnpm --filter @ai-sdk/google-vertex test      # if Vertex options were updated
+pnpm --filter @alran/openai-compatible test  # if snapshots/tests were updated
+pnpm --filter @alran/amazon-bedrock test     # if Bedrock options were updated
+pnpm --filter @alran/google-vertex test      # if Vertex options were updated
 ```
 
 </adding-new-model>
@@ -185,7 +185,7 @@ Remove the `| 'model-id'` line from union types and entries from const arrays in
 ### Step 7: Run Tests
 
 ```bash
-pnpm --filter @ai-sdk/<provider> test
+pnpm --filter @alran/<provider> test
 ```
 
 Also run tests for any other affected packages (same as Workflow A Step 7).

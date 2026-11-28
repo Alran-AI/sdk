@@ -1,5 +1,5 @@
-import { openai, type OpenAILanguageModelChatOptions } from '@ai-sdk/openai';
-import { streamText } from 'ai';
+import { openai, type OpenAILanguageModelChatOptions } from '@alran/openai';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 const code = `

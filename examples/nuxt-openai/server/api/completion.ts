@@ -1,9 +1,9 @@
-import { createOpenAI } from '@ai-sdk/openai';
+import { createOpenAI } from '@alran/openai';
 import {
   createUIMessageStreamResponse,
   streamText,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 
 export default defineLazyEventHandler(async () => {
   const apiKey = useRuntimeConfig().openaiApiKey;

@@ -1,6 +1,6 @@
-import { runAgentTUI } from '@ai-sdk/tui';
-import { xai } from '@ai-sdk/xai';
-import { ToolLoopAgent } from 'ai';
+import { runAgentTUI } from '@alran/tui';
+import { xai } from '@alran/xai';
+import { ToolLoopAgent } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 const agent = new ToolLoopAgent({

@@ -1,8 +1,8 @@
 import {
   amazonBedrock,
   type AmazonBedrockLanguageModelChatOptions,
-} from '@ai-sdk/amazon-bedrock';
-import { generateText } from 'ai';
+} from '@alran/amazon-bedrock';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

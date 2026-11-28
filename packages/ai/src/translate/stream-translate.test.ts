@@ -1,11 +1,11 @@
 import type {
   Experimental_SpeechTranslationModelV4 as SpeechTranslationModelV4,
   Experimental_SpeechTranslationModelV4StreamPart as SpeechTranslationModelV4StreamPart,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   convertArrayToReadableStream,
   convertAsyncIterableToArray,
-} from '@ai-sdk/provider-utils/test';
+} from '@alran/provider-utils/test';
 import {
   afterEach,
   beforeEach,

@@ -1,8 +1,8 @@
-import { cohere } from '@ai-sdk/cohere';
-import { OpenTelemetry } from '@ai-sdk/otel';
+import { cohere } from '@alran/cohere';
+import { OpenTelemetry } from '@alran/otel';
 import { NodeSDK } from '@opentelemetry/sdk-node';
 import { ConsoleSpanExporter } from '@opentelemetry/sdk-trace-node';
-import { embed, embedMany, registerTelemetry, rerank } from 'ai';
+import { embed, embedMany, registerTelemetry, rerank } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 const sdk = new NodeSDK({ traceExporter: new ConsoleSpanExporter() });

@@ -1,5 +1,5 @@
-import { GatewayAuthenticationError } from '@ai-sdk/gateway';
-import { AISDKError } from '@ai-sdk/provider';
+import { GatewayAuthenticationError } from '@alran/gateway';
+import { AISDKError } from '@alran/provider';
 
 export function wrapGatewayError(error: unknown): unknown {
   if (!GatewayAuthenticationError.isInstance(error)) return error;

@@ -14,7 +14,7 @@ import {
   type ToolApprovalResponse,
   type ToolResultOutput,
   type ToolResultPart,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { jsonValueSchema } from '../types/json-value';
 import { providerMetadataSchema } from '../types/provider-metadata';
 import { z, type ZodType } from '../util/classic-zod';

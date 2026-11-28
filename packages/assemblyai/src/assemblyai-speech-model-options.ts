@@ -1,8 +1,4 @@
-import {
-  lazySchema,
-  zodSchema,
-  type InferSchema,
-} from '@ai-sdk/provider-utils';
+import { lazySchema, zodSchema, type InferSchema } from '@alran/provider-utils';
 import { z } from 'zod/v4';
 
 // https://www.assemblyai.com/docs/tts/api-reference/http-api/create-speech

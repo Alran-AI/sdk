@@ -1,4 +1,4 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import { SemanticRouter } from './semantic-router';
 import { run } from '../../lib/run';
 

@@ -17,8 +17,8 @@ import {
   type UserContent,
   type ProviderMetadata,
   type JSONValue,
-} from 'ai';
-import { secureJsonParse } from '@ai-sdk/provider-utils';
+} from '@alran/sdk';
+import { secureJsonParse } from '@alran/provider-utils';
 
 import type {
   LangGraphEventState,

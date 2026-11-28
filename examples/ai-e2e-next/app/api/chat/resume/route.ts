@@ -3,7 +3,7 @@ import {
   appendStreamId,
   saveChat,
 } from '@/util/chat-store';
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import {
   convertToModelMessages,
   createUIMessageStream,
@@ -13,7 +13,7 @@ import {
   streamText,
   toUIMessageStream,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 import { after } from 'next/server';
 import { createResumableStreamContext } from 'resumable-stream';
 

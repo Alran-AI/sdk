@@ -6,12 +6,12 @@ import type {
   Experimental_BatchV4Status as BatchV4Status,
   ImageModelV4ProviderMetadata,
   ProviderV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type {
   InferToolSetContext,
   ProviderOptions,
   ToolSet,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { ContentPart } from '../generate-text/content-part';
 import type { Output } from '../generate-text/output';
 import type { InferCompleteOutput } from '../generate-text/output-utils';

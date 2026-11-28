@@ -5,11 +5,11 @@
     "dev": "next"
   },
   "dependencies": {
-    "@ai-sdk/rsc": "workspace:*",
+    "@alran/rsc": "workspace:*",
     "next": "16.4.6",
     "react": "rc",
     "react-dom": "rc",
-    "ai": "workspace:*"
+    "@alran/sdk": "workspace:*"
   },
   "version": "0.0.0"
 }

@@ -1,4 +1,4 @@
-# @ai-sdk/code-mode
+# @alran/code-mode
 
 ## 1.0.141
 

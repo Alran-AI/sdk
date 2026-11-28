@@ -1,5 +1,5 @@
 {
-  "name": "@ai-sdk/harness-cline",
+  "name": "@alran/harness-cline",
   "version": "1.0.124",
   "type": "module",
   "license": "Apache-2.0",
@@ -35,9 +35,9 @@
     }
   },
   "dependencies": {
-    "@ai-sdk/harness": "workspace:*",
-    "@ai-sdk/provider": "workspace:*",
-    "@ai-sdk/provider-utils": "workspace:*",
+    "@alran/harness": "workspace:*",
+    "@alran/provider": "workspace:*",
+    "@alran/provider-utils": "workspace:*",
     "@cline/agents": "^0.2.0",
     "@cline/core": "^0.2.0"
   },
@@ -59,14 +59,14 @@
     "access": "public",
     "provenance": true
   },
-  "homepage": "https://ai-sdk.dev/docs",
+  "homepage": "https://github.com/Alran-AI/sdk#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/vercel/ai",
+    "url": "https://github.com/Alran-AI/sdk.git",
     "directory": "packages/harness-cline"
   },
   "bugs": {
-    "url": "https://github.com/vercel/ai/issues"
+    "url": "https://github.com/Alran-AI/sdk/issues"
   },
   "keywords": [
     "ai",

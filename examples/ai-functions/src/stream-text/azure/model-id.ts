@@ -1,5 +1,5 @@
-import { azure } from '@ai-sdk/azure';
-import { streamText } from 'ai';
+import { azure } from '@alran/azure';
+import { streamText } from '@alran/sdk';
 import { printFullStream } from '../../lib/print-full-stream';
 import { run } from '../../lib/run';
 

@@ -2,7 +2,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { FishAudioSpeechModelOptions } from './fish-audio-speech-model-options';
 import type { FishAudioTranscriptionModelOptions } from './fish-audio-transcription-model-options';
 

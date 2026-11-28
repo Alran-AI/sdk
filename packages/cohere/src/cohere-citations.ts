@@ -1,4 +1,4 @@
-import type { JSONArray, LanguageModelV4Source } from '@ai-sdk/provider';
+import type { JSONArray, LanguageModelV4Source } from '@alran/provider';
 import { z } from 'zod/v4';
 
 /**

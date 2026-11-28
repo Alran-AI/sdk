@@ -1,6 +1,6 @@
 import type { MouseEventHandler } from 'react';
 import { expectTypeOf } from 'vitest';
-import type { Experimental_RealtimeSessionState } from 'ai';
+import type { Experimental_RealtimeSessionState } from '@alran/sdk';
 import type {
   Experimental_UseRealtimeOptions,
   Experimental_UseRealtimeReturn,

@@ -4,13 +4,13 @@ import {
   type SharedV4Warning,
   type LanguageModelV4StreamPart,
   type LanguageModelV4Usage,
-} from '@ai-sdk/provider';
-import { jsonSchema } from '@ai-sdk/provider-utils';
+} from '@alran/provider';
+import { jsonSchema } from '@alran/provider-utils';
 import {
   convertArrayToReadableStream,
   convertAsyncIterableToArray,
   convertReadableStreamToArray,
-} from '@ai-sdk/provider-utils/test';
+} from '@alran/provider-utils/test';
 import assert, { fail } from 'node:assert';
 import { afterEach, beforeEach, describe, expect, it, vitest } from 'vitest';
 import { z } from 'zod/v4';

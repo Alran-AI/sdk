@@ -12,7 +12,7 @@ import {
   type FetchFunction,
   type Resolvable,
   type WebSocketConstructor,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from './zod';
 import { asGatewayError, GatewayAuthenticationError } from './errors';
 import {
@@ -86,7 +86,7 @@ import {
   type Experimental_RealtimeModelV4 as RealtimeModelV4,
   type ProviderV4,
   type LanguageModelV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import { VERSION } from './version';
 
 export interface GatewayProvider extends ProviderV4 {

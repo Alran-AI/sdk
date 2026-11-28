@@ -2,13 +2,13 @@ import type {
   Experimental_VideoModelV4CallOptions,
   Experimental_VideoModelV4FrameType,
   JSONValue,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   generateId,
   withUserAgentSuffix,
   type DataContent,
   type ProviderOptions,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { resolveVideoModel } from '../model/resolve-model';
 import type {
   VideoModel,

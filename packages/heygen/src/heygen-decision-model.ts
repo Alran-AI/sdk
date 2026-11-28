@@ -8,7 +8,7 @@ import {
   type Experimental_DecisionModelV4State as DecisionModelV4State,
   type JSONValue,
   type LanguageModelV4FilePart,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   combineHeaders,
   convertUint8ArrayToBase64,
@@ -24,7 +24,7 @@ import {
   WORKFLOW_DESERIALIZE,
   WORKFLOW_SERIALIZE,
   zodSchema,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import type { HeyGenConfig } from './heygen-config';
 import type { HeyGenDecisionModelId } from './heygen-decision-model-options';

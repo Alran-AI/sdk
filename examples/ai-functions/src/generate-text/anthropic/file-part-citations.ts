@@ -1,5 +1,5 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 import { readFileSync } from 'fs';
 import { resolve } from 'path';
 import { run } from '../../lib/run';

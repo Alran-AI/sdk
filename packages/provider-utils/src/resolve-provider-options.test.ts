@@ -1,4 +1,4 @@
-import { InvalidArgumentError } from '@ai-sdk/provider';
+import { InvalidArgumentError } from '@alran/provider';
 import { describe, expect, it } from 'vitest';
 import { z } from 'zod/v4';
 import { resolveProviderOptions } from './resolve-provider-options';

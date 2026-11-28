@@ -1,8 +1,8 @@
-import { tool, type ModelMessage } from '@ai-sdk/provider-utils';
+import { tool, type ModelMessage } from '@alran/provider-utils';
 import {
   convertArrayToReadableStream,
   convertReadableStreamToArray,
-} from '@ai-sdk/provider-utils/test';
+} from '@alran/provider-utils/test';
 import { describe, expect, it } from 'vitest';
 import { z } from 'zod/v4';
 import type { LanguageModelStreamPart } from './stream-language-model-call';

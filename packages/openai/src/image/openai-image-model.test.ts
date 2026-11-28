@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { createOpenAI } from '../openai-provider';
 import { OpenAIImageModel } from './openai-image-model';
 import type {

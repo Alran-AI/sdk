@@ -4,7 +4,7 @@ import {
   type FilesV4UploadFileCallOptions,
   type FilesV4UploadFileResult,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolve,
   type Resolvable,
@@ -18,7 +18,7 @@ import {
   encodePathSegment,
   getFromApi,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import { googleFailedResponseHandler } from './google-error';
 

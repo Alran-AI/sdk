@@ -1,4 +1,4 @@
-import { dynamicTool, tool } from '@ai-sdk/provider-utils';
+import { dynamicTool, tool } from '@alran/provider-utils';
 import { describe, expect, it, vi } from 'vitest';
 import * as z from 'zod/v4';
 import type { GeneratedFile } from '../generate-text';

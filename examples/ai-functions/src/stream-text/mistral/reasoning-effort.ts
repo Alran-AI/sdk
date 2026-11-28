@@ -1,5 +1,5 @@
-import { mistral } from '@ai-sdk/mistral';
-import { streamText } from 'ai';
+import { mistral } from '@alran/mistral';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

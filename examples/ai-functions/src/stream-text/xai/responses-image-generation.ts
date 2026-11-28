@@ -1,5 +1,5 @@
-import { xai } from '@ai-sdk/xai';
-import { streamText } from 'ai';
+import { xai } from '@alran/xai';
+import { streamText } from '@alran/sdk';
 import { convertBase64ToUint8Array } from '../../lib/convert-base64';
 import { presentImages } from '../../lib/present-image';
 import { run } from '../../lib/run';

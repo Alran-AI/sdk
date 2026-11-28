@@ -4,7 +4,7 @@ import {
   type LanguageModelV4,
   type EmbeddingModelV4,
   type ProviderV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   type Resolvable,
   resolveWith,
@@ -13,7 +13,7 @@ import {
   withoutTrailingSlash,
   withUserAgentSuffix,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { PerplexityEmbeddingModel } from './perplexity-embedding-model';
 import { DecisionPerplexityModel } from './perplexity-decision-model';
 import type { PerplexityDecisionModelId } from './perplexity-decision-model-options';

@@ -17,8 +17,8 @@ reranking, video, files, and skills capabilities.
 You can create a custom provider using `customProvider`.
 
 ```ts
-import { openai } from '@ai-sdk/openai';
-import { customProvider } from 'ai';
+import { openai } from '@alran/openai';
+import { customProvider } from '@alran/sdk';
 
 // custom provider with different model settings:
 export const myOpenAI = customProvider({
@@ -56,7 +56,7 @@ export const myOpenAI = customProvider({
 
 ## Import
 
-<Snippet text={`import { customProvider } from "ai"`} prompt={false} />
+<Snippet text={`import { customProvider } from "@alran/sdk"`} prompt={false} />
 
 ## API Signature
 

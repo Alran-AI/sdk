@@ -2,9 +2,9 @@ import {
   WORKFLOW_SERIALIZE,
   WORKFLOW_DESERIALIZE,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
-import { InvalidArgumentError } from '@ai-sdk/provider';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+} from '@alran/provider-utils';
+import { InvalidArgumentError } from '@alran/provider';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { GladiaTranscriptionModel } from './gladia-transcription-model';
 import { createGladia } from './gladia-provider';
 import { readFile } from 'node:fs/promises';

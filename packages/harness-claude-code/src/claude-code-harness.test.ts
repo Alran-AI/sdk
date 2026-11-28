@@ -2,10 +2,10 @@ import {
   HarnessCapabilityUnsupportedError,
   type HarnessV1NetworkSandboxSession,
   type HarnessV1Prompt,
-} from '@ai-sdk/harness';
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { convertBase64ToUint8Array } from '@ai-sdk/provider-utils';
-import type * as HarnessUtils from '@ai-sdk/harness/utils';
+} from '@alran/harness';
+import { HarnessAgent } from '@alran/harness/agent';
+import { convertBase64ToUint8Array } from '@alran/provider-utils';
+import type * as HarnessUtils from '@alran/harness/utils';
 import type * as NodeFsPromises from 'node:fs/promises';
 import { mkdtemp, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
@@ -106,7 +106,7 @@ const wsMock = vi.hoisted(() => {
   };
 });
 
-vi.mock('@ai-sdk/harness/utils', async importOriginal => {
+vi.mock('@alran/harness/utils', async importOriginal => {
   const actual = await importOriginal<typeof HarnessUtils>();
   class FakeSandboxChannel {
     private readonly connect: (options: {

@@ -1,6 +1,6 @@
 'use client';
 
-import type { ChatStatus } from 'ai';
+import type { ChatStatus } from '@alran/sdk';
 import { useEffect, useRef } from 'react';
 import { AlertCircle } from 'lucide-react';
 import { ChatMessage } from './chat-message';

@@ -1,5 +1,5 @@
-import { amazonBedrock } from '@ai-sdk/amazon-bedrock';
-import { generateText, isStepCount } from 'ai';
+import { amazonBedrock } from '@alran/amazon-bedrock';
+import { generateText, isStepCount } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

@@ -2,10 +2,10 @@ import {
   HarnessAgent,
   createFileReporter,
   createTraceTreeReporter,
-} from '@ai-sdk/harness/agent';
-import { pi } from '@ai-sdk/harness-pi';
+} from '@alran/harness/agent';
+import { pi } from '@alran/harness-pi';
 import { getUserNameTool } from '@/lib/tools/get-user-name-tool';
-import type { InferUITools, UIMessage } from 'ai';
+import type { InferUITools, UIMessage } from '@alran/sdk';
 
 export const piHarnessAgent = new HarnessAgent({
   harness: pi,

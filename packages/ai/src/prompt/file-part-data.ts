@@ -1,5 +1,5 @@
 import { convertDataContentToUint8Array } from './data-content';
-import type { LanguageModelV4FilePart } from '@ai-sdk/provider';
+import type { LanguageModelV4FilePart } from '@alran/provider';
 import {
   isUint8Array,
   isArrayBuffer,
@@ -8,7 +8,7 @@ import {
   type DataContent,
   type FilePart,
   type ProviderReference,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { InvalidDataContentError } from './invalid-data-content-error';
 import { splitDataUrl } from './split-data-url';
 

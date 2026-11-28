@@ -1,7 +1,10 @@
-import type { LanguageModelV4GenerateResult } from '@ai-sdk/provider';
-import { DelayedPromise } from '@ai-sdk/provider-utils';
-import { isStepCount, tool, type ModelMessage } from 'ai';
-import { MockLanguageModelV4, convertArrayToReadableStream } from 'ai/test';
+import type { LanguageModelV4GenerateResult } from '@alran/provider';
+import { DelayedPromise } from '@alran/provider-utils';
+import { isStepCount, tool, type ModelMessage } from '@alran/sdk';
+import {
+  MockLanguageModelV4,
+  convertArrayToReadableStream,
+} from '@alran/sdk/test';
 import { describe, expect, it, vi } from 'vitest';
 import { z } from 'zod/v4';
 import { WorkflowAgent } from './workflow-agent.js';

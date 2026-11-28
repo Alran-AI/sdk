@@ -2,7 +2,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { ByteDanceImageModelOptions } from './bytedance-image-model-options';
 import type { ByteDanceVideoModelOptions } from './bytedance-video-model-options';
 /** Known options accepted under providerOptions; open-ended extension keys remain undeclared. */

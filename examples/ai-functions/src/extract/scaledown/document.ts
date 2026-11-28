@@ -1,5 +1,5 @@
-import { scaledown } from '@ai-sdk/scaledown';
-import { experimental_extract } from 'ai';
+import { scaledown } from '@alran/scaledown';
+import { experimental_extract } from '@alran/sdk';
 import { readFile } from 'node:fs/promises';
 import { run } from '../../lib/run';
 

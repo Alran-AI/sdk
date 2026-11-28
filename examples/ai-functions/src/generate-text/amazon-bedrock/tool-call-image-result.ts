@@ -1,5 +1,5 @@
-import { amazonBedrock } from '@ai-sdk/amazon-bedrock';
-import { generateText, isStepCount, tool } from 'ai';
+import { amazonBedrock } from '@alran/amazon-bedrock';
+import { generateText, isStepCount, tool } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

@@ -3,7 +3,7 @@ import type {
   OAuthClientMetadata,
   OAuthClientProvider,
   OAuthTokens,
-} from '@ai-sdk/mcp';
+} from '@alran/mcp';
 import { randomUUID } from 'node:crypto';
 
 export const sessionCookieName = 'mcp-oauth-session';

@@ -46,11 +46,11 @@ function aggregateDownloadsForLastNMajorReleases(
  */
 async function main() {
   const packages = [
-    '@ai-sdk/react',
-    '@ai-sdk/svelte',
-    '@ai-sdk/vue',
-    '@ai-sdk/angular',
-    '@ai-sdk/rsc',
+    '@alran/react',
+    '@alran/svelte',
+    '@alran/vue',
+    '@alran/angular',
+    '@alran/rsc',
   ];
 
   const results: Array<{

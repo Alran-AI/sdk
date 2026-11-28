@@ -10,7 +10,7 @@ import {
   type LanguageModelV4Usage,
   type SharedV4ProviderMetadata,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolve,
   combineHeaders,
@@ -27,7 +27,7 @@ import {
   WORKFLOW_SERIALIZE,
   WORKFLOW_DESERIALIZE,
   type ParseResult,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import {
   asOpenResponsesExtensionRecord,

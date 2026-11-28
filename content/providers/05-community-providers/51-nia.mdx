@@ -26,7 +26,7 @@ The Nia adapter is available in the `@nozomioai/nia-ai-sdk` package. You can ins
 If you want to use Nia middleware with a model provider, install that provider as well. For example:
 
 ```bash
-pnpm add @ai-sdk/openai
+pnpm add @alran/openai
 ```
 
 Set your Nia API key:
@@ -44,8 +44,8 @@ Nia works well as a set of AI SDK tools that you pass to `generateText` or `stre
 ### `generateText`
 
 ```ts
-import { generateText } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText } from '@alran/sdk';
+import { openai } from '@alran/openai';
 import { createNiaResearchTools } from '@nozomioai/nia-ai-sdk';
 
 const tools = createNiaResearchTools({
@@ -89,8 +89,8 @@ Use middleware when you want Nia to enrich the last user message before your bas
 ### `withOracleContext`
 
 ```ts
-import { generateText } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText } from '@alran/sdk';
+import { openai } from '@alran/openai';
 import { withOracleContext } from '@nozomioai/nia-ai-sdk';
 
 const model = withOracleContext(openai('gpt-4.1'), {

@@ -3,8 +3,8 @@ import { expect } from 'vitest';
 import {
   fireworks as provider,
   type FireworksErrorData,
-} from '@ai-sdk/fireworks';
-import type { APICallError } from '@ai-sdk/provider';
+} from '@alran/fireworks';
+import type { APICallError } from '@alran/provider';
 import {
   createEmbeddingModelWithCapabilities,
   createFeatureTestSuite,

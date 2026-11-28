@@ -1,10 +1,10 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import {
   createUIMessageStream,
   createUIMessageStreamResponse,
   streamText,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 import 'dotenv/config';
 import Fastify from 'fastify';
 

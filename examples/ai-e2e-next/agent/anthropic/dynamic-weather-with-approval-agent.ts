@@ -1,10 +1,10 @@
-import { anthropic } from '@ai-sdk/anthropic';
+import { anthropic } from '@alran/anthropic';
 import {
   ToolLoopAgent,
   dynamicTool,
   type InferAgentUIMessage,
   type ToolSet,
-} from 'ai';
+} from '@alran/sdk';
 import { z } from 'zod';
 
 function randomWeather() {

@@ -1,4 +1,4 @@
-import { gateway } from 'ai';
+import { gateway } from '@alran/sdk';
 import { run } from '../lib/run';
 
 run(async () => {

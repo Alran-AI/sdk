@@ -1,5 +1,5 @@
-import { baseten } from '@ai-sdk/baseten';
-import { generateText } from 'ai';
+import { baseten } from '@alran/baseten';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

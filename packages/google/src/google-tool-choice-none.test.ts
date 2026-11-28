@@ -1,5 +1,5 @@
-import type { LanguageModelV4CallOptions } from '@ai-sdk/provider';
-import { convertReadableStreamToArray } from '@ai-sdk/provider-utils/test';
+import type { LanguageModelV4CallOptions } from '@alran/provider';
+import { convertReadableStreamToArray } from '@alran/provider-utils/test';
 import { describe, expect, it } from 'vitest';
 import { GoogleLanguageModel } from './google-language-model';
 

@@ -2,7 +2,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { AzureImageModelOptions } from './azure-image-model-options';
 import type { AzureTranscriptionModelMaiOptions } from './azure-mai-transcription-model-options';
 import type { AzureSpeechModelOptions } from './azure-speech-model-options';

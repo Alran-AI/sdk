@@ -1,5 +1,5 @@
-import { liquid } from '@ai-sdk/liquid';
-import { experimental_decide } from 'ai';
+import { liquid } from '@alran/liquid';
+import { experimental_decide } from '@alran/sdk';
 import { readFileSync } from 'node:fs';
 import { run } from '../../lib/run';
 

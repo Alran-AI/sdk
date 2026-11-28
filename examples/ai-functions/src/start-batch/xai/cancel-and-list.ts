@@ -1,10 +1,10 @@
-import { xai } from '@ai-sdk/xai';
+import { xai } from '@alran/xai';
 import {
   experimental_cancelBatch as cancelBatch,
   experimental_getBatchStatus as getBatchStatus,
   experimental_listBatches as listBatches,
   experimental_startBatch as startBatch,
-} from 'ai';
+} from '@alran/sdk';
 import { print } from '../../lib/print';
 import { run } from '../../lib/run';
 

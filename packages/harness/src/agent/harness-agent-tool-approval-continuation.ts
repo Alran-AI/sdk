@@ -3,7 +3,7 @@ import type {
   ModelMessage,
   ToolApprovalRequest,
   ToolApprovalResponse,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 
 /**
  * Extract approval decisions that should continue a suspended harness turn.

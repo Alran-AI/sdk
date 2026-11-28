@@ -1,4 +1,4 @@
-import { lazySchema, zodSchema } from '@ai-sdk/provider-utils';
+import { lazySchema, zodSchema } from '@alran/provider-utils';
 import * as z from 'zod/v4';
 
 // https://docs.parallel.ai/api-reference/decisions/make-web-grounded-typed-decisions

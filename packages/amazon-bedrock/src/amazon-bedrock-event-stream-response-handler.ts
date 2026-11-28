@@ -1,11 +1,11 @@
-import { EmptyResponseBodyError } from '@ai-sdk/provider';
+import { EmptyResponseBodyError } from '@alran/provider';
 import {
   safeParseJSON,
   extractResponseHeaders,
   safeValidateTypes,
   type ParseResult,
   type ResponseHandler,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { ZodType } from 'zod/v4';
 import { createAmazonBedrockEventStreamDecoder } from './amazon-bedrock-event-stream-decoder';
 

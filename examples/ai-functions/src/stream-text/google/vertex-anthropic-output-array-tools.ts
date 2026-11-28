@@ -1,5 +1,5 @@
-import { vertexAnthropic } from '@ai-sdk/google-vertex/anthropic';
-import { Output, isStepCount, streamText } from 'ai';
+import { vertexAnthropic } from '@alran/google-vertex/anthropic';
+import { Output, isStepCount, streamText } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 import { weatherTool } from '../../tools/weather-tool';

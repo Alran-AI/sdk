@@ -7,10 +7,10 @@
     "test:load-time": "node check.mjs"
   },
   "devDependencies": {
-    "@ai-sdk/anthropic": "workspace:*",
-    "@ai-sdk/google": "workspace:*",
-    "@ai-sdk/openai": "workspace:*",
-    "@ai-sdk/openai-compatible": "workspace:*",
-    "ai": "workspace:*"
+    "@alran/anthropic": "workspace:*",
+    "@alran/google": "workspace:*",
+    "@alran/openai": "workspace:*",
+    "@alran/openai-compatible": "workspace:*",
+    "@alran/sdk": "workspace:*"
   }
 }

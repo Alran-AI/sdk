@@ -7,7 +7,7 @@ import {
   type Experimental_DecisionModelV4 as DecisionModelV4,
   type Experimental_DecisionModelV4Answer as DecisionModelV4Answer,
   type Experimental_DecisionModelV4State as DecisionModelV4State,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   combineHeaders,
   createJsonErrorResponseHandler,
@@ -22,7 +22,7 @@ import {
   WORKFLOW_SERIALIZE,
   type FetchFunction,
   type Resolvable,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   parallelDecisionResponseSchema,
   parallelErrorSchema,

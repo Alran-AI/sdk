@@ -7,7 +7,7 @@ The **[MiniMax provider](https://ai-sdk.dev/providers/ai-sdk-providers/minimax)*
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/minimax
+npm i ai @alran/minimax
 ```
 
 ## Skill for Coding Agents
@@ -21,8 +21,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { minimax } from '@ai-sdk/minimax';
-import { generateText } from 'ai';
+import { minimax } from '@alran/minimax';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: minimax('minimax-m3'),

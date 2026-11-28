@@ -6,10 +6,10 @@ description: Learn how to use Google Vertex AI with AI Gateway and the direct pr
 # Google Vertex Provider
 
 The Google Vertex provider for the [AI SDK](/docs) contains language model support for the [Google Vertex AI](https://cloud.google.com/vertex-ai) APIs. This includes support for [Google's Gemini models](https://cloud.google.com/vertex-ai/generative-ai/docs/learn/models), [Anthropic's Claude partner models](https://cloud.google.com/vertex-ai/generative-ai/docs/partner-models/use-claude), [xAI's Grok partner models](https://cloud.google.com/vertex-ai/generative-ai/docs/partner-models/grok), and [MaaS (Model as a Service) open models](https://cloud.google.com/vertex-ai/generative-ai/docs/maas/use-open-models).
-Start with [AI Gateway](/providers/ai-sdk-providers/ai-gateway) for models in its catalog (recommended), or use `@ai-sdk/google-vertex` to connect directly to Google Vertex AI.
+Start with [AI Gateway](/providers/ai-sdk-providers/ai-gateway) for models in its catalog (recommended), or use `@alran/google-vertex` to connect directly to Google Vertex AI.
 
 ```ts provider="google-vertex" model="google/gemini-4-argon"
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { text } = await generateText({
@@ -42,11 +42,11 @@ The dropdown lists models served by Google Vertex AI through Gateway with a corr
 
 Gateway uses the `vertex` route for Gemini on Google Vertex AI and handles Google Cloud authentication. The example does not use your `GOOGLE_VERTEX_PROJECT`, location, or service-account credentials; use the direct provider to connect to your own project.
 
-## Using `@ai-sdk/google-vertex`
+## Using `@alran/google-vertex`
 
-For direct access to Google Vertex AI, install `ai` and `@ai-sdk/google-vertex`:
+For direct access to Google Vertex AI, install `ai` and `@alran/google-vertex`:
 
-<InstallPackages packages="ai @ai-sdk/google-vertex" />
+<InstallPackages packages="ai @alran/google-vertex" />
 
 Set your Google Cloud project, location, and the path to your service-account credentials file:
 
@@ -61,14 +61,14 @@ The Node.js provider uses Google Application Default Credentials. You can also a
 Use the direct provider for Google Cloud authentication, Vertex deployments, partner models, or Vertex-specific APIs. Gateway requests do not use your project configuration.
 
 <Note>
-  The following sections document the direct `@ai-sdk/google-vertex` provider,
+  The following sections document the direct `@alran/google-vertex` provider,
   including its model factories and settings. Gateway model and feature
   availability can differ.
 </Note>
 
 <Note>
   The Google Vertex provider is compatible with both Node.js and Edge runtimes.
-  The Edge runtime is supported through the `@ai-sdk/google-vertex/edge`
+  The Edge runtime is supported through the `@alran/google-vertex/edge`
   sub-module. More details can be found in the [Google Vertex Edge
   Runtime](#google-vertex-edge-runtime), [Google Vertex Anthropic Edge
   Runtime](#google-vertex-anthropic-edge-runtime), and [Google Vertex MaaS Edge
@@ -89,16 +89,16 @@ The Google Vertex provider instance is used to create model instances that call 
 
 ### Provider Instance
 
-You can import the default provider instance `googleVertex` from `@ai-sdk/google-vertex`:
+You can import the default provider instance `googleVertex` from `@alran/google-vertex`:
 
 ```ts
-import { googleVertex } from '@ai-sdk/google-vertex';
+import { googleVertex } from '@alran/google-vertex';
 ```
 
-If you need a customized setup, you can import `createGoogleVertex` from `@ai-sdk/google-vertex` and create a provider instance with your settings:
+If you need a customized setup, you can import `createGoogleVertex` from `@alran/google-vertex` and create a provider instance with your settings:
 
 ```ts
-import { createGoogleVertex } from '@ai-sdk/google-vertex';
+import { createGoogleVertex } from '@alran/google-vertex';
 
 const googleVertex = createGoogleVertex({
   project: 'my-project', // optional
@@ -115,7 +115,7 @@ The Node.js runtime is the default runtime supported by the AI SDK. It supports 
 If you want to customize the Google authentication options you can pass them as options to the `createGoogleVertex` function, for example:
 
 ```ts
-import { createGoogleVertex } from '@ai-sdk/google-vertex';
+import { createGoogleVertex } from '@alran/google-vertex';
 
 const googleVertex = createGoogleVertex({
   googleAuthOptions: {
@@ -206,22 +206,22 @@ For example, direct file system access is not available, and many Node.js-specif
 
 The Edge runtime version of the Google Vertex provider supports Google's [Application Default Credentials](https://github.com/googleapis/google-auth-library-nodejs?tab=readme-ov-file#application-default-credentials) through environment variables. The values can be obtained from a json credentials file from the [Google Cloud Console](https://console.cloud.google.com/apis/credentials).
 
-You can import the default provider instance `googleVertex` from `@ai-sdk/google-vertex/edge`:
+You can import the default provider instance `googleVertex` from `@alran/google-vertex/edge`:
 
 ```ts
-import { googleVertex } from '@ai-sdk/google-vertex/edge';
+import { googleVertex } from '@alran/google-vertex/edge';
 ```
 
 <Note>
-  The `/edge` sub-module is included in the `@ai-sdk/google-vertex` package, so
+  The `/edge` sub-module is included in the `@alran/google-vertex` package, so
   you don't need to install it separately. You must import from
-  `@ai-sdk/google-vertex/edge` to differentiate it from the Node.js provider.
+  `@alran/google-vertex/edge` to differentiate it from the Node.js provider.
 </Note>
 
-If you need a customized setup, you can import `createGoogleVertex` from `@ai-sdk/google-vertex/edge` and create a provider instance with your settings:
+If you need a customized setup, you can import `createGoogleVertex` from `@alran/google-vertex/edge` and create a provider instance with your settings:
 
 ```ts
-import { createGoogleVertex } from '@ai-sdk/google-vertex/edge';
+import { createGoogleVertex } from '@alran/google-vertex/edge';
 
 const googleVertex = createGoogleVertex({
   project: 'my-project', // optional
@@ -283,7 +283,7 @@ You can use the following optional settings to customize the provider instance:
 Express mode provides a simplified authentication method using an API key instead of OAuth or service account credentials. When using express mode, the `project` and `location` settings are not required.
 
 ```ts
-import { createGoogleVertex } from '@ai-sdk/google-vertex';
+import { createGoogleVertex } from '@alran/google-vertex';
 
 const googleVertex = createGoogleVertex({
   apiKey: process.env.GOOGLE_VERTEX_API_KEY,
@@ -322,8 +322,8 @@ of the [standard call settings](/docs/ai-sdk-core/settings). You can pass them a
 an options argument:
 
 ```ts
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { type GoogleLanguageModelOptions } from '@ai-sdk/google';
+import { googleVertex } from '@alran/google-vertex';
+import { type GoogleLanguageModelOptions } from '@alran/google';
 
 const model = googleVertex('gemini-3.1-pro-preview');
 
@@ -481,8 +481,8 @@ The following optional provider options are available for Google Vertex models:
 You can use Google Vertex language models to generate text with the `generateText` function:
 
 ```ts highlight="1,4"
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { generateText } from 'ai';
+import { googleVertex } from '@alran/google-vertex';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: googleVertex('gemini-3.1-pro-preview'),
@@ -503,8 +503,8 @@ prefix and the provider will route the request to the deployed endpoint
 path (`.../publishers/google/models/{MODEL_ID}`):
 
 ```ts
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { generateText } from 'ai';
+import { googleVertex } from '@alran/google-vertex';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: googleVertex('endpoints/YOUR_ENDPOINT_ID'),
@@ -531,8 +531,8 @@ With [Code Execution](https://cloud.google.com/vertex-ai/generative-ai/docs/mult
 You can enable code execution by adding the `code_execution` tool to your request.
 
 ```ts
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { generateText } from 'ai';
+import { googleVertex } from '@alran/google-vertex';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: googleVertex('gemini-3.1-pro-preview'),
@@ -549,8 +549,8 @@ The response will contain `tool-call` and `tool-result` parts for the executed c
 URL Context allows Gemini models to retrieve and analyze content from URLs. Supported models: Gemini 2.0 and newer.
 
 ```ts
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { generateText } from 'ai';
+import { googleVertex } from '@alran/google-vertex';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: googleVertex('gemini-3.1-pro-preview'),
@@ -564,8 +564,8 @@ const result = await generateText({
 Google Search enables Gemini models to access real-time web information. Supported models: Gemini 2.0 and newer.
 
 ```ts
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { generateText } from 'ai';
+import { googleVertex } from '@alran/google-vertex';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: googleVertex('gemini-3.1-pro-preview'),
@@ -579,8 +579,8 @@ const result = await generateText({
 [Enterprise Web Search](https://cloud.google.com/vertex-ai/generative-ai/docs/grounding/web-grounding-enterprise) provides grounding using a compliance-focused web index designed for highly-regulated industries such as finance, healthcare, and the public sector. Unlike standard Google Search grounding, Enterprise Web Search does not log customer data and supports VPC service controls. Supported models: Gemini 2.0 and newer.
 
 ```ts
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { generateText } from 'ai';
+import { googleVertex } from '@alran/google-vertex';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: googleVertex('gemini-4-hydrogen'),
@@ -596,9 +596,9 @@ const result = await generateText({
 Google Maps grounding enables Gemini models to access Google Maps data for location-aware responses. Supported models: Gemini 2.0 and newer.
 
 ```ts
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { type GoogleLanguageModelOptions } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { googleVertex } from '@alran/google-vertex';
+import { type GoogleLanguageModelOptions } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: googleVertex('gemini-4-hydrogen'),
@@ -623,8 +623,8 @@ The optional `retrievalConfig.latLng` provider option provides location context 
 For Vertex Interactions models (`googleVertex.interactions(...)`), `googleVertex.tools.mcpServer` connects a remote MCP server so the model can call its tools. Header values are sent to the API and redacted from telemetry.
 
 ```ts
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { generateText } from 'ai';
+import { googleVertex } from '@alran/google-vertex';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: googleVertex.interactions('gemini-4-hydrogen'),
@@ -651,9 +651,9 @@ arguments as they are generated by setting `streamFunctionCallArguments` to
 complete arguments. This option defaults to `false`.
 
 ```ts
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { type GoogleLanguageModelOptions } from '@ai-sdk/google';
-import { streamText } from 'ai';
+import { googleVertex } from '@alran/google-vertex';
+import { type GoogleLanguageModelOptions } from '@alran/google';
+import { streamText } from '@alran/sdk';
 import { z } from 'zod';
 
 const result = streamText({
@@ -702,9 +702,9 @@ Google Vertex AI, through its support for Gemini models, can also emit "thinking
 To enable thinking tokens for compatible Gemini models via Vertex, set `includeThoughts: true` in the `thinkingConfig` provider option. These options are passed through `providerOptions.vertex`:
 
 ```ts
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { type GoogleLanguageModelOptions } from '@ai-sdk/google';
-import { generateText, streamText } from 'ai';
+import { googleVertex } from '@alran/google-vertex';
+import { type GoogleLanguageModelOptions } from '@alran/google';
+import { generateText, streamText } from '@alran/sdk';
 
 // For generateText:
 const { text, reasoningText, reasoning } = await generateText({
@@ -763,8 +763,8 @@ When `includeThoughts` is true, parts of the API response marked with `thought: 
 The Google Vertex provider supports file inputs, e.g. PDF files.
 
 ```ts
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { generateText } from 'ai';
+import { googleVertex } from '@alran/google-vertex';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: googleVertex('gemini-3.1-pro-preview'),
@@ -798,7 +798,7 @@ to control clipping and frame rate. It works with Cloud Storage URLs and inline
 video data:
 
 ```ts
-import type { FilePart } from 'ai';
+import type { FilePart } from '@alran/sdk';
 
 const videoPart = {
   type: 'file',
@@ -883,8 +883,8 @@ Google Vertex AI supports both explicit and implicit caching to help reduce cost
 #### Implicit Caching
 
 ```ts
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { generateText } from 'ai';
+import { googleVertex } from '@alran/google-vertex';
+import { generateText } from '@alran/sdk';
 
 // Structure prompts with consistent content at the beginning
 const baseContext =
@@ -955,9 +955,9 @@ console.log('Cache created:', cache.name);
 Then use the cache with the AI SDK:
 
 ```ts
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { type GoogleLanguageModelOptions } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { googleVertex } from '@alran/google-vertex';
+import { type GoogleLanguageModelOptions } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const { text: veggieLasagnaRecipe } = await generateText({
   model: googleVertex('gemini-3.1-pro-preview'),
@@ -1039,9 +1039,9 @@ By default, structured outputs are enabled (and for tool calling they are requir
 You can disable structured outputs for object generation as a workaround:
 
 ```ts highlight="7,12"
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { type GoogleLanguageModelOptions } from '@ai-sdk/google';
-import { generateText, Output } from 'ai';
+import { googleVertex } from '@alran/google-vertex';
+import { type GoogleLanguageModelOptions } from '@alran/google';
+import { generateText, Output } from '@alran/sdk';
 
 const result = await generateText({
   model: googleVertex('gemini-3.1-pro-preview'),
@@ -1125,8 +1125,8 @@ Google Vertex AI embedding models support additional settings. You can pass them
 import {
   googleVertex,
   type GoogleVertexEmbeddingModelOptions,
-} from '@ai-sdk/google-vertex';
-import { embed } from 'ai';
+} from '@alran/google-vertex';
+import { embed } from '@alran/sdk';
 
 const model = googleVertex.embeddingModel('text-embedding-005');
 
@@ -1206,8 +1206,8 @@ For more on image generation with the AI SDK see
 [Gemini image models](https://cloud.google.com/vertex-ai/generative-ai/docs/models/gemini/2-5-flash-image) (e.g. `gemini-3.1-flash-image-preview`) are multimodal output language models that can be used with `generateImage()` for a simpler image generation experience. Internally, the provider calls the language model API with `responseModalities: ['IMAGE']`.
 
 ```ts
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { generateImage } from 'ai';
+import { googleVertex } from '@alran/google-vertex';
+import { generateImage } from '@alran/sdk';
 
 const { image } = await generateImage({
   model: googleVertex.image('gemini-3.1-flash-image-preview'),
@@ -1219,8 +1219,8 @@ const { image } = await generateImage({
 Gemini image models also support image editing by providing input images:
 
 ```ts
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { generateImage } from 'ai';
+import { googleVertex } from '@alran/google-vertex';
+import { generateImage } from '@alran/sdk';
 import fs from 'node:fs';
 
 const sourceImage = fs.readFileSync('./cat.png');
@@ -1278,8 +1278,8 @@ You can create [Veo](https://cloud.google.com/vertex-ai/generative-ai/docs/video
 using the `.video()` factory method. For more on video generation with the AI SDK see [generateVideo()](/docs/reference/ai-sdk-core/generate-video).
 
 ```ts
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { googleVertex } from '@alran/google-vertex';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { video } = await generateVideo({
   model: googleVertex.video('veo-3.1-generate-001'),
@@ -1292,8 +1292,8 @@ const { video } = await generateVideo({
 You can configure resolution and duration:
 
 ```ts
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { googleVertex } from '@alran/google-vertex';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { video } = await generateVideo({
   model: googleVertex.video('veo-3.1-generate-001'),
@@ -1309,8 +1309,8 @@ const { video } = await generateVideo({
 Veo supports first-last-frame generation via the top-level `frameImages` option:
 
 ```ts
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { googleVertex } from '@alran/google-vertex';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { video } = await generateVideo({
   model: googleVertex.video('veo-3.1-generate-001'),
@@ -1335,8 +1335,8 @@ const { video } = await generateVideo({
 Veo 3.1 supports reference-to-video generation via the top-level `inputReferences` option:
 
 ```ts
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { googleVertex } from '@alran/google-vertex';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { video } = await generateVideo({
   model: googleVertex.video('veo-3.1-generate-001'),
@@ -1356,9 +1356,9 @@ const { video } = await generateVideo({
 Further configuration can be done using Google Vertex provider options. You can validate the provider options using the `GoogleVertexVideoModelOptions` type.
 
 ```ts
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { GoogleVertexVideoModelOptions } from '@ai-sdk/google-vertex';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { googleVertex } from '@alran/google-vertex';
+import { GoogleVertexVideoModelOptions } from '@alran/google-vertex';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { video } = await generateVideo({
   model: googleVertex.video('veo-3.1-generate-001'),
@@ -1441,8 +1441,8 @@ models that call the Vertex AI API using the `.speech()` factory method. For mor
 generation with the AI SDK see [generateSpeech()](/docs/reference/ai-sdk-core/generate-speech).
 
 ```ts
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { generateSpeech } from 'ai';
+import { googleVertex } from '@alran/google-vertex';
+import { generateSpeech } from '@alran/sdk';
 
 const result = await generateSpeech({
   model: googleVertex.speech('gemini-2.5-flash-tts'),
@@ -1504,8 +1504,8 @@ the `ws` package:
 import {
   createVertex,
   type GoogleVertexProviderSettings,
-} from '@ai-sdk/google-vertex';
-import { experimental_streamTranscribe as streamTranscribe } from 'ai';
+} from '@alran/google-vertex';
+import { experimental_streamTranscribe as streamTranscribe } from '@alran/sdk';
 import { WebSocket } from 'ws';
 
 const vertex = createVertex({
@@ -1535,8 +1535,8 @@ You can transcribe audio with Google Cloud Speech-to-Text models using the
 [`transcribe()`](/docs/reference/ai-sdk-core/transcribe).
 
 ```ts
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { transcribe } from 'ai';
+import { googleVertex } from '@alran/google-vertex';
+import { transcribe } from '@alran/sdk';
 import { readFile } from 'fs/promises';
 
 const result = await transcribe({
@@ -1616,16 +1616,16 @@ The Google Vertex Anthropic provider for the [AI SDK](/docs) offers support for 
 
 ### Provider Instance
 
-You can import the default provider instance `vertexAnthropic` from `@ai-sdk/google-vertex/anthropic`:
+You can import the default provider instance `vertexAnthropic` from `@alran/google-vertex/anthropic`:
 
 ```typescript
-import { vertexAnthropic } from '@ai-sdk/google-vertex/anthropic';
+import { vertexAnthropic } from '@alran/google-vertex/anthropic';
 ```
 
-If you need a customized setup, you can import `createVertexAnthropic` from `@ai-sdk/google-vertex/anthropic` and create a provider instance with your settings:
+If you need a customized setup, you can import `createVertexAnthropic` from `@alran/google-vertex/anthropic` and create a provider instance with your settings:
 
 ```typescript
-import { createVertexAnthropic } from '@ai-sdk/google-vertex/anthropic';
+import { createVertexAnthropic } from '@alran/google-vertex/anthropic';
 
 const vertexAnthropic = createVertexAnthropic({
   project: 'my-project', // optional
@@ -1638,7 +1638,7 @@ const vertexAnthropic = createVertexAnthropic({
 For Node.js environments, the Google Vertex Anthropic provider supports all standard Google Cloud authentication options through the `google-auth-library`. You can customize the authentication options by passing them to the `createVertexAnthropic` function:
 
 ```typescript
-import { createVertexAnthropic } from '@ai-sdk/google-vertex/anthropic';
+import { createVertexAnthropic } from '@alran/google-vertex/anthropic';
 
 const vertexAnthropic = createVertexAnthropic({
   googleAuthOptions: {
@@ -1724,16 +1724,16 @@ For example, direct file system access is not available, and many Node.js-specif
 
 The Edge runtime version of the Google Vertex Anthropic provider supports Google's [Application Default Credentials](https://github.com/googleapis/google-auth-library-nodejs?tab=readme-ov-file#application-default-credentials) through environment variables. The values can be obtained from a json credentials file from the [Google Cloud Console](https://console.cloud.google.com/apis/credentials).
 
-For Edge runtimes, you can import the provider instance from `@ai-sdk/google-vertex/anthropic/edge`:
+For Edge runtimes, you can import the provider instance from `@alran/google-vertex/anthropic/edge`:
 
 ```typescript
-import { vertexAnthropic } from '@ai-sdk/google-vertex/anthropic/edge';
+import { vertexAnthropic } from '@alran/google-vertex/anthropic/edge';
 ```
 
 To customize the setup, use `createVertexAnthropic` from the same module:
 
 ```typescript
-import { createVertexAnthropic } from '@ai-sdk/google-vertex/anthropic/edge';
+import { createVertexAnthropic } from '@alran/google-vertex/anthropic/edge';
 
 const vertexAnthropic = createVertexAnthropic({
   project: 'my-project', // optional
@@ -1801,8 +1801,8 @@ const model = vertexAnthropic('claude-sonnet-5-5');
 You can use Anthropic language models to generate text with the `generateText` function:
 
 ```ts
-import { vertexAnthropic } from '@ai-sdk/google-vertex/anthropic';
-import { generateText } from 'ai';
+import { vertexAnthropic } from '@alran/google-vertex/anthropic';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: vertexAnthropic('claude-sonnet-5-5'),
@@ -1845,8 +1845,8 @@ output. If your Google Cloud organization policy permits native structured outpu
 you can opt in for a provider instance:
 
 ```ts
-import { createGoogleVertexAnthropic } from '@ai-sdk/google-vertex/anthropic';
-import { Output, streamText } from 'ai';
+import { createGoogleVertexAnthropic } from '@alran/google-vertex/anthropic';
+import { Output, streamText } from '@alran/sdk';
 import { z } from 'zod';
 
 const vertexAnthropic = createGoogleVertexAnthropic({
@@ -1904,8 +1904,8 @@ Labels are a map of string keys to string values and work with both
 `generateText` and `streamText`:
 
 ```ts
-import { vertexAnthropic } from '@ai-sdk/google-vertex/anthropic';
-import { generateText } from 'ai';
+import { vertexAnthropic } from '@alran/google-vertex/anthropic';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: vertexAnthropic('claude-sonnet-4-6@default'),
@@ -1933,8 +1933,8 @@ You can enable it using the `thinking` provider option
 and specifying a thinking budget in tokens.
 
 ```ts
-import { vertexAnthropic } from '@ai-sdk/google-vertex/anthropic';
-import { generateText } from 'ai';
+import { vertexAnthropic } from '@alran/google-vertex/anthropic';
+import { generateText } from '@alran/sdk';
 
 const { text, reasoningText, reasoning } = await generateText({
   model: vertexAnthropic('claude-3-7-sonnet@20250219'),
@@ -1971,8 +1971,8 @@ Cache read and cache write (creation) token counts are returned on the standard
 `result.usage.inputTokenDetails.cacheWriteTokens`.
 
 ```ts highlight="8,16-18,27-31"
-import { vertexAnthropic } from '@ai-sdk/google-vertex/anthropic';
-import { generateText } from 'ai';
+import { vertexAnthropic } from '@alran/google-vertex/anthropic';
+import { generateText } from '@alran/sdk';
 
 const errorMessage = '... long error message ...';
 
@@ -2046,7 +2046,7 @@ Google Vertex Anthropic supports a subset of Anthropic's built-in tools. The fol
 <Note>
   Only a subset of Anthropic tools are supported on Google Vertex. Tools like
   Code Execution, Memory, and Web Fetch are not available. Use the regular
-  `@ai-sdk/anthropic` provider if you need access to all Anthropic tools.
+  `@alran/anthropic` provider if you need access to all Anthropic tools.
 </Note>
 
 <Note>
@@ -2226,16 +2226,16 @@ For more information, see the [Vertex AI Grok documentation](https://cloud.googl
 
 ### Provider Instance
 
-You can import the default provider instance `googleVertexXai` from `@ai-sdk/google-vertex/xai`:
+You can import the default provider instance `googleVertexXai` from `@alran/google-vertex/xai`:
 
 ```typescript
-import { googleVertexXai } from '@ai-sdk/google-vertex/xai';
+import { googleVertexXai } from '@alran/google-vertex/xai';
 ```
 
-If you need a customized setup, you can import `createGoogleVertexXai` from `@ai-sdk/google-vertex/xai` and create a provider instance with your settings:
+If you need a customized setup, you can import `createGoogleVertexXai` from `@alran/google-vertex/xai` and create a provider instance with your settings:
 
 ```typescript
-import { createGoogleVertexXai } from '@ai-sdk/google-vertex/xai';
+import { createGoogleVertexXai } from '@alran/google-vertex/xai';
 
 const googleVertexXai = createGoogleVertexXai({
   project: 'my-project', // optional
@@ -2248,7 +2248,7 @@ const googleVertexXai = createGoogleVertexXai({
 For Node.js environments, the Google Vertex xAI provider supports all standard Google Cloud authentication options through the `google-auth-library`:
 
 ```typescript
-import { createGoogleVertexXai } from '@ai-sdk/google-vertex/xai';
+import { createGoogleVertexXai } from '@alran/google-vertex/xai';
 
 const googleVertexXai = createGoogleVertexXai({
   googleAuthOptions: {
@@ -2286,14 +2286,14 @@ const googleVertexXai = createGoogleVertexXai({
 
 #### Edge Runtime
 
-For Edge runtimes, import from `@ai-sdk/google-vertex/xai/edge`:
+For Edge runtimes, import from `@alran/google-vertex/xai/edge`:
 
 ```typescript
-import { googleVertexXai } from '@ai-sdk/google-vertex/xai/edge';
+import { googleVertexXai } from '@alran/google-vertex/xai/edge';
 ```
 
 ```typescript
-import { createGoogleVertexXai } from '@ai-sdk/google-vertex/xai/edge';
+import { createGoogleVertexXai } from '@alran/google-vertex/xai/edge';
 
 const googleVertexXai = createGoogleVertexXai({
   project: 'my-project',
@@ -2312,8 +2312,8 @@ For Edge runtime authentication, set these environment variables:
 You can create models using the provider instance. The first argument is the model ID:
 
 ```ts
-import { googleVertexXai } from '@ai-sdk/google-vertex/xai';
-import { generateText } from 'ai';
+import { googleVertexXai } from '@alran/google-vertex/xai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: googleVertexXai('xai/grok-4.1-fast-reasoning'),
@@ -2324,8 +2324,8 @@ const { text } = await generateText({
 Streaming is also supported:
 
 ```ts
-import { googleVertexXai } from '@ai-sdk/google-vertex/xai';
-import { streamText } from 'ai';
+import { googleVertexXai } from '@alran/google-vertex/xai';
+import { streamText } from '@alran/sdk';
 
 const result = streamText({
   model: googleVertexXai('xai/grok-4.1-fast-reasoning'),
@@ -2342,8 +2342,8 @@ for await (const textPart of result.textStream) {
 Grok models on Vertex support OpenAI-compatible function calling. You can use AI SDK tools as usual:
 
 ```ts
-import { googleVertexXai } from '@ai-sdk/google-vertex/xai';
-import { generateText, tool } from 'ai';
+import { googleVertexXai } from '@alran/google-vertex/xai';
+import { generateText, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const result = await generateText({
@@ -2364,8 +2364,8 @@ const result = await generateText({
 Grok models on Vertex support JSON mode and schema-backed structured outputs:
 
 ```ts
-import { googleVertexXai } from '@ai-sdk/google-vertex/xai';
-import { generateText, Output } from 'ai';
+import { googleVertexXai } from '@alran/google-vertex/xai';
+import { generateText, Output } from '@alran/sdk';
 import { z } from 'zod';
 
 const result = await generateText({
@@ -2409,16 +2409,16 @@ For more information, see the [Vertex AI MaaS documentation](https://cloud.googl
 
 ### Provider Instance
 
-You can import the default provider instance `vertexMaas` from `@ai-sdk/google-vertex/maas`:
+You can import the default provider instance `vertexMaas` from `@alran/google-vertex/maas`:
 
 ```typescript
-import { vertexMaas } from '@ai-sdk/google-vertex/maas';
+import { vertexMaas } from '@alran/google-vertex/maas';
 ```
 
-If you need a customized setup, you can import `createVertexMaas` from `@ai-sdk/google-vertex/maas` and create a provider instance with your settings:
+If you need a customized setup, you can import `createVertexMaas` from `@alran/google-vertex/maas` and create a provider instance with your settings:
 
 ```typescript
-import { createVertexMaas } from '@ai-sdk/google-vertex/maas';
+import { createVertexMaas } from '@alran/google-vertex/maas';
 
 const vertexMaas = createVertexMaas({
   project: 'my-project', // optional
@@ -2431,7 +2431,7 @@ const vertexMaas = createVertexMaas({
 For Node.js environments, the Google Vertex MaaS provider supports all standard Google Cloud authentication options through the `google-auth-library`:
 
 ```typescript
-import { createVertexMaas } from '@ai-sdk/google-vertex/maas';
+import { createVertexMaas } from '@alran/google-vertex/maas';
 
 const vertexMaas = createVertexMaas({
   googleAuthOptions: {
@@ -2469,14 +2469,14 @@ const vertexMaas = createVertexMaas({
 
 #### Edge Runtime
 
-For Edge runtimes, import from `@ai-sdk/google-vertex/maas/edge`:
+For Edge runtimes, import from `@alran/google-vertex/maas/edge`:
 
 ```typescript
-import { vertexMaas } from '@ai-sdk/google-vertex/maas/edge';
+import { vertexMaas } from '@alran/google-vertex/maas/edge';
 ```
 
 ```typescript
-import { createVertexMaas } from '@ai-sdk/google-vertex/maas/edge';
+import { createVertexMaas } from '@alran/google-vertex/maas/edge';
 
 const vertexMaas = createVertexMaas({
   project: 'my-project',
@@ -2495,8 +2495,8 @@ For Edge runtime authentication, set these environment variables:
 You can create models using the provider instance. The first argument is the model ID:
 
 ```ts
-import { vertexMaas } from '@ai-sdk/google-vertex/maas';
-import { generateText } from 'ai';
+import { vertexMaas } from '@alran/google-vertex/maas';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: vertexMaas('deepseek-ai/deepseek-v3.2-maas'),
@@ -2507,8 +2507,8 @@ const { text } = await generateText({
 Streaming is also supported:
 
 ```ts
-import { vertexMaas } from '@ai-sdk/google-vertex/maas';
-import { streamText } from 'ai';
+import { vertexMaas } from '@alran/google-vertex/maas';
+import { streamText } from '@alran/sdk';
 
 const result = streamText({
   model: vertexMaas('deepseek-ai/deepseek-v3.2-maas'),

@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { createAgentUIStreamResponse } from 'ai';
+import { createAgentUIStreamResponse } from '@alran/sdk';
 import { POST as localShellPOST } from './route';
 import { POST as shellPOST } from '../openai-shell/route';
 import { POST as shellSkillsPOST } from '../openai-shell-skills/route';

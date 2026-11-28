@@ -2,8 +2,8 @@ import type {
   LanguageModelV4CallOptions,
   LanguageModelV4GenerateResult,
   LanguageModelV4Usage,
-} from '@ai-sdk/provider';
-import { tool } from '@ai-sdk/provider-utils';
+} from '@alran/provider';
+import { tool } from '@alran/provider-utils';
 import { describe, expect, it, vi } from 'vitest';
 import { z } from 'zod/v4';
 import { MockLanguageModelV4 } from '../test/mock-language-model-v4';

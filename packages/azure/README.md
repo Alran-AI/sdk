@@ -7,7 +7,7 @@ The **[Azure provider](https://ai-sdk.dev/providers/ai-sdk-providers/azure)** fo
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/azure
+npm i ai @alran/azure
 ```
 
 ## Skill for Coding Agents
@@ -21,8 +21,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { azure } from '@ai-sdk/azure';
-import { generateText } from 'ai';
+import { azure } from '@alran/azure';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: azure('gpt-4o'), // your deployment name

@@ -8,7 +8,7 @@ import {
   createUIMessageStreamResponse,
   type UIMessage,
   type UIMessageChunk,
-} from 'ai';
+} from '@alran/sdk';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import type { ModelCallStreamPart } from './do-stream-step.js';
 import { createModelCallToUIChunkTransform } from './to-ui-message-chunk.js';

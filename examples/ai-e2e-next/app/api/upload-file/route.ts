@@ -1,8 +1,8 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { google } from '@ai-sdk/google';
-import { openai } from '@ai-sdk/openai';
-import { xai } from '@ai-sdk/xai';
-import { uploadFile } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { google } from '@alran/google';
+import { openai } from '@alran/openai';
+import { xai } from '@alran/xai';
+import { uploadFile } from '@alran/sdk';
 
 export async function POST(req: Request) {
   const {

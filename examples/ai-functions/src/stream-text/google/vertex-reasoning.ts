@@ -1,6 +1,6 @@
-import type { GoogleLanguageModelOptions } from '@ai-sdk/google';
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { streamText } from 'ai';
+import type { GoogleLanguageModelOptions } from '@alran/google';
+import { googleVertex } from '@alran/google-vertex';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

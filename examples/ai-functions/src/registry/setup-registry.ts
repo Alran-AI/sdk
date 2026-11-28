@@ -1,18 +1,18 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { elevenLabs } from '@ai-sdk/elevenlabs';
-import { fal } from '@ai-sdk/fal';
-import { groq } from '@ai-sdk/groq';
-import { luma } from '@ai-sdk/luma';
-import { mistral } from '@ai-sdk/mistral';
-import { openai } from '@ai-sdk/openai';
-import { replicate } from '@ai-sdk/replicate';
-import { xai } from '@ai-sdk/xai';
+import { anthropic } from '@alran/anthropic';
+import { elevenLabs } from '@alran/elevenlabs';
+import { fal } from '@alran/fal';
+import { groq } from '@alran/groq';
+import { luma } from '@alran/luma';
+import { mistral } from '@alran/mistral';
+import { openai } from '@alran/openai';
+import { replicate } from '@alran/replicate';
+import { xai } from '@alran/xai';
 import {
   createProviderRegistry,
   customProvider,
   defaultSettingsMiddleware,
   wrapLanguageModel,
-} from 'ai';
+} from '@alran/sdk';
 import 'dotenv/config';
 
 // custom provider with alias names:

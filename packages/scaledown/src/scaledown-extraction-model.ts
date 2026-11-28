@@ -3,7 +3,7 @@ import {
   InvalidResponseDataError,
   type Experimental_ExtractionModelV4 as ExtractionModelV4,
   type Experimental_ExtractionModelV4Answer as ExtractionModelV4Answer,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   combineHeaders,
   createJsonResponseHandler,
@@ -18,7 +18,7 @@ import {
   WORKFLOW_SERIALIZE,
   type FetchFunction,
   type Resolvable,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { convertScaleDownExtractionSource } from './convert-scaledown-extraction-source';
 import { convertToScaleDownState } from './convert-to-scaledown-state';
 import { scaledownFailedResponseHandler } from './scaledown-error';

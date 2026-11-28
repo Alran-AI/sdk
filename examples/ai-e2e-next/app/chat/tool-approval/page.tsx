@@ -1,10 +1,10 @@
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import {
   DefaultChatTransport,
   lastAssistantMessageIsCompleteWithApprovalResponses,
-} from 'ai';
+} from '@alran/sdk';
 import ChatInput from '@/components/chat-input';
 import type { OpenAIWeatherToolApprovalAgentUIMessage } from '@/agent/openai/weather-tool-approval-agent';
 import WeatherWithApprovalView from '@/components/tool/weather-with-approval-view';

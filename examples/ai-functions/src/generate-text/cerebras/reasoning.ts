@@ -1,5 +1,5 @@
-import { cerebras as provider } from '@ai-sdk/cerebras';
-import { generateText } from 'ai';
+import { cerebras as provider } from '@alran/cerebras';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

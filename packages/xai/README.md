@@ -8,7 +8,7 @@ contains language model support for the xAI chat and completion APIs.
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/xai
+npm i ai @alran/xai
 ```
 
 ## Skill for Coding Agents
@@ -22,8 +22,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { xai } from '@ai-sdk/xai';
-import { generateText } from 'ai';
+import { xai } from '@alran/xai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: xai('grok-4.7'),

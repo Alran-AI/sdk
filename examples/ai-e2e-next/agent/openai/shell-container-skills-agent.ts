@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { ToolLoopAgent, type InferAgentUIMessage } from 'ai';
+import { openai } from '@alran/openai';
+import { ToolLoopAgent, type InferAgentUIMessage } from '@alran/sdk';
 import { readFileSync } from 'fs';
 import { join } from 'path';
 

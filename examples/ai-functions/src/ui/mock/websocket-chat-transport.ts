@@ -1,7 +1,7 @@
 import {
   safeParseJSON,
   type WebSocketConstructor,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   readUIMessageStream,
   safeValidateWebSocketChatTransportRequest,
@@ -9,7 +9,7 @@ import {
   type UIMessage,
   type UIMessageChunk,
   type WebSocketChatTransportResponse,
-} from 'ai';
+} from '@alran/sdk';
 import { WebSocket, WebSocketServer } from 'ws';
 
 type StoredChunk = {

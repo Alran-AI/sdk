@@ -1,4 +1,4 @@
-import { isJSONObject } from '@ai-sdk/provider';
+import { isJSONObject } from '@alran/provider';
 import type {
   MCPAppBridgeHandlers,
   MCPAppHostContext,

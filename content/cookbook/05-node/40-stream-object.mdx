@@ -14,7 +14,7 @@ to render UIs as the object is being generated.
 You can use `streamText` with `Output.object` to generate partial object streams.
 
 ```ts file='index.ts'
-import { streamText, Output } from 'ai';
+import { streamText, Output } from '@alran/sdk';
 import { z } from 'zod';
 
 const { partialOutputStream } = streamText({

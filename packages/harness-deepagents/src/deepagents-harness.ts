@@ -17,7 +17,7 @@ import {
   type HarnessV1StreamPart,
   harnessStateDirectoryPath,
   harnessSessionDataDirectoryPath,
-} from '@ai-sdk/harness';
+} from '@alran/harness';
 import {
   applyCredentialForwarding,
   BRIDGE_AUTH_PUBLIC_KEY_ENV,
@@ -42,12 +42,12 @@ import {
   waitForBridgeReady,
   writeSkills,
   type SandboxChannelReconnectOptions,
-} from '@ai-sdk/harness/utils';
+} from '@alran/harness/utils';
 import {
   tool,
   type Experimental_SandboxProcess,
   type Experimental_SandboxSession as SandboxSession,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { WebSocket } from 'ws';
 import { z } from 'zod/v4';
 import {

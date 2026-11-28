@@ -1,4 +1,4 @@
-import { lazySchema, zodSchema } from '@ai-sdk/provider-utils';
+import { lazySchema, zodSchema } from '@alran/provider-utils';
 import type { ZodMiniType as ZodType } from 'zod/v4/mini';
 import { z } from './zod';
 

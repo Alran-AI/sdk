@@ -14,8 +14,8 @@ A transport that directly communicates with an [Agent](/docs/reference/ai-sdk-co
 Unlike `DefaultChatTransport` which sends HTTP requests to an API endpoint, `DirectChatTransport` invokes the agent's `stream()` method directly and converts the result to a UI message stream.
 
 ```tsx
-import { useChat } from '@ai-sdk/react';
-import { DirectChatTransport, ToolLoopAgent } from 'ai';
+import { useChat } from '@alran/react';
+import { DirectChatTransport, ToolLoopAgent } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const agent = new ToolLoopAgent({
@@ -34,7 +34,7 @@ export default function Chat() {
 
 ## Import
 
-<Snippet text={`import { DirectChatTransport } from "ai"`} prompt={false} />
+<Snippet text={`import { DirectChatTransport } from "@alran/sdk"`} prompt={false} />
 
 ## Constructor
 
@@ -217,9 +217,9 @@ Always returns `Promise<null>`.
 ### Basic Usage
 
 ```tsx
-import { useChat } from '@ai-sdk/react';
-import { DirectChatTransport, ToolLoopAgent } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { useChat } from '@alran/react';
+import { DirectChatTransport, ToolLoopAgent } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 const agent = new ToolLoopAgent({
   model: openai('gpt-6-astra'),
@@ -250,9 +250,9 @@ export default function Chat() {
 ### With Agent Tools
 
 ```tsx
-import { useChat } from '@ai-sdk/react';
-import { DirectChatTransport, ToolLoopAgent, tool } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { useChat } from '@alran/react';
+import { DirectChatTransport, ToolLoopAgent, tool } from '@alran/sdk';
+import { openai } from '@alran/openai';
 import { z } from 'zod';
 
 const weatherTool = tool({
@@ -283,9 +283,9 @@ export default function Chat() {
 ### With Custom Agent Options
 
 ```tsx
-import { useChat } from '@ai-sdk/react';
-import { DirectChatTransport, ToolLoopAgent } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { useChat } from '@alran/react';
+import { DirectChatTransport, ToolLoopAgent } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 const agent = new ToolLoopAgent<{ userId: string }>({
   model: openai('gpt-6-astra'),
@@ -312,9 +312,9 @@ export default function Chat({ userId }: { userId: string }) {
 ### With Reasoning
 
 ```tsx
-import { useChat } from '@ai-sdk/react';
-import { DirectChatTransport, ToolLoopAgent } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { useChat } from '@alran/react';
+import { DirectChatTransport, ToolLoopAgent } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 const agent = new ToolLoopAgent({
   model: openai('o1-preview'),

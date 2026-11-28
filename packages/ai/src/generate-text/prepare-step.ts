@@ -6,7 +6,7 @@ import type {
   ProviderOptions,
   ToolSet,
   UserModelMessage,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { Instructions } from '../prompt';
 import type { LanguageModelCallOptions } from '../prompt/language-model-call-options';
 import type { LanguageModel, ToolChoice } from '../types/language-model';

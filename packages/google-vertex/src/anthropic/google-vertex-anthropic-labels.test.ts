@@ -1,9 +1,9 @@
 import {
   InvalidArgumentError,
   type LanguageModelV4CallOptions,
-} from '@ai-sdk/provider';
-import { convertReadableStreamToArray } from '@ai-sdk/provider-utils/test';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+} from '@alran/provider';
+import { convertReadableStreamToArray } from '@alran/provider-utils/test';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { createGoogleVertexAnthropic } from './google-vertex-anthropic-provider-node';
 import { createGoogleVertexAnthropic as createEdgeProvider } from './edge/google-vertex-anthropic-provider-edge';

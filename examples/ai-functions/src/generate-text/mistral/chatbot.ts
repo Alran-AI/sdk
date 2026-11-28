@@ -1,5 +1,5 @@
-import { mistral } from '@ai-sdk/mistral';
-import { generateText, type ModelMessage } from 'ai';
+import { mistral } from '@alran/mistral';
+import { generateText, type ModelMessage } from '@alran/sdk';
 import * as readline from 'node:readline/promises';
 import { weatherTool } from '../../tools/weather-tool';
 import { run } from '../../lib/run';

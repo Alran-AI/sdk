@@ -14,7 +14,7 @@ The AI SDK provides the [`experimental_generateVideo`](/docs/reference/ai-sdk-co
 function to generate videos based on a given prompt using a video model.
 
 ```tsx
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { video } = await generateVideo({
@@ -45,7 +45,7 @@ The aspect ratio is specified as a string in the format `{width}:{height}`.
 Models only support a few aspect ratios, and the supported aspect ratios are different for each model and provider.
 
 ```tsx highlight={"7"}
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { video } = await generateVideo({
@@ -61,7 +61,7 @@ for image-to-video, video editing, and video extension, where the output
 inherits the ratio of the input and an explicit ratio is rejected.
 
 ```tsx highlight={"7"}
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { video } = await generateVideo({
@@ -77,7 +77,7 @@ The resolution is specified as a string in the format `{width}x{height}`.
 Models only support specific resolutions, and the supported resolutions are different for each model and provider.
 
 ```tsx highlight={"7"}
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { video } = await generateVideo({
@@ -92,7 +92,7 @@ const { video } = await generateVideo({
 Some video models support specifying the duration of the generated video in seconds.
 
 ```tsx highlight={"7"}
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { video } = await generateVideo({
@@ -107,7 +107,7 @@ const { video } = await generateVideo({
 Some video models allow you to specify the frames per second for the generated video.
 
 ```tsx highlight={"7"}
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { video } = await generateVideo({
@@ -122,7 +122,7 @@ const { video } = await generateVideo({
 Some video models can generate audio alongside the video. Use the `generateAudio` option to control this:
 
 ```tsx highlight={"7"}
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { video } = await generateVideo({
@@ -137,7 +137,7 @@ const { video } = await generateVideo({
 `experimental_generateVideo` supports generating multiple videos at once:
 
 ```tsx highlight={"7"}
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { videos } = await generateVideo({
@@ -170,7 +170,7 @@ const { videos } = await generateVideo({
 Some video models support generating videos from an input image. You can provide an image using the prompt object:
 
 ```tsx highlight={"6-9"}
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { video } = await generateVideo({
@@ -259,7 +259,7 @@ You can provide a seed to the `experimental_generateVideo` function to control t
 If supported by the model, the same seed will always produce the same video.
 
 ```tsx highlight={"7"}
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { video } = await generateVideo({
@@ -277,8 +277,8 @@ using the `providerOptions` parameter. The options for the provider
 become request body properties.
 
 ```tsx highlight={"8-10"}
-import { experimental_generateVideo as generateVideo } from 'ai';
-import { fal } from '@ai-sdk/fal';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
+import { fal } from '@alran/fal';
 
 const { video } = await generateVideo({
   model: fal.video('luma-dream-machine/ray-2'),
@@ -297,7 +297,7 @@ type [`AbortSignal`](https://developer.mozilla.org/en-US/docs/Web/API/AbortSigna
 that you can use to abort the video generation process or set a timeout.
 
 ```ts highlight={"7"}
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { video } = await generateVideo({
@@ -317,8 +317,8 @@ const { video } = await generateVideo({
 Video generation is an asynchronous process that can take several minutes to complete. The SDK automatically polls the provider to check if the video is ready. You can configure the polling behavior:
 
 ```tsx highlight={"8-11"}
-import { experimental_generateVideo as generateVideo } from 'ai';
-import { fal } from '@ai-sdk/fal';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
+import { fal } from '@alran/fal';
 
 const { video } = await generateVideo({
   model: fal.video('luma-dream-machine/ray-2'),
@@ -342,8 +342,8 @@ public URL and a promise that resolves when your application receives the
 webhook request:
 
 ```tsx highlight={"8-15"}
-import { fal } from '@ai-sdk/fal';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { fal } from '@alran/fal';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 import { createWebhook } from './create-webhook';
 
 const { video } = await generateVideo({
@@ -375,7 +375,7 @@ provided interval and timeout.
 that you can use to add custom headers to the video generation request.
 
 ```ts highlight={"7"}
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { video } = await generateVideo({
@@ -458,7 +458,7 @@ The error preserves the following information to help you log the issue:
 import {
   experimental_generateVideo as generateVideo,
   NoVideoGeneratedError,
-} from 'ai';
+} from '@alran/sdk';
 
 try {
   await generateVideo({ model, prompt });

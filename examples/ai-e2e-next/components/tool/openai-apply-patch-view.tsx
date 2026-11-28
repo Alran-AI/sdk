@@ -1,7 +1,7 @@
 'use client';
 
-import type { openai } from '@ai-sdk/openai';
-import type { UIToolInvocation } from 'ai';
+import type { openai } from '@alran/openai';
+import type { UIToolInvocation } from '@alran/sdk';
 import { parseDiffForVisualization } from '@/lib/apply-diff';
 
 export default function OpenAIApplyPatchView({

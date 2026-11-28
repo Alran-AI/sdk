@@ -1,5 +1,5 @@
-import type { GatewayProviderOptions } from '@ai-sdk/gateway';
-import { experimental_decide } from 'ai';
+import type { GatewayProviderOptions } from '@alran/gateway';
+import { experimental_decide } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 const questions = {

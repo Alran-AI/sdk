@@ -1,4 +1,4 @@
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { describe, expect, it, vi } from 'vitest';
 import { createXai } from './xai-provider';
 import { XaiSpeechModel } from './xai-speech-model';

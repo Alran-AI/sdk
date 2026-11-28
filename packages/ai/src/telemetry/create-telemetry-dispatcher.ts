@@ -1,4 +1,4 @@
-import { asArray, type Context } from '@ai-sdk/provider-utils';
+import { asArray, type Context } from '@alran/provider-utils';
 import type { Callback } from '../util/callback';
 import { VERSION } from '../version';
 import {

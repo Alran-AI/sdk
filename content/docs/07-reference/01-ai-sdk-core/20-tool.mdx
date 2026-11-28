@@ -24,7 +24,7 @@ The `Tool` type is a union of four tool kinds:
 - `ProviderExecutedTool`: a provider-defined tool that the provider executes.
 
 ```ts highlight={"1,4,9,10"}
-import { tool } from 'ai';
+import { tool } from '@alran/sdk';
 import { z } from 'zod';
 
 export const weatherTool = tool({
@@ -42,7 +42,7 @@ export const weatherTool = tool({
 
 ## Import
 
-<Snippet text={`import { tool } from "ai"`} prompt={false} />
+<Snippet text={`import { tool } from "@alran/sdk"`} prompt={false} />
 
 ## API Signature
 

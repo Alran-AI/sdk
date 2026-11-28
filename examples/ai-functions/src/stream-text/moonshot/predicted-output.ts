@@ -1,8 +1,8 @@
 import {
   moonshotai,
   type MoonshotAILanguageModelOptions,
-} from '@ai-sdk/moonshotai';
-import { streamText } from 'ai';
+} from '@alran/moonshotai';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 const source = `export function greet(name: string) {

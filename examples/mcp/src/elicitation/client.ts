@@ -1,6 +1,6 @@
-import { createMCPClient, ElicitationRequestSchema } from '@ai-sdk/mcp';
-import { openai } from '@ai-sdk/openai';
-import { generateText, isStepCount } from 'ai';
+import { createMCPClient, ElicitationRequestSchema } from '@alran/mcp';
+import { openai } from '@alran/openai';
+import { generateText, isStepCount } from '@alran/sdk';
 import { createInterface } from 'node:readline/promises';
 import { stdin, stdout } from 'node:process';
 import 'dotenv/config';

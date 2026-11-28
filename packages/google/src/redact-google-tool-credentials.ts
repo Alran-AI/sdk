@@ -1,4 +1,4 @@
-import { withTelemetryRedaction } from '@ai-sdk/provider-utils';
+import { withTelemetryRedaction } from '@alran/provider-utils';
 
 const REDACTED = '[redacted]';
 

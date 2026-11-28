@@ -8,7 +8,7 @@ contains language model support for the Groq chat and completion APIs, transcrip
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/groq
+npm i ai @alran/groq
 ```
 
 ## Skill for Coding Agents
@@ -22,8 +22,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { groq } from '@ai-sdk/groq';
-import { generateText } from 'ai';
+import { groq } from '@alran/groq';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: groq('gemma2-9b-it'),

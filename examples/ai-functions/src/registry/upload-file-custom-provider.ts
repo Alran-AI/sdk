@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { customProvider, generateText, uploadFile } from 'ai';
+import { openai } from '@alran/openai';
+import { customProvider, generateText, uploadFile } from '@alran/sdk';
 import fs from 'node:fs';
 import { run } from '../lib/run';
 

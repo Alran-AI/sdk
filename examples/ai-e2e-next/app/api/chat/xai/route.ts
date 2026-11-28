@@ -1,11 +1,11 @@
-import { xai } from '@ai-sdk/xai';
+import { xai } from '@alran/xai';
 import {
   convertToModelMessages,
   createUIMessageStreamResponse,
   streamText,
   toUIMessageStream,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 export const maxDuration = 30;
 
 export async function POST(req: Request) {

@@ -2,7 +2,7 @@ import type {
   DataContent,
   ReasoningFilePart,
   ReasoningPart,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { ProviderMetadata } from '../types/provider-metadata';
 import { DefaultGeneratedFile, type GeneratedFile } from './generated-file';
 

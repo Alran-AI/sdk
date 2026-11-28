@@ -39,7 +39,7 @@ Example for bridge with `package.json`, `pnpm-lock.yaml`:
 - **Applies to**: `src/*-bootstrap.ts` for harness adapter packages that have a bridge (e.g. `src/bridge/` or `src/*/bridge/`)
 - **Sources**: PR #24162, PR #24177
 
-Ensure the harness's bootstrap code defines `const readBridgeAsset = createReadBridgeAsset();`, using the `createReadBridgeAsset` function from `@ai-sdk/harness/utils`. In that function call, provide the map of bridge file names and where to read them from. The special case for reading `pnpm-lock.yaml` from the dist folder's `pnpm-lockfile.yaml` must be considered here as well.
+Ensure the harness's bootstrap code defines `const readBridgeAsset = createReadBridgeAsset();`, using the `createReadBridgeAsset` function from `@alran/harness/utils`. In that function call, provide the map of bridge file names and where to read them from. The special case for reading `pnpm-lock.yaml` from the dist folder's `pnpm-lockfile.yaml` must be considered here as well.
 
 Example for `package.json`:
 

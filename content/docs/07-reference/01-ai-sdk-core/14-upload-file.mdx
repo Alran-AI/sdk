@@ -10,8 +10,8 @@ Uploads a file to a provider and returns a result whose `providerReference` (a
 content parts passed to `generateText` or `streamText`.
 
 ```ts
-import { uploadFile } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { uploadFile } from '@alran/sdk';
+import { openai } from '@alran/openai';
 import fs from 'node:fs';
 
 const { providerReference } = await uploadFile({
@@ -23,7 +23,7 @@ const { providerReference } = await uploadFile({
 
 ## Import
 
-<Snippet text={`import { uploadFile } from "ai"`} prompt={false} />
+<Snippet text={`import { uploadFile } from "@alran/sdk"`} prompt={false} />
 
 ## API Signature
 

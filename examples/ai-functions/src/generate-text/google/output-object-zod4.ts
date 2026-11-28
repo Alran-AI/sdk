@@ -1,5 +1,5 @@
-import { google } from '@ai-sdk/google';
-import { generateText, Output } from 'ai';
+import { google } from '@alran/google';
+import { generateText, Output } from '@alran/sdk';
 import { z as z4 } from 'zod/v4';
 import { print } from '../../lib/print';
 import { run } from '../../lib/run';

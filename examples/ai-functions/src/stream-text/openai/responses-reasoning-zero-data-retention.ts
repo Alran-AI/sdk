@@ -1,8 +1,8 @@
 import {
   openai,
   type OpenAILanguageModelResponsesOptions,
-} from '@ai-sdk/openai';
-import { APICallError, streamText, type UserModelMessage } from 'ai';
+} from '@alran/openai';
+import { APICallError, streamText, type UserModelMessage } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

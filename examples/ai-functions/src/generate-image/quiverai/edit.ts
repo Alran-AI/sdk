@@ -2,8 +2,8 @@ import {
   prepareQuiverAIImageReference,
   quiverai,
   type QuiverAIImageModelOptions,
-} from '@ai-sdk/quiverai';
-import { generateImage } from 'ai';
+} from '@alran/quiverai';
+import { generateImage } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 const encoder = new TextEncoder();

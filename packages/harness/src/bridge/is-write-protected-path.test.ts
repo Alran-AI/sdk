@@ -21,7 +21,7 @@ const WRITE_PROTECTION_TEST_ENTRIES = [
 /*
  * Each case prepares a fresh working directory and names the workdir-relative
  * paths that a write tool call would touch. The tests for
- * `isSandboxWriteProtectedPath` in `@ai-sdk/harness/utils` run the same cases,
+ * `isSandboxWriteProtectedPath` in `@alran/harness/utils` run the same cases,
  * since both helpers must agree.
  */
 const WRITE_PROTECTION_TEST_CASES: ReadonlyArray<{

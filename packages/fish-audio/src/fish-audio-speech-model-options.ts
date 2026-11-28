@@ -1,8 +1,4 @@
-import {
-  lazySchema,
-  zodSchema,
-  type InferSchema,
-} from '@ai-sdk/provider-utils';
+import { lazySchema, zodSchema, type InferSchema } from '@alran/provider-utils';
 import { z } from 'zod/v4';
 
 // https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech

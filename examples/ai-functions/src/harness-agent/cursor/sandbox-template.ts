@@ -1,5 +1,5 @@
-import { HarnessAgent, type HarnessAgentSession } from '@ai-sdk/harness/agent';
-import { createVercelNetworkSandboxSession } from '@ai-sdk/sandbox-vercel';
+import { HarnessAgent, type HarnessAgentSession } from '@alran/harness/agent';
+import { createVercelNetworkSandboxSession } from '@alran/sandbox-vercel';
 import { createCursor } from './_create';
 import { run } from '../../lib/run';
 

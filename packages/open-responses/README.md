@@ -6,7 +6,7 @@ contains language model support for [Open Responses](https://www.openresponses.o
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/open-responses
+npm i ai @alran/open-responses
 ```
 
 ## Skill for Coding Agents
@@ -20,8 +20,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { createOpenResponses } from '@ai-sdk/open-responses';
-import { generateText } from 'ai';
+import { createOpenResponses } from '@alran/open-responses';
+import { generateText } from '@alran/sdk';
 
 const openResponses = createOpenResponses({
   name: 'aProvider',

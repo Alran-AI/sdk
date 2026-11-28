@@ -1,4 +1,4 @@
-import type { ModelMessage } from 'ai';
+import type { ModelMessage } from '@alran/sdk';
 
 export const emptyMessages: ModelMessage[] = [];
 

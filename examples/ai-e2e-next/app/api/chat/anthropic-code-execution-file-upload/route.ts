@@ -1,10 +1,10 @@
 import { anthropicCodeExecutionFileUploadAgent } from '@/agent/anthropic/code-execution-file-upload-agent';
-import type { AnthropicMessageMetadata } from '@ai-sdk/anthropic';
+import type { AnthropicMessageMetadata } from '@alran/anthropic';
 import {
   createAgentUIStreamResponse,
   validateUIMessages,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 
 type AnthropicCodeExecutionFileUploadMessage = UIMessage<{
   containerId?: string;

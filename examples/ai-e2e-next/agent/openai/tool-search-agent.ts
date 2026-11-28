@@ -1,8 +1,8 @@
 import {
   openai,
   type OpenAILanguageModelResponsesOptions,
-} from '@ai-sdk/openai';
-import { tool, ToolLoopAgent, type InferAgentUIMessage } from 'ai';
+} from '@alran/openai';
+import { tool, ToolLoopAgent, type InferAgentUIMessage } from '@alran/sdk';
 import { z } from 'zod';
 
 const weatherTool = tool({

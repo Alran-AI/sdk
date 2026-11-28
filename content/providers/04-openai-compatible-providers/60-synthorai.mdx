@@ -5,20 +5,20 @@ description: Use the Synthorai OpenAI compatible API with the AI SDK.
 
 # Synthorai Provider
 
-[Synthorai](https://synthorai.io) is an AI gateway that provides access to models from multiple providers through an OpenAI-compatible API. You can use its Chat Completions endpoint with the AI SDK through the `@ai-sdk/openai-compatible` module.
+[Synthorai](https://synthorai.io) is an AI gateway that provides access to models from multiple providers through an OpenAI-compatible API. You can use its Chat Completions endpoint with the AI SDK through the `@alran/openai-compatible` module.
 
 ## Setup
 
-The Synthorai provider is available via the `@ai-sdk/openai-compatible` module as it is compatible with the OpenAI API. You can install it with:
+The Synthorai provider is available via the `@alran/openai-compatible` module as it is compatible with the OpenAI API. You can install it with:
 
-<InstallPackages packages="@ai-sdk/openai-compatible" />
+<InstallPackages packages="@alran/openai-compatible" />
 
 ## Provider Instance
 
-To use Synthorai, create a custom provider instance with the `createOpenAICompatible` function from `@ai-sdk/openai-compatible`:
+To use Synthorai, create a custom provider instance with the `createOpenAICompatible` function from `@alran/openai-compatible`:
 
 ```ts
-import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
+import { createOpenAICompatible } from '@alran/openai-compatible';
 
 const synthorai = createOpenAICompatible({
   name: 'synthorai',
@@ -46,8 +46,8 @@ const model = synthorai('claude-sonnet-5-5');
 You can use Synthorai language models to generate text with the `generateText` function:
 
 ```ts
-import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
-import { generateText } from 'ai';
+import { createOpenAICompatible } from '@alran/openai-compatible';
+import { generateText } from '@alran/sdk';
 
 const synthorai = createOpenAICompatible({
   name: 'synthorai',
@@ -66,8 +66,8 @@ console.log(text);
 Synthorai language models can also generate text in a streaming fashion with the `streamText` function:
 
 ```ts
-import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
-import { streamText } from 'ai';
+import { createOpenAICompatible } from '@alran/openai-compatible';
+import { streamText } from '@alran/sdk';
 
 const synthorai = createOpenAICompatible({
   name: 'synthorai',

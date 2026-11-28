@@ -1,7 +1,7 @@
 import 'dotenv/config';
 import { describe, expect, it } from 'vitest';
-import { azure as provider, createAzure } from '@ai-sdk/azure';
-import { generateText, type APICallError } from 'ai';
+import { azure as provider, createAzure } from '@alran/azure';
+import { generateText, type APICallError } from '@alran/sdk';
 import {
   createFeatureTestSuite,
   createLanguageModelWithCapabilities,

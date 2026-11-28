@@ -1,7 +1,7 @@
 'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport, type UIMessage } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport, type UIMessage } from '@alran/sdk';
 import { memo } from 'react';
 
 const originalMessageId = 'original-message-id';

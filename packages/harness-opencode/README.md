@@ -8,13 +8,13 @@ bridge.
 ## Setup
 
 ```bash
-npm i @ai-sdk/harness @ai-sdk/harness-opencode @ai-sdk/sandbox-vercel
+npm i @alran/harness @alran/harness-opencode @alran/sandbox-vercel
 ```
 
 ## Usage
 
 ```ts
-import { createOpenCode } from '@ai-sdk/harness-opencode';
+import { createOpenCode } from '@alran/harness-opencode';
 
 const adapter = createOpenCode({
   openCodeConfig: {

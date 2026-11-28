@@ -1,10 +1,10 @@
-import type { JSONObject, JSONSchema7, JSONValue } from '@ai-sdk/provider';
+import type { JSONObject, JSONSchema7, JSONValue } from '@alran/provider';
 import {
   dynamicTool,
   jsonSchema,
   type DynamicTool,
   type ToolResultOutput,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { MCPClientError } from '../error/mcp-client-error';
 import { getMCPAppToolMeta, MCP_APP_MIME_TYPE } from './mcp-apps';
 import {

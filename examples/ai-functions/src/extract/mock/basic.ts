@@ -1,5 +1,5 @@
-import { experimental_extract } from 'ai';
-import { Experimental_ExtractionMockModelV4 } from 'ai/test';
+import { experimental_extract } from '@alran/sdk';
+import { Experimental_ExtractionMockModelV4 } from '@alran/sdk/test';
 import { run } from '../../lib/run';
 
 run(async () => {

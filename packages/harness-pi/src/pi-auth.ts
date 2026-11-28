@@ -3,11 +3,11 @@ import {
   type CreateModelRuntimeOptions,
   type ModelRegistry,
 } from '@earendil-works/pi-coding-agent';
-import type { HarnessV1Authentication } from '@ai-sdk/harness';
+import type { HarnessV1Authentication } from '@alran/harness';
 import {
   getAiGatewayAuthFromEnv,
   isHarnessAuthenticationEnvironment,
-} from '@ai-sdk/harness/utils';
+} from '@alran/harness/utils';
 import { access } from 'node:fs/promises';
 import { VERSION } from './version';
 

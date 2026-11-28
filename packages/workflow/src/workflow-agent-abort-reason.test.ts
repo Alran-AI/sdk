@@ -1,5 +1,5 @@
-import { ToolLoopAgent } from 'ai';
-import { MockLanguageModelV4 } from 'ai/test';
+import { ToolLoopAgent } from '@alran/sdk';
+import { MockLanguageModelV4 } from '@alran/sdk/test';
 import { describe, expect, it, vi } from 'vitest';
 import { WorkflowAgent } from './workflow-agent.js';
 

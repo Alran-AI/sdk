@@ -1,5 +1,5 @@
-import { HarnessAgent, type HarnessAgentSession } from '@ai-sdk/harness/agent';
-import { createVercelNetworkSandboxSessionFromNativeSandbox } from '@ai-sdk/sandbox-vercel';
+import { HarnessAgent, type HarnessAgentSession } from '@alran/harness/agent';
+import { createVercelNetworkSandboxSessionFromNativeSandbox } from '@alran/sandbox-vercel';
 import { Sandbox } from '@vercel/sandbox';
 import { createCodexACP } from './_create';
 import { printFullStream } from '../../lib/print-full-stream';

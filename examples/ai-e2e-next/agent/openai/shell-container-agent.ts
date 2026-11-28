@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { ToolLoopAgent, type InferAgentUIMessage } from 'ai';
+import { openai } from '@alran/openai';
+import { ToolLoopAgent, type InferAgentUIMessage } from '@alran/sdk';
 export const openaiShellContainerAgent = new ToolLoopAgent({
   model: openai.responses('gpt-6-astra'),
   instructions:

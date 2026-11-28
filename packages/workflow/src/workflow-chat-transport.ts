@@ -7,12 +7,12 @@ import {
   type PrepareSendMessagesRequest,
   type UIMessage,
   type UIMessageChunk,
-} from 'ai';
+} from '@alran/sdk';
 import {
   convertAsyncIteratorToReadableStream,
   getErrorMessage,
-} from '@ai-sdk/provider-utils';
-import { createAsyncIterableStream } from 'ai/internal';
+} from '@alran/provider-utils';
+import { createAsyncIterableStream } from '@alran/sdk/internal';
 import { normalizeUIMessageStreamParts } from './normalize-ui-message-stream.js';
 
 /**

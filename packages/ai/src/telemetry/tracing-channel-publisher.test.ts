@@ -1,4 +1,4 @@
-import { withTelemetryRedaction } from '@ai-sdk/provider-utils';
+import { withTelemetryRedaction } from '@alran/provider-utils';
 import * as diagnosticsChannel from 'node:diagnostics_channel';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { AI_SDK_TELEMETRY_TRACING_CHANNEL } from './tracing-channel';

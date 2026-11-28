@@ -3,12 +3,12 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import {
   InvalidArgumentError,
   type LanguageModelV4Prompt,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   SerializationError,
   WORKFLOW_DESERIALIZE,
   WORKFLOW_SERIALIZE,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { AnthropicLanguageModel } from './anthropic-language-model';
 import {
   createAnthropic,

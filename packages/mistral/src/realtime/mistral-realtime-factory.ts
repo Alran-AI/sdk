@@ -1,7 +1,7 @@
 import {
   InvalidArgumentError,
   type Experimental_RealtimeModelV4SessionConfig as RealtimeModelV4SessionConfig,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolve,
   type Resolvable,
@@ -11,7 +11,7 @@ import {
   postJsonToApi,
   zodSchema,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import type { MistralChatModelId } from '../mistral-chat-language-model-options';
 import { mistralFailedResponseHandler } from '../mistral-error';

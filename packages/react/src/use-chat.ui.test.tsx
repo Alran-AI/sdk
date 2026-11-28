@@ -3,8 +3,8 @@
 import {
   createTestServer,
   TestResponseController,
-} from '@ai-sdk/test-server/with-vitest';
-import { mockId } from '@ai-sdk/provider-utils/test';
+} from '@alran/test-server/with-vitest';
+import { mockId } from '@alran/provider-utils/test';
 import {
   cleanup,
   fireEvent,
@@ -21,7 +21,7 @@ import {
   type FinishReason,
   type UIMessage,
   type UIMessageChunk,
-} from 'ai';
+} from '@alran/sdk';
 import React, { act, useRef, useState } from 'react';
 import { renderToString } from 'react-dom/server';
 import { Chat } from './chat.react';

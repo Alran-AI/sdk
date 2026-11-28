@@ -1,5 +1,5 @@
-import { xai } from '@ai-sdk/xai';
-import { generateText } from 'ai';
+import { xai } from '@alran/xai';
+import { generateText } from '@alran/sdk';
 import fs from 'node:fs';
 import { run } from '../../lib/run';
 

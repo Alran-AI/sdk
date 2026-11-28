@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { CoreTool } from 'ai';
+import { CoreTool } from '@alran/sdk';
 
 interface Config {
   tool: CoreTool;

@@ -1,4 +1,4 @@
-import { InvalidArgumentError } from 'ai';
+import { InvalidArgumentError } from '@alran/sdk';
 
 /**
  * Largest delay that JavaScript timers support. A longer delay does not wait

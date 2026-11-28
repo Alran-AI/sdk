@@ -1,4 +1,4 @@
-import { getTextFromDataUrl, InvalidArgumentError } from 'ai';
+import { getTextFromDataUrl, InvalidArgumentError } from '@alran/sdk';
 
 try {
   getTextFromDataUrl('not-a-data-url');

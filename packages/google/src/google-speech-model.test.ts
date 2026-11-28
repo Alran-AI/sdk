@@ -1,8 +1,8 @@
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { createGoogle } from './google-provider';
 import { GoogleSpeechModel } from './google-speech-model';
 import { describe, it, expect, vi } from 'vitest';
-import { convertBase64ToUint8Array } from '@ai-sdk/provider-utils';
+import { convertBase64ToUint8Array } from '@alran/provider-utils';
 
 vi.mock('./version', () => ({
   VERSION: '0.0.0-test',

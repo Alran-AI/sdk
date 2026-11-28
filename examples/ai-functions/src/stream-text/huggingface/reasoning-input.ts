@@ -1,5 +1,5 @@
-import { huggingFace } from '@ai-sdk/huggingface';
-import { streamText } from 'ai';
+import { huggingFace } from '@alran/huggingface';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

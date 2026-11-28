@@ -5,13 +5,13 @@ description: Use the Cheaper Inference OpenAI compatible API with the AI SDK.
 
 # Cheaper Inference Provider
 
-[Cheaper Inference](https://cheaperinference.com/) is an API gateway that provides access to models from multiple AI labs through an OpenAI-compatible API. You can use its Chat Completions endpoint with the AI SDK through the `@ai-sdk/openai-compatible` module.
+[Cheaper Inference](https://cheaperinference.com/) is an API gateway that provides access to models from multiple AI labs through an OpenAI-compatible API. You can use its Chat Completions endpoint with the AI SDK through the `@alran/openai-compatible` module.
 
 ## Setup
 
 Install the OpenAI Compatible provider:
 
-<InstallPackages packages="@ai-sdk/openai-compatible" />
+<InstallPackages packages="@alran/openai-compatible" />
 
 Create a Cheaper Inference API key and set it as a server-side environment variable:
 
@@ -26,7 +26,7 @@ See the [Cheaper Inference integration guide](https://cheaperinference.com/docs/
 Create a Cheaper Inference provider instance with `createOpenAICompatible`:
 
 ```ts
-import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
+import { createOpenAICompatible } from '@alran/openai-compatible';
 
 const cheaperInference = createOpenAICompatible({
   name: 'cheaper-inference',
@@ -50,8 +50,8 @@ const model = cheaperInference('gpt-5.4');
 Use `generateText` to generate text with the model:
 
 ```ts
-import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
-import { generateText } from 'ai';
+import { createOpenAICompatible } from '@alran/openai-compatible';
+import { generateText } from '@alran/sdk';
 
 const cheaperInference = createOpenAICompatible({
   name: 'cheaper-inference',
@@ -72,8 +72,8 @@ console.log(text);
 Use `streamText` to stream text as it is generated:
 
 ```ts
-import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
-import { streamText } from 'ai';
+import { createOpenAICompatible } from '@alran/openai-compatible';
+import { streamText } from '@alran/sdk';
 
 const cheaperInference = createOpenAICompatible({
   name: 'cheaper-inference',

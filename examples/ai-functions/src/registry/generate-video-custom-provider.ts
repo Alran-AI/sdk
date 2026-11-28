@@ -1,5 +1,5 @@
-import { fal } from '@ai-sdk/fal';
-import { customProvider, experimental_generateVideo } from 'ai';
+import { fal } from '@alran/fal';
+import { customProvider, experimental_generateVideo } from '@alran/sdk';
 import { presentVideos } from '../lib/present-video';
 import { run } from '../lib/run';
 import { withSpinner } from '../lib/spinner';

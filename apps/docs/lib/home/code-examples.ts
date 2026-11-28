@@ -174,7 +174,7 @@ function sample({
   let providerImport = '';
 
   if (mode !== 'gateway') {
-    providerImport = `\nimport { ${sdk} } from '@ai-sdk/${providerPackages[sdk] ?? sdk}';`;
+    providerImport = `\nimport { ${sdk} } from '@alran/${providerPackages[sdk] ?? sdk}';`;
     model =
       kind === 'text'
         ? `${sdk}('${modelId}')`
@@ -186,7 +186,7 @@ function sample({
     setup = `const provider = customProvider({\n  ${collection}: { 'my-model': ${model} },\n});\n\n`;
     model = `provider.${kind === 'text' ? 'languageModel' : `${kind}Model`}('my-model')`;
   }
-  return `import { ${imports} } from 'ai';${providerImport}${extraImports}\n\n${setup}${body.replaceAll('__MODEL__', model)}`;
+  return `import { ${imports} } from '@alran/sdk';${providerImport}${extraImports}\n\n${setup}${body.replaceAll('__MODEL__', model)}`;
 }
 
 const example = (
@@ -331,8 +331,7 @@ for await (const part of result.fullStream) {
         kind: 'text',
         provider,
         mode,
-        extraImports:
-          "\nimport { devToolsMiddleware } from '@ai-sdk/devtools';",
+        extraImports: "\nimport { devToolsMiddleware } from '@alran/devtools';",
         body: `const model = wrapLanguageModel({
   model: __MODEL__,
   middleware: devToolsMiddleware(),

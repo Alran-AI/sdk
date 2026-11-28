@@ -6,7 +6,7 @@ import ts from 'typescript';
 // requiring built packages. Only these pure catalog modules may cross packages.
 const sharedCatalogs = new Map(
   ['openai', 'anthropic', 'google'].map(provider => [
-    `@ai-sdk/${provider}/internal`,
+    `@alran/${provider}/internal`,
     new URL(
       `../../packages/${provider}/src/${provider}-model-catalog.ts`,
       import.meta.url,

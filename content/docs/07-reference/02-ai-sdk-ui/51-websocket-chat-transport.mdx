@@ -10,8 +10,8 @@ requests and receives `UIMessageChunk` streams over one persistent WebSocket
 connection.
 
 ```tsx
-import { useChat } from '@ai-sdk/react';
-import { WebSocketChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { WebSocketChatTransport } from '@alran/sdk';
 import { useMemo } from 'react';
 
 export default function Chat() {
@@ -28,7 +28,7 @@ export default function Chat() {
 
 ## Import
 
-<Snippet text={`import { WebSocketChatTransport } from "ai"`} prompt={false} />
+<Snippet text={`import { WebSocketChatTransport } from "@alran/sdk"`} prompt={false} />
 
 ## Constructor
 
@@ -209,8 +209,8 @@ import {
   type UIMessage,
   type UIMessageChunk,
   type WebSocketChatTransportResponse,
-} from 'ai';
-import { generateId, safeParseJSON } from '@ai-sdk/provider-utils';
+} from '@alran/sdk';
+import { generateId, safeParseJSON } from '@alran/provider-utils';
 __PROVIDER_IMPORT__;
 
 const server = new WebSocketServer({ port: 8080 });

@@ -1,8 +1,8 @@
 'use client';
 
 /* eslint-disable @next/next/no-img-element */
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 import { FileIcon } from 'lucide-react';
 import { useMemo, useRef, useState } from 'react';
 

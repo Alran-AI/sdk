@@ -2,7 +2,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { FalImageModelOptions } from './fal-image-model-options';
 import type { FalSpeechModelOptions } from './fal-speech-model-options';
 import type { FalTranscriptionModelOptions } from './fal-transcription-model-options';

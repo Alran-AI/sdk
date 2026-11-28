@@ -3,7 +3,7 @@ import {
   type LanguageModelV4,
   type ProviderV4,
   type TranscriptionModelV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   type Resolvable,
   resolveWith,
@@ -11,7 +11,7 @@ import {
   withoutTrailingSlash,
   withUserAgentSuffix,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { GroqChatLanguageModel } from './groq-chat-language-model';
 import type { GroqChatModelId } from './groq-chat-language-model-options';
 import type { GroqTranscriptionModelId } from './groq-transcription-model-options';

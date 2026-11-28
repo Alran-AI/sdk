@@ -2,7 +2,7 @@ import path from 'node:path';
 import {
   safeParseJSON,
   type Experimental_SandboxSession,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { shellQuote } from './shell-quote';
 
 const INSTRUCTIONS_METADATA_VERSION = 1;

@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { generateText } from 'ai';
+import { openai } from '@alran/openai';
+import { generateText } from '@alran/sdk';
 
 export async function POST(req: Request) {
   const { prompt } = await req.json();

@@ -2,8 +2,8 @@ import type {
   JSONObject,
   SharedV4AudioFormat,
   TranscriptionModelV4TimestampGranularity,
-} from '@ai-sdk/provider';
-import type { ProviderOptions } from '@ai-sdk/provider-utils';
+} from '@alran/provider';
+import type { ProviderOptions } from '@alran/provider-utils';
 import type { ProviderMetadata } from '../types';
 import type { TranscriptionModelResponseMetadata } from '../types/transcription-model-response-metadata';
 import type { Warning } from '../types/warning';

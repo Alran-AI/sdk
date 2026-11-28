@@ -1,5 +1,5 @@
 {
-  "name": "@ai-sdk/tui",
+  "name": "@alran/tui",
   "version": "1.0.185",
   "type": "module",
   "description": "Run AI SDK agents in a terminal UI.",
@@ -36,10 +36,10 @@
     }
   },
   "dependencies": {
-    "ai": "workspace:*"
+    "@alran/sdk": "workspace:*"
   },
   "devDependencies": {
-    "@ai-sdk/provider": "workspace:*",
+    "@alran/provider": "workspace:*",
     "@types/node": "22.19.19",
     "@vercel/ai-tsconfig": "workspace:*",
     "@vercel/ai-tsdown-config": "workspace:*",
@@ -55,14 +55,14 @@
     "access": "public",
     "provenance": true
   },
-  "homepage": "https://ai-sdk.dev/docs",
+  "homepage": "https://github.com/Alran-AI/sdk#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/vercel/ai",
+    "url": "https://github.com/Alran-AI/sdk.git",
     "directory": "packages/tui"
   },
   "bugs": {
-    "url": "https://github.com/vercel/ai/issues"
+    "url": "https://github.com/Alran-AI/sdk/issues"
   },
   "keywords": [
     "ai",

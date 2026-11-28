@@ -11,7 +11,7 @@
  *
  * Run: pnpm tsx src/generate-image/gateway/timeout.ts
  */
-import { createGateway, generateImage } from 'ai';
+import { createGateway, generateImage } from '@alran/sdk';
 import { Agent, fetch as undiciFetch } from 'undici';
 import { run } from '../../lib/run';
 

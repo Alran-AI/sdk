@@ -1,9 +1,9 @@
 'use client';
 
 /* eslint-disable @next/next/no-img-element */
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import { upload } from '@vercel/blob/client';
-import type { FileUIPart } from 'ai';
+import type { FileUIPart } from '@alran/sdk';
 import { useRef, useState } from 'react';
 
 export default function Page() {

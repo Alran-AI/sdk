@@ -29,7 +29,7 @@ export function serializeBridgeAuthChallengeFrame({
 /*
  * Authentication frames are matched against their exact canonical
  * serialization instead of being parsed as JSON. The bridge bundle cannot
- * import the secure JSON parser from `@ai-sdk/provider-utils`, and an exact
+ * import the secure JSON parser from `@alran/provider-utils`, and an exact
  * match also rejects any frame with unexpected fields or encodings.
  */
 export function parseBridgeAuthChallengeFrame({

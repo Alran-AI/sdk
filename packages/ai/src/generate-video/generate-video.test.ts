@@ -5,8 +5,8 @@ import {
   type Experimental_VideoModelV4VideoData as VideoModelV4VideoData,
   type Experimental_VideoModelV4OperationWebhook as VideoModelV4OperationWebhook,
   type SharedV4ProviderMetadata,
-} from '@ai-sdk/provider';
-import { convertBase64ToUint8Array } from '@ai-sdk/provider-utils';
+} from '@alran/provider';
+import { convertBase64ToUint8Array } from '@alran/provider-utils';
 import {
   afterEach,
   beforeEach,

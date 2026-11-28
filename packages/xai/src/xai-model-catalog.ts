@@ -4,7 +4,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { XaiLanguageModelResponsesOptions } from './responses/xai-responses-language-model-options';
 import type { XaiImageModelOptions } from './xai-image-model-options';
 import type { XaiSpeechModelOptions } from './xai-speech-model-options';

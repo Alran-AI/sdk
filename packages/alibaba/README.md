@@ -7,7 +7,7 @@ The **[Alibaba provider](https://ai-sdk.dev/providers/ai-sdk-providers/alibaba)*
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/alibaba
+npm i ai @alran/alibaba
 ```
 
 ## Skill for Coding Agents
@@ -21,8 +21,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { alibaba } from '@ai-sdk/alibaba';
-import { generateText } from 'ai';
+import { alibaba } from '@alran/alibaba';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: alibaba('qwen-plus'),

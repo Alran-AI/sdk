@@ -1,7 +1,7 @@
 import 'dotenv/config';
-import { google } from '@ai-sdk/google';
-import { createGoogleVertex } from '@ai-sdk/google-vertex';
-import { isStepCount, streamText, tool } from 'ai';
+import { google } from '@alran/google';
+import { createGoogleVertex } from '@alran/google-vertex';
+import { isStepCount, streamText, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 /**

@@ -54,9 +54,9 @@ Those appear under their native names.
 Pass AI SDK tools to `HarnessAgent` the same way you do for a `ToolLoopAgent`:
 
 ```ts
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { claudeCode } from '@ai-sdk/harness-claude-code';
-import { tool } from 'ai';
+import { HarnessAgent } from '@alran/harness/agent';
+import { claudeCode } from '@alran/harness-claude-code';
+import { tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const weather = tool({

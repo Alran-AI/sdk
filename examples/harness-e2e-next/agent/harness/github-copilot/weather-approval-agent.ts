@@ -9,9 +9,9 @@ import {
   HarnessAgent,
   createFileReporter,
   createTraceTreeReporter,
-} from '@ai-sdk/harness/agent';
-import { githubCopilot } from '@ai-sdk/harness-github-copilot';
-import type { InferUITools, UIMessage } from 'ai';
+} from '@alran/harness/agent';
+import { githubCopilot } from '@alran/harness-github-copilot';
+import type { InferUITools, UIMessage } from '@alran/sdk';
 
 export const weatherApprovalGitHubCopilotHarnessAgent = new HarnessAgent({
   harness: githubCopilot,

@@ -70,8 +70,8 @@ Create a model instance by passing an array of models to the `aigateway` provide
 
 ```typescript
 import { createAiGateway } from 'ai-gateway-provider';
-import { createOpenAI } from '@ai-sdk/openai';
-import { createAnthropic } from '@ai-sdk/anthropic';
+import { createOpenAI } from '@alran/openai';
+import { createAnthropic } from '@alran/anthropic';
 
 const aigateway = createAiGateway({
   accountId: 'your-cloudflare-account-id',
@@ -131,8 +131,8 @@ Generate non-streaming text using the Cloudflare AI Gateway Provider:
 
 ```typescript
 import { createAiGateway } from 'ai-gateway-provider';
-import { createOpenAI } from '@ai-sdk/openai';
-import { generateText } from 'ai';
+import { createOpenAI } from '@alran/openai';
+import { generateText } from '@alran/sdk';
 
 const aigateway = createAiGateway({
   accountId: 'your-cloudflare-account-id',
@@ -156,8 +156,8 @@ Stream text responses using the Cloudflare AI Gateway Provider:
 
 ```typescript
 import { createAiGateway } from 'ai-gateway-provider';
-import { createOpenAI } from '@ai-sdk/openai';
-import { streamText } from 'ai';
+import { createOpenAI } from '@alran/openai';
+import { streamText } from '@alran/sdk';
 
 const aigateway = createAiGateway({
   accountId: 'your-cloudflare-account-id',

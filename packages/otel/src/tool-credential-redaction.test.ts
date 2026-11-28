@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { generateText, streamText, jsonSchema } from 'ai';
-import { MockLanguageModelV4 } from 'ai/test';
-import { convertArrayToReadableStream } from '@ai-sdk/provider-utils/test';
+import { generateText, streamText, jsonSchema } from '@alran/sdk';
+import { MockLanguageModelV4 } from '@alran/sdk/test';
+import { convertArrayToReadableStream } from '@alran/provider-utils/test';
 import { LegacyOpenTelemetry } from './legacy-open-telemetry';
 import { OpenTelemetry } from './open-telemetry';
 import { MockTracer } from './mock-tracer';

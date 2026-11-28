@@ -1,7 +1,7 @@
 import {
   experimental_transcribe,
   type Experimental_TranscriptionResult,
-} from 'ai';
+} from '@alran/sdk';
 
 declare const transcriptionModel: any;
 declare const audio: Uint8Array;

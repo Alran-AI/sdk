@@ -1,8 +1,11 @@
 import {
   WORKFLOW_DESERIALIZE,
   WORKFLOW_SERIALIZE,
-} from '@ai-sdk/provider-utils';
-import { convertArrayToReadableStream, MockLanguageModelV4 } from 'ai/test';
+} from '@alran/provider-utils';
+import {
+  convertArrayToReadableStream,
+  MockLanguageModelV4,
+} from '@alran/sdk/test';
 import type { MockResponseDescriptor } from './mock.js';
 
 type MockStreamOptions = Parameters<MockLanguageModelV4['doStream']>[0];

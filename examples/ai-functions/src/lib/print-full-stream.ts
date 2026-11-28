@@ -4,7 +4,7 @@ import type {
   StreamTextResult,
   TextStreamPart,
   ToolSet,
-} from 'ai';
+} from '@alran/sdk';
 
 type LifecycleCallback<PART> = (part: PART) => void | PromiseLike<void>;
 

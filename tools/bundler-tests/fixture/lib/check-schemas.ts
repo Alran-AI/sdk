@@ -1,5 +1,5 @@
-import { gateway } from '@ai-sdk/gateway';
-import { asSchema, zodSchema } from '@ai-sdk/provider-utils';
+import { gateway } from '@alran/gateway';
+import { asSchema, zodSchema } from '@alran/provider-utils';
 import {
   assistantModelMessageSchema,
   modelMessageSchema,
@@ -8,7 +8,7 @@ import {
   toolModelMessageSchema,
   userModelMessageSchema,
   validateUIMessages,
-} from 'ai';
+} from '@alran/sdk';
 import * as z3 from 'zod/v3';
 import * as z4 from 'zod/v4';
 

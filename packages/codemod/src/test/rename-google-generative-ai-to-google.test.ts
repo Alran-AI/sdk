@@ -6,7 +6,7 @@ describe('rename-google-generative-ai-to-google', () => {
   it('preserves comments on migrated specifiers', () => {
     const result = applyTransform(
       transformer,
-      "import { /* Keep this binding name. */ createGoogleGenerativeAI } from '@ai-sdk/google';",
+      "import { /* Keep this binding name. */ createGoogleGenerativeAI } from '@alran/google';",
     );
     expect(result).toContain('/* Keep this binding name. */');
     expect(result).toContain('createGoogle as createGoogleGenerativeAI');

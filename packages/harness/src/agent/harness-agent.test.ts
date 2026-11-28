@@ -15,13 +15,13 @@ import type {
 import {
   tool,
   type Experimental_SandboxSession as SandboxSession,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   convertToModelMessages,
   isStepCount,
   NoSuchToolError,
   Output,
-} from 'ai';
+} from '@alran/sdk';
 import { describe, expect, expectTypeOf, test, vi } from 'vitest';
 import { z } from 'zod/v4';
 import { HarnessAgent } from './harness-agent';

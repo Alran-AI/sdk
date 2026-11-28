@@ -1,5 +1,5 @@
-import { baseten } from '@ai-sdk/baseten';
-import { experimental_decide } from 'ai';
+import { baseten } from '@alran/baseten';
+import { experimental_decide } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

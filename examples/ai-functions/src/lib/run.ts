@@ -1,5 +1,5 @@
 import 'dotenv/config';
-import { APICallError } from 'ai';
+import { APICallError } from '@alran/sdk';
 import { print } from './print';
 import { isRecordableResult, recordFixture } from './record-fixture';
 

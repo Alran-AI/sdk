@@ -1,4 +1,4 @@
-import { amazonBedrock } from '@ai-sdk/amazon-bedrock';
+import { amazonBedrock } from '@alran/amazon-bedrock';
 import {
   convertToModelMessages,
   createUIMessageStreamResponse,
@@ -11,7 +11,7 @@ import {
   type LanguageModelMiddleware,
   type UIDataTypes,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 import { z } from 'zod';
 
 export const maxDuration = 30;

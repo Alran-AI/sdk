@@ -34,7 +34,7 @@ AGENT_MEMORY_API_KEY=your-api-key
 Create the factory once. It holds the connection and an optional default model. Both approaches below use the same factory.
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
+import { anthropic } from '@alran/anthropic';
 import { createRedisAgentMemory } from '@redis/vercel-ai-sdk';
 
 const memory = createRedisAgentMemory({
@@ -52,7 +52,7 @@ The default `model` is optional and must be a configured model, not a model-name
 Call `memory.model()` inside each request. The result is scoped to one user and one session.
 
 ```ts
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: memory.model({
@@ -75,7 +75,7 @@ Redis Agent Memory may extract long-term memories from recorded events asynchron
 It works with `streamText` and with `ToolLoopAgent` in the same way:
 
 ```ts
-import { ToolLoopAgent, isStepCount } from 'ai';
+import { ToolLoopAgent, isStepCount } from '@alran/sdk';
 
 const agent = new ToolLoopAgent({
   model: memory.model({
@@ -119,7 +119,7 @@ const model = memory.model({
 Use the tools when you want the model to decide what to remember.
 
 ```ts
-import { generateText, isStepCount } from 'ai';
+import { generateText, isStepCount } from '@alran/sdk';
 import { instructions } from '@redis/vercel-ai-sdk';
 
 const { text } = await generateText({

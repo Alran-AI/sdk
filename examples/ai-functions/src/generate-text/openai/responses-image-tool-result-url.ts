@@ -1,7 +1,7 @@
-import { generateText, isStepCount, tool } from 'ai';
+import { generateText, isStepCount, tool } from '@alran/sdk';
 import { run } from '../../lib/run';
 import { z } from 'zod';
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 
 run(async () => {
   const readImage = tool({

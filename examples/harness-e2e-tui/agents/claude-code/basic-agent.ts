@@ -2,10 +2,10 @@ import {
   HarnessAgent,
   createFileReporter,
   createTraceTreeReporter,
-} from '@ai-sdk/harness/agent';
-import { claudeCode } from '@ai-sdk/harness-claude-code';
-import { createVercelSandbox } from '@ai-sdk/sandbox-vercel';
-import type { InferUITools, UIMessage } from 'ai';
+} from '@alran/harness/agent';
+import { claudeCode } from '@alran/harness-claude-code';
+import { createVercelSandbox } from '@alran/sandbox-vercel';
+import type { InferUITools, UIMessage } from '@alran/sdk';
 
 export const claudeCodeHarnessAgent = new HarnessAgent({
   harness: claudeCode,

@@ -2,8 +2,8 @@ import {
   anthropic,
   forwardAnthropicContainerIdFromLastStep,
   type AnthropicLanguageModelOptions,
-} from '@ai-sdk/anthropic';
-import { streamText, isStepCount, tool } from 'ai';
+} from '@alran/anthropic';
+import { streamText, isStepCount, tool } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

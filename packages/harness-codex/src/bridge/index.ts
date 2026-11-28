@@ -9,7 +9,7 @@ import {
   runBridge,
   type BridgeEvent,
   type BridgeTurn,
-} from '@ai-sdk/harness/bridge';
+} from '@alran/harness/bridge';
 import type { StartMessage } from '../codex-bridge-protocol';
 import { createCodexAppServerRuntime } from './codex-app-server-driver';
 import { createCodexStepTracker, defaultUsage } from './codex-step-tracker';

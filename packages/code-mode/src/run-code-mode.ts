@@ -102,7 +102,7 @@ export async function runCodeMode(input: RunCodeModeInput): Promise<unknown> {
     input.options?.continuationSecurity,
   );
   const runner = createRunner({
-    continuationAudience: '@ai-sdk/code-mode/v2',
+    continuationAudience: '@alran/code-mode/v2',
     continuationCodec: createSignedContinuationCodec({
       maxAgeMs: continuationSecurity.maxAgeMs,
       secret: createHash('sha256')

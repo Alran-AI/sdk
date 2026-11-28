@@ -54,8 +54,8 @@ The AI SDK abstracts away the differences between model providers, eliminates bo
 At the center of the AI SDK is [AI SDK Core](/docs/ai-sdk-core/overview), which provides a unified API to call any LLM. The code snippet below is all you need to call DeepSeek R1 with the AI SDK:
 
 ```ts
-import { deepSeek } from '@ai-sdk/deepseek';
-import { generateText } from 'ai';
+import { deepSeek } from '@alran/deepseek';
+import { generateText } from '@alran/sdk';
 
 const { reasoningText, text } = await generateText({
   model: deepSeek('deepseek-reasoner'),
@@ -66,12 +66,12 @@ const { reasoningText, text } = await generateText({
 The unified interface also means that you can easily switch between providers by changing just two lines of code. For example, to use DeepSeek R1 via Fireworks:
 
 ```ts
-import { fireworks } from '@ai-sdk/fireworks';
+import { fireworks } from '@alran/fireworks';
 import {
   generateText,
   wrapLanguageModel,
   extractReasoningMiddleware,
-} from 'ai';
+} from '@alran/sdk';
 
 // middleware to extract reasoning tokens
 const enhancedModel = wrapLanguageModel({
@@ -88,12 +88,12 @@ const { reasoningText, text } = await generateText({
 Or to use Groq's `deepseek-r1-distill-llama-70b` model:
 
 ```ts
-import { groq } from '@ai-sdk/groq';
+import { groq } from '@alran/groq';
 import {
   generateText,
   wrapLanguageModel,
   extractReasoningMiddleware,
-} from 'ai';
+} from '@alran/sdk';
 
 // middleware to extract reasoning tokens
 const enhancedModel = wrapLanguageModel({
@@ -143,19 +143,19 @@ Let's explore building a chatbot with [Next.js](https://nextjs.org), the AI SDK,
 
 In a new Next.js application, first install the AI SDK and the DeepSeek provider:
 
-<Snippet text="pnpm install ai @ai-sdk/deepseek @ai-sdk/react" />
+<Snippet text="pnpm install ai @alran/deepseek @alran/react" />
 
 Then, create a route handler for the chat endpoint:
 
 ```tsx filename="app/api/chat/route.ts"
-import { deepSeek } from '@ai-sdk/deepseek';
+import { deepSeek } from '@alran/deepseek';
 import {
   convertToModelMessages,
   createUIMessageStreamResponse,
   streamText,
   toUIMessageStream,
   UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 
 export async function POST(req: Request) {
   const { messages }: { messages: UIMessage[] } = await req.json();
@@ -184,7 +184,7 @@ Finally, update the root page (`app/page.tsx`) to use the `useChat` hook:
 ```tsx filename="app/page.tsx"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import { useState } from 'react';
 
 export default function Page() {

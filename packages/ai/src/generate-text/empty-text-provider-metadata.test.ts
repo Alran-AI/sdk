@@ -2,8 +2,8 @@ import type {
   LanguageModelV4StreamPart,
   LanguageModelV4Usage,
   SharedV4ProviderMetadata,
-} from '@ai-sdk/provider';
-import { convertArrayToReadableStream } from '@ai-sdk/provider-utils/test';
+} from '@alran/provider';
+import { convertArrayToReadableStream } from '@alran/provider-utils/test';
 import { describe, expect, it } from 'vitest';
 import { generateText, streamText } from '..';
 import { MockLanguageModelV4 } from '../test/mock-language-model-v4';

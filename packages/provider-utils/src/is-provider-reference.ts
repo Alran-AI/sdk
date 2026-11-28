@@ -1,4 +1,4 @@
-import type { SharedV4ProviderReference } from '@ai-sdk/provider';
+import type { SharedV4ProviderReference } from '@alran/provider';
 import { isBuffer } from './is-buffer';
 import { isArrayBuffer, isUint8Array } from './uint8-utils';
 

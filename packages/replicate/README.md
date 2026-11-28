@@ -7,7 +7,7 @@ The **[Replicate provider](https://ai-sdk.dev/providers/ai-sdk-providers/replica
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/replicate
+npm i ai @alran/replicate
 ```
 
 ## Skill for Coding Agents
@@ -21,8 +21,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { replicate } from '@ai-sdk/replicate';
-import { generateImage } from 'ai';
+import { replicate } from '@alran/replicate';
+import { generateImage } from '@alran/sdk';
 
 const { image } = await generateImage({
   model: replicate.image('black-forest-labs/flux-schnell'),

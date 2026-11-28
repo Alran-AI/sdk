@@ -1,5 +1,5 @@
-import type { HarnessV1StreamPart } from '@ai-sdk/harness';
-import { createJustBashSandbox } from '@ai-sdk/sandbox-just-bash';
+import type { HarnessV1StreamPart } from '@alran/harness';
+import { createJustBashSandbox } from '@alran/sandbox-just-bash';
 import { readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { createServer, type ServerResponse } from 'node:http';
 import path from 'node:path';

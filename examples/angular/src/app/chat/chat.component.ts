@@ -6,7 +6,7 @@ import {
   Validators,
   type FormGroup,
 } from '@angular/forms';
-import { Chat } from '@ai-sdk/angular';
+import { Chat } from '@alran/angular';
 import {
   isToolUIPart,
   type DataUIPart,
@@ -14,7 +14,7 @@ import {
   type UIDataTypes,
   type UIMessagePart,
   type UITools,
-} from 'ai';
+} from '@alran/sdk';
 @Component({
   selector: 'app-chat',
   standalone: true,

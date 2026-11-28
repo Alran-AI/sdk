@@ -5,7 +5,7 @@ import {
   type ChatStatus,
   type UIMessage,
   type ChatInit,
-} from 'ai';
+} from '@alran/sdk';
 export class Chat<
   UI_MESSAGE extends UIMessage = UIMessage,
 > extends AbstractChat<UI_MESSAGE> {

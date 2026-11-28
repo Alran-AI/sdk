@@ -2,11 +2,11 @@ import type {
   Experimental_VideoModelV4CallOptions as VideoModelV4CallOptions,
   Experimental_VideoModelV4File as VideoModelV4File,
   SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   convertUint8ArrayToBase64,
   getTopLevelMediaType,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { TencentVideoModelOptions } from './tencent-video-model-options';
 
 export function getFileBase64(

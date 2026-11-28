@@ -1,7 +1,7 @@
-import { generateText, tool } from 'ai';
+import { generateText, tool } from '@alran/sdk';
 import { z } from 'zod';
 import { weatherTool } from '../../tools/weather-tool';
-import { amazonBedrock } from '@ai-sdk/amazon-bedrock';
+import { amazonBedrock } from '@alran/amazon-bedrock';
 import { run } from '../../lib/run';
 
 run(async () => {

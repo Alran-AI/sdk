@@ -1,5 +1,5 @@
-import { createOpenAI } from '@ai-sdk/openai';
-import { generateText, streamText } from 'ai';
+import { createOpenAI } from '@alran/openai';
+import { generateText, streamText } from '@alran/sdk';
 import { checkSchemas } from '../../../lib/check-schemas';
 
 export const dynamic = 'force-dynamic';

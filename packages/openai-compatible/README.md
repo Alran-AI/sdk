@@ -7,7 +7,7 @@ This package provides a foundation for implementing providers that expose an Ope
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/openai-compatible
+npm i ai @alran/openai-compatible
 ```
 
 ## Skill for Coding Agents
@@ -21,8 +21,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
-import { generateText } from 'ai';
+import { createOpenAICompatible } from '@alran/openai-compatible';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: createOpenAICompatible({

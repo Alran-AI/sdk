@@ -1,4 +1,4 @@
-import type { JSONSchema7, LanguageModelV4CallOptions } from '@ai-sdk/provider';
+import type { JSONSchema7, LanguageModelV4CallOptions } from '@alran/provider';
 import { describe, expect, it } from 'vitest';
 import { createAmazonBedrockAnthropic } from './amazon-bedrock-anthropic-provider';
 

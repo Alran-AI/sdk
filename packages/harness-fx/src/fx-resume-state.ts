@@ -1,4 +1,4 @@
-import type { HarnessV1PromptTurnOptions } from '@ai-sdk/harness';
+import type { HarnessV1PromptTurnOptions } from '@alran/harness';
 import { z } from 'zod/v4';
 import type { FxPrompt, FxToolResult } from './fx-runtime';
 import type { FxProvider } from './fx-subscription';

@@ -2,7 +2,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { ReplicateImageModelOptions } from './replicate-image-model-options';
 import type { ReplicateVideoModelOptions } from './replicate-video-model-options';
 /** Known options accepted under providerOptions; open-ended extension keys remain undeclared. */

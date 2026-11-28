@@ -2,7 +2,7 @@ import {
   NoSuchModelError,
   type LanguageModelV4,
   type ProviderV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   type Resolvable,
   resolveWith,
@@ -10,7 +10,7 @@ import {
   withoutTrailingSlash,
   withUserAgentSuffix,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { VERSION } from './version';
 import { ZaiChatLanguageModel } from './zai-chat-language-model';
 import type { ZaiChatModelId } from './zai-chat-options';

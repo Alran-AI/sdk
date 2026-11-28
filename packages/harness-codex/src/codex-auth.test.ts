@@ -1,7 +1,7 @@
 import { mkdtemp, readFile, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import type * as HarnessUtils from '@ai-sdk/harness/utils';
+import type * as HarnessUtils from '@alran/harness/utils';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import {
   createCodexRequestTransformations,
@@ -20,7 +20,7 @@ const credentialStoreMocks = vi.hoisted(() => ({
   readWindowsCredentialManagerPassword: vi.fn(),
 }));
 
-vi.mock('@ai-sdk/harness/utils', async importOriginal => {
+vi.mock('@alran/harness/utils', async importOriginal => {
   const actual = await importOriginal<typeof HarnessUtils>();
   return { ...actual, ...credentialStoreMocks };
 });

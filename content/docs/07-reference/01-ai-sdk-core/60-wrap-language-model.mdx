@@ -10,7 +10,7 @@ by wrapping them with middleware.
 See [Language Model Middleware](/docs/ai-sdk-core/middleware) for more information on middleware.
 
 ```ts
-import { wrapLanguageModel, gateway } from 'ai';
+import { wrapLanguageModel, gateway } from '@alran/sdk';
 
 const wrappedLanguageModel = wrapLanguageModel({
   model: gateway('openai/gpt-6-astra'),
@@ -20,7 +20,7 @@ const wrappedLanguageModel = wrapLanguageModel({
 
 ## Import
 
-<Snippet text={`import { wrapLanguageModel } from "ai"`} prompt={false} />
+<Snippet text={`import { wrapLanguageModel } from "@alran/sdk"`} prompt={false} />
 
 ## API Signature
 

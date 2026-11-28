@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { DefaultGeneratedFile } from 'ai';
+import { DefaultGeneratedFile } from '@alran/sdk';
 import { serializeForDevTools } from '../../serialize';
 import { findMediaPreviews } from './media';
 

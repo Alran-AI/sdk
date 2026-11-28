@@ -11,15 +11,15 @@ import type {
   LanguageModelV4StreamPart,
   LanguageModelV4ToolCall,
   LanguageModelV4ToolResultPart,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   tool,
   type Experimental_LanguageModelStreamPart,
   type ModelMessage,
   type StepResult,
   type ToolSet,
-} from 'ai';
-import { jsonSchema } from '@ai-sdk/provider-utils';
+} from '@alran/sdk';
+import { jsonSchema } from '@alran/provider-utils';
 import { describe, expect, it, vi, beforeEach, afterEach } from 'vitest';
 import { z } from 'zod/v4';
 import type {

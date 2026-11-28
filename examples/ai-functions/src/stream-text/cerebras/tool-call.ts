@@ -1,10 +1,10 @@
-import { cerebras } from '@ai-sdk/cerebras';
+import { cerebras } from '@alran/cerebras';
 import {
   streamText,
   type ModelMessage,
   type ToolCallPart,
   type ToolResultPart,
-} from 'ai';
+} from '@alran/sdk';
 import { weatherTool } from '../../tools/weather-tool';
 import { run } from '../../lib/run';
 

@@ -3,7 +3,7 @@ import {
   experimental_toolCaller,
   tool,
   type ToolSet,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { describe, expect, it, vi } from 'vitest';
 import { z } from 'zod/v4';
 import { createToolSearchState } from './prepare-tool-search';

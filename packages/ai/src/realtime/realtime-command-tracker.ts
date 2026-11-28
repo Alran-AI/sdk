@@ -1,4 +1,4 @@
-import { generateId } from '@ai-sdk/provider-utils';
+import { generateId } from '@alran/provider-utils';
 import type {
   RealtimeClientEvent,
   RealtimeServerEvent,

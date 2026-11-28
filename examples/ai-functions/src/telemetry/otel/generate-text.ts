@@ -1,6 +1,6 @@
-import { openai } from '@ai-sdk/openai';
-import { generateText, registerTelemetry } from 'ai';
-import { LegacyOpenTelemetry } from '@ai-sdk/otel';
+import { openai } from '@alran/openai';
+import { generateText, registerTelemetry } from '@alran/sdk';
+import { LegacyOpenTelemetry } from '@alran/otel';
 import { NodeSDK } from '@opentelemetry/sdk-node';
 import { ConsoleSpanExporter } from '@opentelemetry/sdk-trace-node';
 import { getNodeAutoInstrumentations } from '@opentelemetry/auto-instrumentations-node';

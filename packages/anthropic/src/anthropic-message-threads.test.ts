@@ -1,6 +1,6 @@
-import type { LanguageModelV4CallOptions } from '@ai-sdk/provider';
-import { convertReadableStreamToArray } from '@ai-sdk/provider-utils/test';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import type { LanguageModelV4CallOptions } from '@alran/provider';
+import { convertReadableStreamToArray } from '@alran/provider-utils/test';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import fs from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { createAnthropic } from './anthropic-provider';

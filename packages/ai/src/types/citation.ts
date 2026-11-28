@@ -1,4 +1,4 @@
-import type { LanguageModelV4Citation } from '@ai-sdk/provider';
+import type { LanguageModelV4Citation } from '@alran/provider';
 import type { $ZodType } from 'zod/v4/core';
 import { z, type ZodType } from '../util/zod';
 import {

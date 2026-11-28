@@ -1,5 +1,5 @@
-import { type GoogleVideoModelOptions, google } from '@ai-sdk/google';
-import { experimental_generateVideo } from 'ai';
+import { type GoogleVideoModelOptions, google } from '@alran/google';
+import { experimental_generateVideo } from '@alran/sdk';
 import { presentVideos } from '../../lib/present-video';
 import { run } from '../../lib/run';
 

@@ -1,23 +1,23 @@
-import type * as AnthropicInternal from '@ai-sdk/anthropic/internal';
+import type * as AnthropicInternal from '@alran/anthropic/internal';
 import type {
   LanguageModelV4CallOptions,
   LanguageModelV4FunctionTool,
   LanguageModelV4Prompt,
   SharedV4ProviderOptions,
-} from '@ai-sdk/provider';
-import { safeValidateTypes } from '@ai-sdk/provider-utils';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
-import { convertReadableStreamToArray } from '@ai-sdk/provider-utils/test';
+} from '@alran/provider';
+import { safeValidateTypes } from '@alran/provider-utils';
+import { createTestServer } from '@alran/test-server/with-vitest';
+import { convertReadableStreamToArray } from '@alran/provider-utils/test';
 import { AmazonBedrockChatLanguageModel } from './amazon-bedrock-chat-language-model';
 import { beforeEach, describe, expect, vi, it } from 'vitest';
 import { injectFetchHeaders } from './inject-fetch-headers';
-import { anthropicTools, prepareTools } from '@ai-sdk/anthropic/internal';
+import { anthropicTools, prepareTools } from '@alran/anthropic/internal';
 import { z } from 'zod/v4';
 import fs from 'node:fs';
 
 const mockPrepareAnthropicTools = vi.mocked(prepareTools);
 
-vi.mock('@ai-sdk/anthropic/internal', async importOriginal => {
+vi.mock('@alran/anthropic/internal', async importOriginal => {
   const original = await importOriginal<typeof AnthropicInternal>();
   return {
     ...original,

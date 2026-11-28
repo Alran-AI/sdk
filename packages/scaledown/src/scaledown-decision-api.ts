@@ -1,4 +1,4 @@
-import { lazySchema, zodSchema } from '@ai-sdk/provider-utils';
+import { lazySchema, zodSchema } from '@alran/provider-utils';
 import * as z from 'zod/v4';
 
 // OpenAPI 1.0.0: https://docs.scaledown.ai/api-reference/openapi.json

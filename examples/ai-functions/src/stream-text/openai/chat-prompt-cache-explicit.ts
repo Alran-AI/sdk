@@ -1,5 +1,5 @@
-import { openai, type OpenAILanguageModelChatOptions } from '@ai-sdk/openai';
-import { streamText } from 'ai';
+import { openai, type OpenAILanguageModelChatOptions } from '@alran/openai';
+import { streamText } from '@alran/sdk';
 import { randomUUID } from 'node:crypto';
 import { setTimeout } from 'node:timers/promises';
 import { run } from '../../lib/run';

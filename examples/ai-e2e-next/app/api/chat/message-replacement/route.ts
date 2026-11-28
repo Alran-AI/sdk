@@ -1,4 +1,7 @@
-import { createUIMessageStreamResponse, simulateReadableStream } from 'ai';
+import {
+  createUIMessageStreamResponse,
+  simulateReadableStream,
+} from '@alran/sdk';
 
 export function POST() {
   return createUIMessageStreamResponse({

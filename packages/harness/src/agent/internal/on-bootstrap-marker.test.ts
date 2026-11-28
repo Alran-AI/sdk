@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import type { Experimental_SandboxSession as SandboxSession } from '@ai-sdk/provider-utils';
+import type { Experimental_SandboxSession as SandboxSession } from '@alran/provider-utils';
 import { runSandboxBootstrap } from './sandbox-bootstrap';
 
 describe('onBootstrap marker', () => {

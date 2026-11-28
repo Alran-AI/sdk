@@ -1,12 +1,12 @@
 import {
   createElevenLabs,
   type ElevenLabsProviderSettings,
-} from '@ai-sdk/elevenlabs';
-import { openai } from '@ai-sdk/openai';
+} from '@alran/elevenlabs';
+import { openai } from '@alran/openai';
 import {
   experimental_streamTranscribe as streamTranscribe,
   generateSpeech,
-} from 'ai';
+} from '@alran/sdk';
 import { setTimeout as delay } from 'node:timers/promises';
 import { WebSocket } from 'ws';
 import { run } from '../../lib/run';

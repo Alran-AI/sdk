@@ -2,7 +2,7 @@ import type { NetworkPolicy, Sandbox } from '@vercel/sandbox';
 import {
   HarnessSandboxAuthenticationError,
   type HarnessV1NetworkSandboxSession,
-} from '@ai-sdk/harness';
+} from '@alran/harness';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { createVercelSandbox } from './vercel-legacy-sandbox-provider';
 

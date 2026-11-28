@@ -2,9 +2,9 @@ import type {
   HarnessV1BuiltinTool,
   HarnessV1NetworkSandboxSession,
   HarnessV1PortEndpoint,
-} from '@ai-sdk/harness';
-import type * as HarnessUtils from '@ai-sdk/harness/utils';
-import { asSchema } from '@ai-sdk/provider-utils';
+} from '@alran/harness';
+import type * as HarnessUtils from '@alran/harness/utils';
+import { asSchema } from '@alran/provider-utils';
 import type * as NodeFsPromises from 'node:fs/promises';
 import { beforeEach, describe, expect, expectTypeOf, it, vi } from 'vitest';
 import { createDeepAgents } from './deepagents-harness';
@@ -95,7 +95,7 @@ const webSocketMocks = vi.hoisted(() => {
 
 vi.mock('ws', () => ({ WebSocket: webSocketMocks.WebSocket }));
 
-vi.mock('@ai-sdk/harness/utils', async importOriginal => {
+vi.mock('@alran/harness/utils', async importOriginal => {
   const actual = await importOriginal<typeof HarnessUtils>();
   class FakeSandboxChannel {
     constructor({

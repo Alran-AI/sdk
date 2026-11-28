@@ -1,4 +1,4 @@
-import type { UserModelMessage } from '@ai-sdk/provider-utils';
+import type { UserModelMessage } from '@alran/provider-utils';
 import { describe, expectTypeOf, it } from 'vitest';
 import { ToolLoopAgent } from '../agent/tool-loop-agent';
 import { MockLanguageModelV4 } from '../test/mock-language-model-v4';

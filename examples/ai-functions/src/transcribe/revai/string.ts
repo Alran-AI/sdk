@@ -1,5 +1,5 @@
-import { revai } from '@ai-sdk/revai';
-import { transcribe } from 'ai';
+import { revai } from '@alran/revai';
+import { transcribe } from '@alran/sdk';
 import { readFile } from 'fs/promises';
 import { run } from '../../lib/run';
 

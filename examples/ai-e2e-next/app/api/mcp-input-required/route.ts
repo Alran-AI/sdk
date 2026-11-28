@@ -1,4 +1,4 @@
-import { ElicitResultSchema, validateJSONRPCMessage } from '@ai-sdk/mcp';
+import { ElicitResultSchema, validateJSONRPCMessage } from '@alran/mcp';
 import { z } from 'zod/v4';
 
 const protocolVersion = '2026-07-28';

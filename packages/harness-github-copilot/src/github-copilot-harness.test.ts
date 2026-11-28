@@ -1,5 +1,5 @@
-import { asSchema } from '@ai-sdk/provider-utils';
-import type { ACPHarnessSettings } from '@ai-sdk/harness-acp';
+import { asSchema } from '@alran/provider-utils';
+import type { ACPHarnessSettings } from '@alran/harness-acp';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { createGitHubCopilot } from './github-copilot-harness';
 
@@ -11,7 +11,7 @@ const mocks = vi.hoisted(() => ({
   })),
 }));
 
-vi.mock('@ai-sdk/harness-acp', () => ({
+vi.mock('@alran/harness-acp', () => ({
   createACP: mocks.createACP,
 }));
 

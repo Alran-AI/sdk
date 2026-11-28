@@ -3,7 +3,7 @@ import {
   NoSuchModelError,
   type LanguageModelV4,
   type ProviderV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   convertUint8ArrayToBase64,
   isValidHostnamePart,
@@ -12,11 +12,11 @@ import {
   withoutTrailingSlash,
   type FetchFunction,
   type Resolvable,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   anthropicTools,
   AnthropicLanguageModel,
-} from '@ai-sdk/anthropic/internal';
+} from '@alran/anthropic/internal';
 import {
   googleVertexAnthropicProviderOptions,
   type GoogleVertexAnthropicModelId,

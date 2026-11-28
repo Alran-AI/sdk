@@ -2,7 +2,7 @@ import {
   createUIMessageStream,
   type UIMessageStreamOnEndCallback,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 
 let finishExecution!: () => void;
 const execution = new Promise<void>(resolve => {

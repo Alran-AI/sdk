@@ -1,5 +1,5 @@
-import { elevenLabs } from '@ai-sdk/elevenlabs';
-import { generateSpeech } from 'ai';
+import { elevenLabs } from '@alran/elevenlabs';
+import { generateSpeech } from '@alran/sdk';
 import { run } from '../../lib/run';
 import { saveAudioFile } from '../../lib/save-audio';
 

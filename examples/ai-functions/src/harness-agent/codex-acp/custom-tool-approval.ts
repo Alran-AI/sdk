@@ -1,6 +1,6 @@
-import { HarnessAgent, type HarnessAgentSession } from '@ai-sdk/harness/agent';
-import { createVercelNetworkSandboxSession } from '@ai-sdk/sandbox-vercel';
-import { tool, type ToolApprovalRequestOutput } from 'ai';
+import { HarnessAgent, type HarnessAgentSession } from '@alran/harness/agent';
+import { createVercelNetworkSandboxSession } from '@alran/sandbox-vercel';
+import { tool, type ToolApprovalRequestOutput } from '@alran/sdk';
 import { z } from 'zod';
 import { createCodexACP } from './_create';
 import { createToolApprovalResponseMessages } from '../../lib/harness-tool-approval';

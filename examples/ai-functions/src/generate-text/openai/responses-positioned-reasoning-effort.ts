@@ -1,8 +1,8 @@
 import {
   openai,
   type OpenAIResponsesSystemMessageOptions,
-} from '@ai-sdk/openai';
-import { generateText, type ModelMessage } from 'ai';
+} from '@alran/openai';
+import { generateText, type ModelMessage } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

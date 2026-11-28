@@ -14,8 +14,8 @@ asynchronous batch. For a complete guide to the batch lifecycle, see
 [Batch](/docs/ai-sdk-core/batch).
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
-import { experimental_getBatchResults as getBatchResults } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { experimental_getBatchResults as getBatchResults } from '@alran/sdk';
 
 for await (const item of getBatchResults({ provider: anthropic, batch })) {
   if (item.status === 'succeeded') {
@@ -29,7 +29,7 @@ for await (const item of getBatchResults({ provider: anthropic, batch })) {
 ## Import
 
 <Snippet
-  text={`import { experimental_getBatchResults } from "ai"`}
+  text={`import { experimental_getBatchResults } from "@alran/sdk"`}
   prompt={false}
 />
 

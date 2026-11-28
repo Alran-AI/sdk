@@ -1,5 +1,5 @@
-import { delay } from '@ai-sdk/provider-utils';
-import { convertArrayToReadableStream } from '@ai-sdk/provider-utils/test';
+import { delay } from '@alran/provider-utils';
+import { convertArrayToReadableStream } from '@alran/provider-utils/test';
 import { createStreamableValue } from './create-streamable-value';
 import {
   STREAMABLE_VALUE_TYPE,

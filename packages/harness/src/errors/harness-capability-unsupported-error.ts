@@ -1,4 +1,4 @@
-import { AISDKError } from '@ai-sdk/provider';
+import { AISDKError } from '@alran/provider';
 import { HarnessError } from './harness-error';
 
 const name = 'AI_HarnessCapabilityUnsupportedError';

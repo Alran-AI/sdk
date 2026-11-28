@@ -9,7 +9,7 @@ import {
   type LanguageModelV4Message,
   type LanguageModelV4Prompt,
   type SharedV4ProviderMetadata,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   stringifyWithBigIntAndCycles,
   convertBase64ToUint8Array,
@@ -23,7 +23,7 @@ import {
   secureJsonParse,
   validateTypes,
   type ToolNameMapping,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   anthropicFallbackContentSchemaValidator,
   anthropicReasoningMetadataSchema,

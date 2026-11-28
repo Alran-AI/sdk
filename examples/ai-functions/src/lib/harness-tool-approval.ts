@@ -2,7 +2,7 @@ import type {
   ModelMessage,
   ToolApprovalRequestOutput,
   ToolApprovalResponse,
-} from 'ai';
+} from '@alran/sdk';
 
 export function createToolApprovalResponseMessages({
   approval,

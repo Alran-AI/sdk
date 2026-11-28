@@ -1,4 +1,4 @@
-import type { LanguageModelV4 } from '@ai-sdk/provider';
+import type { LanguageModelV4 } from '@alran/provider';
 
 export const KNOWN_MODEL_TYPES = [
   'embedding',

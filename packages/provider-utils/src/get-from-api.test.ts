@@ -1,4 +1,4 @@
-import { APICallError } from '@ai-sdk/provider';
+import { APICallError } from '@alran/provider';
 import { describe, it, expect, vi } from 'vitest';
 import { DownloadError } from './download-error';
 import { getFromApi } from './get-from-api';

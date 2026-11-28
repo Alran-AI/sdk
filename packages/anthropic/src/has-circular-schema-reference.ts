@@ -1,5 +1,5 @@
-import type { JSONSchema7 } from '@ai-sdk/provider';
-import { isRecord } from '@ai-sdk/provider-utils';
+import type { JSONSchema7 } from '@alran/provider';
+import { isRecord } from '@alran/provider-utils';
 
 // Keywords whose values are maps of name -> schema rather than a schema.
 const SCHEMA_MAP_KEYWORDS = new Set([

@@ -1,6 +1,6 @@
-import type { HarnessV1 } from '@ai-sdk/harness';
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { jsonSchema, Output } from 'ai';
+import type { HarnessV1 } from '@alran/harness';
+import { HarnessAgent } from '@alran/harness/agent';
+import { jsonSchema, Output } from '@alran/sdk';
 import { expectTypeOf, test } from 'vitest';
 import {
   createHarnessWorkflowState,

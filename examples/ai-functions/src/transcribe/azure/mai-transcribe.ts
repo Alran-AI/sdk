@@ -2,8 +2,8 @@ import {
   createAzure,
   type AzureTranscriptionModelOptions,
   type AzureTranscriptionProviderMetadata,
-} from '@ai-sdk/azure';
-import { transcribe } from 'ai';
+} from '@alran/azure';
+import { transcribe } from '@alran/sdk';
 import { readFile } from 'fs/promises';
 import { run } from '../../lib/run';
 

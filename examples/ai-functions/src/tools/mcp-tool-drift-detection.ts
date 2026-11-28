@@ -1,4 +1,9 @@
-import { detectToolDrift, fingerprintTools, tool, type ToolSet } from 'ai';
+import {
+  detectToolDrift,
+  fingerprintTools,
+  tool,
+  type ToolSet,
+} from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../lib/run';
 import { print } from '../lib/print';

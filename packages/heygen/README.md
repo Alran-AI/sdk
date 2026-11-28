@@ -5,14 +5,14 @@ The **[HeyGen provider](https://ai-sdk.dev/providers/ai-sdk-providers/heygen)** 
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/heygen
+npm i ai @alran/heygen
 ```
 
 ## Usage
 
 ```ts
-import { heygen } from '@ai-sdk/heygen';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { heygen } from '@alran/heygen';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { videos } = await generateVideo({
   model: heygen.video('heygen-video-1'),

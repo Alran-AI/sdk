@@ -6,7 +6,7 @@ import {
   type ToolExecutionOptions,
   type ToolSet,
   type UIMessageStreamWriter,
-} from 'ai';
+} from '@alran/sdk';
 import type { HumanInTheLoopUIMessage } from './types';
 
 // Approval string to be shared across frontend and backend

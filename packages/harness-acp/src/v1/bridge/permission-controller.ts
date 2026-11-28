@@ -1,5 +1,5 @@
-import type { HarnessV1PermissionMode } from '@ai-sdk/harness';
-import type { BridgeTurn } from '@ai-sdk/harness/bridge';
+import type { HarnessV1PermissionMode } from '@alran/harness';
+import type { BridgeTurn } from '@alran/harness/bridge';
 import type {
   RequestPermissionRequest,
   RequestPermissionResponse,

@@ -7,7 +7,7 @@ import {
 } from './interactive-code-preview';
 import { resolveDocsHref } from './resolve-href';
 
-const CODE_TEMPLATE = `import { generateText } from "ai";
+const CODE_TEMPLATE = `import { generateText } from "@alran/sdk";
 __PROVIDER_IMPORT__;
 
 const { text } = await generateText({
@@ -16,7 +16,7 @@ const { text } = await generateText({
 });`;
 
 // Rendered gateway template (import line removed):
-//   1  import { generateText } from "ai";
+//   1  import { generateText } from "@alran/sdk";
 //   2  (blank)
 //   3  const { text } = await generateText({
 //   4    model: "...",

@@ -5,11 +5,11 @@ import {
   UnsupportedFunctionalityError,
   type Experimental_DecisionModelV4CallOptions as DecisionModelV4CallOptions,
   type Experimental_DecisionModelV4State as DecisionModelV4State,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   WORKFLOW_DESERIALIZE,
   WORKFLOW_SERIALIZE,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { readFileSync } from 'node:fs';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { DecisionBasetenModel } from './baseten-decision-model';

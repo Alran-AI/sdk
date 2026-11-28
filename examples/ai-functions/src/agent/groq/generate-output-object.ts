@@ -1,5 +1,5 @@
-import { groq, type GroqLanguageModelChatOptions } from '@ai-sdk/groq';
-import { generateText, Output } from 'ai';
+import { groq, type GroqLanguageModelChatOptions } from '@alran/groq';
+import { generateText, Output } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

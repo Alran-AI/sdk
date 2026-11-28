@@ -1,5 +1,5 @@
-import { replicate, type ReplicateVideoModelOptions } from '@ai-sdk/replicate';
-import { experimental_generateVideo } from 'ai';
+import { replicate, type ReplicateVideoModelOptions } from '@alran/replicate';
+import { experimental_generateVideo } from '@alran/sdk';
 import { presentVideos } from '../../lib/present-video';
 import { run } from '../../lib/run';
 import { withSpinner } from '../../lib/spinner';

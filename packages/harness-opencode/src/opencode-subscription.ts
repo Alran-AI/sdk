@@ -4,7 +4,7 @@ import { dirname, join } from 'node:path';
 import {
   HarnessCapabilityUnsupportedError,
   type HarnessV1RequestTransformation,
-} from '@ai-sdk/harness';
+} from '@alran/harness';
 import {
   createCredentialRequestTransformation,
   isAccessTokenExpiringSoon,
@@ -12,8 +12,8 @@ import {
   isWindows,
   parseJwtPayload,
   refreshOAuthAccessToken,
-} from '@ai-sdk/harness/utils';
-import { isRecord, safeParseJSON } from '@ai-sdk/provider-utils';
+} from '@alran/harness/utils';
+import { isRecord, safeParseJSON } from '@alran/provider-utils';
 import {
   hasOpenCodeCredential,
   OPENCODE_SUBSCRIPTION_ACCESS_TOKEN_ENVIRONMENT_VARIABLE,
@@ -441,21 +441,21 @@ export function createOpenCodeGitLabSubscriptionConfig({
   const providers = {
     [GITLAB_ANTHROPIC_PROVIDER_ID]: {
       name: 'GitLab Anthropic',
-      npm: '@ai-sdk/anthropic',
+      npm: '@alran/anthropic',
       api: `${aiGatewayUrl}/ai/v1/proxy/anthropic/v1`,
       options: { authToken: sandboxAccessToken, ...providerOptions },
       models: createOpenCodeGitLabModels(GITLAB_ANTHROPIC_PROVIDER_ID),
     },
     [GITLAB_OPENAI_CHAT_PROVIDER_ID]: {
       name: 'GitLab OpenAI Chat',
-      npm: '@ai-sdk/openai-compatible',
+      npm: '@alran/openai-compatible',
       api: `${aiGatewayUrl}/ai/v1/proxy/openai/v1`,
       options: { apiKey: sandboxAccessToken, ...providerOptions },
       models: createOpenCodeGitLabModels(GITLAB_OPENAI_CHAT_PROVIDER_ID),
     },
     [GITLAB_OPENAI_RESPONSES_PROVIDER_ID]: {
       name: 'GitLab OpenAI Responses',
-      npm: '@ai-sdk/openai',
+      npm: '@alran/openai',
       api: `${aiGatewayUrl}/ai/v1/proxy/openai/v1`,
       options: { apiKey: sandboxAccessToken, ...providerOptions },
       models: createOpenCodeGitLabModels(GITLAB_OPENAI_RESPONSES_PROVIDER_ID),

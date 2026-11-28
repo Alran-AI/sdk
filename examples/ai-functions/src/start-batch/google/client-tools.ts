@@ -1,10 +1,10 @@
-import { google } from '@ai-sdk/google';
+import { google } from '@alran/google';
 import {
   experimental_getBatchResults as getBatchResults,
   experimental_getBatchStatus as getBatchStatus,
   experimental_startBatch as startBatch,
   tool,
-} from 'ai';
+} from '@alran/sdk';
 import { setTimeout } from 'node:timers/promises';
 import { z } from 'zod';
 import { print } from '../../lib/print';

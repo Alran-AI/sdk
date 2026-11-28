@@ -3,7 +3,7 @@ import {
   NoSuchModelError,
   type LanguageModelV4,
   type ProviderV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   type Resolvable,
   resolveWith,
@@ -11,7 +11,7 @@ import {
   withUserAgentSuffix,
   type FetchFunction,
   type ResponseHandler,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   createOpenResponsesExtensionRegistry,
   type OpenResponsesExtensionRegistration,

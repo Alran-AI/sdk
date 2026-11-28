@@ -2,7 +2,7 @@ import {
   InvalidArgumentError,
   type SpeechModelV4,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolve,
   combineHeaders,
@@ -12,7 +12,7 @@ import {
   serializeModelOptions,
   WORKFLOW_SERIALIZE,
   WORKFLOW_DESERIALIZE,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { CartesiaConfig } from './cartesia-config';
 import { cartesiaFailedResponseHandler } from './cartesia-error';
 import { cartesiaSpeechModelOptionsSchema } from './cartesia-speech-model-options';

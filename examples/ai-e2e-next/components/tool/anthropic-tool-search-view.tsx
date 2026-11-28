@@ -1,5 +1,5 @@
-import type { anthropic } from '@ai-sdk/anthropic';
-import type { UIToolInvocation } from 'ai';
+import type { anthropic } from '@alran/anthropic';
+import type { UIToolInvocation } from '@alran/sdk';
 
 export default function AnthropicToolSearchView({
   invocation,

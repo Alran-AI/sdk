@@ -5,13 +5,13 @@ WorkflowAgent is a class for building durable AI agents that can maintain state 
 ## Setup
 
 ```bash
-npm i @ai-sdk/workflow zod ai workflow@5
+npm i @alran/workflow zod ai workflow@5
 ```
 
 ## Usage
 
 ```typescript
-import { WorkflowAgent } from '@ai-sdk/workflow';
+import { WorkflowAgent } from '@alran/workflow';
 import { z } from 'zod';
 
 const agent = new WorkflowAgent({

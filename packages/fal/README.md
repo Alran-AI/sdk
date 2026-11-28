@@ -7,7 +7,7 @@ The **[fal provider](https://ai-sdk.dev/providers/ai-sdk-providers/fal)** for th
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/fal
+npm i ai @alran/fal
 ```
 
 ## Skill for Coding Agents
@@ -21,8 +21,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { fal } from '@ai-sdk/fal';
-import { generateImage } from 'ai';
+import { fal } from '@alran/fal';
+import { generateImage } from '@alran/sdk';
 import fs from 'fs';
 const { image } = await generateImage({
   model: fal.image('fal-ai/flux/schnell'),

@@ -1,5 +1,5 @@
-import { TooManyEmbeddingValuesForCallError } from '@ai-sdk/provider';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import { TooManyEmbeddingValuesForCallError } from '@alran/provider';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import * as fs from 'node:fs';
 import { GoogleVertexEmbeddingModel } from './google-vertex-embedding-model';
 import { describe, it, expect, vi, beforeEach } from 'vitest';

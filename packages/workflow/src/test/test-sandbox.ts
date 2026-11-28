@@ -1,4 +1,4 @@
-import type { Experimental_SandboxSession as SandboxSession } from 'ai';
+import type { Experimental_SandboxSession as SandboxSession } from '@alran/sdk';
 
 /**
  * Build a minimal {@link SandboxSession} for tests. Only `run` returns a usable

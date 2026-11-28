@@ -1,6 +1,6 @@
-import { createAI } from '@ai-sdk/rsc';
+import { createAI } from '@alran/rsc';
 import { submitUserMessage, type AIState, type UIState } from './actions';
-import { generateId } from 'ai';
+import { generateId } from '@alran/sdk';
 
 export const AI = createAI({
   actions: { submitUserMessage },

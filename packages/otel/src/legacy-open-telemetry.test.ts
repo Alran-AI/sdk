@@ -2,13 +2,13 @@ import type {
   EmbeddingModelV4,
   LanguageModelV4StreamPart,
   LanguageModelV4Usage,
-} from '@ai-sdk/provider';
-import { tool } from '@ai-sdk/provider-utils';
+} from '@alran/provider';
+import { tool } from '@alran/provider-utils';
 import {
   convertArrayToReadableStream,
   convertAsyncIterableToArray,
   mockId,
-} from '@ai-sdk/provider-utils/test';
+} from '@alran/provider-utils/test';
 import * as assert from 'node:assert';
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import {
@@ -36,14 +36,14 @@ import {
   type EmbeddingModelUsage,
   type GenerateTextEndEvent,
   type Telemetry,
-} from 'ai';
+} from '@alran/sdk';
 import {
   MockEmbeddingModelV4,
   Experimental_DecisionMockModelV4,
   MockLanguageModelV4,
   MockRerankingModelV4,
   mockValues,
-} from 'ai/test';
+} from '@alran/sdk/test';
 import { MockTracer as IntegrationMockTracer } from './mock-tracer';
 import { LegacyOpenTelemetry } from './legacy-open-telemetry';
 

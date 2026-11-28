@@ -5,7 +5,7 @@ import {
   type LanguageModelV4FilePart,
   type LanguageModelV4Prompt,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   secureJsonParse,
   stringifyWithBigIntAndCycles,
@@ -14,7 +14,7 @@ import {
   parseProviderOptions,
   resolveFullMediaType,
   resolveProviderReference,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type {
   DeepSeekChatPrompt,
   DeepSeekContentPart,

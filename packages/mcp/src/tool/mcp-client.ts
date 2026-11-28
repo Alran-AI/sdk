@@ -9,7 +9,7 @@ import {
   type FlexibleSchema,
   type Tool,
   type ToolExecutionOptions,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { z } from 'zod/v4';
 import { createMCPEvents } from './mcp-events';
 import {

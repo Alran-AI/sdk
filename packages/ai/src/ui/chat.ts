@@ -3,7 +3,7 @@ import {
   type FlexibleSchema,
   type IdGenerator,
   type InferSchema,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { InvalidArgumentError } from '../error/invalid-argument-error';
 import type { FinishReason } from '../types/language-model';
 import type { UIMessageChunk } from '../ui-message-stream/ui-message-chunks';

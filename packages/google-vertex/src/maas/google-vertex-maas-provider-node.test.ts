@@ -1,4 +1,4 @@
-import type * as ProviderUtilsModule from '@ai-sdk/provider-utils';
+import type * as ProviderUtilsModule from '@alran/provider-utils';
 import { describe, it, expect, beforeEach, vi } from 'vitest';
 import {
   createGoogleVertexMaas,
@@ -25,7 +25,7 @@ vi.mock('./google-vertex-maas-provider', () => ({
   }),
 }));
 
-vi.mock('@ai-sdk/provider-utils', async importOriginal => ({
+vi.mock('@alran/provider-utils', async importOriginal => ({
   fetchWithValidatedEndpoint: (
     await importOriginal<typeof ProviderUtilsModule>()
   ).fetchWithValidatedEndpoint,

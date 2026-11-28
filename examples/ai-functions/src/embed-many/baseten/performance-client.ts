@@ -1,6 +1,6 @@
-import { createBaseten } from '@ai-sdk/baseten';
+import { createBaseten } from '@alran/baseten';
 import { PerformanceClient } from '@basetenlabs/performance-client';
-import { embedMany } from 'ai';
+import { embedMany } from '@alran/sdk';
 import { requireEnv } from '../../lib/require-env';
 import { run } from '../../lib/run';
 

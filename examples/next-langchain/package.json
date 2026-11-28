@@ -11,13 +11,13 @@
     "lint": "ultracite check"
   },
   "dependencies": {
-    "@ai-sdk/langchain": "workspace:*",
-    "@ai-sdk/react": "workspace:*",
+    "@alran/langchain": "workspace:*",
+    "@alran/react": "workspace:*",
     "@langchain/core": "^1.2.3",
     "@langchain/langgraph": "^1.4.15",
     "@langchain/langgraph-cli": "^1.2.1",
     "@langchain/openai": "^1.4.5",
-    "ai": "workspace:*",
+    "@alran/sdk": "workspace:*",
     "langchain": "^1.5.3",
     "lucide-react": "^0.561.0",
     "next": "^16.4.6",

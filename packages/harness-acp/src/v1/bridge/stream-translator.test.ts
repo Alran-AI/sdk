@@ -1,4 +1,4 @@
-import type { HarnessV1StreamPart } from '@ai-sdk/harness';
+import type { HarnessV1StreamPart } from '@alran/harness';
 import { describe, expect, it } from 'vitest';
 import type { ACPToolCall } from '../../acp-tool-call';
 import {

@@ -1,5 +1,5 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { isStepCount, streamText, tool, type ModelMessage } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { isStepCount, streamText, tool, type ModelMessage } from '@alran/sdk';
 import * as readline from 'node:readline/promises';
 import { z } from 'zod';
 import { run } from '../../lib/run';

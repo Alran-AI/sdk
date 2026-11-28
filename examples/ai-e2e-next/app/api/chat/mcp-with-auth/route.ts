@@ -1,4 +1,4 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import {
   convertToModelMessages,
   isStepCount,
@@ -6,8 +6,8 @@ import {
   createUIMessageStream,
   createUIMessageStreamResponse,
   toUIMessageStream,
-} from 'ai';
-import { createMCPClient, auth } from '@ai-sdk/mcp';
+} from '@alran/sdk';
+import { createMCPClient, auth } from '@alran/mcp';
 import { createGuardedFetch } from 'guarded-fetch';
 import { isLocalDevelopmentRequest } from '../../code-execution-files/is-local-development-request';
 import {

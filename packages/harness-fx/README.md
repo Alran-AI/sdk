@@ -1,21 +1,21 @@
 # AI SDK - fx Harness
 
-The **[@ai-sdk/harness-fx](https://www.npmjs.com/package/@ai-sdk/harness-fx)** package adapts [fx](https://fx.sh) to the AI SDK harness abstraction using [libfx](https://www.npmjs.com/package/libfx). The runtime runs on the host, while built-in filesystem and shell tools operate exclusively on the sandbox.
+The **[@alran/harness-fx](https://www.npmjs.com/package/@alran/harness-fx)** package adapts [fx](https://fx.sh) to the AI SDK harness abstraction using [libfx](https://www.npmjs.com/package/libfx). The runtime runs on the host, while built-in filesystem and shell tools operate exclusively on the sandbox.
 
 -> **Note**: This package is experimental.
 
 ## Setup
 
 ```bash
-npm i @ai-sdk/harness-fx @ai-sdk/harness @ai-sdk/sandbox-vercel
+npm i @alran/harness-fx @alran/harness @alran/sandbox-vercel
 ```
 
 ## Usage
 
 ```ts
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { fx } from '@ai-sdk/harness-fx';
-import { createVercelNetworkSandboxSession } from '@ai-sdk/sandbox-vercel';
+import { HarnessAgent } from '@alran/harness/agent';
+import { fx } from '@alran/harness-fx';
+import { createVercelNetworkSandboxSession } from '@alran/sandbox-vercel';
 
 const agent = new HarnessAgent({
   harness: fx,

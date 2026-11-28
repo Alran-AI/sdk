@@ -1,9 +1,9 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { auth, type OAuthClientProvider } from '@ai-sdk/mcp';
+import { auth, type OAuthClientProvider } from '@alran/mcp';
 import { GET, POST } from './route';
 import { getOAuthSession } from './oauth-session';
 
-vi.mock('@ai-sdk/mcp', () => ({
+vi.mock('@alran/mcp', () => ({
   auth: vi.fn(),
   createMCPClient: vi.fn(),
 }));

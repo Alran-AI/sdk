@@ -1,4 +1,4 @@
-import type { LanguageModelV4StreamPart } from '@ai-sdk/provider';
+import type { LanguageModelV4StreamPart } from '@alran/provider';
 import type { LanguageModelMiddleware } from '../types';
 
 /**

@@ -7,7 +7,7 @@ The **ByteDance provider** for the [AI SDK](https://ai-sdk.dev/docs) contains vi
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/bytedance
+npm i ai @alran/bytedance
 ```
 
 ## Skill for Coding Agents
@@ -21,8 +21,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { byteDance, type ByteDanceVideoModelOptions } from '@ai-sdk/bytedance';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { byteDance, type ByteDanceVideoModelOptions } from '@alran/bytedance';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { video } = await generateVideo({
   model: byteDance.video('seedance-1-0-pro-250528'),

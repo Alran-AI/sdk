@@ -63,7 +63,7 @@ You can use ZeroEntropy embedding models to generate embeddings with the `embed`
 
 ```ts
 import { zeroentropy } from 'zeroentropy-ai-provider';
-import { embed, embedMany } from 'ai';
+import { embed, embedMany } from '@alran/sdk';
 
 // Single embedding
 const { embedding } = await embed({
@@ -82,7 +82,7 @@ ZeroEntropy embedding models support additional provider options that can be pas
 
 ```ts
 import { zeroentropy } from 'zeroentropy-ai-provider';
-import { embed } from 'ai';
+import { embed } from '@alran/sdk';
 
 const { embedding } = await embed({
   model: zeroentropy.textEmbeddingModel('zembed-1'),
@@ -122,7 +122,7 @@ You can create models that call the [ZeroEntropy reranking API](https://docs.zer
 
 ```ts
 import { zeroentropy } from 'zeroentropy-ai-provider';
-import { rerank } from 'ai';
+import { rerank } from '@alran/sdk';
 
 const result = await rerank({
   model: zeroentropy.rerankingModel('zerank-2'),
@@ -136,7 +136,7 @@ ZeroEntropy reranking models support additional provider options that can be pas
 
 ```ts
 import { zeroentropy } from 'zeroentropy-ai-provider';
-import { rerank } from 'ai';
+import { rerank } from '@alran/sdk';
 
 const result = await rerank({
   model: zeroentropy.rerankingModel('zerank-2'),

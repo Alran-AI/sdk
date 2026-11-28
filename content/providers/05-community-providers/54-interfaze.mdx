@@ -35,7 +35,7 @@ Create a model with the provider instance and use it with `generateText` / `stre
 
 ```ts
 import { interfaze } from '@interfaze-ai/ai-sdk';
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: interfaze('interfaze-beta'),
@@ -51,7 +51,7 @@ Interfaze supports structured output with `generateText` and `streamText`. Use `
 
 ```ts
 import { interfaze } from '@interfaze-ai/ai-sdk';
-import { generateText, Output } from 'ai';
+import { generateText, Output } from '@alran/sdk';
 import { z } from 'zod';
 
 const { output } = await generateText({

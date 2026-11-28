@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 
 async function main() {
   const result = await otherFunction({

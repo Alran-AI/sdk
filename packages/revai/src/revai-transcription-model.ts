@@ -3,7 +3,7 @@ import {
   AISDKError,
   type TranscriptionModelV4,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolve,
   lazySchema,
@@ -20,7 +20,7 @@ import {
   serializeModelOptions,
   WORKFLOW_SERIALIZE,
   WORKFLOW_DESERIALIZE,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import type { RevaiConfig } from './revai-config';
 import { revaiFailedResponseHandler } from './revai-error';

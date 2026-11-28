@@ -1,5 +1,5 @@
-import { groq } from '@ai-sdk/groq';
-import { transcribe } from 'ai';
+import { groq } from '@alran/groq';
+import { transcribe } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

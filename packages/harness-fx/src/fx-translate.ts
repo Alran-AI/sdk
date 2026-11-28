@@ -1,8 +1,8 @@
-import type { HarnessV1StreamPart } from '@ai-sdk/harness';
+import type { HarnessV1StreamPart } from '@alran/harness';
 import type {
   LanguageModelV4FinishReason,
   LanguageModelV4Usage,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { FxModelRecord } from './fx-resume-state';
 import type { FxModelEnd, FxRuntimeEvent } from './fx-runtime';
 

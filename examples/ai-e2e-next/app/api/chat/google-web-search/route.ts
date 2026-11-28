@@ -1,11 +1,11 @@
-import { google } from '@ai-sdk/google';
+import { google } from '@alran/google';
 import {
   convertToModelMessages,
   createUIMessageStreamResponse,
   streamText,
   toUIMessageStream,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 export async function POST(req: Request) {
   const { messages }: { messages: UIMessage[] } = await req.json();
 

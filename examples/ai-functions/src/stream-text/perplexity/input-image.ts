@@ -1,5 +1,5 @@
-import { perplexity } from '@ai-sdk/perplexity';
-import { streamText } from 'ai';
+import { perplexity } from '@alran/perplexity';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

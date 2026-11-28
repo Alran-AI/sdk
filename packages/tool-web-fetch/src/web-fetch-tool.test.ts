@@ -3,8 +3,8 @@ import {
   InvalidArgumentError,
   isStepCount,
   type ModelMessage,
-} from 'ai';
-import { MockLanguageModelV4 } from 'ai/test';
+} from '@alran/sdk';
+import { MockLanguageModelV4 } from '@alran/sdk/test';
 import { describe, expect, it, vi } from 'vitest';
 import { createWebFetchTool } from './web-fetch-tool';
 

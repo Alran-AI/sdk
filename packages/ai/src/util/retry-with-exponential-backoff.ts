@@ -1,10 +1,10 @@
-import { APICallError } from '@ai-sdk/provider';
-import { GatewayError } from '@ai-sdk/gateway';
+import { APICallError } from '@alran/provider';
+import { GatewayError } from '@alran/gateway';
 import {
   retryWithExponentialBackoff,
   type RetryFunction,
   type ShouldRetryFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { RetryError } from './retry-error';
 
 function getRetryDelayInMs({

@@ -55,7 +55,7 @@ import {
   streamText,
   toUIMessageStream,
   UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 __PROVIDER_IMPORT__;
 import { z } from 'zod';
 
@@ -136,11 +136,11 @@ exhaustively, even when a tool does not require approval. See
 ```tsx filename='app/page.tsx' highlight="6,11,16,19-23,25-26,28-33,51,66-70,77-81"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import {
   DefaultChatTransport,
   lastAssistantMessageIsCompleteWithToolCalls,
-} from 'ai';
+} from '@alran/sdk';
 import { useState } from 'react';
 
 export default function Chat() {
@@ -332,11 +332,11 @@ Sometimes an error may occur during client-side tool execution. Use the `addTool
 ```tsx filename='app/page.tsx' highlight="19,36-41"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import {
   DefaultChatTransport,
   lastAssistantMessageIsCompleteWithToolCalls,
-} from 'ai';
+} from '@alran/sdk';
 import { useState } from 'react';
 
 export default function Chat() {
@@ -382,7 +382,7 @@ When rendering messages, use `isToolOutputErrorUIPart` to identify failed
 static and dynamic tool parts without checking the tool state directly:
 
 ```tsx
-import { isToolOutputErrorUIPart, type UIMessage } from 'ai';
+import { isToolOutputErrorUIPart, type UIMessage } from '@alran/sdk';
 
 function ToolError({ part }: { part: UIMessage['parts'][number] }) {
   if (!isToolOutputErrorUIPart(part)) {
@@ -416,7 +416,7 @@ import {
   streamText,
   tool,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 __PROVIDER_IMPORT__;
 import { z } from 'zod';
 
@@ -460,7 +460,7 @@ approval decisions can also include `part.approval.reason`.
 ```tsx filename='app/page.tsx'
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 
 export default function Chat() {
   const { messages, addToolApprovalResponse } = useChat();
@@ -596,8 +596,8 @@ See [Security Considerations](/docs/agents/tool-approvals#security-consideration
 Use `lastAssistantMessageIsCompleteWithApprovalResponses` to automatically continue the conversation after approvals:
 
 ```tsx
-import { useChat } from '@ai-sdk/react';
-import { lastAssistantMessageIsCompleteWithApprovalResponses } from 'ai';
+import { useChat } from '@alran/react';
+import { lastAssistantMessageIsCompleteWithApprovalResponses } from '@alran/sdk';
 
 const { messages, addToolApprovalResponse } = useChat({
   sendAutomaticallyWhen: lastAssistantMessageIsCompleteWithApprovalResponses,
@@ -747,7 +747,7 @@ import {
   streamText,
   toUIMessageStream,
   UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 __PROVIDER_IMPORT__;
 import { z } from 'zod';
 

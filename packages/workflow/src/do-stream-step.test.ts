@@ -1,5 +1,8 @@
-import { APICallError, type LanguageModelV4StreamPart } from '@ai-sdk/provider';
-import { MockLanguageModelV4, convertArrayToReadableStream } from 'ai/test';
+import { APICallError, type LanguageModelV4StreamPart } from '@alran/provider';
+import {
+  MockLanguageModelV4,
+  convertArrayToReadableStream,
+} from '@alran/sdk/test';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { doStreamStep } from './do-stream-step.js';
 

@@ -1,13 +1,13 @@
 ---
 name: add-harness-package
-description: Guide for adding new AI SDK harness packages. Use when creating a new @ai-sdk/harness-<name> package that adapts a coding-agent runtime to HarnessV1.
+description: Guide for adding new AI SDK harness packages. Use when creating a new @alran/harness-<name> package that adapts a coding-agent runtime to HarnessV1.
 metadata:
   internal: true
 ---
 
 ## Adding a New Harness Package
 
-This guide covers creating a new `@ai-sdk/harness-<name>` package for an agent harness.
+This guide covers creating a new `@alran/harness-<name>` package for an agent harness.
 
 Before evaluating a runtime, read [Harness Requirements](references/harness-requirements.md) for feasibility criteria and capability gaps to document. Follow the requirements while implementing the harness package.
 
@@ -17,7 +17,7 @@ Prefer host-driven when the runtime supports it.
 ## First-Party vs Third-Party Harnesses
 
 - **Third-party packages**: Any runtime can publish an external harness package.
-- **First-party `@ai-sdk/harness-<name>` packages**: Create an issue first to discuss whether the runtime belongs in this repo.
+- **First-party `@alran/harness-<name>` packages**: Create an issue first to discuss whether the runtime belongs in this repo.
 
 ## Reference Example
 
@@ -27,10 +27,10 @@ See https://github.com/vercel/ai/pull/16255/changes for a complete example of ad
 
 The AI SDK uses a layered harness architecture following the adapter pattern:
 
-1. **Harness specification** (`@ai-sdk/harness`): Defines interfaces like `HarnessV1` and `HarnessV1Session`
-2. **Utilities** (`@ai-sdk/harness/utils`): Shared code for implementing harnesses
-3. **Harness implementations** (`@ai-sdk/harness-<name>`): Concrete adapters for harnesses
-4. **Harness agent** (`@ai-sdk/harness/agent`): The high-level user-facing `HarnessAgent` API
+1. **Harness specification** (`@alran/harness`): Defines interfaces like `HarnessV1` and `HarnessV1Session`
+2. **Utilities** (`@alran/harness/utils`): Shared code for implementing harnesses
+3. **Harness implementations** (`@alran/harness-<name>`): Concrete adapters for harnesses
+4. **Harness agent** (`@alran/harness/agent`): The high-level user-facing `HarnessAgent` API
 
 ## Step-by-Step Guide
 
@@ -65,7 +65,7 @@ src/
     └── pnpm-lock.yaml
 ```
 
-Add a `CHANGELOG.md` containing just the package heading (`# @ai-sdk/harness-<name>`). Every package is required to have one.
+Add a `CHANGELOG.md` containing just the package heading (`# @alran/harness-<name>`). Every package is required to have one.
 
 ### 2. Configure package.json
 
@@ -73,13 +73,13 @@ Use existing harness packages as the source of truth for scripts, exports, repos
 
 Required package basics:
 
-- `"name": "@ai-sdk/harness-<name>"`
+- `"name": "@alran/harness-<name>"`
 - `"type": "module"`
 - `"version": "0.0.0"` (starting point for new packages)
 - `"license": "Apache-2.0"`
 - `"sideEffects": false`
-- dependency on `@ai-sdk/harness` via `workspace:*`
-- dependency on `@ai-sdk/provider-utils` via `workspace:*` when using sandbox/auth/schema utilities
+- dependency on `@alran/harness` via `workspace:*`
+- dependency on `@alran/provider-utils` via `workspace:*` when using sandbox/auth/schema utilities
 - runtime SDK/CLI dependencies required by the harness
 - dev dependencies matching existing harness packages
 - `zod` in `devDependencies` (and in `src/bridge/package.json` when the bridge uses it) at exactly the version used in `packages/ai/package.json`, never a Zod 3 version. See `.agents/guidelines/zod-dependency-version.md`
@@ -93,7 +93,7 @@ Bridge dependency rules (bridge-backed harnesses):
 - For every third-party import in `src/bridge/`, add the dependency to `src/bridge/package.json` so it is installed in the sandbox. tsdown automatically externalizes dependencies, peer dependencies, and optional dependencies declared by the main package; add bridge-only dependencies that are not declared there to `deps.neverBundle` in `tsdown.config.ts`. A missing dependency or required exclusion may show up only at sandbox runtime as a module-resolution error.
 - Include packages the runtime _lazily_ imports — e.g. provider SDKs (`@anthropic-ai/sdk`, `openai`) resolved from the model id at runtime — in `src/bridge/package.json` even though nothing imports them directly. They do not need a `neverBundle` entry unless the bridge source imports them. These fail only when a model of that provider is actually used.
 - Match shared dependency versions (transport, schema, tooling, runtime SDKs) to what the other harness packages currently use — copy from a sibling package rather than choosing your own pins. Stale pins drift from security patches and can desync from the shared bridge runtime; check the current versions at creation time.
-- ACP adapters built on `@ai-sdk/harness-acp` with an `npm-locked` source install their `src/bridge/package.json` in place of the `harness-acp` bridge manifest. That manifest must declare every dependency of `packages/harness-acp/src/v1/bridge/package.json` at the same version, and the adapter's manifest path must be added to `acpNpmLockedBridgeManifestPaths` in `tools/verify-harness-adapter-deps.mjs`.
+- ACP adapters built on `@alran/harness-acp` with an `npm-locked` source install their `src/bridge/package.json` in place of the `harness-acp` bridge manifest. That manifest must declare every dependency of `packages/harness-acp/src/v1/bridge/package.json` at the same version, and the adapter's manifest path must be added to `acpNpmLockedBridgeManifestPaths` in `tools/verify-harness-adapter-deps.mjs`.
 - Add the adapter to `adapterConfigs` in `tools/verify-harness-adapter-deps.mjs` with its primary SDK packages, and add matching update commands to `skills/update-harness-dependencies/SKILL.md`. The verification script fails when a configured SDK package has no update command there.
 
 ### 3. Create TypeScript, Build, and Test Configs
@@ -196,8 +196,8 @@ Run from the workspace root:
 
 ```bash
 pnpm konsistent
-pnpm --filter @ai-sdk/harness-<name> build
-pnpm --filter @ai-sdk/harness-<name> test
+pnpm --filter @alran/harness-<name> build
+pnpm --filter @alran/harness-<name> test
 pnpm type-check
 ```
 
@@ -235,5 +235,5 @@ Run relevant harness examples against a live sandbox **early** — don't rely on
 ## Related Documentation
 
 - [Harness Abstraction Architecture](../../architecture/harness-abstraction.md)
-- [`@ai-sdk/harness` README](../../packages/harness/README.md)
+- [`@alran/harness` README](../../packages/harness/README.md)
 - Existing harness packages with similar runtime placement

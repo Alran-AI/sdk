@@ -1,6 +1,6 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { valibotSchema } from '@ai-sdk/valibot';
-import { generateText, Output } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { valibotSchema } from '@alran/valibot';
+import { generateText, Output } from '@alran/sdk';
 import * as v from 'valibot';
 import { run } from '../../lib/run';
 

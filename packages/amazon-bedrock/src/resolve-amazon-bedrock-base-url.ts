@@ -1,9 +1,9 @@
-import { InvalidArgumentError } from '@ai-sdk/provider';
+import { InvalidArgumentError } from '@alran/provider';
 import {
   isValidHostnamePart,
   loadOptionalSetting,
   withoutTrailingSlash,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 
 const AWS_PARTITION_DNS_SUFFIXES = [
   { regionPrefix: 'cn-', dnsSuffix: 'amazonaws.com.cn' },

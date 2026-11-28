@@ -6,7 +6,7 @@ import {
   generateId,
   streamText,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 import { after } from 'next/server';
 import { createResumableStreamContext } from 'resumable-stream';
 import throttle from 'throttleit';

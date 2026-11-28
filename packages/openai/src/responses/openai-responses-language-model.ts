@@ -15,7 +15,7 @@ import {
   type LanguageModelV4ToolApprovalRequest,
   type SharedV4ProviderMetadata,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolve,
   combineHeaders,
@@ -30,7 +30,7 @@ import {
   WORKFLOW_SERIALIZE,
   type InferSchema,
   type ParseResult,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { normalizeOpenAIJsonSchema } from '../normalize-openai-json-schema';
 import { withOpenAIResponseRedaction } from '../redact-openai-tool-credentials';
 import {
@@ -3184,7 +3184,7 @@ function createOpenAIResponsesChatCompletionsMismatchError({
     message:
       'Received a Chat Completions stream while using the OpenAI Responses API. ' +
       "The default OpenAI provider model uses the Responses API. If your custom baseURL targets a Chat Completions-compatible endpoint, use openai.chat('model-id') or createOpenAI(...).chat('model-id') instead. " +
-      'You can also use @ai-sdk/openai-compatible for OpenAI-compatible providers.',
+      'You can also use @alran/openai-compatible for OpenAI-compatible providers.',
     url,
     requestBodyValues,
     responseHeaders,

@@ -32,7 +32,7 @@ store. Start from the AI SDK repository so all the helper files below are availa
 git clone https://github.com/vercel/ai.git
 cd ai
 pnpm install
-pnpm --filter @ai-sdk/mcp... build
+pnpm --filter @alran/mcp... build
 ```
 
 Use a Node.js and pnpm version supported by the repository's
@@ -86,7 +86,7 @@ imports refer to files in that example, not exports from the AI SDK:
 import {
   createMCPClient,
   experimental_createMCPEventWebhook,
-} from '@ai-sdk/mcp';
+} from '@alran/mcp';
 import { EventEmitter, once } from 'node:events';
 import { eventStore } from './event-store';
 import { startWebhookServer } from './webhook-server';
@@ -221,7 +221,7 @@ The worker can use a function like this. Set `AI_MODEL` to a model ID from the
 `AI_GATEWAY_API_KEY` before calling it:
 
 ```ts filename="summarize-comment.ts"
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 import { z } from 'zod/v4';
 
 const commentSchema = z.object({
@@ -289,7 +289,7 @@ implement an adapter or provide an AI SDK event store.
 Install the Connect SDK and an MCP client version with transport-context support:
 
 ```sh
-pnpm add @vercel/connect@^2.5.0 @ai-sdk/mcp@^2.0.74
+pnpm add @vercel/connect@^2.5.0 @alran/mcp@^2.0.74
 ```
 
 This path uses a deployed application, not the loopback demo above. Configure a
@@ -306,7 +306,7 @@ access to `documentId`, and persist `requestId` before calling the function. Reu
 that request ID when retrying the same subscription intent.
 
 ```ts
-import { createMCPClient } from '@ai-sdk/mcp';
+import { createMCPClient } from '@alran/mcp';
 import {
   connectAuthProvider,
   experimental_connectEventsAdapter,

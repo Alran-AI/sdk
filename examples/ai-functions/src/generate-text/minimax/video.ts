@@ -1,5 +1,5 @@
-import { minimax, type MiniMaxVideoPartOptions } from '@ai-sdk/minimax';
-import { generateText } from 'ai';
+import { minimax, type MiniMaxVideoPartOptions } from '@alran/minimax';
+import { generateText } from '@alran/sdk';
 import { readFileSync } from 'node:fs';
 import { run } from '../../lib/run';
 

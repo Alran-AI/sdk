@@ -1,7 +1,7 @@
-import { createGoogle } from '@ai-sdk/google';
-import { parseJSON } from '@ai-sdk/provider-utils';
+import { createGoogle } from '@alran/google';
+import { parseJSON } from '@alran/provider-utils';
 import assert from 'node:assert/strict';
-import { generateText, tool } from 'ai';
+import { generateText, tool } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

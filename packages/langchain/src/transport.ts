@@ -4,7 +4,7 @@ import type {
   UIMessageChunk,
   ChatTransport,
   ChatRequestOptions,
-} from 'ai';
+} from '@alran/sdk';
 import {
   RemoteGraph,
   type RemoteGraphParams,
@@ -34,7 +34,7 @@ export type LangSmithDeploymentTransportOptions = Omit<
  *
  * @example
  * ```ts
- * import { LangSmithDeploymentTransport } from '@ai-sdk/langchain';
+ * import { LangSmithDeploymentTransport } from '@alran/langchain';
  *
  * // Use with useChat
  * const { messages, input, handleSubmit } = useChat({

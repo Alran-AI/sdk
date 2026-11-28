@@ -1,5 +1,5 @@
-import { deepgram } from '@ai-sdk/deepgram';
-import { transcribe } from 'ai';
+import { deepgram } from '@alran/deepgram';
+import { transcribe } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

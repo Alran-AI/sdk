@@ -1,7 +1,7 @@
-import type { HarnessV1ResumeSessionState } from '@ai-sdk/harness';
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { tool } from '@ai-sdk/provider-utils';
-import { createJustBashSandbox } from '@ai-sdk/sandbox-just-bash';
+import type { HarnessV1ResumeSessionState } from '@alran/harness';
+import { HarnessAgent } from '@alran/harness/agent';
+import { tool } from '@alran/provider-utils';
+import { createJustBashSandbox } from '@alran/sandbox-just-bash';
 import { describe, expect, it } from 'vitest';
 import { z } from 'zod/v4';
 import {

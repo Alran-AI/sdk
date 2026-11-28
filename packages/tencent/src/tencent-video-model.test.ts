@@ -1,5 +1,5 @@
-import { APICallError, NoSuchModelError } from '@ai-sdk/provider';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import { APICallError, NoSuchModelError } from '@alran/provider';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { describe, expect, it } from 'vitest';
 import { TencentVideoModel } from './tencent-video-model';
 

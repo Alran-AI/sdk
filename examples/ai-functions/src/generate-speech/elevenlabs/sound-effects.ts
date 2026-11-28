@@ -1,8 +1,8 @@
 import {
   elevenLabs,
   type ElevenLabsSpeechModelOptions,
-} from '@ai-sdk/elevenlabs';
-import { generateSpeech } from 'ai';
+} from '@alran/elevenlabs';
+import { generateSpeech } from '@alran/sdk';
 import { saveAudioFile } from '../../lib/save-audio';
 import { run } from '../../lib/run';
 

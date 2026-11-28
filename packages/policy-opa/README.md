@@ -5,15 +5,15 @@ Policy-as-code authorization for AI SDK tool calls, powered by [Open Policy Agen
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/policy-opa @ai-sdk/anthropic @open-policy-agent/opa-wasm
+npm i ai @alran/policy-opa @alran/anthropic @open-policy-agent/opa-wasm
 ```
 
 ## Usage
 
 ```ts
-import { generateText } from 'ai';
-import { anthropic } from '@ai-sdk/anthropic';
-import { opaPolicy, wasmPolicyClient } from '@ai-sdk/policy-opa';
+import { generateText } from '@alran/sdk';
+import { anthropic } from '@alran/anthropic';
+import { opaPolicy, wasmPolicyClient } from '@alran/policy-opa';
 import { readFile } from 'node:fs/promises';
 
 // 1. Load the compiled policy bundle.

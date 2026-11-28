@@ -1,6 +1,6 @@
-import { APICallError, type LanguageModelV4Prompt } from '@ai-sdk/provider';
-import { redactTelemetryValue } from '@ai-sdk/provider-utils';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import { APICallError, type LanguageModelV4Prompt } from '@alran/provider';
+import { redactTelemetryValue } from '@alran/provider-utils';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { describe, expect, it } from 'vitest';
 import { GatewayBatch } from './gateway-batch';
 import { GatewayEmbeddingModel } from './gateway-embedding-model';

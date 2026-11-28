@@ -30,7 +30,7 @@ Open a terminal in the root directory of your existing Next.js Pages Router appl
 
 ### Install dependencies
 
-Install `ai` and `@ai-sdk/react`, the AI package and AI SDK's React hooks. The AI SDK's [Vercel AI Gateway provider](/providers/ai-sdk-providers/ai-gateway) ships with the `ai` package. You'll also install `zod`, a schema validation library used for defining tool inputs.
+Install `ai` and `@alran/react`, the AI package and AI SDK's React hooks. The AI SDK's [Vercel AI Gateway provider](/providers/ai-sdk-providers/ai-gateway) ships with the `ai` package. You'll also install `zod`, a schema validation library used for defining tool inputs.
 
 <Note>
   This guide uses the Vercel AI Gateway provider so you can access hundreds of
@@ -39,7 +39,7 @@ Install `ai` and `@ai-sdk/react`, the AI package and AI SDK's React hooks. The A
   providers](/providers/ai-sdk-providers) for more information.
 </Note>
 
-<InstallPackages packages="ai @ai-sdk/react zod" />
+<InstallPackages packages="ai @alran/react zod" />
 
 ### Configure your AI Gateway API key
 
@@ -77,7 +77,7 @@ import {
   convertToModelMessages,
   createUIMessageStreamResponse,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 export async function POST(req: Request) {
@@ -116,12 +116,12 @@ model: __MODEL__;
 You can also explicitly import and use the gateway provider in two other equivalent ways:
 
 ```ts
-// Option 1: Import from 'ai' package (included by default)
-import { gateway } from 'ai';
+// Option 1: Import from '@alran/sdk' package (included by default)
+import { gateway } from '@alran/sdk';
 model: gateway('anthropic/claude-sonnet-5.5');
 
-// Option 2: Install and import from '@ai-sdk/gateway' package
-import { gateway } from '@ai-sdk/gateway';
+// Option 2: Install and import from '@alran/gateway' package
+import { gateway } from '@alran/gateway';
 model: gateway('anthropic/claude-sonnet-5.5');
 ```
 
@@ -129,10 +129,10 @@ model: gateway('anthropic/claude-sonnet-5.5');
 
 To use a different provider, install its package and create a provider instance. For example, to use OpenAI directly:
 
-<InstallPackages packages="@ai-sdk/openai" />
+<InstallPackages packages="@alran/openai" />
 
 ```ts
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 
 model: openai('gpt-6-astra');
 ```
@@ -150,7 +150,7 @@ Now that you have an API route that can query an LLM, it's time to set up your f
 Update your root page (`pages/index.tsx`) with the following code to show a list of chat messages and provide a user message input:
 
 ```tsx filename="pages/index.tsx"
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import { useState } from 'react';
 
 export default function Chat() {
@@ -226,7 +226,7 @@ import {
   tool,
   createUIMessageStreamResponse,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 __PROVIDER_IMPORT__;
 import { z } from 'zod';
 
@@ -284,7 +284,7 @@ Notice the blank response in the UI? This is because instead of generating a tex
 To display the tool invocations in your UI, update your `pages/index.tsx` file:
 
 ```tsx filename="pages/index.tsx" highlight="16-21"
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import { useState } from 'react';
 
 export default function Chat() {
@@ -352,7 +352,7 @@ import {
   isStepCount,
   createUIMessageStreamResponse,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 __PROVIDER_IMPORT__;
 import { z } from 'zod';
 
@@ -403,7 +403,7 @@ import {
   isStepCount,
   createUIMessageStreamResponse,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 __PROVIDER_IMPORT__;
 import { z } from 'zod';
 
@@ -456,7 +456,7 @@ export async function POST(req: Request) {
 Update your `pages/index.tsx` file to render the new temperature conversion tool:
 
 ```tsx filename="pages/index.tsx" highlight="17"
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import { useState } from 'react';
 
 export default function Chat() {

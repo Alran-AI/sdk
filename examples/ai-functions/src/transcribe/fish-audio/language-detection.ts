@@ -1,8 +1,8 @@
 import {
   fishAudio,
   type FishAudioTranscriptionModelOptions,
-} from '@ai-sdk/fish-audio';
-import { generateSpeech, transcribe } from 'ai';
+} from '@alran/fish-audio';
+import { generateSpeech, transcribe } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 // Round-trips Japanese speech through synthesis and transcription to show how

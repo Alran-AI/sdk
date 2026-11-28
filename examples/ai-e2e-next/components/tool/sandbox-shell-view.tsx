@@ -1,5 +1,8 @@
 import type { sandboxShellTool } from '@/tool/sandbox-shell-tool';
-import type { ChatAddToolApproveResponseFunction, UIToolInvocation } from 'ai';
+import type {
+  ChatAddToolApproveResponseFunction,
+  UIToolInvocation,
+} from '@alran/sdk';
 
 export default function SandboxShellView({
   invocation,

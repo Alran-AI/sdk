@@ -1,10 +1,10 @@
-import { NoSuchModelError } from '@ai-sdk/provider';
-import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
-import type * as ProviderUtilsModule from '@ai-sdk/provider-utils';
+import { NoSuchModelError } from '@alran/provider';
+import { createOpenAICompatible } from '@alran/openai-compatible';
+import type * as ProviderUtilsModule from '@alran/provider-utils';
 import { describe, it, expect, beforeEach, vi } from 'vitest';
 import { createGoogleVertexXai } from './google-vertex-xai-provider';
 
-vi.mock('@ai-sdk/openai-compatible', () => ({
+vi.mock('@alran/openai-compatible', () => ({
   createOpenAICompatible: vi.fn(() => {
     const provider: any = vi.fn();
     provider.specificationVersion = 'v4';
@@ -14,7 +14,7 @@ vi.mock('@ai-sdk/openai-compatible', () => ({
   }),
 }));
 
-vi.mock('@ai-sdk/provider-utils', async importOriginal => {
+vi.mock('@alran/provider-utils', async importOriginal => {
   const actual = await importOriginal<typeof ProviderUtilsModule>();
 
   return {

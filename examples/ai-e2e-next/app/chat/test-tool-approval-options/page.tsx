@@ -2,12 +2,12 @@
 
 import ChatInput from '@/components/chat-input';
 import DynamicToolWithApprovalView from '@/components/tool/dynamic-tool-with-approval-view';
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import {
   DefaultChatTransport,
   lastAssistantMessageIsCompleteWithApprovalResponses,
   type ChatRequestOptions,
-} from 'ai';
+} from '@alran/sdk';
 import { useState } from 'react';
 
 export default function TestToolApprovalOptions() {

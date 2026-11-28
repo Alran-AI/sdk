@@ -1,6 +1,6 @@
-import type { LanguageModelV4Prompt } from '@ai-sdk/provider';
-import type { FetchFunction } from '@ai-sdk/provider-utils';
-import { convertReadableStreamToArray } from '@ai-sdk/provider-utils/test';
+import type { LanguageModelV4Prompt } from '@alran/provider';
+import type { FetchFunction } from '@alran/provider-utils';
+import { convertReadableStreamToArray } from '@alran/provider-utils/test';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { createGoogleVertex } from './google-vertex-provider-base';
 

@@ -1,5 +1,5 @@
-import { tencent, type TencentVideoModelOptions } from '@ai-sdk/tencent';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { tencent, type TencentVideoModelOptions } from '@alran/tencent';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 import { presentVideos } from '../../lib/present-video';
 import { run } from '../../lib/run';
 import { withSpinner } from '../../lib/spinner';

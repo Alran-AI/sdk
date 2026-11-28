@@ -4,7 +4,7 @@ import {
   normalizeHeaders,
   safeValidateTypes,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   asSchema,
   isDeepEqualData,
@@ -12,7 +12,7 @@ import {
   type DeepPartial,
   type FlexibleSchema,
   type InferSchema,
-} from 'ai';
+} from '@alran/sdk';
 import {
   getStructuredObjectContext,
   hasStructuredObjectContext,

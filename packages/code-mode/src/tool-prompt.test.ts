@@ -1,4 +1,4 @@
-import { jsonSchema, tool } from 'ai';
+import { jsonSchema, tool } from '@alran/sdk';
 import { describe, expect, it } from 'vitest';
 import { z } from 'zod/v4';
 import {

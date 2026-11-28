@@ -9,15 +9,15 @@ AI SDK sandbox.
 ## Setup
 
 ```bash
-npm i @ai-sdk/harness-deepagents @ai-sdk/harness @ai-sdk/sandbox-vercel
+npm i @alran/harness-deepagents @alran/harness @alran/sandbox-vercel
 ```
 
 ## Usage
 
 ```ts
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { deepAgents } from '@ai-sdk/harness-deepagents';
-import { createVercelNetworkSandboxSession } from '@ai-sdk/sandbox-vercel';
+import { HarnessAgent } from '@alran/harness/agent';
+import { deepAgents } from '@alran/harness-deepagents';
+import { createVercelNetworkSandboxSession } from '@alran/sandbox-vercel';
 
 const agent = new HarnessAgent({
   harness: deepAgents,

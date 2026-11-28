@@ -1,4 +1,4 @@
-import type { JSONSchema7 } from '@ai-sdk/provider';
+import type { JSONSchema7 } from '@alran/provider';
 import { describe, expect, it } from 'vitest';
 import { hasCircularSchemaReference } from './has-circular-schema-reference';
 

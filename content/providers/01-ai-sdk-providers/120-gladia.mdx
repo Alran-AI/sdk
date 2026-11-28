@@ -6,11 +6,11 @@ description: Learn how to set up the Gladia provider and check AI Gateway availa
 # Gladia Provider
 
 The [Gladia](https://gladia.io/) provider contains language model support for the Gladia transcription API.
-Gladia models are not currently available through [AI Gateway](https://vercel.com/ai-gateway/models), so the opening example uses `@ai-sdk/gladia` directly. See [Using AI Gateway](#using-ai-gateway) below for supported alternatives.
+Gladia models are not currently available through [AI Gateway](https://vercel.com/ai-gateway/models), so the opening example uses `@alran/gladia` directly. See [Using AI Gateway](#using-ai-gateway) below for supported alternatives.
 
 ```ts
-import { transcribe } from 'ai';
-import { gladia } from '@ai-sdk/gladia';
+import { transcribe } from '@alran/sdk';
+import { gladia } from '@alran/gladia';
 import { readFile } from 'node:fs/promises';
 
 const { text } = await transcribe({
@@ -25,7 +25,7 @@ The example transcribes an `audio.mp3` file from your project.
 
 ## Using AI Gateway
 
-The current [AI Gateway model catalog](https://vercel.com/ai-gateway/models) does not list Gladia models. Use `@ai-sdk/gladia` for the APIs on this page. To use other transcription models through Gateway, install `ai` and configure a Gateway API key:
+The current [AI Gateway model catalog](https://vercel.com/ai-gateway/models) does not list Gladia models. Use `@alran/gladia` for the APIs on this page. To use other transcription models through Gateway, install `ai` and configure a Gateway API key:
 
 <InstallPackages packages="ai" />
 
@@ -38,11 +38,11 @@ export AI_GATEWAY_API_KEY=your_api_key_here
 Vercel deployments can also use [OIDC authentication](/providers/ai-sdk-providers/ai-gateway#oidc-authentication-vercel-deployments).
 See the [Gateway documentation](/providers/ai-sdk-providers/ai-gateway) for supported models and APIs.
 
-## Using `@ai-sdk/gladia`
+## Using `@alran/gladia`
 
-For direct access to Gladia, install `ai` and `@ai-sdk/gladia`:
+For direct access to Gladia, install `ai` and `@alran/gladia`:
 
-<InstallPackages packages="ai @ai-sdk/gladia" />
+<InstallPackages packages="ai @alran/gladia" />
 
 Set your Gladia API credential in the `GLADIA_API_KEY` environment variable:
 
@@ -51,23 +51,23 @@ export GLADIA_API_KEY=your_api_key_here
 ```
 
 <Note>
-  The following sections document the direct `@ai-sdk/gladia` provider,
+  The following sections document the direct `@alran/gladia` provider,
   including its model factories and settings. Gateway model and feature
   availability can differ.
 </Note>
 
 ## Provider Instance
 
-You can import the default provider instance `gladia` from `@ai-sdk/gladia`:
+You can import the default provider instance `gladia` from `@alran/gladia`:
 
 ```ts
-import { gladia } from '@ai-sdk/gladia';
+import { gladia } from '@alran/gladia';
 ```
 
-If you need a customized setup, you can import `createGladia` from `@ai-sdk/gladia` and create a provider instance with your settings:
+If you need a customized setup, you can import `createGladia` from `@alran/gladia` and create a provider instance with your settings:
 
 ```ts
-import { createGladia } from '@ai-sdk/gladia';
+import { createGladia } from '@alran/gladia';
 
 const gladia = createGladia({
   // custom settings, e.g.
@@ -146,9 +146,9 @@ language coverage, code switching, or live transcription.
 You can also pass additional provider-specific options using the `providerOptions` argument. For example, supplying the `summarization` option will enable summaries for sections of content.
 
 ```ts highlight="7"
-import { transcribe } from 'ai';
-import { gladia } from '@ai-sdk/gladia';
-import { type GladiaTranscriptionModelOptions } from '@ai-sdk/gladia';
+import { transcribe } from '@alran/sdk';
+import { gladia } from '@alran/gladia';
+import { type GladiaTranscriptionModelOptions } from '@alran/gladia';
 import { readFile } from 'fs/promises';
 
 const result = await transcribe({

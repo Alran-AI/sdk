@@ -1,6 +1,6 @@
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { grokBuild } from '@ai-sdk/harness-grok-build';
-import type { InferUITools, UIMessage } from 'ai';
+import { HarnessAgent } from '@alran/harness/agent';
+import { grokBuild } from '@alran/harness-grok-build';
+import type { InferUITools, UIMessage } from '@alran/sdk';
 import {
   aiSdkCodingSandboxBootstrapHash,
   aiSdkCodingSandboxWorkDir,

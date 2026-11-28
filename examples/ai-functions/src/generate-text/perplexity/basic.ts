@@ -1,8 +1,8 @@
 import {
   perplexity,
   type PerplexityLanguageModelOptions,
-} from '@ai-sdk/perplexity';
-import { generateText } from 'ai';
+} from '@alran/perplexity';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

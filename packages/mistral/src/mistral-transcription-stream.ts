@@ -3,7 +3,7 @@ import {
   type Experimental_TranscriptionModelV4StreamOptions as TranscriptionModelV4StreamOptions,
   type Experimental_TranscriptionModelV4StreamPart as TranscriptionModelV4StreamPart,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   connectToWebSocket,
   convertUint8ArrayToBase64,
@@ -17,7 +17,7 @@ import {
   zodSchema,
   type WebSocketConnection,
   type WebSocketConstructor,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import { mistralTranscriptionModelOptions } from './mistral-transcription-model-options';
 

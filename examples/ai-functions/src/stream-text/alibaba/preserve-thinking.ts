@@ -1,5 +1,5 @@
-import { alibaba, type AlibabaLanguageModelChatOptions } from '@ai-sdk/alibaba';
-import { streamText, type ModelMessage } from 'ai';
+import { alibaba, type AlibabaLanguageModelChatOptions } from '@alran/alibaba';
+import { streamText, type ModelMessage } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 // qwen3.7-max supports preserved thinking, so prior reasoning is replayed as

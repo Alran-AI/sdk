@@ -1,9 +1,9 @@
-import { typeSafeAi } from '@ai-sdk/typesafe-ai';
+import { typeSafeAi } from '@alran/typesafe-ai';
 import {
   customProvider,
   createProviderRegistry,
   experimental_decide,
-} from 'ai';
+} from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

@@ -1,6 +1,6 @@
 import { z } from '../zod';
 import { GatewayError } from './gateway-error';
-import { lazySchema, zodSchema } from '@ai-sdk/provider-utils';
+import { lazySchema, zodSchema } from '@alran/provider-utils';
 
 const name = 'GatewayForbiddenError';
 const marker = `vercel.ai.gateway.error.${name}`;

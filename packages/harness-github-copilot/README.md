@@ -1,21 +1,21 @@
 # AI SDK - GitHub Copilot Harness
 
-The **[@ai-sdk/harness-github-copilot](https://www.npmjs.com/package/@ai-sdk/harness-github-copilot)** package runs GitHub Copilot CLI through its Agent Client Protocol server and the AI SDK harness abstraction.
+The **[@alran/harness-github-copilot](https://www.npmjs.com/package/@alran/harness-github-copilot)** package runs GitHub Copilot CLI through its Agent Client Protocol server and the AI SDK harness abstraction.
 
 -> **Note**: This package is experimental.
 
 ## Setup
 
 ```bash
-npm i @ai-sdk/harness-github-copilot @ai-sdk/harness @ai-sdk/sandbox-vercel
+npm i @alran/harness-github-copilot @alran/harness @alran/sandbox-vercel
 ```
 
 ## Usage
 
 ```ts
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { githubCopilot } from '@ai-sdk/harness-github-copilot';
-import { createVercelNetworkSandboxSession } from '@ai-sdk/sandbox-vercel';
+import { HarnessAgent } from '@alran/harness/agent';
+import { githubCopilot } from '@alran/harness-github-copilot';
+import { createVercelNetworkSandboxSession } from '@alran/sandbox-vercel';
 
 const agent = new HarnessAgent({
   harness: githubCopilot,

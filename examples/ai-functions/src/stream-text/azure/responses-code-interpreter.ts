@@ -2,8 +2,8 @@ import {
   azure,
   type AzureResponsesSourceDocumentProviderMetadata,
   type AzureResponsesTextProviderMetadata,
-} from '@ai-sdk/azure';
-import { streamText } from 'ai';
+} from '@alran/azure';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 import { downloadAzureContainerFile } from '../../lib/download-azure-container-file';
 

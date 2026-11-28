@@ -1,10 +1,10 @@
-import { anthropic } from '@ai-sdk/anthropic';
+import { anthropic } from '@alran/anthropic';
 import {
   tool,
   ToolLoopAgent,
   type InferAgentUIMessage,
   type UIToolInvocation,
-} from 'ai';
+} from '@alran/sdk';
 import { z } from 'zod';
 
 const weatherTool = tool({

@@ -1,5 +1,5 @@
-import { alibaba, type AlibabaLanguageModelChatOptions } from '@ai-sdk/alibaba';
-import { generateText, type ModelMessage } from 'ai';
+import { alibaba, type AlibabaLanguageModelChatOptions } from '@alran/alibaba';
+import { generateText, type ModelMessage } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 // qwen3-max supports thinking but is not on Alibaba's preserved-thinking

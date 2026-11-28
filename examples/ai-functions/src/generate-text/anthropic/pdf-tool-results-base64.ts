@@ -1,9 +1,9 @@
-import { generateText, isStepCount, tool } from 'ai';
+import { generateText, isStepCount, tool } from '@alran/sdk';
 import { run } from '../../lib/run';
 import { z } from 'zod';
 import path from 'path';
 import fs from 'fs/promises';
-import { anthropic } from '@ai-sdk/anthropic';
+import { anthropic } from '@alran/anthropic';
 
 run(async () => {
   const readPDFDocument = tool({

@@ -1,5 +1,5 @@
-import { heygen, type HeyGenVideoModelOptions } from '@ai-sdk/heygen';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { heygen, type HeyGenVideoModelOptions } from '@alran/heygen';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 import { readFile } from 'node:fs/promises';
 import { presentVideos } from '../../lib/present-video';
 import { run } from '../../lib/run';

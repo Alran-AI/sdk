@@ -1,4 +1,4 @@
-import type { ModelMessage } from '@ai-sdk/provider-utils';
+import type { ModelMessage } from '@alran/provider-utils';
 import vm from 'node:vm';
 import { describe, expect, it } from 'vitest';
 import { cloneModelMessages } from './clone-model-message';

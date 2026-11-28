@@ -1,7 +1,7 @@
 import type {
   Experimental_VideoModelV4 as VideoModelV4,
   SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   combineHeaders,
   convertBase64ToUint8Array,
@@ -13,7 +13,7 @@ import {
   resolve,
   zodSchema,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   buildProdiaProviderMetadata,
   parseMultipart,

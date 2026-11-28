@@ -5,8 +5,8 @@ import {
   appendClientMessage,
   appendResponseMessages,
   StreamData,
-} from 'ai';
-import { openai } from '@ai-sdk/openai';
+} from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 const updatedMessages = appendClientMessage({
   messages,

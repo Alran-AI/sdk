@@ -2,7 +2,7 @@ import type {
   Experimental_RealtimeModelV4 as RealtimeModel,
   Experimental_RealtimeModelV4Transport as RealtimeTransport,
   Experimental_RealtimeModelV4TransportOptions as TransportOptions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import {
   AbstractRealtimeSession,

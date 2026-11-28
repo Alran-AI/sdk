@@ -7,7 +7,7 @@ OpenTelemetry setup.
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/otel
+npm i ai @alran/otel
 ```
 
 ## Skill for Coding Agents
@@ -22,8 +22,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { OpenTelemetry } from '@ai-sdk/otel';
-import { registerTelemetry } from 'ai';
+import { OpenTelemetry } from '@alran/otel';
+import { registerTelemetry } from '@alran/sdk';
 
 registerTelemetry(new OpenTelemetry());
 ```

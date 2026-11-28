@@ -5,7 +5,7 @@ import {
   type LanguageModelV4,
   type ProviderV4,
   type SkillsV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   isValidHostnamePart,
   loadOptionalSetting,
@@ -13,14 +13,14 @@ import {
   withoutTrailingSlash,
   type FetchFunction,
   type Resolvable,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   AnthropicFiles,
   AnthropicLanguageModel,
   AnthropicSkills,
   anthropicTools,
   type AnthropicModelId,
-} from '@ai-sdk/anthropic/internal';
+} from '@alran/anthropic/internal';
 import {
   createApiKeyFetchFunction,
   createSigV4FetchFunction,

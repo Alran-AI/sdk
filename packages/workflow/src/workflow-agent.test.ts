@@ -11,14 +11,14 @@ import {
   type LanguageModelV4Prompt,
   type LanguageModelV4ToolCall,
   type LanguageModelV4ToolResultPart,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   tool,
   type Experimental_SandboxSession as SandboxSession,
   type StepResult,
   type ToolSet,
-} from 'ai';
-import { signToolApproval } from 'ai/internal';
+} from '@alran/sdk';
+import { signToolApproval } from '@alran/sdk/internal';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { FatalError } from 'workflow';
 import { z } from 'zod/v4';

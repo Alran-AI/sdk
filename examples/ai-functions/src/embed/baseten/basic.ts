@@ -1,5 +1,5 @@
-import { createBaseten } from '@ai-sdk/baseten';
-import { embed } from 'ai';
+import { createBaseten } from '@alran/baseten';
+import { embed } from '@alran/sdk';
 import { requireEnv } from '../../lib/require-env';
 import { run } from '../../lib/run';
 

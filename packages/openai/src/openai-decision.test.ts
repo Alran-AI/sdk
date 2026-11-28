@@ -3,11 +3,11 @@ import {
   InvalidResponseDataError,
   InvalidArgumentError,
   type JSONObject,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   WORKFLOW_DESERIALIZE,
   WORKFLOW_SERIALIZE,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { afterEach, expect, it, vi } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { createOpenAI } from './openai-provider';

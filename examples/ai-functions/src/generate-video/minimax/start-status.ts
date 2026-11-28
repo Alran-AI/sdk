@@ -1,9 +1,9 @@
-import { minimax } from '@ai-sdk/minimax';
-import { parseJSON } from '@ai-sdk/provider-utils';
+import { minimax } from '@alran/minimax';
+import { parseJSON } from '@alran/provider-utils';
 import {
   experimental_getVideoStatus as getVideoStatus,
   experimental_startVideo as startVideo,
-} from 'ai';
+} from '@alran/sdk';
 import { run } from '../../lib/run';
 
 // From examples/ai-functions, with MINIMAX_API_KEY configured:

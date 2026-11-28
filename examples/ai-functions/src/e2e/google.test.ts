@@ -1,9 +1,9 @@
-import { google as provider, type GoogleErrorData } from '@ai-sdk/google';
+import { google as provider, type GoogleErrorData } from '@alran/google';
 import type {
   APICallError,
   LanguageModelV3,
   LanguageModelV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import 'dotenv/config';
 import { expect } from 'vitest';
 import {
@@ -14,7 +14,7 @@ import {
   defaultChatModelCapabilities,
   type ModelWithCapabilities,
 } from './feature-test-suite';
-import { defaultSettingsMiddleware, wrapLanguageModel } from 'ai';
+import { defaultSettingsMiddleware, wrapLanguageModel } from '@alran/sdk';
 
 const createChatModel = (modelId: string) =>
   createLanguageModelWithCapabilities(provider.chat(modelId));

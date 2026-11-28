@@ -1,4 +1,4 @@
-import { openaiModelCatalog } from '@ai-sdk/openai/internal';
+import { openaiModelCatalog } from '@alran/openai/internal';
 import { azureModelCatalog } from './azure-model-catalog';
 export { azureProviderOptions } from './azure-model-catalog';
 

@@ -1,10 +1,10 @@
-import { google, type GoogleLanguageModelOptions } from '@ai-sdk/google';
+import { google, type GoogleLanguageModelOptions } from '@alran/google';
 import {
   createUIMessageStreamResponse,
   streamText,
   convertToModelMessages,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 
 export const maxDuration = 30;
 

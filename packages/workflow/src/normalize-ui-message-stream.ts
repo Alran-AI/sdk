@@ -1,4 +1,4 @@
-import type { UIMessageChunk } from 'ai';
+import type { UIMessageChunk } from '@alran/sdk';
 
 /**
  * Tracks, for one part family (text or reasoning), which part ids are open or

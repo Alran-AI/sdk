@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
-import { replicate, type ReplicateImageModelOptions } from '@ai-sdk/replicate';
-import { generateImage } from 'ai';
+import { replicate, type ReplicateImageModelOptions } from '@alran/replicate';
+import { generateImage } from '@alran/sdk';
 import { presentImages } from '../../lib/present-image';
 import { run } from '../../lib/run';
 

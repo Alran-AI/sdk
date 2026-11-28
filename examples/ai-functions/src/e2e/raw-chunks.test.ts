@@ -1,7 +1,7 @@
-import { openai } from '@ai-sdk/openai';
-import { anthropic } from '@ai-sdk/anthropic';
-import { google } from '@ai-sdk/google';
-import { streamText } from 'ai';
+import { openai } from '@alran/openai';
+import { anthropic } from '@alran/anthropic';
+import { google } from '@alran/google';
+import { streamText } from '@alran/sdk';
 import 'dotenv/config';
 import { describe, expect, it, vi } from 'vitest';
 

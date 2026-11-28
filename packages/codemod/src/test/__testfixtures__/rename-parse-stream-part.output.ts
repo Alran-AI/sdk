@@ -1,4 +1,4 @@
 // @ts-nocheck
-import { parseDataStreamPart } from 'ai';
+import { parseDataStreamPart } from '@alran/sdk';
 
 const result = parseDataStreamPart(data);

@@ -1,7 +1,7 @@
 'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 import { useState, useRef, useEffect, useCallback } from 'react';
 import {
   AlertCircle,
@@ -183,7 +183,7 @@ export default function MultimodalPage() {
         </h1>
         <div className="text-sm text-[var(--foreground-secondary)] leading-relaxed">
           Send images to <strong>GPT-4o</strong> for analysis. This example
-          demonstrates multimodal input using the <code>@ai-sdk/langchain</code>{' '}
+          demonstrates multimodal input using the <code>@alran/langchain</code>{' '}
           adapter, which properly converts images and files to LangChain&apos;s
           multimodal content format.
         </div>

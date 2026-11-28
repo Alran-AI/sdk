@@ -7,14 +7,14 @@ The **[Tencent Cloud provider](https://ai-sdk.dev/providers/ai-sdk-providers/ten
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/tencent
+npm i ai @alran/tencent
 ```
 
 ## Usage
 
 ```ts
-import { tencent } from '@ai-sdk/tencent';
-import { generateText } from 'ai';
+import { tencent } from '@alran/tencent';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: tencent('hy4'),

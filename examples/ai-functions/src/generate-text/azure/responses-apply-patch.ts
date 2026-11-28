@@ -1,5 +1,5 @@
-import { azure } from '@ai-sdk/azure';
-import { generateText, isStepCount } from 'ai';
+import { azure } from '@alran/azure';
+import { generateText, isStepCount } from '@alran/sdk';
 import * as fs from 'node:fs/promises';
 import * as path from 'node:path';
 import { tmpdir } from 'node:os';

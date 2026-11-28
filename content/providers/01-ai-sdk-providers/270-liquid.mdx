@@ -9,10 +9,10 @@ The [Liquid](https://www.liquid.ai) provider supports Liquid's hosted
 [decision models](https://docs.liquid.ai/lfm/models/decision-models), which
 classify, check, score, and locate objects in text, images, and audio in a single
 call with calibrated probabilities.
-You can use Liquid models through [AI Gateway](/providers/ai-sdk-providers/ai-gateway) (recommended) or connect directly with `@ai-sdk/liquid`.
+You can use Liquid models through [AI Gateway](/providers/ai-sdk-providers/ai-gateway) (recommended) or connect directly with `@alran/liquid`.
 
 ```ts provider="liquid" model="liquid/d1.2"
-import { experimental_decide } from 'ai';
+import { experimental_decide } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const result = await experimental_decide({
@@ -46,11 +46,11 @@ See the [AI Gateway provider documentation](/providers/ai-sdk-providers/ai-gatew
 
 Gateway feature and provider-option support depends on the model and the provider serving the request. See [Gateway provider options](https://vercel.com/docs/ai-gateway/models-and-providers/provider-options).
 
-## Using `@ai-sdk/liquid`
+## Using `@alran/liquid`
 
-For direct access to Liquid, install `ai` and `@ai-sdk/liquid`:
+For direct access to Liquid, install `ai` and `@alran/liquid`:
 
-<InstallPackages packages="ai @ai-sdk/liquid" />
+<InstallPackages packages="ai @alran/liquid" />
 
 Create an API key in the [Liquid Console](https://console.liquid.ai) and set it in the `LIQUID_API_KEY` environment variable:
 
@@ -59,7 +59,7 @@ export LIQUID_API_KEY=your_api_key_here
 ```
 
 <Note>
-  The following sections document the direct `@ai-sdk/liquid` provider,
+  The following sections document the direct `@alran/liquid` provider,
   including its model factories and settings. Gateway model and feature
   availability can differ.
 </Note>
@@ -72,13 +72,13 @@ chat completions API is not included.
 Import the default instance:
 
 ```ts
-import { liquid } from '@ai-sdk/liquid';
+import { liquid } from '@alran/liquid';
 ```
 
 Or create a customized instance:
 
 ```ts
-import { createLiquid } from '@ai-sdk/liquid';
+import { createLiquid } from '@alran/liquid';
 
 const liquid = createLiquid({
   apiKey: process.env.LIQUID_API_KEY,
@@ -105,8 +105,8 @@ Use `liquid.decisionModel()` with
 This API is experimental and may change in patch releases.
 
 ```ts
-import { liquid } from '@ai-sdk/liquid';
-import { experimental_decide as decide } from 'ai';
+import { liquid } from '@alran/liquid';
+import { experimental_decide as decide } from '@alran/sdk';
 
 const result = await decide({
   model: liquid.decisionModel('d1.2'),

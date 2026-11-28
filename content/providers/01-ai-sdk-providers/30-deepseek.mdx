@@ -6,10 +6,10 @@ description: Learn how to use DeepSeek with AI Gateway and the direct provider.
 # DeepSeek Provider
 
 The [DeepSeek](https://www.deepseek.com) provider offers access to powerful language models through the DeepSeek API.
-You can use DeepSeek models through [AI Gateway](/providers/ai-sdk-providers/ai-gateway) (recommended) or connect directly with `@ai-sdk/deepseek`.
+You can use DeepSeek models through [AI Gateway](/providers/ai-sdk-providers/ai-gateway) (recommended) or connect directly with `@alran/deepseek`.
 
 ```ts provider="deepseek" model="deepseek/deepseek-v4-flash"
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { text } = await generateText({
@@ -37,11 +37,11 @@ See the [AI Gateway provider documentation](/providers/ai-sdk-providers/ai-gatew
 
 Gateway feature and provider-option support depends on the model and the provider serving the request. See [Gateway provider options](https://vercel.com/docs/ai-gateway/models-and-providers/provider-options).
 
-## Using `@ai-sdk/deepseek`
+## Using `@alran/deepseek`
 
-For direct access to DeepSeek, install `ai` and `@ai-sdk/deepseek`:
+For direct access to DeepSeek, install `ai` and `@alran/deepseek`:
 
-<InstallPackages packages="ai @ai-sdk/deepseek" />
+<InstallPackages packages="ai @alran/deepseek" />
 
 Set your DeepSeek API credential in the `DEEPSEEK_API_KEY` environment variable:
 
@@ -49,10 +49,10 @@ Set your DeepSeek API credential in the `DEEPSEEK_API_KEY` environment variable:
 export DEEPSEEK_API_KEY=your_api_key_here
 ```
 
-AI Gateway does not expose every API in `@ai-sdk/deepseek`. Use the direct provider for provider-specific APIs or custom connection settings.
+AI Gateway does not expose every API in `@alran/deepseek`. Use the direct provider for provider-specific APIs or custom connection settings.
 
 <Note>
-  The following sections document the direct `@ai-sdk/deepseek` provider,
+  The following sections document the direct `@alran/deepseek` provider,
   including its model factories and settings. Gateway model and feature
   availability can differ.
 </Note>
@@ -61,16 +61,16 @@ API keys can be obtained from the [DeepSeek Platform](https://platform.deepseek.
 
 ## Provider Instance
 
-You can import the default provider instance `deepSeek` from `@ai-sdk/deepseek`:
+You can import the default provider instance `deepSeek` from `@alran/deepseek`:
 
 ```ts
-import { deepSeek } from '@ai-sdk/deepseek';
+import { deepSeek } from '@alran/deepseek';
 ```
 
 For custom configuration, you can import `createDeepSeek` and create a provider instance with your settings:
 
 ```ts
-import { createDeepSeek } from '@ai-sdk/deepseek';
+import { createDeepSeek } from '@alran/deepseek';
 
 const deepSeek = createDeepSeek({
   apiKey: process.env.DEEPSEEK_API_KEY ?? '',
@@ -105,8 +105,8 @@ You can use the following optional settings to customize the DeepSeek provider i
 You can create language models using a provider instance:
 
 ```ts
-import { deepSeek } from '@ai-sdk/deepseek';
-import { generateText } from 'ai';
+import { deepSeek } from '@alran/deepseek';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: deepSeek('deepseek-v4-flash'),
@@ -175,8 +175,8 @@ provider omits them with an unsupported warning. Explicitly set
 import {
   deepSeek,
   type DeepSeekLanguageModelChatOptions,
-} from '@ai-sdk/deepseek';
-import { generateText } from 'ai';
+} from '@alran/deepseek';
+import { generateText } from '@alran/sdk';
 
 const { text, reasoning } = await generateText({
   model: deepSeek('deepseek-v4-flash'),
@@ -201,8 +201,8 @@ include a name:
 import {
   deepSeek,
   type DeepSeekMessageProviderOptions,
-} from '@ai-sdk/deepseek';
-import { generateText } from 'ai';
+} from '@alran/deepseek';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: deepSeek('deepseek-flash'),
@@ -253,8 +253,8 @@ The same message option works with `streamText`:
 import {
   deepSeek,
   type DeepSeekMessageProviderOptions,
-} from '@ai-sdk/deepseek';
-import { streamText } from 'ai';
+} from '@alran/deepseek';
+import { streamText } from '@alran/sdk';
 
 const result = streamText({
   model: deepSeek('deepseek-flash'),
@@ -286,8 +286,8 @@ including unnecessary personal or identifying information in message names.
 DeepSeek V4 models support reasoning. The reasoning is exposed through streaming:
 
 ```ts
-import { deepSeek } from '@ai-sdk/deepseek';
-import { streamText } from 'ai';
+import { deepSeek } from '@alran/deepseek';
+import { streamText } from '@alran/sdk';
 
 const result = streamText({
   model: deepSeek('deepseek-v4-pro'),
@@ -319,8 +319,8 @@ options:
 import {
   createDeepSeek,
   type DeepSeekAssistantMessageProviderOptions,
-} from '@ai-sdk/deepseek';
-import { generateText } from 'ai';
+} from '@alran/deepseek';
+import { generateText } from '@alran/sdk';
 
 const deepSeek = createDeepSeek({
   baseURL: 'https://api.deepseek.com/beta',
@@ -361,8 +361,8 @@ DeepSeek's strict tool-call mode is a beta feature. Create the provider with a
 beta base URL and set `strict: true` on every function tool in the request:
 
 ```ts highlight="5,14"
-import { createDeepSeek } from '@ai-sdk/deepseek';
-import { generateText, tool } from 'ai';
+import { createDeepSeek } from '@alran/deepseek';
+import { generateText, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const deepSeek = createDeepSeek({
@@ -393,8 +393,8 @@ DeepSeek exposes the response system fingerprint and context cache usage through
 the `providerMetadata` property:
 
 ```ts
-import { deepSeek } from '@ai-sdk/deepseek';
-import { generateText } from 'ai';
+import { deepSeek } from '@alran/deepseek';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: deepSeek('deepseek-v4-flash'),
@@ -449,8 +449,8 @@ image processing detail. DeepSeek supports `low`, `high`, `original`, and
 import {
   deepSeek,
   type DeepSeekFilePartProviderOptions,
-} from '@ai-sdk/deepseek';
-import { generateText } from 'ai';
+} from '@alran/deepseek';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: deepSeek('deepseek-v4-flash-vision-exp'),
@@ -485,8 +485,8 @@ at most 8,192 characters.
 You can upload images using the [DeepSeek Files API](https://api-docs.deepseek.com/guides/files_api) and pass the returned provider reference to `deepseek-v4-flash-vision-exp`. This avoids sending the image bytes again in each request.
 
 ```ts
-import { deepSeek, type DeepSeekFilesOptions } from '@ai-sdk/deepseek';
-import { generateText, uploadFile } from 'ai';
+import { deepSeek, type DeepSeekFilesOptions } from '@alran/deepseek';
+import { generateText, uploadFile } from '@alran/sdk';
 import { readFile } from 'node:fs/promises';
 
 const { providerReference, mediaType } = await uploadFile({
@@ -539,8 +539,8 @@ when its declared media type or filename indicates a supported image format.
 You can use DeepSeek's [Responses API](https://api-docs.deepseek.com/guides/responses_api) with the `.responses()` factory method. It supports `deepseek-flash` and `deepseek-v4-pro`, JSON schema structured outputs, `toolChoice` modes, and DeepSeek's server-side web search.
 
 ```ts
-import { deepSeek } from '@ai-sdk/deepseek';
-import { generateText } from 'ai';
+import { deepSeek } from '@alran/deepseek';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: deepSeek.responses('deepseek-v4-pro'),
@@ -572,8 +572,8 @@ The following optional provider options are available for Responses models:
 import {
   deepSeek,
   type DeepSeekLanguageModelResponsesOptions,
-} from '@ai-sdk/deepseek';
-import { generateText } from 'ai';
+} from '@alran/deepseek';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: deepSeek.responses('deepseek-v4-pro'),
@@ -595,8 +595,8 @@ DeepSeek rejects `toolChoice: 'required'` and forced tool choices while thinking
 DeepSeek can search the web and read pages on the server while it generates a response. Add the `webSearch` tool to a `deepseek-v4-pro` Responses model. DeepSeek ignores the tool on `deepseek-flash`.
 
 ```ts
-import { deepSeek } from '@ai-sdk/deepseek';
-import { generateText } from 'ai';
+import { deepSeek } from '@alran/deepseek';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: deepSeek.responses('deepseek-v4-pro'),

@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { generateText, wrapLanguageModel } from 'ai';
+import { openai } from '@alran/openai';
+import { generateText, wrapLanguageModel } from '@alran/sdk';
 import { yourLogMiddleware } from './your-log-middleware';
 import { run } from '../lib/run';
 

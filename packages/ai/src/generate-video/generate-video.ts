@@ -8,7 +8,7 @@ import type {
   Experimental_VideoModelV4FrameImage,
   Experimental_VideoModelV4FrameType,
   SharedV4ProviderMetadata,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   convertBase64ToUint8Array,
   delay as defaultDelay,
@@ -17,7 +17,7 @@ import {
   type DataContent,
   detectMediaType,
   type ProviderOptions,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { NoVideoGeneratedError } from '../error/no-video-generated-error';
 import {
   DefaultGeneratedFile,

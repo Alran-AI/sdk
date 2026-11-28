@@ -3,61 +3,61 @@ import type {
   AlibabaProviderOptions,
   AlibabaVideoModelOptions,
   AlibabaVideoProviderOptions,
-} from '@ai-sdk/alibaba';
+} from '@alran/alibaba';
 import type {
   AmazonBedrockLanguageModelOptions,
   AmazonBedrockRerankingModelOptions,
   BedrockProviderOptions,
   BedrockRerankingOptions,
-} from '@ai-sdk/amazon-bedrock';
+} from '@alran/amazon-bedrock';
 import type {
   AnthropicLanguageModelOptions,
   AnthropicProviderOptions,
-} from '@ai-sdk/anthropic';
+} from '@alran/anthropic';
 import type {
   OpenAIChatLanguageModelOptions as AzureOpenAIChatLanguageModelOptions,
   OpenAILanguageModelChatOptions as AzureOpenAILanguageModelChatOptions,
   OpenAILanguageModelResponsesOptions as AzureOpenAILanguageModelResponsesOptions,
   OpenAIResponsesProviderOptions as AzureOpenAIResponsesProviderOptions,
-} from '@ai-sdk/azure';
+} from '@alran/azure';
 import type {
   BlackForestLabsImageModelOptions,
   BlackForestLabsImageProviderOptions,
-} from '@ai-sdk/black-forest-labs';
+} from '@alran/black-forest-labs';
 import type {
   ByteDanceVideoModelOptions,
   ByteDanceVideoProviderOptions,
-} from '@ai-sdk/bytedance';
+} from '@alran/bytedance';
 import type {
   CohereChatModelOptions,
   CohereLanguageModelOptions,
   CohereRerankingModelOptions,
   CohereRerankingOptions,
-} from '@ai-sdk/cohere';
+} from '@alran/cohere';
 import type {
   DeepgramSpeechCallOptions,
   DeepgramSpeechModelOptions,
-} from '@ai-sdk/deepgram';
+} from '@alran/deepgram';
 import type {
   DeepSeekChatOptions,
   DeepSeekLanguageModelOptions,
-} from '@ai-sdk/deepseek';
+} from '@alran/deepseek';
 import type {
   FalImageModelOptions,
   FalImageProviderOptions,
   FalVideoModelOptions,
   FalVideoProviderOptions,
-} from '@ai-sdk/fal';
+} from '@alran/fal';
 import type {
   FireworksEmbeddingModelOptions,
   FireworksEmbeddingProviderOptions,
   FireworksLanguageModelOptions,
   FireworksProviderOptions,
-} from '@ai-sdk/fireworks';
+} from '@alran/fireworks';
 import type {
   GatewayLanguageModelOptions,
   GatewayProviderOptions,
-} from '@ai-sdk/gateway';
+} from '@alran/gateway';
 import type {
   GoogleEmbeddingModelOptions,
   GoogleGenerativeAIEmbeddingProviderOptions,
@@ -75,35 +75,35 @@ import type {
   GoogleGenerativeAIProviderMetadata,
   GoogleVideoModelId,
   GoogleGenerativeAIVideoModelId,
-} from '@ai-sdk/google';
+} from '@alran/google';
 import type {
   GoogleVertexImageModelOptions,
   GoogleVertexImageProviderOptions,
   GoogleVertexVideoModelOptions,
   GoogleVertexVideoProviderOptions,
-} from '@ai-sdk/google-vertex';
+} from '@alran/google-vertex';
 import type {
   GroqLanguageModelOptions,
   GroqProviderOptions,
-} from '@ai-sdk/groq';
+} from '@alran/groq';
 import type {
   KlingAIVideoModelOptions,
   KlingAIVideoProviderOptions,
-} from '@ai-sdk/klingai';
+} from '@alran/klingai';
 import type {
   LumaImageModelOptions,
   LumaImageProviderOptions,
-} from '@ai-sdk/luma';
+} from '@alran/luma';
 import type {
   MoonshotAILanguageModelOptions,
   MoonshotAIProviderOptions,
-} from '@ai-sdk/moonshotai';
+} from '@alran/moonshotai';
 import type {
   OpenAIChatLanguageModelOptions,
   OpenAILanguageModelChatOptions,
   OpenAILanguageModelResponsesOptions,
   OpenAIResponsesProviderOptions,
-} from '@ai-sdk/openai';
+} from '@alran/openai';
 import type {
   OpenAICompatibleCompletionProviderOptions,
   OpenAICompatibleEmbeddingModelOptions,
@@ -111,33 +111,33 @@ import type {
   OpenAICompatibleLanguageModelChatOptions,
   OpenAICompatibleLanguageModelCompletionOptions,
   OpenAICompatibleProviderOptions,
-} from '@ai-sdk/openai-compatible';
+} from '@alran/openai-compatible';
 import type {
   ProdiaImageModelOptions,
   ProdiaImageProviderOptions,
-} from '@ai-sdk/prodia';
+} from '@alran/prodia';
 import type {
   ReplicateImageModelOptions,
   ReplicateImageProviderOptions,
   ReplicateVideoModelOptions,
   ReplicateVideoProviderOptions,
-} from '@ai-sdk/replicate';
+} from '@alran/replicate';
 import type {
   TogetherAIImageModelOptions,
   TogetherAIImageProviderOptions,
   TogetherAIRerankingModelOptions,
   TogetherAIRerankingOptions,
-} from '@ai-sdk/togetherai';
+} from '@alran/togetherai';
 import type {
   XaiImageModelOptions,
   XaiImageProviderOptions,
   XaiLanguageModelResponsesOptions,
   XaiResponsesProviderOptions,
-} from '@ai-sdk/xai';
+} from '@alran/xai';
 import { describe, expectTypeOf, it } from 'vitest';
 
 describe('deprecated provider options type aliases', () => {
-  describe('@ai-sdk/alibaba', () => {
+  describe('@alran/alibaba', () => {
     it('AlibabaProviderOptions equals AlibabaLanguageModelOptions', () => {
       expectTypeOf<AlibabaProviderOptions>().toEqualTypeOf<AlibabaLanguageModelOptions>();
     });
@@ -146,7 +146,7 @@ describe('deprecated provider options type aliases', () => {
     });
   });
 
-  describe('@ai-sdk/amazon-bedrock', () => {
+  describe('@alran/amazon-bedrock', () => {
     it('BedrockProviderOptions equals AmazonBedrockLanguageModelOptions', () => {
       expectTypeOf<BedrockProviderOptions>().toEqualTypeOf<AmazonBedrockLanguageModelOptions>();
     });
@@ -155,13 +155,13 @@ describe('deprecated provider options type aliases', () => {
     });
   });
 
-  describe('@ai-sdk/anthropic', () => {
+  describe('@alran/anthropic', () => {
     it('AnthropicProviderOptions equals AnthropicLanguageModelOptions', () => {
       expectTypeOf<AnthropicProviderOptions>().toEqualTypeOf<AnthropicLanguageModelOptions>();
     });
   });
 
-  describe('@ai-sdk/azure', () => {
+  describe('@alran/azure', () => {
     it('OpenAIResponsesProviderOptions equals OpenAILanguageModelResponsesOptions', () => {
       expectTypeOf<AzureOpenAIResponsesProviderOptions>().toEqualTypeOf<AzureOpenAILanguageModelResponsesOptions>();
     });
@@ -170,19 +170,19 @@ describe('deprecated provider options type aliases', () => {
     });
   });
 
-  describe('@ai-sdk/black-forest-labs', () => {
+  describe('@alran/black-forest-labs', () => {
     it('BlackForestLabsImageProviderOptions equals BlackForestLabsImageModelOptions', () => {
       expectTypeOf<BlackForestLabsImageProviderOptions>().toEqualTypeOf<BlackForestLabsImageModelOptions>();
     });
   });
 
-  describe('@ai-sdk/bytedance', () => {
+  describe('@alran/bytedance', () => {
     it('ByteDanceVideoProviderOptions equals ByteDanceVideoModelOptions', () => {
       expectTypeOf<ByteDanceVideoProviderOptions>().toEqualTypeOf<ByteDanceVideoModelOptions>();
     });
   });
 
-  describe('@ai-sdk/cohere', () => {
+  describe('@alran/cohere', () => {
     it('CohereChatModelOptions equals CohereLanguageModelOptions', () => {
       expectTypeOf<CohereChatModelOptions>().toEqualTypeOf<CohereLanguageModelOptions>();
     });
@@ -191,19 +191,19 @@ describe('deprecated provider options type aliases', () => {
     });
   });
 
-  describe('@ai-sdk/deepgram', () => {
+  describe('@alran/deepgram', () => {
     it('DeepgramSpeechCallOptions equals DeepgramSpeechModelOptions', () => {
       expectTypeOf<DeepgramSpeechCallOptions>().toEqualTypeOf<DeepgramSpeechModelOptions>();
     });
   });
 
-  describe('@ai-sdk/deepseek', () => {
+  describe('@alran/deepseek', () => {
     it('DeepSeekChatOptions equals DeepSeekLanguageModelOptions', () => {
       expectTypeOf<DeepSeekChatOptions>().toEqualTypeOf<DeepSeekLanguageModelOptions>();
     });
   });
 
-  describe('@ai-sdk/fal', () => {
+  describe('@alran/fal', () => {
     it('FalImageProviderOptions equals FalImageModelOptions', () => {
       expectTypeOf<FalImageProviderOptions>().toEqualTypeOf<FalImageModelOptions>();
     });
@@ -212,7 +212,7 @@ describe('deprecated provider options type aliases', () => {
     });
   });
 
-  describe('@ai-sdk/fireworks', () => {
+  describe('@alran/fireworks', () => {
     it('FireworksProviderOptions equals FireworksLanguageModelOptions', () => {
       expectTypeOf<FireworksProviderOptions>().toEqualTypeOf<FireworksLanguageModelOptions>();
     });
@@ -221,13 +221,13 @@ describe('deprecated provider options type aliases', () => {
     });
   });
 
-  describe('@ai-sdk/gateway', () => {
+  describe('@alran/gateway', () => {
     it('GatewayLanguageModelOptions equals GatewayProviderOptions', () => {
       expectTypeOf<GatewayLanguageModelOptions>().toEqualTypeOf<GatewayProviderOptions>();
     });
   });
 
-  describe('@ai-sdk/google', () => {
+  describe('@alran/google', () => {
     it('GoogleGenerativeAIProviderOptions equals GoogleLanguageModelOptions', () => {
       expectTypeOf<GoogleGenerativeAIProviderOptions>().toEqualTypeOf<GoogleLanguageModelOptions>();
     });
@@ -254,7 +254,7 @@ describe('deprecated provider options type aliases', () => {
     });
   });
 
-  describe('@ai-sdk/google-vertex', () => {
+  describe('@alran/google-vertex', () => {
     it('GoogleVertexImageProviderOptions equals GoogleVertexImageModelOptions', () => {
       expectTypeOf<GoogleVertexImageProviderOptions>().toEqualTypeOf<GoogleVertexImageModelOptions>();
     });
@@ -263,31 +263,31 @@ describe('deprecated provider options type aliases', () => {
     });
   });
 
-  describe('@ai-sdk/groq', () => {
+  describe('@alran/groq', () => {
     it('GroqProviderOptions equals GroqLanguageModelOptions', () => {
       expectTypeOf<GroqProviderOptions>().toEqualTypeOf<GroqLanguageModelOptions>();
     });
   });
 
-  describe('@ai-sdk/klingai', () => {
+  describe('@alran/klingai', () => {
     it('KlingAIVideoProviderOptions equals KlingAIVideoModelOptions', () => {
       expectTypeOf<KlingAIVideoProviderOptions>().toEqualTypeOf<KlingAIVideoModelOptions>();
     });
   });
 
-  describe('@ai-sdk/luma', () => {
+  describe('@alran/luma', () => {
     it('LumaImageProviderOptions equals LumaImageModelOptions', () => {
       expectTypeOf<LumaImageProviderOptions>().toEqualTypeOf<LumaImageModelOptions>();
     });
   });
 
-  describe('@ai-sdk/moonshotai', () => {
+  describe('@alran/moonshotai', () => {
     it('MoonshotAIProviderOptions equals MoonshotAILanguageModelOptions', () => {
       expectTypeOf<MoonshotAIProviderOptions>().toEqualTypeOf<MoonshotAILanguageModelOptions>();
     });
   });
 
-  describe('@ai-sdk/openai', () => {
+  describe('@alran/openai', () => {
     it('OpenAIResponsesProviderOptions equals OpenAILanguageModelResponsesOptions', () => {
       expectTypeOf<OpenAIResponsesProviderOptions>().toEqualTypeOf<OpenAILanguageModelResponsesOptions>();
     });
@@ -296,7 +296,7 @@ describe('deprecated provider options type aliases', () => {
     });
   });
 
-  describe('@ai-sdk/openai-compatible', () => {
+  describe('@alran/openai-compatible', () => {
     it('OpenAICompatibleProviderOptions equals OpenAICompatibleLanguageModelChatOptions', () => {
       expectTypeOf<OpenAICompatibleProviderOptions>().toEqualTypeOf<OpenAICompatibleLanguageModelChatOptions>();
     });
@@ -308,13 +308,13 @@ describe('deprecated provider options type aliases', () => {
     });
   });
 
-  describe('@ai-sdk/prodia', () => {
+  describe('@alran/prodia', () => {
     it('ProdiaImageProviderOptions equals ProdiaImageModelOptions', () => {
       expectTypeOf<ProdiaImageProviderOptions>().toEqualTypeOf<ProdiaImageModelOptions>();
     });
   });
 
-  describe('@ai-sdk/replicate', () => {
+  describe('@alran/replicate', () => {
     it('ReplicateImageProviderOptions equals ReplicateImageModelOptions', () => {
       expectTypeOf<ReplicateImageProviderOptions>().toEqualTypeOf<ReplicateImageModelOptions>();
     });
@@ -323,7 +323,7 @@ describe('deprecated provider options type aliases', () => {
     });
   });
 
-  describe('@ai-sdk/togetherai', () => {
+  describe('@alran/togetherai', () => {
     it('TogetherAIRerankingOptions equals TogetherAIRerankingModelOptions', () => {
       expectTypeOf<TogetherAIRerankingOptions>().toEqualTypeOf<TogetherAIRerankingModelOptions>();
     });
@@ -332,7 +332,7 @@ describe('deprecated provider options type aliases', () => {
     });
   });
 
-  describe('@ai-sdk/xai', () => {
+  describe('@alran/xai', () => {
     it('XaiResponsesProviderOptions equals XaiLanguageModelResponsesOptions', () => {
       expectTypeOf<XaiResponsesProviderOptions>().toEqualTypeOf<XaiLanguageModelResponsesOptions>();
     });

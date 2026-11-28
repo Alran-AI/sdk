@@ -28,7 +28,7 @@ The browser API types use the same experimental import alias pattern.
 
 1. Set `OPENAI_API_KEY` in `examples/ai-e2e-next/.env.local`.
 2. From the repository root, build the local packages:
-   `pnpm exec turbo build --filter=@ai-sdk/mcp... --filter=@ai-sdk/react... --filter=@ai-sdk/openai... --filter=ai...`.
+   `pnpm exec turbo build --filter=@alran/mcp... --filter=@alran/react... --filter=@alran/openai... --filter=ai...`.
 3. Run `pnpm --filter @example/next-openai dev`.
 4. Open `/chat/webmcp` in a browser that supports `document.modelContext.getTools`
    and `executeTool`. For local Chrome development, enable

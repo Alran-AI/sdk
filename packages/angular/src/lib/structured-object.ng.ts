@@ -6,14 +6,14 @@ import {
   type FetchFunction,
   type FlexibleSchema,
   type InferSchema,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { signal } from '@angular/core';
 import {
   asSchema,
   isDeepEqualData,
   parsePartialJson,
   type DeepPartial,
-} from 'ai';
+} from '@alran/sdk';
 export type StructuredObjectOptions<
   SCHEMA extends FlexibleSchema,
   RESULT = InferSchema<SCHEMA>,

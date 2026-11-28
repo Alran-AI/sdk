@@ -1,10 +1,6 @@
-import type { LanguageModelV4Usage } from '@ai-sdk/provider';
-import {
-  DelayedPromise,
-  tool,
-  type ModelMessage,
-} from '@ai-sdk/provider-utils';
-import { convertArrayToReadableStream } from '@ai-sdk/provider-utils/test';
+import type { LanguageModelV4Usage } from '@alran/provider';
+import { DelayedPromise, tool, type ModelMessage } from '@alran/provider-utils';
+import { convertArrayToReadableStream } from '@alran/provider-utils/test';
 import { describe, expect, it, vi } from 'vitest';
 import { z } from 'zod/v4';
 import { MockLanguageModelV4 } from '../test/mock-language-model-v4';

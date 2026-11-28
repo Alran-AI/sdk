@@ -1,9 +1,9 @@
-import { APICallError } from '@ai-sdk/provider';
+import { APICallError } from '@alran/provider';
 import {
   WORKFLOW_DESERIALIZE,
   WORKFLOW_SERIALIZE,
-} from '@ai-sdk/provider-utils';
-import { MockLanguageModelV4 } from 'ai/test';
+} from '@alran/provider-utils';
+import { MockLanguageModelV4 } from '@alran/sdk/test';
 import { getStepMetadata, getWritable } from 'workflow';
 
 export type BoundaryScenario = 'retry' | 'deadline' | 'abort' | 'rich' | 'hook';

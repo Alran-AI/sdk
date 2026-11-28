@@ -1,5 +1,5 @@
-import { createMistral } from '@ai-sdk/mistral';
-import { generateText } from 'ai';
+import { createMistral } from '@alran/mistral';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 const mistral = createMistral({

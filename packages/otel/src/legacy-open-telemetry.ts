@@ -1,6 +1,6 @@
 import { redactToolDefinition } from './redact-tool-definition';
-import type { LanguageModelV4Prompt } from '@ai-sdk/provider';
-import type { Context as AISDKContext } from '@ai-sdk/provider-utils';
+import type { LanguageModelV4Prompt } from '@alran/provider';
+import type { Context as AISDKContext } from '@alran/provider-utils';
 import {
   context,
   SpanStatusCode,
@@ -47,7 +47,7 @@ import type {
   Telemetry,
   TelemetryOptions,
   ToolSet,
-} from 'ai';
+} from '@alran/sdk';
 import { assembleOperationName } from './assemble-operation-name';
 import { getBaseTelemetryAttributes } from './get-base-telemetry-attributes';
 import { getProviderUsageAttributes } from './provider-usage-attributes';

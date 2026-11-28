@@ -7,8 +7,8 @@ import SourcesView from '@/components/sources-view';
 import AnthropicCodeExecution20260120View from '@/components/tool/anthropic-code-execution-20260120-view';
 import AnthropicWebSearch20260209View from '@/components/tool/anthropic-web-search-20260209-view';
 import DynamicToolView from '@/components/tool/dynamic-tool-view';
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 
 export default function TestAnthropicWebSearch20260209() {
   const { error, status, sendMessage, messages, regenerate } =

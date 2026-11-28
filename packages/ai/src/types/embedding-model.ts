@@ -3,7 +3,7 @@ import type {
   EmbeddingModelV3,
   EmbeddingModelV4,
   EmbeddingModelV4Embedding,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 
 /**
  * Embedding model that is used by the AI SDK.

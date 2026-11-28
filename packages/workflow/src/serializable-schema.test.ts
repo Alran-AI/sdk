@@ -1,6 +1,6 @@
-import type { JSONSchema7 } from '@ai-sdk/provider';
-import { asSchema, jsonSchema } from '@ai-sdk/provider-utils';
-import { dynamicTool, tool } from 'ai';
+import type { JSONSchema7 } from '@alran/provider';
+import { asSchema, jsonSchema } from '@alran/provider-utils';
+import { dynamicTool, tool } from '@alran/sdk';
 import { describe, expect, it, vi } from 'vitest';
 import { z } from 'zod/v4';
 import {

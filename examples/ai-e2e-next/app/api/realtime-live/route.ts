@@ -1,8 +1,8 @@
 import {
   openai,
   type Experimental_OpenAIRealtimeModelLiveOptions as OpenAIRealtimeModelLiveOptions,
-} from '@ai-sdk/openai';
-import type { Experimental_RealtimeSessionConfig } from 'ai';
+} from '@alran/openai';
+import type { Experimental_RealtimeSessionConfig } from '@alran/sdk';
 
 // This local example needs application authentication before deployment.
 // The server, never browser input, selects data-channel permissions.

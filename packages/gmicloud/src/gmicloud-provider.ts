@@ -2,7 +2,7 @@ import {
   NoSuchModelError,
   type LanguageModelV4,
   type ProviderV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolveWith,
   type Resolvable,
@@ -10,7 +10,7 @@ import {
   withoutTrailingSlash,
   withUserAgentSuffix,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { GmicloudChatLanguageModel } from './gmicloud-chat-language-model';
 import type { GmicloudChatModelId } from './gmicloud-chat-options';
 import { gmicloudErrorStructure } from './gmicloud-error';

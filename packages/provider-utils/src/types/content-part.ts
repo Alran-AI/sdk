@@ -1,4 +1,4 @@
-import type { JSONValue } from '@ai-sdk/provider';
+import type { JSONValue } from '@alran/provider';
 import type { DataContent } from './data-content';
 import type { FileData, FileDataData, FileDataUrl } from './file-data';
 import type { ProviderOptions } from './provider-options';
@@ -85,7 +85,7 @@ export interface FilePart {
    *
    * `*`-subtype wildcards (e.g. `image/*`) are normalized as equivalent to the
    * top-level segment alone (e.g. `image`). Providers can use the helpers in
-   * `@ai-sdk/provider-utils` (`isFullMediaType`, `getTopLevelMediaType`,
+   * `@alran/provider-utils` (`isFullMediaType`, `getTopLevelMediaType`,
    * `detectMediaType`) to resolve the field according to their API
    * requirements.
    *
@@ -338,7 +338,7 @@ export type ToolResultOutput =
              *
              * `*`-subtype wildcards (e.g. `image/*`) are normalized as equivalent to the
              * top-level segment alone (e.g. `image`). Providers can use the helpers in
-             * `@ai-sdk/provider-utils` (`isFullMediaType`, `getTopLevelMediaType`,
+             * `@alran/provider-utils` (`isFullMediaType`, `getTopLevelMediaType`,
              * `detectMediaType`) to resolve the field according to their API
              * requirements.
              *

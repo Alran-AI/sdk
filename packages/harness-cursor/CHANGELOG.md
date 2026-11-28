@@ -1,30 +1,30 @@
-# @ai-sdk/harness-cursor
+# @alran/harness-cursor
 
 ## 1.0.111
 
 ### Patch Changes
 
 - Updated dependencies [974e80e]
-  - @ai-sdk/harness@1.0.196
-  - @ai-sdk/harness-acp@1.0.136
+  - @alran/harness@1.0.196
+  - @alran/harness-acp@1.0.136
 
 ## 1.0.110
 
 ### Patch Changes
 
 - Updated dependencies [80d778a]
-  - @ai-sdk/provider-utils@5.0.85
-  - @ai-sdk/harness@1.0.195
-  - @ai-sdk/harness-acp@1.0.135
+  - @alran/provider-utils@5.0.85
+  - @alran/harness@1.0.195
+  - @alran/harness-acp@1.0.135
 
 ## 1.0.109
 
 ### Patch Changes
 
 - Updated dependencies [aa7cb79]
-  - @ai-sdk/provider-utils@5.0.84
-  - @ai-sdk/harness@1.0.194
-  - @ai-sdk/harness-acp@1.0.134
+  - @alran/provider-utils@5.0.84
+  - @alran/harness@1.0.194
+  - @alran/harness-acp@1.0.134
 
 ## 1.0.108
 
@@ -33,29 +33,29 @@
 - Updated dependencies [7fffff9]
 - Updated dependencies [3334b4d]
 - Updated dependencies [d84bf24]
-  - @ai-sdk/harness@1.0.193
-  - @ai-sdk/harness-acp@1.0.133
+  - @alran/harness@1.0.193
+  - @alran/harness-acp@1.0.133
 
 ## 1.0.107
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.192
-- @ai-sdk/harness-acp@1.0.132
+- @alran/harness@1.0.192
+- @alran/harness-acp@1.0.132
 
 ## 1.0.106
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.191
-- @ai-sdk/harness-acp@1.0.131
+- @alran/harness@1.0.191
+- @alran/harness-acp@1.0.131
 
 ## 1.0.105
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.190
-- @ai-sdk/harness-acp@1.0.130
+- @alran/harness@1.0.190
+- @alran/harness-acp@1.0.130
 
 ## 1.0.104
 
@@ -65,9 +65,9 @@
 - Updated dependencies [1d2c2ff]
 - Updated dependencies [04a8f38]
 - Updated dependencies [b5e2f7d]
-  - @ai-sdk/provider-utils@5.0.83
-  - @ai-sdk/harness@1.0.189
-  - @ai-sdk/harness-acp@1.0.129
+  - @alran/provider-utils@5.0.83
+  - @alran/harness@1.0.189
+  - @alran/harness-acp@1.0.129
 
 ## 1.0.103
 
@@ -75,22 +75,22 @@
 
 - Updated dependencies [679b5b5]
 - Updated dependencies [e845694]
-  - @ai-sdk/harness@1.0.188
-  - @ai-sdk/harness-acp@1.0.128
+  - @alran/harness@1.0.188
+  - @alran/harness-acp@1.0.128
 
 ## 1.0.102
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.187
-- @ai-sdk/harness-acp@1.0.127
+- @alran/harness@1.0.187
+- @alran/harness-acp@1.0.127
 
 ## 1.0.101
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.186
-- @ai-sdk/harness-acp@1.0.126
+- @alran/harness@1.0.186
+- @alran/harness-acp@1.0.126
 
 ## 1.0.100
 
@@ -100,17 +100,17 @@
 - Updated dependencies [10ff0b1]
 - Updated dependencies [e878ab3]
 - Updated dependencies [d99098a]
-  - @ai-sdk/harness-acp@1.0.125
-  - @ai-sdk/provider@4.0.39
-  - @ai-sdk/provider-utils@5.0.82
-  - @ai-sdk/harness@1.0.185
+  - @alran/harness-acp@1.0.125
+  - @alran/provider@4.0.39
+  - @alran/provider-utils@5.0.82
+  - @alran/harness@1.0.185
 
 ## 1.0.99
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.184
-- @ai-sdk/harness-acp@1.0.124
+- @alran/harness@1.0.184
+- @alran/harness-acp@1.0.124
 
 ## 1.0.98
 
@@ -118,9 +118,9 @@
 
 - Updated dependencies [6d50947]
 - Updated dependencies [71bef69]
-  - @ai-sdk/provider-utils@5.0.81
-  - @ai-sdk/harness-acp@1.0.123
-  - @ai-sdk/harness@1.0.183
+  - @alran/provider-utils@5.0.81
+  - @alran/harness-acp@1.0.123
+  - @alran/harness@1.0.183
 
 ## 1.0.97
 
@@ -131,17 +131,17 @@
 - Updated dependencies [1a94af3]
 - Updated dependencies [cb4fa52]
 - Updated dependencies [6f9d73f]
-  - @ai-sdk/provider-utils@5.0.80
-  - @ai-sdk/harness@1.0.182
-  - @ai-sdk/provider@4.0.38
-  - @ai-sdk/harness-acp@1.0.122
+  - @alran/provider-utils@5.0.80
+  - @alran/harness@1.0.182
+  - @alran/provider@4.0.38
+  - @alran/harness-acp@1.0.122
 
 ## 1.0.96
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.181
-- @ai-sdk/harness-acp@1.0.121
+- @alran/harness@1.0.181
+- @alran/harness-acp@1.0.121
 
 ## 1.0.95
 
@@ -149,9 +149,9 @@
 
 - Updated dependencies [4311fa1]
 - Updated dependencies [4311fa1]
-  - @ai-sdk/provider-utils@5.0.79
-  - @ai-sdk/harness@1.0.180
-  - @ai-sdk/harness-acp@1.0.120
+  - @alran/provider-utils@5.0.79
+  - @alran/harness@1.0.180
+  - @alran/harness-acp@1.0.120
 
 ## 1.0.94
 
@@ -162,25 +162,25 @@
 - Updated dependencies [c849d37]
 - Updated dependencies [7f1c01e]
 - Updated dependencies [88b9575]
-  - @ai-sdk/harness-acp@1.0.119
-  - @ai-sdk/harness@1.0.179
-  - @ai-sdk/provider-utils@5.0.78
+  - @alran/harness-acp@1.0.119
+  - @alran/harness@1.0.179
+  - @alran/provider-utils@5.0.78
 
 ## 1.0.93
 
 ### Patch Changes
 
 - Updated dependencies [9f37b45]
-  - @ai-sdk/provider-utils@5.0.77
-  - @ai-sdk/harness@1.0.178
-  - @ai-sdk/harness-acp@1.0.118
+  - @alran/provider-utils@5.0.77
+  - @alran/harness@1.0.178
+  - @alran/harness-acp@1.0.118
 
 ## 1.0.92
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.177
-- @ai-sdk/harness-acp@1.0.117
+- @alran/harness@1.0.177
+- @alran/harness-acp@1.0.117
 
 ## 1.0.91
 
@@ -191,10 +191,10 @@
 - Updated dependencies [f608c05]
 - Updated dependencies [cab9c1f]
 - Updated dependencies [c70adf6]
-  - @ai-sdk/provider-utils@5.0.76
-  - @ai-sdk/provider@4.0.37
-  - @ai-sdk/harness@1.0.176
-  - @ai-sdk/harness-acp@1.0.116
+  - @alran/provider-utils@5.0.76
+  - @alran/provider@4.0.37
+  - @alran/harness@1.0.176
+  - @alran/harness-acp@1.0.116
 
 ## 1.0.90
 
@@ -203,8 +203,8 @@
 - a54f0fd: fix(harness): abort a running turn when its host disconnects for good
 - Updated dependencies [8e8033a]
 - Updated dependencies [a54f0fd]
-  - @ai-sdk/harness@1.0.175
-  - @ai-sdk/harness-acp@1.0.115
+  - @alran/harness@1.0.175
+  - @alran/harness-acp@1.0.115
 
 ## 1.0.89
 
@@ -221,10 +221,10 @@
 - Updated dependencies [9754014]
 - Updated dependencies [4bb73b0]
 - Updated dependencies [2e44144]
-  - @ai-sdk/harness-acp@1.0.114
-  - @ai-sdk/provider@4.0.36
-  - @ai-sdk/harness@1.0.174
-  - @ai-sdk/provider-utils@5.0.75
+  - @alran/harness-acp@1.0.114
+  - @alran/provider@4.0.36
+  - @alran/harness@1.0.174
+  - @alran/provider-utils@5.0.75
 
 ## 1.0.88
 
@@ -232,9 +232,9 @@
 
 - afac7de: fix(harness-cursor): add missing write tool definition
 - Updated dependencies [fa15312]
-  - @ai-sdk/provider-utils@5.0.74
-  - @ai-sdk/harness@1.0.173
-  - @ai-sdk/harness-acp@1.0.113
+  - @alran/provider-utils@5.0.74
+  - @alran/harness@1.0.173
+  - @alran/harness-acp@1.0.113
 
 ## 1.0.87
 
@@ -244,9 +244,9 @@
 - Updated dependencies [8a20b57]
 - Updated dependencies [dc6f1c3]
 - Updated dependencies [4ae6986]
-  - @ai-sdk/provider-utils@5.0.73
-  - @ai-sdk/harness@1.0.172
-  - @ai-sdk/harness-acp@1.0.112
+  - @alran/provider-utils@5.0.73
+  - @alran/harness@1.0.172
+  - @alran/harness-acp@1.0.112
 
 ## 1.0.86
 
@@ -254,8 +254,8 @@
 
 - Updated dependencies [5d20d90]
 - Updated dependencies [5622bf1]
-  - @ai-sdk/harness-acp@1.0.111
-  - @ai-sdk/harness@1.0.171
+  - @alran/harness-acp@1.0.111
+  - @alran/harness@1.0.171
 
 ## 1.0.85
 
@@ -263,14 +263,14 @@
 
 - 03dac28: feat(harness-acp): require new `resolveHostToolCall()` callback and `isMcpToolCall()` callback for harness-owned control of these non-ACP details
 - Updated dependencies [03dac28]
-  - @ai-sdk/harness-acp@1.0.110
+  - @alran/harness-acp@1.0.110
 
 ## 1.0.84
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.170
-- @ai-sdk/harness-acp@1.0.109
+- @alran/harness@1.0.170
+- @alran/harness-acp@1.0.109
 
 ## 1.0.83
 
@@ -279,10 +279,10 @@
 - Updated dependencies [7716e18]
 - Updated dependencies [5c247e9]
 - Updated dependencies [dcd2f8d]
-  - @ai-sdk/provider-utils@5.0.72
-  - @ai-sdk/provider@4.0.35
-  - @ai-sdk/harness@1.0.169
-  - @ai-sdk/harness-acp@1.0.108
+  - @alran/provider-utils@5.0.72
+  - @alran/provider@4.0.35
+  - @alran/harness@1.0.169
+  - @alran/harness-acp@1.0.108
 
 ## 1.0.82
 
@@ -293,17 +293,17 @@
 - Updated dependencies [2c12e25]
 - Updated dependencies [61a315e]
 - Updated dependencies [6eab0f7]
-  - @ai-sdk/harness@1.0.168
-  - @ai-sdk/provider-utils@5.0.71
-  - @ai-sdk/harness-acp@1.0.107
+  - @alran/harness@1.0.168
+  - @alran/provider-utils@5.0.71
+  - @alran/harness-acp@1.0.107
 
 ## 1.0.81
 
 ### Patch Changes
 
 - Updated dependencies [726a1cc]
-  - @ai-sdk/harness-acp@1.0.106
-  - @ai-sdk/harness@1.0.167
+  - @alran/harness-acp@1.0.106
+  - @alran/harness@1.0.167
 
 ## 1.0.80
 
@@ -311,9 +311,9 @@
 
 - Updated dependencies [57086ff]
 - Updated dependencies [95348b3]
-  - @ai-sdk/provider-utils@5.0.70
-  - @ai-sdk/harness@1.0.166
-  - @ai-sdk/harness-acp@1.0.105
+  - @alran/provider-utils@5.0.70
+  - @alran/harness@1.0.166
+  - @alran/harness-acp@1.0.105
 
 ## 1.0.79
 
@@ -321,9 +321,9 @@
 
 - Updated dependencies [39aae54]
 - Updated dependencies [e64ed82]
-  - @ai-sdk/harness-acp@1.0.104
-  - @ai-sdk/provider-utils@5.0.69
-  - @ai-sdk/harness@1.0.165
+  - @alran/harness-acp@1.0.104
+  - @alran/provider-utils@5.0.69
+  - @alran/harness@1.0.165
 
 ## 1.0.78
 
@@ -333,24 +333,24 @@
 - Updated dependencies [5475347]
 - Updated dependencies [a9837eb]
 - Updated dependencies [e729d58]
-  - @ai-sdk/provider@4.0.34
-  - @ai-sdk/harness-acp@1.0.103
-  - @ai-sdk/harness@1.0.164
-  - @ai-sdk/provider-utils@5.0.68
+  - @alran/provider@4.0.34
+  - @alran/harness-acp@1.0.103
+  - @alran/harness@1.0.164
+  - @alran/provider-utils@5.0.68
 
 ## 1.0.77
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.163
-- @ai-sdk/harness-acp@1.0.102
+- @alran/harness@1.0.163
+- @alran/harness-acp@1.0.102
 
 ## 1.0.76
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.162
-- @ai-sdk/harness-acp@1.0.101
+- @alran/harness@1.0.162
+- @alran/harness-acp@1.0.101
 
 ## 1.0.75
 
@@ -358,20 +358,20 @@
 
 - Updated dependencies [8202f5b]
 - Updated dependencies [85d84a1]
-  - @ai-sdk/provider-utils@5.0.67
-  - @ai-sdk/provider@4.0.33
-  - @ai-sdk/harness@1.0.161
-  - @ai-sdk/harness-acp@1.0.100
+  - @alran/provider-utils@5.0.67
+  - @alran/provider@4.0.33
+  - @alran/harness@1.0.161
+  - @alran/harness-acp@1.0.100
 
 ## 1.0.74
 
 ### Patch Changes
 
 - Updated dependencies [10026d1]
-  - @ai-sdk/provider@4.0.32
-  - @ai-sdk/harness@1.0.160
-  - @ai-sdk/provider-utils@5.0.66
-  - @ai-sdk/harness-acp@1.0.99
+  - @alran/provider@4.0.32
+  - @alran/harness@1.0.160
+  - @alran/provider-utils@5.0.66
+  - @alran/harness-acp@1.0.99
 
 ## 1.0.73
 
@@ -381,17 +381,17 @@
 - Updated dependencies [b089ce8]
 - Updated dependencies [1f68635]
 - Updated dependencies [39a776b]
-  - @ai-sdk/provider-utils@5.0.65
-  - @ai-sdk/harness-acp@1.0.98
-  - @ai-sdk/harness@1.0.159
+  - @alran/provider-utils@5.0.65
+  - @alran/harness-acp@1.0.98
+  - @alran/harness@1.0.159
 
 ## 1.0.72
 
 ### Patch Changes
 
 - Updated dependencies [6993e42]
-  - @ai-sdk/harness-acp@1.0.97
-  - @ai-sdk/harness@1.0.158
+  - @alran/harness-acp@1.0.97
+  - @alran/harness@1.0.158
 
 ## 1.0.71
 
@@ -400,56 +400,56 @@
 - Updated dependencies [0c2a9de]
 - Updated dependencies [200c47f]
 - Updated dependencies [ca2a9f7]
-  - @ai-sdk/provider@4.0.31
-  - @ai-sdk/provider-utils@5.0.64
-  - @ai-sdk/harness@1.0.157
-  - @ai-sdk/harness-acp@1.0.96
+  - @alran/provider@4.0.31
+  - @alran/provider-utils@5.0.64
+  - @alran/harness@1.0.157
+  - @alran/harness-acp@1.0.96
 
 ## 1.0.70
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.156
-- @ai-sdk/harness-acp@1.0.95
+- @alran/harness@1.0.156
+- @alran/harness-acp@1.0.95
 
 ## 1.0.69
 
 ### Patch Changes
 
 - Updated dependencies [60cc252]
-  - @ai-sdk/provider@4.0.30
-  - @ai-sdk/harness@1.0.155
-  - @ai-sdk/provider-utils@5.0.63
-  - @ai-sdk/harness-acp@1.0.94
+  - @alran/provider@4.0.30
+  - @alran/harness@1.0.155
+  - @alran/provider-utils@5.0.63
+  - @alran/harness-acp@1.0.94
 
 ## 1.0.68
 
 ### Patch Changes
 
 - Updated dependencies [0957554]
-  - @ai-sdk/provider@4.0.29
-  - @ai-sdk/provider-utils@5.0.62
-  - @ai-sdk/harness@1.0.154
-  - @ai-sdk/harness-acp@1.0.93
+  - @alran/provider@4.0.29
+  - @alran/provider-utils@5.0.62
+  - @alran/harness@1.0.154
+  - @alran/harness-acp@1.0.93
 
 ## 1.0.67
 
 ### Patch Changes
 
 - Updated dependencies [130e871]
-  - @ai-sdk/provider@4.0.28
-  - @ai-sdk/harness@1.0.153
-  - @ai-sdk/provider-utils@5.0.61
-  - @ai-sdk/harness-acp@1.0.92
+  - @alran/provider@4.0.28
+  - @alran/harness@1.0.153
+  - @alran/provider-utils@5.0.61
+  - @alran/harness-acp@1.0.92
 
 ## 1.0.66
 
 ### Patch Changes
 
 - Updated dependencies [2e89fa4]
-  - @ai-sdk/provider-utils@5.0.60
-  - @ai-sdk/harness@1.0.152
-  - @ai-sdk/harness-acp@1.0.91
+  - @alran/provider-utils@5.0.60
+  - @alran/harness@1.0.152
+  - @alran/harness-acp@1.0.91
 
 ## 1.0.65
 
@@ -458,8 +458,8 @@
 - 1bebfcf: feat(harness): add support for tools with `toModelOutput()` transformation
 - Updated dependencies [6c65131]
 - Updated dependencies [1bebfcf]
-  - @ai-sdk/harness-acp@1.0.90
-  - @ai-sdk/harness@1.0.151
+  - @alran/harness-acp@1.0.90
+  - @alran/harness@1.0.151
 
 ## 1.0.64
 
@@ -470,8 +470,8 @@
 - Updated dependencies [a7a66f5]
 - Updated dependencies [52e3f53]
 - Updated dependencies [6c0295c]
-  - @ai-sdk/harness@1.0.150
-  - @ai-sdk/harness-acp@1.0.89
+  - @alran/harness@1.0.150
+  - @alran/harness-acp@1.0.89
 
 ## 1.0.63
 
@@ -480,25 +480,25 @@
 - Updated dependencies [9667bf2]
 - Updated dependencies [e57803c]
 - Updated dependencies [81663cc]
-  - @ai-sdk/provider-utils@5.0.59
-  - @ai-sdk/provider@4.0.27
-  - @ai-sdk/harness@1.0.149
-  - @ai-sdk/harness-acp@1.0.88
+  - @alran/provider-utils@5.0.59
+  - @alran/provider@4.0.27
+  - @alran/harness@1.0.149
+  - @alran/harness-acp@1.0.88
 
 ## 1.0.62
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.148
-- @ai-sdk/harness-acp@1.0.87
+- @alran/harness@1.0.148
+- @alran/harness-acp@1.0.87
 
 ## 1.0.61
 
 ### Patch Changes
 
 - Updated dependencies [c357e52]
-  - @ai-sdk/harness-acp@1.0.86
-  - @ai-sdk/harness@1.0.147
+  - @alran/harness-acp@1.0.86
+  - @alran/harness@1.0.147
 
 ## 1.0.60
 
@@ -506,27 +506,27 @@
 
 - Updated dependencies [0637573]
 - Updated dependencies [4dbc902]
-  - @ai-sdk/harness-acp@1.0.85
-  - @ai-sdk/provider@4.0.26
-  - @ai-sdk/harness@1.0.146
-  - @ai-sdk/provider-utils@5.0.58
+  - @alran/harness-acp@1.0.85
+  - @alran/provider@4.0.26
+  - @alran/harness@1.0.146
+  - @alran/provider-utils@5.0.58
 
 ## 1.0.59
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.145
-- @ai-sdk/harness-acp@1.0.84
+- @alran/harness@1.0.145
+- @alran/harness-acp@1.0.84
 
 ## 1.0.58
 
 ### Patch Changes
 
 - Updated dependencies [9184a35]
-  - @ai-sdk/provider@4.0.25
-  - @ai-sdk/provider-utils@5.0.57
-  - @ai-sdk/harness@1.0.144
-  - @ai-sdk/harness-acp@1.0.83
+  - @alran/provider@4.0.25
+  - @alran/provider-utils@5.0.57
+  - @alran/harness@1.0.144
+  - @alran/harness-acp@1.0.83
 
 ## 1.0.57
 
@@ -536,25 +536,25 @@
 - Updated dependencies [50ac48b]
 - Updated dependencies [e8af189]
 - Updated dependencies [9d84fad]
-  - @ai-sdk/harness@1.0.143
-  - @ai-sdk/harness-acp@1.0.82
+  - @alran/harness@1.0.143
+  - @alran/harness-acp@1.0.82
 
 ## 1.0.56
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.142
-- @ai-sdk/harness-acp@1.0.81
+- @alran/harness@1.0.142
+- @alran/harness-acp@1.0.81
 
 ## 1.0.55
 
 ### Patch Changes
 
 - Updated dependencies [d3bcad9]
-  - @ai-sdk/provider@4.0.24
-  - @ai-sdk/harness@1.0.141
-  - @ai-sdk/provider-utils@5.0.56
-  - @ai-sdk/harness-acp@1.0.80
+  - @alran/provider@4.0.24
+  - @alran/harness@1.0.141
+  - @alran/provider-utils@5.0.56
+  - @alran/harness-acp@1.0.80
 
 ## 1.0.54
 
@@ -565,10 +565,10 @@
 - Updated dependencies [268225c]
 - Updated dependencies [0af2f7c]
 - Updated dependencies [4c6979c]
-  - @ai-sdk/provider-utils@5.0.55
-  - @ai-sdk/provider@4.0.23
-  - @ai-sdk/harness@1.0.140
-  - @ai-sdk/harness-acp@1.0.79
+  - @alran/provider-utils@5.0.55
+  - @alran/provider@4.0.23
+  - @alran/harness@1.0.140
+  - @alran/harness-acp@1.0.79
 
 ## 1.0.53
 
@@ -577,38 +577,38 @@
 - Updated dependencies [2959d35]
 - Updated dependencies [e7da240]
 - Updated dependencies [59116e6]
-  - @ai-sdk/provider@4.0.22
-  - @ai-sdk/provider-utils@5.0.54
-  - @ai-sdk/harness@1.0.139
-  - @ai-sdk/harness-acp@1.0.78
+  - @alran/provider@4.0.22
+  - @alran/provider-utils@5.0.54
+  - @alran/harness@1.0.139
+  - @alran/harness-acp@1.0.78
 
 ## 1.0.52
 
 ### Patch Changes
 
 - Updated dependencies [58030b5]
-  - @ai-sdk/harness-acp@1.0.77
+  - @alran/harness-acp@1.0.77
 
 ## 1.0.51
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.138
-- @ai-sdk/harness-acp@1.0.76
+- @alran/harness@1.0.138
+- @alran/harness-acp@1.0.76
 
 ## 1.0.50
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.137
-- @ai-sdk/harness-acp@1.0.75
+- @alran/harness@1.0.137
+- @alran/harness-acp@1.0.75
 
 ## 1.0.49
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.136
-- @ai-sdk/harness-acp@1.0.74
+- @alran/harness@1.0.136
+- @alran/harness-acp@1.0.74
 
 ## 1.0.48
 
@@ -617,10 +617,10 @@
 - Updated dependencies [8c65988]
 - Updated dependencies [8182916]
 - Updated dependencies [527a163]
-  - @ai-sdk/provider@4.0.21
-  - @ai-sdk/provider-utils@5.0.53
-  - @ai-sdk/harness@1.0.135
-  - @ai-sdk/harness-acp@1.0.73
+  - @alran/provider@4.0.21
+  - @alran/provider-utils@5.0.53
+  - @alran/harness@1.0.135
+  - @alran/harness-acp@1.0.73
 
 ## 1.0.47
 
@@ -628,10 +628,10 @@
 
 - ede5b89: chore: migrate package builds from tsup to tsdown
 - Updated dependencies [ede5b89]
-  - @ai-sdk/harness@1.0.134
-  - @ai-sdk/harness-acp@1.0.72
-  - @ai-sdk/provider@4.0.20
-  - @ai-sdk/provider-utils@5.0.52
+  - @alran/harness@1.0.134
+  - @alran/harness-acp@1.0.72
+  - @alran/provider@4.0.20
+  - @alran/provider-utils@5.0.52
 
 ## 1.0.46
 
@@ -641,15 +641,15 @@
 - Updated dependencies [11f0e71]
 - Updated dependencies [2b9195b]
 - Updated dependencies [446725d]
-  - @ai-sdk/harness-acp@1.0.71
-  - @ai-sdk/harness@1.0.133
+  - @alran/harness-acp@1.0.71
+  - @alran/harness@1.0.133
 
 ## 1.0.45
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.132
-- @ai-sdk/harness-acp@1.0.70
+- @alran/harness@1.0.132
+- @alran/harness-acp@1.0.70
 
 ## 1.0.44
 
@@ -657,16 +657,16 @@
 
 - c2511c1: fix: use standards-compliant User-Agent header
 - Updated dependencies [c2511c1]
-  - @ai-sdk/harness-acp@1.0.69
-  - @ai-sdk/provider-utils@5.0.51
-  - @ai-sdk/harness@1.0.131
+  - @alran/harness-acp@1.0.69
+  - @alran/provider-utils@5.0.51
+  - @alran/harness@1.0.131
 
 ## 1.0.43
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.130
-- @ai-sdk/harness-acp@1.0.68
+- @alran/harness@1.0.130
+- @alran/harness-acp@1.0.68
 
 ## 1.0.42
 
@@ -675,23 +675,23 @@
 - Updated dependencies [e3605f6]
 - Updated dependencies [e5aeb11]
 - Updated dependencies [d99d6dc]
-  - @ai-sdk/provider-utils@5.0.50
-  - @ai-sdk/harness@1.0.129
-  - @ai-sdk/harness-acp@1.0.67
+  - @alran/provider-utils@5.0.50
+  - @alran/harness@1.0.129
+  - @alran/harness-acp@1.0.67
 
 ## 1.0.41
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.128
-- @ai-sdk/harness-acp@1.0.66
+- @alran/harness@1.0.128
+- @alran/harness-acp@1.0.66
 
 ## 1.0.40
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.127
-- @ai-sdk/harness-acp@1.0.65
+- @alran/harness@1.0.127
+- @alran/harness-acp@1.0.65
 
 ## 1.0.39
 
@@ -702,26 +702,26 @@
 - Updated dependencies [31742b9]
 - Updated dependencies [be13602]
 - Updated dependencies [bc49f78]
-  - @ai-sdk/harness@1.0.126
-  - @ai-sdk/harness-acp@1.0.64
-  - @ai-sdk/provider-utils@5.0.49
+  - @alran/harness@1.0.126
+  - @alran/harness-acp@1.0.64
+  - @alran/provider-utils@5.0.49
 
 ## 1.0.38
 
 ### Patch Changes
 
 - Updated dependencies [be877ff]
-  - @ai-sdk/provider-utils@5.0.48
-  - @ai-sdk/harness@1.0.125
-  - @ai-sdk/harness-acp@1.0.63
+  - @alran/provider-utils@5.0.48
+  - @alran/harness@1.0.125
+  - @alran/harness-acp@1.0.63
 
 ## 1.0.37
 
 ### Patch Changes
 
 - Updated dependencies [40231b6]
-  - @ai-sdk/harness@1.0.124
-  - @ai-sdk/harness-acp@1.0.62
+  - @alran/harness@1.0.124
+  - @alran/harness-acp@1.0.62
 
 ## 1.0.36
 
@@ -732,32 +732,32 @@
 - Updated dependencies [9c8c0c1]
 - Updated dependencies [771e74b]
 - Updated dependencies [7115a3f]
-  - @ai-sdk/provider-utils@5.0.47
-  - @ai-sdk/harness@1.0.123
-  - @ai-sdk/harness-acp@1.0.61
+  - @alran/provider-utils@5.0.47
+  - @alran/harness@1.0.123
+  - @alran/harness-acp@1.0.61
 
 ## 1.0.35
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.122
-- @ai-sdk/provider-utils@5.0.46
-- @ai-sdk/harness-acp@1.0.60
+- @alran/harness@1.0.122
+- @alran/provider-utils@5.0.46
+- @alran/harness-acp@1.0.60
 
 ## 1.0.34
 
 ### Patch Changes
 
 - Updated dependencies [3ea56bc]
-  - @ai-sdk/harness-acp@1.0.59
-  - @ai-sdk/harness@1.0.121
+  - @alran/harness-acp@1.0.59
+  - @alran/harness@1.0.121
 
 ## 1.0.33
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.120
-- @ai-sdk/harness-acp@1.0.58
+- @alran/harness@1.0.120
+- @alran/harness-acp@1.0.58
 
 ## 1.0.32
 
@@ -765,8 +765,8 @@
 
 - Updated dependencies [2adbb77]
 - Updated dependencies [125f493]
-  - @ai-sdk/harness-acp@1.0.57
-  - @ai-sdk/harness@1.0.119
+  - @alran/harness-acp@1.0.57
+  - @alran/harness@1.0.119
 
 ## 1.0.31
 
@@ -777,8 +777,8 @@
 - Updated dependencies [d975097]
 - Updated dependencies [b2baeba]
 - Updated dependencies [c0e5d1d]
-  - @ai-sdk/harness-acp@1.0.56
-  - @ai-sdk/harness@1.0.118
+  - @alran/harness-acp@1.0.56
+  - @alran/harness@1.0.118
 
 ## 1.0.30
 
@@ -787,25 +787,25 @@
 - Updated dependencies [2973485]
 - Updated dependencies [a4db5ea]
 - Updated dependencies [2937ea2]
-  - @ai-sdk/provider-utils@5.0.45
-  - @ai-sdk/harness@1.0.117
-  - @ai-sdk/harness-acp@1.0.55
+  - @alran/provider-utils@5.0.45
+  - @alran/harness@1.0.117
+  - @alran/harness-acp@1.0.55
 
 ## 1.0.29
 
 ### Patch Changes
 
 - Updated dependencies [0455398]
-  - @ai-sdk/provider-utils@5.0.44
-  - @ai-sdk/harness@1.0.116
-  - @ai-sdk/harness-acp@1.0.54
+  - @alran/provider-utils@5.0.44
+  - @alran/harness@1.0.116
+  - @alran/harness-acp@1.0.54
 
 ## 1.0.28
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.115
-- @ai-sdk/harness-acp@1.0.53
+- @alran/harness@1.0.115
+- @alran/harness-acp@1.0.53
 
 ## 1.0.27
 
@@ -815,9 +815,9 @@
 - Updated dependencies [d4d96bf]
 - Updated dependencies [3456e2c]
 - Updated dependencies [c4e76de]
-  - @ai-sdk/provider-utils@5.0.43
-  - @ai-sdk/harness@1.0.114
-  - @ai-sdk/harness-acp@1.0.52
+  - @alran/provider-utils@5.0.43
+  - @alran/harness@1.0.114
+  - @alran/harness-acp@1.0.52
 
 ## 1.0.26
 
@@ -826,38 +826,38 @@
 - Updated dependencies [91c2128]
 - Updated dependencies [2cd80b3]
 - Updated dependencies [2fa5e0e]
-  - @ai-sdk/provider-utils@5.0.42
-  - @ai-sdk/harness@1.0.113
-  - @ai-sdk/harness-acp@1.0.51
+  - @alran/provider-utils@5.0.42
+  - @alran/harness@1.0.113
+  - @alran/harness-acp@1.0.51
 
 ## 1.0.25
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.112
-- @ai-sdk/provider-utils@5.0.41
-- @ai-sdk/harness-acp@1.0.50
+- @alran/harness@1.0.112
+- @alran/provider-utils@5.0.41
+- @alran/harness-acp@1.0.50
 
 ## 1.0.24
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.111
-- @ai-sdk/harness-acp@1.0.49
+- @alran/harness@1.0.111
+- @alran/harness-acp@1.0.49
 
 ## 1.0.23
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.110
-- @ai-sdk/harness-acp@1.0.48
+- @alran/harness@1.0.110
+- @alran/harness-acp@1.0.48
 
 ## 1.0.22
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.109
-- @ai-sdk/harness-acp@1.0.47
+- @alran/harness@1.0.109
+- @alran/harness-acp@1.0.47
 
 ## 1.0.21
 
@@ -870,32 +870,32 @@
 - Updated dependencies [81ba84c]
 - Updated dependencies [813bb36]
 - Updated dependencies [c43e4b7]
-  - @ai-sdk/harness@1.0.108
-  - @ai-sdk/harness-acp@1.0.46
-  - @ai-sdk/provider-utils@5.0.40
+  - @alran/harness@1.0.108
+  - @alran/harness-acp@1.0.46
+  - @alran/provider-utils@5.0.40
 
 ## 1.0.20
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.107
-- @ai-sdk/provider-utils@5.0.39
-- @ai-sdk/harness-acp@1.0.45
+- @alran/harness@1.0.107
+- @alran/provider-utils@5.0.39
+- @alran/harness-acp@1.0.45
 
 ## 1.0.19
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.106
-- @ai-sdk/provider-utils@5.0.38
-- @ai-sdk/harness-acp@1.0.44
+- @alran/harness@1.0.106
+- @alran/provider-utils@5.0.38
+- @alran/harness-acp@1.0.44
 
 ## 1.0.18
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.105
-- @ai-sdk/harness-acp@1.0.43
+- @alran/harness@1.0.105
+- @alran/harness-acp@1.0.43
 
 ## 1.0.17
 
@@ -903,8 +903,8 @@
 
 - c04ded8: chore(harness): remove formerly deprecated `model` and `modelId` config on harness adapter settings
 - Updated dependencies [c04ded8]
-  - @ai-sdk/harness-acp@1.0.42
-  - @ai-sdk/harness@1.0.104
+  - @alran/harness-acp@1.0.42
+  - @alran/harness@1.0.104
 
 ## 1.0.16
 
@@ -912,9 +912,9 @@
 
 - Updated dependencies [9e1d1b2]
 - Updated dependencies [a495511]
-  - @ai-sdk/provider-utils@5.0.37
-  - @ai-sdk/harness@1.0.103
-  - @ai-sdk/harness-acp@1.0.41
+  - @alran/provider-utils@5.0.37
+  - @alran/harness@1.0.103
+  - @alran/harness-acp@1.0.41
 
 ## 1.0.15
 
@@ -928,8 +928,8 @@
 - Updated dependencies [eeed977]
 - Updated dependencies [1291df7]
 - Updated dependencies [a39c8bf]
-  - @ai-sdk/harness@1.0.102
-  - @ai-sdk/harness-acp@1.0.40
+  - @alran/harness@1.0.102
+  - @alran/harness-acp@1.0.40
 
 ## 1.0.14
 
@@ -937,8 +937,8 @@
 
 - 951c54d: feat(harness): support `askUserQuestions` tool including support for normalization across harness adapters
 - Updated dependencies [951c54d]
-  - @ai-sdk/harness-acp@1.0.39
-  - @ai-sdk/harness@1.0.101
+  - @alran/harness-acp@1.0.39
+  - @alran/harness@1.0.101
 
 ## 1.0.13
 
@@ -947,41 +947,41 @@
 - 74d252a: fix(harness-acp): preserve terminal events replayed during ACP continuation startup
 - Updated dependencies [74d252a]
 - Updated dependencies [0c37bf0]
-  - @ai-sdk/harness-acp@1.0.38
-  - @ai-sdk/harness@1.0.100
+  - @alran/harness-acp@1.0.38
+  - @alran/harness@1.0.100
 
 ## 1.0.12
 
 ### Patch Changes
 
 - Updated dependencies [6bcc0f8]
-  - @ai-sdk/provider-utils@5.0.36
-  - @ai-sdk/harness@1.0.99
-  - @ai-sdk/harness-acp@1.0.37
+  - @alran/provider-utils@5.0.36
+  - @alran/harness@1.0.99
+  - @alran/harness-acp@1.0.37
 
 ## 1.0.11
 
 ### Patch Changes
 
 - Updated dependencies [5190b67]
-  - @ai-sdk/provider-utils@5.0.35
-  - @ai-sdk/harness@1.0.98
-  - @ai-sdk/harness-acp@1.0.36
+  - @alran/provider-utils@5.0.35
+  - @alran/harness@1.0.98
+  - @alran/harness-acp@1.0.36
 
 ## 1.0.10
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.97
-- @ai-sdk/harness-acp@1.0.35
+- @alran/harness@1.0.97
+- @alran/harness-acp@1.0.35
 
 ## 1.0.9
 
 ### Patch Changes
 
 - Updated dependencies [c0c7fac]
-  - @ai-sdk/harness-acp@1.0.34
-  - @ai-sdk/harness@1.0.96
+  - @alran/harness-acp@1.0.34
+  - @alran/harness@1.0.96
 
 ## 1.0.8
 
@@ -990,8 +990,8 @@
 - Updated dependencies [371e954]
 - Updated dependencies [87b4858]
 - Updated dependencies [62f481f]
-  - @ai-sdk/harness-acp@1.0.33
-  - @ai-sdk/harness@1.0.95
+  - @alran/harness-acp@1.0.33
+  - @alran/harness@1.0.95
 
 ## 1.0.7
 
@@ -1000,9 +1000,9 @@
 - 8961fde: feat(harness): allow changing `model` between turns via call options
 - Updated dependencies [8961fde]
 - Updated dependencies [eb59f2a]
-  - @ai-sdk/harness-acp@1.0.32
-  - @ai-sdk/harness@1.0.94
-  - @ai-sdk/provider-utils@5.0.34
+  - @alran/harness-acp@1.0.32
+  - @alran/harness@1.0.94
+  - @alran/provider-utils@5.0.34
 
 ## 1.0.6
 
@@ -1015,9 +1015,9 @@
 - Updated dependencies [f7bd978]
 - Updated dependencies [14d4fc0]
 - Updated dependencies [90192f1]
-  - @ai-sdk/harness@1.0.93
-  - @ai-sdk/harness-acp@1.0.31
-  - @ai-sdk/provider-utils@5.0.33
+  - @alran/harness@1.0.93
+  - @alran/harness-acp@1.0.31
+  - @alran/provider-utils@5.0.33
 
 ## 1.0.5
 
@@ -1025,16 +1025,16 @@
 
 - e0d7cfb: feat(harness): allow harness sessions to optionally authenticate from an isolated environment supplied through the `auth` option, and remove support for the formerly deprecated legacy auth options types
 - Updated dependencies [e0d7cfb]
-  - @ai-sdk/harness@1.0.92
-  - @ai-sdk/harness-acp@1.0.30
+  - @alran/harness@1.0.92
+  - @alran/harness-acp@1.0.30
 
 ## 1.0.4
 
 ### Patch Changes
 
 - Updated dependencies [20312d6]
-  - @ai-sdk/harness-acp@1.0.29
-  - @ai-sdk/harness@1.0.91
+  - @alran/harness-acp@1.0.29
+  - @alran/harness@1.0.91
 
 ## 1.0.3
 
@@ -1043,16 +1043,16 @@
 - 0e590d2: feat(harness): harden credential brokering to only apply with correct ephemeral secret
 - Updated dependencies [3e125ba]
 - Updated dependencies [0e590d2]
-  - @ai-sdk/provider-utils@5.0.32
-  - @ai-sdk/harness-acp@1.0.28
-  - @ai-sdk/harness@1.0.90
+  - @alran/provider-utils@5.0.32
+  - @alran/harness-acp@1.0.28
+  - @alran/harness@1.0.90
 
 ## 1.0.2
 
 ### Patch Changes
 
-- @ai-sdk/harness@1.0.89
-- @ai-sdk/harness-acp@1.0.27
+- @alran/harness@1.0.89
+- @alran/harness-acp@1.0.27
 
 ## 1.0.1
 
@@ -1062,9 +1062,9 @@
 - Updated dependencies [a9782e1]
 - Updated dependencies [35841f5]
 - Updated dependencies [d2f3353]
-  - @ai-sdk/harness@1.0.88
-  - @ai-sdk/provider-utils@5.0.31
-  - @ai-sdk/harness-acp@1.0.26
+  - @alran/harness@1.0.88
+  - @alran/provider-utils@5.0.31
+  - @alran/harness-acp@1.0.26
 
 ## 1.0.0
 
@@ -1077,6 +1077,6 @@
 - Updated dependencies [79186d1]
 - Updated dependencies [b6396ff]
 - Updated dependencies [8a15038]
-  - @ai-sdk/harness-acp@1.0.25
-  - @ai-sdk/harness@1.0.87
-  - @ai-sdk/provider-utils@5.0.30
+  - @alran/harness-acp@1.0.25
+  - @alran/harness@1.0.87
+  - @alran/provider-utils@5.0.30

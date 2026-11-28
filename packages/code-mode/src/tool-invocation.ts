@@ -1,4 +1,4 @@
-import { asSchema } from 'ai';
+import { asSchema } from '@alran/sdk';
 import { CODE_MODE_TOOL_APPROVAL_KIND } from './approval.js';
 import {
   CodeModeProtocolError,

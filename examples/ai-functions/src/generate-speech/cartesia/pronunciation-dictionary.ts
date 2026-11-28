@@ -1,5 +1,5 @@
-import { cartesia, type CartesiaSpeechModelOptions } from '@ai-sdk/cartesia';
-import { generateSpeech } from 'ai';
+import { cartesia, type CartesiaSpeechModelOptions } from '@alran/cartesia';
+import { generateSpeech } from '@alran/sdk';
 import { saveAudioFile } from '../../lib/save-audio';
 import { run } from '../../lib/run';
 

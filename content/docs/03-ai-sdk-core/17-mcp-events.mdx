@@ -83,7 +83,7 @@ durable storage scoped to one MCP server and authenticated principal;
 **First, expose the webhook route.** It must be reachable before subscribing.
 
 ```ts filename="app/api/mcp-events/route.ts"
-import { experimental_createMCPEventWebhook } from '@ai-sdk/mcp';
+import { experimental_createMCPEventWebhook } from '@alran/mcp';
 import { eventStore } from '@/lib/event-store';
 
 export const POST = experimental_createMCPEventWebhook({
@@ -119,8 +119,8 @@ use this pattern inside `onEvent` to attach that identity to agent spans. Here,
 callback arguments:
 
 ```ts
-import { OpenTelemetry } from '@ai-sdk/otel';
-import { ToolLoopAgent } from 'ai';
+import { OpenTelemetry } from '@alran/otel';
+import { ToolLoopAgent } from '@alran/sdk';
 
 const agent = new ToolLoopAgent({
   model,
@@ -175,7 +175,7 @@ signed `webhook-id`). The helper does not run or notify an agent automatically.
 **Then subscribe using the same store.**
 
 ```ts
-import { createMCPClient } from '@ai-sdk/mcp';
+import { createMCPClient } from '@alran/mcp';
 import { eventStore } from '@/lib/event-store';
 
 const client = await createMCPClient({

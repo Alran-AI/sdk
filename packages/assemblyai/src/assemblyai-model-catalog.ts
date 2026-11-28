@@ -2,7 +2,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { AssemblyAISpeechModelOptions } from './assemblyai-speech-model-options';
 import type { AssemblyAITranscriptionModelOptions } from './assemblyai-transcription-model-options';
 

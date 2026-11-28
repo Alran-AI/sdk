@@ -5,7 +5,7 @@ import {
   type Tool,
   type ToolSet,
   type UserModelMessage,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { InvalidArgumentError } from '../error/invalid-argument-error';
 
 export const DIRECT_TOOL_CALL = 'AI_SDK_DIRECT_TOOL_CALL';

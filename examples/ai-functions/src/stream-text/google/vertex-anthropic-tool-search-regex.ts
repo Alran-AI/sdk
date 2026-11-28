@@ -1,5 +1,5 @@
-import { vertexAnthropic } from '@ai-sdk/google-vertex/anthropic';
-import { streamText, tool, isStepCount } from 'ai';
+import { vertexAnthropic } from '@alran/google-vertex/anthropic';
+import { streamText, tool, isStepCount } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

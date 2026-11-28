@@ -9,9 +9,9 @@ import {
   HarnessAgent,
   createFileReporter,
   createTraceTreeReporter,
-} from '@ai-sdk/harness/agent';
+} from '@alran/harness/agent';
 import { codexACPHarness } from './harness';
-import type { InferUITools, UIMessage } from 'ai';
+import type { InferUITools, UIMessage } from '@alran/sdk';
 
 export const weatherCodexACPHarnessAgent = new HarnessAgent({
   harness: codexACPHarness,

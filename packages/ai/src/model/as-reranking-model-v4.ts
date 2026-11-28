@@ -1,4 +1,4 @@
-import type { RerankingModelV3, RerankingModelV4 } from '@ai-sdk/provider';
+import type { RerankingModelV3, RerankingModelV4 } from '@alran/provider';
 
 export function asRerankingModelV4(
   model: RerankingModelV3 | RerankingModelV4,

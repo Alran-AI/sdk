@@ -2,7 +2,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { AlibabaLanguageModelChatOptions } from './alibaba-chat-language-model-options';
 import type { AlibabaEmbeddingModelOptions } from './alibaba-embedding-model-options';
 import type { AlibabaVideoModelOptions } from './alibaba-video-model-options';

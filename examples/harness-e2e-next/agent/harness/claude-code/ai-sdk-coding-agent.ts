@@ -1,6 +1,6 @@
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { claudeCode } from '@ai-sdk/harness-claude-code';
-import type { InferUITools, UIMessage } from 'ai';
+import { HarnessAgent } from '@alran/harness/agent';
+import { claudeCode } from '@alran/harness-claude-code';
+import type { InferUITools, UIMessage } from '@alran/sdk';
 import {
   aiSdkCodingSandboxBootstrapHash,
   aiSdkCodingSandboxWorkDir,

@@ -2,9 +2,13 @@ import { describe, expect, test, vi } from 'vitest';
 import type {
   HarnessV1ContinueTurnState,
   HarnessV1ResumeSessionState,
-} from '@ai-sdk/harness';
-import type { HarnessAgentSession } from '@ai-sdk/harness/agent';
-import { readUIMessageStream, type UIMessage, type UIMessageChunk } from 'ai';
+} from '@alran/harness';
+import type { HarnessAgentSession } from '@alran/harness/agent';
+import {
+  readUIMessageStream,
+  type UIMessage,
+  type UIMessageChunk,
+} from '@alran/sdk';
 import {
   createHarnessWorkflowState,
   type HarnessWorkflowModelMessage,

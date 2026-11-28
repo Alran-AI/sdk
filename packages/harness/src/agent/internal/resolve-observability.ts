@@ -1,5 +1,5 @@
-import { asArray } from '@ai-sdk/provider-utils';
-import type { Telemetry } from 'ai';
+import { asArray } from '@alran/provider-utils';
+import type { Telemetry } from '@alran/sdk';
 import type { HarnessV1Diagnostic, HarnessV1Observability } from '../../v1';
 import type {
   HarnessDebugConfig,

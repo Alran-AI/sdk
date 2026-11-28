@@ -1,5 +1,5 @@
-import { xai, type XaiVideoModelOptions } from '@ai-sdk/xai';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { xai, type XaiVideoModelOptions } from '@alran/xai';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 import fs from 'node:fs';
 import { presentVideos } from '../../lib/present-video';
 import { run } from '../../lib/run';

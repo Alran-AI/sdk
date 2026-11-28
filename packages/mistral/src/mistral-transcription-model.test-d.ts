@@ -1,4 +1,4 @@
-import type { TranscriptionModelV4 } from '@ai-sdk/provider';
+import type { TranscriptionModelV4 } from '@alran/provider';
 import { expectTypeOf } from 'vitest';
 import {
   mistral,

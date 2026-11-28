@@ -32,7 +32,7 @@ import {
   pipeUIMessageStreamToResponse,
   streamText,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 import express, { Request, Response } from 'express';
 
 const app = express();
@@ -64,7 +64,7 @@ import {
   pipeUIMessageStreamToResponse,
   streamText,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 import express, { Request, Response } from 'express';
 
 const app = express();
@@ -106,7 +106,7 @@ app.listen(8080, () => {
 You can send a text stream to the client using `pipeTextStreamToResponse`.
 
 ```ts filename='index.ts'
-import { pipeTextStreamToResponse, streamText, toTextStream } from 'ai';
+import { pipeTextStreamToResponse, streamText, toTextStream } from '@alran/sdk';
 import express, { Request, Response } from 'express';
 
 const app = express();

@@ -1,5 +1,5 @@
-import { experimental_codeModeTool as codeModeTool } from '@ai-sdk/code-mode';
-import { generateText, isStepCount, tool, toolSearch } from 'ai';
+import { experimental_codeModeTool as codeModeTool } from '@alran/code-mode';
+import { generateText, isStepCount, tool, toolSearch } from '@alran/sdk';
 import { z } from 'zod/v4';
 import { run } from '../../lib/run';
 

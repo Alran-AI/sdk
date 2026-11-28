@@ -10,7 +10,7 @@ import type { TerminalFrameBuffer } from './terminal-frame-buffer';
 import { stripAnsi } from './layout';
 import type { AgentTUIStreamResult } from '../agent-tui-runner';
 import { MockScreen, MockUserInput } from '../test/mock-terminal';
-import type { UIMessageChunk } from 'ai';
+import type { UIMessageChunk } from '@alran/sdk';
 
 type TestInput = TerminalInput &
   EventEmitter & {

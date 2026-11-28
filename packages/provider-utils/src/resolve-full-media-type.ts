@@ -1,7 +1,7 @@
 import {
   UnsupportedFunctionalityError,
   type LanguageModelV4FilePart,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   detectMediaType,
   getTopLevelMediaType,

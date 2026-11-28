@@ -1,4 +1,4 @@
-import { tool, type FlexibleSchema, type Tool } from '@ai-sdk/provider-utils';
+import { tool, type FlexibleSchema, type Tool } from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import { harnessV1QuestionsTool } from './harness-v1-questions-tool';
 

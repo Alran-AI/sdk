@@ -24,7 +24,7 @@ import {
   pipeUIMessageStreamToResponse,
   streamText,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 import { Response } from 'express';
 
 @Controller()
@@ -55,7 +55,7 @@ import {
   streamText,
   pipeUIMessageStreamToResponse,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 import { Response } from 'express';
 
 @Controller()
@@ -102,7 +102,7 @@ You can use the `pipeTextStreamToResponse` helper with `toTextStream` to pipe a 
 
 ```ts filename='app.controller.ts'
 import { Controller, Post, Res } from '@nestjs/common';
-import { pipeTextStreamToResponse, streamText, toTextStream } from 'ai';
+import { pipeTextStreamToResponse, streamText, toTextStream } from '@alran/sdk';
 import { Response } from 'express';
 
 @Controller()

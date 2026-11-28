@@ -5,7 +5,7 @@ import {
   getRuntimeEnvironmentUserAgent,
   withUserAgentSuffix,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 
 const getOriginalFetch = () => globalThis.fetch;
 

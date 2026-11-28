@@ -1,5 +1,5 @@
-import { openai, type OpenAIToolOptions } from '@ai-sdk/openai';
-import { isStepCount, streamText, tool } from 'ai';
+import { openai, type OpenAIToolOptions } from '@alran/openai';
+import { isStepCount, streamText, tool } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

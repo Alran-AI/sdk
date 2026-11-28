@@ -106,7 +106,7 @@ vi.mock('./repository-resources', () => ({
   },
 }));
 
-vi.mock('@ai-sdk/harness/bridge', async importOriginal => ({
+vi.mock('@alran/harness/bridge', async importOriginal => ({
   ...(await importOriginal<Record<string, unknown>>()),
   runBridge: async ({
     onStart,

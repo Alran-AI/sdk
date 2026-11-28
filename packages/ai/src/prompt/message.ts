@@ -4,7 +4,7 @@ import type {
   SystemModelMessage,
   ToolModelMessage,
   UserModelMessage,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { providerMetadataSchema } from '../types/provider-metadata';
 import { z, type ZodType } from '../util/classic-zod';
 import {

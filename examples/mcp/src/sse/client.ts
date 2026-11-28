@@ -1,6 +1,6 @@
-import { openai } from '@ai-sdk/openai';
-import { generateText, isStepCount } from 'ai';
-import { createMCPClient } from '@ai-sdk/mcp';
+import { openai } from '@alran/openai';
+import { generateText, isStepCount } from '@alran/sdk';
+import { createMCPClient } from '@alran/mcp';
 
 import 'dotenv/config';
 

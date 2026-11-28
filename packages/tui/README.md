@@ -1,21 +1,21 @@
 # AI SDK - TUI
 
-Run local or remote AI SDK agents in a terminal UI. `@ai-sdk/tui` provides a
+Run local or remote AI SDK agents in a terminal UI. `@alran/tui` provides a
 full-screen interface with streaming output, tool cards, approvals, markdown
 rendering, scrollback, and a pinned prompt.
 
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/tui @ai-sdk/openai zod
+npm i ai @alran/tui @alran/openai zod
 ```
 
 ## Usage
 
 ```ts
-import { openai } from '@ai-sdk/openai';
-import { runAgentTUI } from '@ai-sdk/tui';
-import { ToolLoopAgent, tool } from 'ai';
+import { openai } from '@alran/openai';
+import { runAgentTUI } from '@alran/tui';
+import { ToolLoopAgent, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 await runAgentTUI({

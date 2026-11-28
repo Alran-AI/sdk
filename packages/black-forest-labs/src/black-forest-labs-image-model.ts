@@ -4,7 +4,7 @@ import {
   UnsupportedFunctionalityError,
   type ImageModelV4,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   lazySchema,
   zodSchema,
@@ -23,7 +23,7 @@ import {
   WORKFLOW_DESERIALIZE,
   type Resolvable,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import {
   bflErrorSchema,

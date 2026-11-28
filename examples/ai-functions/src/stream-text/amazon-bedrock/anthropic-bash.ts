@@ -1,10 +1,10 @@
-import { bedrockAnthropic } from '@ai-sdk/amazon-bedrock/anthropic';
+import { bedrockAnthropic } from '@alran/amazon-bedrock/anthropic';
 import {
   isStepCount,
   streamText,
   type ToolCallPart,
   type ToolResultPart,
-} from 'ai';
+} from '@alran/sdk';
 import 'dotenv/config';
 import { run } from '../../lib/run';
 

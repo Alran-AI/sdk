@@ -1,5 +1,5 @@
-import { delay as originalDelay, type ToolSet } from '@ai-sdk/provider-utils';
-import type { SharedV4ProviderMetadata } from '@ai-sdk/provider';
+import { delay as originalDelay, type ToolSet } from '@alran/provider-utils';
+import type { SharedV4ProviderMetadata } from '@alran/provider';
 import type { TextStreamPart } from './stream-text-result';
 
 const CHUNKING_REGEXPS = {

@@ -1,4 +1,4 @@
-import type { ModelMessage, Tool } from 'ai';
+import type { ModelMessage, Tool } from '@alran/sdk';
 
 /**
  * Host tools made available to sandboxed code through the global `tools` object.

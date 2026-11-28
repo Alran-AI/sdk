@@ -1,8 +1,8 @@
 import {
   googleVertex,
   type GoogleVertexTranscriptionModelOptions,
-} from '@ai-sdk/google-vertex';
-import { transcribe } from 'ai';
+} from '@alran/google-vertex';
+import { transcribe } from '@alran/sdk';
 import { readFile } from 'fs/promises';
 import { run } from '../../lib/run';
 

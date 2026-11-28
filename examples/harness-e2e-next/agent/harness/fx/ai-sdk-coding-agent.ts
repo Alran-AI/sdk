@@ -1,6 +1,6 @@
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { fx } from '@ai-sdk/harness-fx';
-import type { InferUITools, UIMessage } from 'ai';
+import { HarnessAgent } from '@alran/harness/agent';
+import { fx } from '@alran/harness-fx';
+import type { InferUITools, UIMessage } from '@alran/sdk';
 import {
   aiSdkCodingSandboxBootstrapHash,
   aiSdkCodingSandboxWorkDir,

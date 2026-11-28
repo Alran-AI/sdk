@@ -1,9 +1,9 @@
-import { APICallError, type LanguageModelV4Prompt } from '@ai-sdk/provider';
-import { withTelemetryRedaction } from '@ai-sdk/provider-utils';
-import { tool } from 'ai';
-import { createTelemetryDispatcher } from 'ai/internal';
+import { APICallError, type LanguageModelV4Prompt } from '@alran/provider';
+import { withTelemetryRedaction } from '@alran/provider-utils';
+import { tool } from '@alran/sdk';
+import { createTelemetryDispatcher } from '@alran/sdk/internal';
 import { buildModelStepResult } from './build-model-step-result.js';
-import { MockLanguageModelV4 } from 'ai/test';
+import { MockLanguageModelV4 } from '@alran/sdk/test';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { z } from 'zod/v4';
 import { doGenerateStep } from './do-generate-step.js';

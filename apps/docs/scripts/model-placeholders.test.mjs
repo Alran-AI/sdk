@@ -23,7 +23,7 @@ const listMdx = dir =>
 
 test('resolveModelPlaceholders renders the default gateway sample', () => {
   const input = `\`\`\`ts filename="index.ts"
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { text } = await generateText({
@@ -37,7 +37,7 @@ const { video } = await generateVideo({ model: __VIDEO_MODEL__ });
   assert.equal(
     resolveModelPlaceholders(input),
     `\`\`\`ts filename="index.ts"
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: '${DEFAULT_MODEL_IDS.text}',

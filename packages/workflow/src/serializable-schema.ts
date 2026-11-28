@@ -5,7 +5,7 @@
  * serialized by the workflow runtime. These helpers extract JSON Schema from
  * schemas, then reconstruct tools with Ajv validation inside step functions.
  *
- * Uses `asSchema()` from `@ai-sdk/provider-utils` for JSON Schema extraction,
+ * Uses `asSchema()` from `@alran/provider-utils` for JSON Schema extraction,
  * which supports Standard Schema compatible libraries. When libraries adopt
  * `~standard.jsonSchema` (Standard Schema v2), extraction can be simplified
  * to use that interface directly.
@@ -15,7 +15,7 @@ import type {
   JSONSchema7,
   LanguageModelV4FunctionTool,
   LanguageModelV4ProviderTool,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   asSchema,
   type Experimental_SandboxSession as SandboxSession,
@@ -24,8 +24,8 @@ import {
   redactTelemetryValue,
   withTelemetryRedaction,
   type Tool,
-} from '@ai-sdk/provider-utils';
-import { dynamicTool, tool, type ToolSet } from 'ai';
+} from '@alran/provider-utils';
+import { dynamicTool, tool, type ToolSet } from '@alran/sdk';
 import Ajv, { type ErrorObject } from 'ajv';
 import Ajv2020 from 'ajv/dist/2020.js';
 

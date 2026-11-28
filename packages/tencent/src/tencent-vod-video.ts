@@ -4,12 +4,8 @@ import type {
   Experimental_VideoModelV4OperationStatusResult as VideoModelV4OperationStatusResult,
   JSONObject,
   SharedV4Warning,
-} from '@ai-sdk/provider';
-import {
-  type InferSchema,
-  lazySchema,
-  zodSchema,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider';
+import { type InferSchema, lazySchema, zodSchema } from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import {
   getFileBase64,

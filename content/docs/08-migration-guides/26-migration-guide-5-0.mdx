@@ -47,9 +47,9 @@ For more information, see the [AI SDK 5 Migration MCP Server repository](https:/
 You need to update the following packages to the following versions in your `package.json` file(s):
 
 - `ai` package: `5.0.0`
-- `@ai-sdk/provider` package: `2.0.0`
-- `@ai-sdk/provider-utils` package: `3.0.0`
-- `@ai-sdk/*` packages: `2.0.0` (other `@ai-sdk` packages)
+- `@alran/provider` package: `2.0.0`
+- `@alran/provider-utils` package: `3.0.0`
+- `@alran/*` packages: `2.0.0` (other `@ai-sdk` packages)
 
 Additionally, you need to update the following peer dependencies:
 
@@ -58,7 +58,7 @@ Additionally, you need to update the following peer dependencies:
 An example upgrade command would be:
 
 ```
-npm install ai @ai-sdk/react @ai-sdk/openai zod@^4.1.8
+npm install ai @alran/react @alran/openai zod@^4.1.8
 ```
 
 <Note>
@@ -88,30 +88,30 @@ You can run all codemods provided as part of the 5.0 upgrade process by running
 the following command from the root of your project:
 
 ```sh
-npx @ai-sdk/codemod upgrade
+npx @alran/codemod upgrade
 ```
 
 To run only the v5 codemods (v4 → v5 migration):
 
 ```sh
-npx @ai-sdk/codemod v5
+npx @alran/codemod v5
 ```
 
 Individual codemods can be run by specifying the name of the codemod:
 
 ```sh
-npx @ai-sdk/codemod <codemod-name> <path>
+npx @alran/codemod <codemod-name> <path>
 ```
 
 For example, to run a specific v5 codemod:
 
 ```sh
-npx @ai-sdk/codemod v5/rename-format-stream-part src/
+npx @alran/codemod v5/rename-format-stream-part src/
 ```
 
 See also the [table of codemods](#codemod-table). In addition, the latest set of
 codemods can be found in the
-[`@ai-sdk/codemod`](https://github.com/vercel/ai/tree/main/packages/codemod/src/codemods)
+[`@alran/codemod`](https://github.com/vercel/ai/tree/main/packages/codemod/src/codemods)
 repository.
 
 ## AI SDK Core Changes
@@ -145,27 +145,27 @@ const result = await generateText({
 ##### `CoreMessage` → `ModelMessage`
 
 ```tsx filename="AI SDK 4.0"
-import { CoreMessage } from 'ai';
+import { CoreMessage } from '@alran/sdk';
 ```
 
 ```tsx filename="AI SDK 5.0"
-import { ModelMessage } from 'ai';
+import { ModelMessage } from '@alran/sdk';
 ```
 
 ##### `Message` → `UIMessage`
 
 ```tsx filename="AI SDK 4.0"
-import { Message, CreateMessage } from 'ai';
+import { Message, CreateMessage } from '@alran/sdk';
 ```
 
 ```tsx filename="AI SDK 5.0"
-import { UIMessage, CreateUIMessage } from 'ai';
+import { UIMessage, CreateUIMessage } from '@alran/sdk';
 ```
 
 ##### `convertToCoreMessages` → `convertToModelMessages`
 
 ```tsx filename="AI SDK 4.0"
-import { convertToCoreMessages, streamText } from 'ai';
+import { convertToCoreMessages, streamText } from '@alran/sdk';
 
 const result = await streamText({
   model: __MODEL__,
@@ -174,7 +174,7 @@ const result = await streamText({
 ```
 
 ```tsx filename="AI SDK 5.0"
-import { convertToModelMessages, streamText } from 'ai';
+import { convertToModelMessages, streamText } from '@alran/sdk';
 
 const result = await streamText({
   model: __MODEL__,
@@ -194,7 +194,7 @@ const result = await streamText({
 For `UIMessage`s (previously called `Message`), the `.content` property has been replaced with a `parts` array structure.
 
 ```tsx filename="AI SDK 4.0"
-import { type Message } from 'ai'; // v4 Message type
+import { type Message } from '@alran/sdk'; // v4 Message type
 
 // Messages (useChat) - had content property
 const message: Message = {
@@ -205,7 +205,7 @@ const message: Message = {
 ```
 
 ```tsx filename="AI SDK 5.0"
-import { type UIMessage, type ModelMessage } from 'ai';
+import { type UIMessage, type ModelMessage } from '@alran/sdk';
 
 // UIMessages (useChat) - now use parts array
 const uiMessage: UIMessage = {
@@ -350,7 +350,7 @@ File parts now use `.url` instead of `.data` and `.mimeType`.
 The `StreamData` class has been completely removed and replaced with UI message streams for custom data.
 
 ```tsx filename="AI SDK 4.0"
-import { StreamData } from 'ai';
+import { StreamData } from '@alran/sdk';
 
 const streamData = new StreamData();
 streamData.append('custom-data');
@@ -358,7 +358,7 @@ streamData.close();
 ```
 
 ```tsx filename="AI SDK 5.0"
-import { createUIMessageStream, createUIMessageStreamResponse } from 'ai';
+import { createUIMessageStream, createUIMessageStreamResponse } from '@alran/sdk';
 
 const stream = createUIMessageStream({
   execute({ writer }) {
@@ -387,7 +387,7 @@ return createUIMessageStreamResponse({ stream });
 The `writeMessageAnnotation` and `writeData` methods from `DataStreamWriter` have been removed. Instead, use custom data parts with the new `UIMessage` stream architecture.
 
 ```tsx filename="AI SDK 4.0"
-import { createDataStreamResponse, streamText } from 'ai';
+import { createDataStreamResponse, streamText } from '@alran/sdk';
 
 export async function POST(req: Request) {
   const { messages } = await req.json();
@@ -430,7 +430,7 @@ import {
   createUIMessageStreamResponse,
   streamText,
   generateId,
-} from 'ai';
+} from '@alran/sdk';
 
 export async function POST(req: Request) {
   const { messages } = await req.json();
@@ -518,7 +518,7 @@ console.log(result.providerMetadata?.openai);
 Tool definitions have been updated to use `inputSchema` instead of `parameters` and error classes have been renamed.
 
 ```tsx filename="AI SDK 4.0"
-import { tool } from 'ai';
+import { tool } from '@alran/sdk';
 
 const weatherTool = tool({
   description: 'Get the weather for a city',
@@ -532,7 +532,7 @@ const weatherTool = tool({
 ```
 
 ```tsx filename="AI SDK 5.0"
-import { tool } from 'ai';
+import { tool } from '@alran/sdk';
 
 const weatherTool = tool({
   description: 'Get the weather for a city',
@@ -613,7 +613,7 @@ for await (const part of result.fullStream) {
 The `ToolExecutionError` class has been removed. Tool execution errors now appear as `tool-error` content parts in the result steps, enabling automated LLM roundtrips in multi-step scenarios.
 
 ```tsx filename="AI SDK 4.0"
-import { ToolExecutionError } from 'ai';
+import { ToolExecutionError } from '@alran/sdk';
 
 try {
   const result = await generateText({
@@ -714,7 +714,7 @@ AI SDK 5.0 introduces dynamic tools for handling tools with unknown types at dev
 The new `dynamicTool` helper function allows you to define tools where the input and output types are not known at compile time.
 
 ```tsx filename="AI SDK 5.0"
-import { dynamicTool } from 'ai';
+import { dynamicTool } from '@alran/sdk';
 import { z } from 'zod';
 
 // Define a dynamic tool
@@ -734,7 +734,7 @@ const runtimeTool = dynamicTool({
 MCP tools that don't provide schemas are now automatically treated as dynamic tools:
 
 ```tsx filename="AI SDK 5.0"
-import { MCPClient } from 'ai';
+import { MCPClient } from '@alran/sdk';
 
 const client = new MCPClient({
   /* ... */
@@ -939,7 +939,7 @@ In v4, you typically rendered tool invocations using a catch-all `tool-invocatio
 ```
 
 ```tsx filename="AI SDK 5.0"
-import { isToolUIPart, getToolName } from 'ai';
+import { isToolUIPart, getToolName } from '@alran/sdk';
 
 {
   message.parts.map((part, index) => {
@@ -1165,7 +1165,7 @@ const { messages } = useChat({
 ```
 
 ```tsx filename="AI SDK 5.0"
-import { isStepCount, hasToolCall } from 'ai';
+import { isStepCount, hasToolCall } from '@alran/sdk';
 
 // V5: Server-side - flexible stopping conditions with stopWhen
 const result = await generateText({
@@ -1232,34 +1232,34 @@ console.log(result.totalUsage);
 
 ### Package Structure Changes
 
-### `@ai-sdk/rsc` Package Extraction
+### `@alran/rsc` Package Extraction
 
-The `ai/rsc` export has been extracted to a separate package `@ai-sdk/rsc`.
+The `ai/rsc` export has been extracted to a separate package `@alran/rsc`.
 
 ```tsx filename="AI SDK 4.0"
 import { createStreamableValue } from 'ai/rsc';
 ```
 
 ```tsx filename="AI SDK 5.0"
-import { createStreamableValue } from '@ai-sdk/rsc';
+import { createStreamableValue } from '@alran/rsc';
 ```
 
-<Note>Don't forget to install the new package: `npm install @ai-sdk/rsc`</Note>
+<Note>Don't forget to install the new package: `npm install @alran/rsc`</Note>
 
-### React UI Hooks Moved to `@ai-sdk/react`
+### React UI Hooks Moved to `@alran/react`
 
-The deprecated `ai/react` export has been removed in favor of `@ai-sdk/react`.
+The deprecated `ai/react` export has been removed in favor of `@alran/react`.
 
 ```tsx filename="AI SDK 4.0"
 import { useChat } from 'ai/react';
 ```
 
 ```tsx filename="AI SDK 5.0"
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 ```
 
 <Note>
-  Don't forget to install the new package: `npm install @ai-sdk/react`
+  Don't forget to install the new package: `npm install @alran/react`
 </Note>
 
 ### useChat Changes
@@ -1278,7 +1278,7 @@ const { messages, sendMessage } = useChat({
 
 ```tsx filename="AI SDK 5.0"
 // Server-side: Use stopWhen for multi-step control
-import { streamText, convertToModelMessages, isStepCount } from 'ai';
+import { streamText, convertToModelMessages, isStepCount } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const result = await streamText({
@@ -1288,11 +1288,11 @@ const result = await streamText({
 });
 
 // Client-side: Configure automatic submission
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import {
   DefaultChatTransport,
   lastAssistantMessageIsCompleteWithToolCalls,
-} from 'ai';
+} from '@alran/sdk';
 
 const { messages, sendMessage, addToolOutput } = useChat({
   // Automatically submit when all tool results are available
@@ -1327,7 +1327,7 @@ For more details on the new tool submission approach, see the [Tool Result Submi
 The `initialMessages` option has been renamed to `messages`.
 
 ```tsx filename="AI SDK 4.0"
-import { useChat, type Message } from '@ai-sdk/react';
+import { useChat, type Message } from '@alran/react';
 
 function ChatComponent({ initialMessages }: { initialMessages: Message[] }) {
   const { messages } = useChat({
@@ -1340,7 +1340,7 @@ function ChatComponent({ initialMessages }: { initialMessages: Message[] }) {
 ```
 
 ```tsx filename="AI SDK 5.0"
-import { useChat, type UIMessage } from '@ai-sdk/react';
+import { useChat, type UIMessage } from '@alran/react';
 
 function ChatComponent({ initialMessages }: { initialMessages: UIMessage[] }) {
   const { messages } = useChat({
@@ -1397,7 +1397,7 @@ For a complete example of sharing chat state across components, see the [Share C
 Configuration is now handled through transport objects instead of direct API options.
 
 ```tsx filename="AI SDK 4.0"
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 
 const { messages } = useChat({
   api: '/api/chat',
@@ -1407,8 +1407,8 @@ const { messages } = useChat({
 ```
 
 ```tsx filename="AI SDK 5.0"
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 
 const { messages } = useChat({
   transport: new DefaultChatTransport({
@@ -1424,7 +1424,7 @@ const { messages } = useChat({
 The `useChat` hook no longer manages input state internally. You must now manage input state manually.
 
 ```tsx filename="AI SDK 4.0"
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 
 export default function Page() {
   const { messages, input, handleInputChange, handleSubmit } = useChat({
@@ -1441,8 +1441,8 @@ export default function Page() {
 ```
 
 ```tsx filename="AI SDK 5.0"
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 import { useState } from 'react';
 
 export default function Page() {
@@ -1606,11 +1606,11 @@ sendMessage(
 `RequestOptions` has been renamed to `CompletionRequestOptions`.
 
 ```tsx filename="AI SDK 4.0"
-import type { RequestOptions } from 'ai';
+import type { RequestOptions } from '@alran/sdk';
 ```
 
 ```tsx filename="AI SDK 5.0"
-import type { CompletionRequestOptions } from 'ai';
+import type { CompletionRequestOptions } from '@alran/sdk';
 ```
 
 #### addToolResult Renamed to addToolOutput
@@ -1669,11 +1669,11 @@ const { messages, sendMessage, addToolResult } = useChat({
 ```
 
 ```tsx filename="AI SDK 5.0"
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import {
   DefaultChatTransport,
   lastAssistantMessageIsCompleteWithToolCalls,
-} from 'ai';
+} from '@alran/sdk';
 
 const { messages, sendMessage, addToolOutput } = useChat({
   // Automatic submission with helper
@@ -1792,7 +1792,7 @@ import {
   streamText,
   UIMessage,
   type LanguageModelUsage,
-} from 'ai';
+} from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 // Create a new metadata type (optional for type-safety)
@@ -1828,9 +1828,9 @@ Then, on the client, you can access the message-level metadata.
 ```tsx filename="AI SDK 5.0 - Client"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import type { MyUIMessage } from './api/chat/route';
-import { DefaultChatTransport } from 'ai';
+import { DefaultChatTransport } from '@alran/sdk';
 
 export default function Chat() {
   // Use custom message type defined on the server (optional for type-safety)
@@ -1866,9 +1866,9 @@ You can also access your metadata from the `onFinish` callback of `useChat`:
 ```tsx filename="AI SDK 5.0 - onFinish"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import type { MyUIMessage } from './api/chat/route';
-import { DefaultChatTransport } from 'ai';
+import { DefaultChatTransport } from '@alran/sdk';
 
 export default function Chat() {
   // Use custom message type defined on the server (optional for type-safety)
@@ -1889,7 +1889,7 @@ export default function Chat() {
 The `experimental_prepareRequestBody` option has been replaced with `prepareSendMessagesRequest` in the transport configuration.
 
 ```tsx filename="AI SDK 4.0"
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 
 const { messages } = useChat({
   api: '/api/chat',
@@ -1901,8 +1901,8 @@ const { messages } = useChat({
 ```
 
 ```tsx filename="AI SDK 5.0"
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 
 const { messages } = useChat({
   transport: new DefaultChatTransport({
@@ -1915,15 +1915,15 @@ const { messages } = useChat({
 });
 ```
 
-### `@ai-sdk/vue` Changes
+### `@alran/vue` Changes
 
 The Vue.js integration has been completely restructured, replacing the `useChat` composable with a `Chat` class.
 
 #### useChat Replaced with Chat Class
 
-```typescript filename="@ai-sdk/vue v1"
+```typescript filename="@alran/vue v1"
 <script setup>
-import { useChat } from '@ai-sdk/vue';
+import { useChat } from '@alran/vue';
 
 const { messages, input, handleSubmit } = useChat({
   api: '/api/chat',
@@ -1931,10 +1931,10 @@ const { messages, input, handleSubmit } = useChat({
 </script>
 ```
 
-```typescript filename="@ai-sdk/vue v2"
+```typescript filename="@alran/vue v2"
 <script setup>
-import { Chat } from '@ai-sdk/vue';
-import { DefaultChatTransport } from 'ai';
+import { Chat } from '@alran/vue';
+import { DefaultChatTransport } from '@alran/sdk';
 import { ref } from 'vue';
 
 const input = ref('');
@@ -1954,7 +1954,7 @@ const handleSubmit = (e: Event) => {
 
 Messages now use a `parts` array instead of a `content` string.
 
-```typescript filename="@ai-sdk/vue v1"
+```typescript filename="@alran/vue v1"
 <template>
   <div v-for="message in messages" :key="message.id">
     <div>{{ message.role }}: {{ message.content }}</div>
@@ -1962,7 +1962,7 @@ Messages now use a `parts` array instead of a `content` string.
 </template>
 ```
 
-```typescript filename="@ai-sdk/vue v2"
+```typescript filename="@alran/vue v2"
 <template>
   <div v-for="message in chat.messages" :key="message.id">
     <div>{{ message.role }}:</div>
@@ -1973,23 +1973,23 @@ Messages now use a `parts` array instead of a `content` string.
 </template>
 ```
 
-### `@ai-sdk/svelte` Changes
+### `@alran/svelte` Changes
 
 The Svelte integration has also been updated with new constructor patterns and readonly properties.
 
 #### Constructor API Changes
 
-```js filename="@ai-sdk/svelte v1"
-import { Chat } from '@ai-sdk/svelte';
+```js filename="@alran/svelte v1"
+import { Chat } from '@alran/svelte';
 
 const chatInstance = Chat({
   api: '/api/chat',
 });
 ```
 
-```js filename="@ai-sdk/svelte v2"
-import { Chat } from '@ai-sdk/svelte';
-import { DefaultChatTransport } from 'ai';
+```js filename="@alran/svelte v2"
+import { Chat } from '@alran/svelte';
+import { DefaultChatTransport } from '@alran/sdk';
 
 const chatInstance = Chat(() => ({
   transport: new DefaultChatTransport({ api: '/api/chat' }),
@@ -2000,12 +2000,12 @@ const chatInstance = Chat(() => ({
 
 Properties are now readonly and must be updated using setter methods.
 
-```js filename="@ai-sdk/svelte v1"
+```js filename="@alran/svelte v1"
 // Direct property mutation was allowed
 chatInstance.messages = [...chatInstance.messages, newMessage];
 ```
 
-```js filename="@ai-sdk/svelte v2"
+```js filename="@alran/svelte v2"
 // Must use setter methods
 chatInstance.setMessages([...chatInstance.messages, newMessage]);
 ```
@@ -2014,12 +2014,12 @@ chatInstance.setMessages([...chatInstance.messages, newMessage]);
 
 Like React and Vue, input management has been removed from the Svelte integration.
 
-```js filename="@ai-sdk/svelte v1"
+```js filename="@alran/svelte v1"
 // Input was managed internally
 const { messages, input, handleSubmit } = chatInstance;
 ```
 
-```js filename="@ai-sdk/svelte v2"
+```js filename="@alran/svelte v2"
 // Must manage input state manually
 let input = '';
 const { messages, sendMessage } = chatInstance;
@@ -2030,16 +2030,16 @@ const handleSubmit = () => {
 };
 ```
 
-#### `@ai-sdk/ui-utils` Package Removal
+#### `@alran/ui-utils` Package Removal
 
-The `@ai-sdk/ui-utils` package has been removed and its exports moved to the main `ai` package.
+The `@alran/ui-utils` package has been removed and its exports moved to the main `ai` package.
 
 ```tsx filename="AI SDK 4.0"
-import { getTextFromDataUrl } from '@ai-sdk/ui-utils';
+import { getTextFromDataUrl } from '@alran/ui-utils';
 ```
 
 ```tsx filename="AI SDK 5.0"
-import { getTextFromDataUrl } from 'ai';
+import { getTextFromDataUrl } from '@alran/sdk';
 ```
 
 **Note**: `processDataStream` was removed entirely in v5.0. Use `readUIMessageStream` instead for processing UI message streams, or use the more configurable Chat/useChat APIs for most use cases.
@@ -2069,12 +2069,12 @@ const {
 The `useAssistant` hook has been removed.
 
 ```tsx filename="AI SDK 4.0"
-import { useAssistant } from '@ai-sdk/react';
+import { useAssistant } from '@alran/react';
 ```
 
 ```tsx filename="AI SDK 5.0"
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 
 function Chat() {
   const { messages, sendMessage } = useChat({
@@ -2092,8 +2092,8 @@ deprecated that API in favor of the Responses API. Configure `useChat` for your
 route as shown above, then return a UI message stream from the route:
 
 ```tsx filename="app/api/chat/route.ts"
-import { openai } from '@ai-sdk/openai';
-import { convertToModelMessages, streamText, type UIMessage } from 'ai';
+import { openai } from '@alran/openai';
+import { convertToModelMessages, streamText, type UIMessage } from '@alran/sdk';
 
 export async function POST(req: Request) {
   const { messages }: { messages: UIMessage[] } = await req.json();
@@ -2232,19 +2232,19 @@ const { embeddings, usage } = await embedMany({
 });
 ```
 
-#### LangChain Adapter Moved to `@ai-sdk/langchain`
+#### LangChain Adapter Moved to `@alran/langchain`
 
-The `LangChainAdapter` has been moved to `@ai-sdk/langchain` and the API has been updated to use UI message streams.
+The `LangChainAdapter` has been moved to `@alran/langchain` and the API has been updated to use UI message streams.
 
 ```tsx filename="AI SDK 4.0"
-import { LangChainAdapter } from 'ai';
+import { LangChainAdapter } from '@alran/sdk';
 
 const response = LangChainAdapter.toDataStreamResponse(stream);
 ```
 
 ```tsx filename="AI SDK 5.0"
-import { toUIMessageStream } from '@ai-sdk/langchain';
-import { createUIMessageStreamResponse } from 'ai';
+import { toUIMessageStream } from '@alran/langchain';
+import { createUIMessageStreamResponse } from '@alran/sdk';
 
 const response = createUIMessageStreamResponse({
   stream: toUIMessageStream(stream),
@@ -2252,22 +2252,22 @@ const response = createUIMessageStreamResponse({
 ```
 
 <Note>
-  Don't forget to install the new package: `npm install @ai-sdk/langchain`
+  Don't forget to install the new package: `npm install @alran/langchain`
 </Note>
 
-#### LlamaIndex Adapter Moved to `@ai-sdk/llamaindex`
+#### LlamaIndex Adapter Moved to `@alran/llamaindex`
 
-The `LlamaIndexAdapter` has been extracted to a separate package `@ai-sdk/llamaindex` and follows the same UI message stream pattern.
+The `LlamaIndexAdapter` has been extracted to a separate package `@alran/llamaindex` and follows the same UI message stream pattern.
 
 ```tsx filename="AI SDK 4.0"
-import { LlamaIndexAdapter } from 'ai';
+import { LlamaIndexAdapter } from '@alran/sdk';
 
 const response = LlamaIndexAdapter.toDataStreamResponse(stream);
 ```
 
 ```tsx filename="AI SDK 5.0"
-import { toUIMessageStream } from '@ai-sdk/llamaindex';
-import { createUIMessageStreamResponse } from 'ai';
+import { toUIMessageStream } from '@alran/llamaindex';
+import { createUIMessageStreamResponse } from '@alran/sdk';
 
 const response = createUIMessageStreamResponse({
   stream: toUIMessageStream(stream),
@@ -2275,7 +2275,7 @@ const response = createUIMessageStreamResponse({
 ```
 
 <Note>
-  Don't forget to install the new package: `npm install @ai-sdk/llamaindex`
+  Don't forget to install the new package: `npm install @alran/llamaindex`
 </Note>
 
 ## Streaming Architecture
@@ -2547,7 +2547,7 @@ for await (const part of result.fullStream) {
 The data stream protocol has been updated to use Server-Sent Events.
 
 ```tsx filename="AI SDK 4.0"
-import { createDataStream, formatDataStreamPart } from 'ai';
+import { createDataStream, formatDataStreamPart } from '@alran/sdk';
 
 const dataStream = createDataStream({
   execute: writer => {
@@ -2565,7 +2565,7 @@ const dataStream = createDataStream({
 ```
 
 ```tsx filename="AI SDK 5.0"
-import { createUIMessageStream } from 'ai';
+import { createUIMessageStream } from '@alran/sdk';
 
 const stream = createUIMessageStream({
   execute: ({ writer }) => {
@@ -2633,11 +2633,11 @@ return result.toUIMessageStreamResponse();
 Various stream-related functions have been renamed for consistency.
 
 ```tsx filename="AI SDK 4.0"
-import { DataStreamToSSETransformStream } from 'ai';
+import { DataStreamToSSETransformStream } from '@alran/sdk';
 ```
 
 ```tsx filename="AI SDK 5.0"
-import { JsonToSseTransformStream } from 'ai';
+import { JsonToSseTransformStream } from '@alran/sdk';
 ```
 
 #### Error Handling: getErrorMessage → onError
@@ -2695,25 +2695,25 @@ const id = generator(); // Fixed size from creation
 The type name has been updated.
 
 ```tsx filename="AI SDK 4.0"
-import { IDGenerator } from 'ai';
+import { IDGenerator } from '@alran/sdk';
 ```
 
 ```tsx filename="AI SDK 5.0"
-import { IdGenerator } from 'ai';
+import { IdGenerator } from '@alran/sdk';
 ```
 
 ### Provider Interface Changes
 
 #### Language Model V2 Import
 
-`LanguageModelV3` must now be imported from `@ai-sdk/provider`.
+`LanguageModelV3` must now be imported from `@alran/provider`.
 
 ```tsx filename="AI SDK 4.0"
-import { LanguageModelV3 } from 'ai';
+import { LanguageModelV3 } from '@alran/sdk';
 ```
 
 ```tsx filename="AI SDK 5.0"
-import { LanguageModelV3 } from '@ai-sdk/provider';
+import { LanguageModelV3 } from '@alran/provider';
 ```
 
 #### Middleware Rename
@@ -2721,11 +2721,11 @@ import { LanguageModelV3 } from '@ai-sdk/provider';
 `LanguageModelV1Middleware` has been renamed and moved.
 
 ```tsx filename="AI SDK 4.0"
-import { LanguageModelV1Middleware } from 'ai';
+import { LanguageModelV1Middleware } from '@alran/sdk';
 ```
 
 ```tsx filename="AI SDK 5.0"
-import { LanguageModelV3Middleware } from '@ai-sdk/provider';
+import { LanguageModelV3Middleware } from '@alran/provider';
 ```
 
 #### Usage Token Properties
@@ -2867,11 +2867,11 @@ Provider response objects have been updated.
 #### `wrapLanguageModel` now stable
 
 ```tsx filename="AI SDK 4.0"
-import { experimental_wrapLanguageModel } from 'ai';
+import { experimental_wrapLanguageModel } from '@alran/sdk';
 ```
 
 ```tsx filename="AI SDK 5.0"
-import { wrapLanguageModel } from 'ai';
+import { wrapLanguageModel } from '@alran/sdk';
 ```
 
 #### `activeTools` No Longer Experimental
@@ -2973,7 +2973,7 @@ import {
   convertToModelMessages,
   appendClientMessage,
   appendResponseMessages,
-} from 'ai';
+} from '@alran/sdk';
 
 const updatedMessages = appendClientMessage({
   messages,
@@ -3000,7 +3000,7 @@ const result = streamText({
 In v5, message persistence is now handled through the `toUIMessageStreamResponse` method, which automatically formats response messages in the `UIMessage` format:
 
 ```tsx filename="AI SDK 5.0"
-import { streamText, convertToModelMessages, UIMessage } from 'ai';
+import { streamText, convertToModelMessages, UIMessage } from '@alran/sdk';
 
 const messages: UIMessage[] = [
   // Your existing messages in UIMessage format
@@ -3070,7 +3070,7 @@ import {
   streamText,
   convertToModelMessages,
   UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 
 const stream = createUIMessageStream({
   originalMessages: messages,
@@ -3108,13 +3108,13 @@ return createUIMessageStreamResponse({ stream });
 In AI SDK 5, the default OpenAI provider instance uses the Responses API, while AI SDK 4 used the Chat Completions API. The Chat Completions API remains fully supported and you can use it with `openai.chat(...)`.
 
 ```tsx filename="AI SDK 4.0"
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 
 const defaultModel = openai('gpt-4.1-mini'); // Chat Completions API
 ```
 
 ```tsx filename="AI SDK 5.0"
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 
 const defaultModel = openai('gpt-4.1-mini'); // Responses API
 
@@ -3135,8 +3135,8 @@ In AI SDK 4.0, you could set the `strictSchemas` option on Responses models (whi
 
 ```tsx filename="AI SDK 4.0"
 import { z } from 'zod';
-import { generateObject } from 'ai';
-import { openai, type OpenAIResponsesProviderOptions } from '@ai-sdk/openai';
+import { generateObject } from '@alran/sdk';
+import { openai, type OpenAIResponsesProviderOptions } from '@alran/openai';
 
 const result = await generateObject({
   model: openai.responses('gpt-4.1'),
@@ -3153,8 +3153,8 @@ const result = await generateObject({
 
 ```tsx filename="AI SDK 5.0"
 import { z } from 'zod';
-import { generateObject } from 'ai';
-import { openai, type OpenAIResponsesProviderOptions } from '@ai-sdk/openai';
+import { generateObject } from '@alran/sdk';
+import { openai, type OpenAIResponsesProviderOptions } from '@alran/openai';
 
 const result = await generateObject({
   model: openai('gpt-4.1-2024'), // uses Responses API
@@ -3177,8 +3177,8 @@ The `structuredOutputs` option is now configured using provider options rather t
 
 ```tsx filename="AI SDK 4.0"
 import { z } from 'zod';
-import { generateObject } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateObject } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 const result = await generateObject({
   model: openai('gpt-4.1', { structuredOutputs: true }), // use Chat Completions API
@@ -3188,8 +3188,8 @@ const result = await generateObject({
 
 ```tsx filename="AI SDK 5.0 (Chat Completions API)"
 import { z } from 'zod';
-import { generateObject } from 'ai';
-import { openai, type OpenAIChatLanguageModelOptions } from '@ai-sdk/openai';
+import { generateObject } from '@alran/sdk';
+import { openai, type OpenAIChatLanguageModelOptions } from '@alran/openai';
 
 const result = await generateObject({
   model: openai.chat('gpt-4.1'), // use Chat Completions API
@@ -3246,7 +3246,7 @@ const result = generateText({
 ```
 
 ```tsx filename="AI SDK 5.0"
-import { simulateStreamingMiddleware, wrapLanguageModel } from 'ai';
+import { simulateStreamingMiddleware, wrapLanguageModel } from '@alran/sdk';
 
 const model = wrapLanguageModel({
   model: openai('gpt-4.1'),
@@ -3275,7 +3275,7 @@ const { text, providerMetadata } = await generateText({
 ```
 
 ```tsx filename="AI SDK 5.0"
-import { google } from '@ai-sdk/google';
+import { google } from '@alran/google';
 const { text, sources, providerMetadata } = await generateText({
   model: google('gemini-1.5-pro'),
   prompt:
@@ -3331,7 +3331,7 @@ import {
   CoreToolResultUnion,
   CoreToolCallUnion,
   CoreToolChoice,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 ```
 
 ```tsx filename="AI SDK 5.0"
@@ -3341,7 +3341,7 @@ import {
   TypedToolResult,
   TypedToolCall,
   ToolChoice,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 ```
 
 ## Troubleshooting

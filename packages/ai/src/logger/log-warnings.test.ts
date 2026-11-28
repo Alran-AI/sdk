@@ -1,4 +1,4 @@
-import type { SharedV4Warning } from '@ai-sdk/provider';
+import type { SharedV4Warning } from '@alran/provider';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import type { Warning } from '../types/warning';
 import {

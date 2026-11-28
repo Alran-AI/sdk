@@ -1,6 +1,6 @@
 // @ts-nocheck
-import { vertex } from '@ai-sdk/google-vertex';
-import { generateText, streamText } from 'ai';
+import { vertex } from '@alran/google-vertex';
+import { generateText, streamText } from '@alran/sdk';
 
 // Case 1: Direct providerMetadata access with optional chaining
 const result1 = await generateText({

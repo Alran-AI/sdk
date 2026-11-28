@@ -19,8 +19,8 @@ and tool output. Turn-based conversation messages use `UIMessage[]`; continuous
 transcript fragments remain in `session`.
 
 ```tsx
-import { openai } from '@ai-sdk/openai';
-import { experimental_useRealtime } from '@ai-sdk/react';
+import { openai } from '@alran/openai';
+import { experimental_useRealtime } from '@alran/react';
 
 const model = openai.experimental_realtime('gpt-realtime');
 
@@ -52,8 +52,8 @@ application's authentication to the relay connection.
 import {
   openai,
   type Experimental_OpenAIRealtimeModelLiveOptions,
-} from '@ai-sdk/openai';
-import { experimental_useRealtime } from '@ai-sdk/react';
+} from '@alran/openai';
+import { experimental_useRealtime } from '@alran/react';
 
 const model = openai.experimental_realtime('gpt-live-1');
 const sessionConfig = {
@@ -253,7 +253,7 @@ and completion of delegated work do not prove that the corresponding audio was h
 ## Import
 
 <Snippet
-  text={`import { experimental_useRealtime } from "@ai-sdk/react"`}
+  text={`import { experimental_useRealtime } from "@alran/react"`}
   prompt={false}
 />
 

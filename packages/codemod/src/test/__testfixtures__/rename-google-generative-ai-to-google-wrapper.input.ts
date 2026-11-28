@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { createGoogleGenerativeAI as createGoogleGenerativeAIOriginal } from '@ai-sdk/google';
+import { createGoogleGenerativeAI as createGoogleGenerativeAIOriginal } from '@alran/google';
 
 export function createGoogleGenerativeAI() {
   return createGoogleGenerativeAIOriginal();

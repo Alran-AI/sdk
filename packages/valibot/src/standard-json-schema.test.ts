@@ -1,4 +1,4 @@
-import { asSchema, safeValidateTypes } from '@ai-sdk/provider-utils';
+import { asSchema, safeValidateTypes } from '@alran/provider-utils';
 import { toStandardJsonSchema } from '@valibot/to-json-schema';
 import { describe, expect, it } from 'vitest';
 import * as v from 'valibot';
@@ -35,7 +35,7 @@ describe('Standard JSON Schema validation', () => {
     if (result.success) {
       throw new Error('Expected validation to fail');
     }
-    // `@ai-sdk/valibot` does not depend on `@ai-sdk/provider`, so identify the
+    // `@alran/valibot` does not depend on `@alran/provider`, so identify the
     // error by the name and value that TypeValidationError exposes.
     expect(result.error.name).toBe('AI_TypeValidationError');
     expect(result.error).toMatchObject({ value: invalidValue });

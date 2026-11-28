@@ -3,7 +3,7 @@ import path from 'node:path';
 import {
   safeParseJSON,
   type Experimental_SandboxSession,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { HarnessV1Skill } from '../v1';
 import { shellQuote } from './shell-quote';
 

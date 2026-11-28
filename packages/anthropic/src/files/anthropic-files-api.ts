@@ -1,5 +1,5 @@
 import { z } from 'zod/v4';
-import { lazySchema, zodSchema } from '@ai-sdk/provider-utils';
+import { lazySchema, zodSchema } from '@alran/provider-utils';
 
 export const anthropicUploadFileResponseSchema = lazySchema(() =>
   zodSchema(

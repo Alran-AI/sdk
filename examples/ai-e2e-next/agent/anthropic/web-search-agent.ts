@@ -1,5 +1,5 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { ToolLoopAgent, tool, type InferAgentUIMessage } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { ToolLoopAgent, tool, type InferAgentUIMessage } from '@alran/sdk';
 import { z } from 'zod';
 
 const savedNotes: string[] = [];

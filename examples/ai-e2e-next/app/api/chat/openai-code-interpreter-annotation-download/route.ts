@@ -2,7 +2,7 @@ import {
   openai,
   type OpenAILanguageModelResponsesOptions,
   type OpenaiResponsesSourceDocumentProviderMetadata,
-} from '@ai-sdk/openai';
+} from '@alran/openai';
 import {
   convertToModelMessages,
   createUIMessageStreamResponse,
@@ -13,7 +13,7 @@ import {
   type ToolSet,
   type UIDataTypes,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 const tools = {
   code_interpreter: openai.tools.codeInterpreter(),
 } satisfies ToolSet;

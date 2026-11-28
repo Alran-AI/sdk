@@ -9,10 +9,10 @@
     "lint": "ultracite check"
   },
   "dependencies": {
-    "@ai-sdk/openai": "workspace:*",
-    "@ai-sdk/react": "workspace:*",
+    "@alran/openai": "workspace:*",
+    "@alran/react": "workspace:*",
     "@vercel/blob": "^0.26.0",
-    "ai": "workspace:*",
+    "@alran/sdk": "workspace:*",
     "next": "^16.4.6",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",

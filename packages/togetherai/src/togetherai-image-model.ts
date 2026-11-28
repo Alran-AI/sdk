@@ -1,5 +1,5 @@
 import { getTogetherAIImageModelEntry } from './togetherai-model-catalog';
-import type { ImageModelV4, SharedV4Warning } from '@ai-sdk/provider';
+import type { ImageModelV4, SharedV4Warning } from '@alran/provider';
 import {
   type Resolvable,
   resolve,
@@ -13,7 +13,7 @@ import {
   WORKFLOW_SERIALIZE,
   WORKFLOW_DESERIALIZE,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { togetheraiImageModelOptionsSchema } from './togetherai-image-model-options';
 import type { TogetherAIImageModelId } from './togetherai-image-settings';
 import { z } from 'zod/v4';

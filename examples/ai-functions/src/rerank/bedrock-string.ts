@@ -1,5 +1,5 @@
-import { amazonBedrock } from '@ai-sdk/amazon-bedrock';
-import { rerank } from 'ai';
+import { amazonBedrock } from '@alran/amazon-bedrock';
+import { rerank } from '@alran/sdk';
 import { run } from '../lib/run';
 import { print } from '../lib/print';
 

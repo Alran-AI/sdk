@@ -9,15 +9,15 @@
     "lint": "ultracite check"
   },
   "dependencies": {
-    "@ai-sdk/openai": "workspace:*",
-    "@ai-sdk/react": "workspace:*",
+    "@alran/openai": "workspace:*",
+    "@alran/react": "workspace:*",
     "@opentelemetry/api-logs": "0.55.0",
     "@opentelemetry/instrumentation": "0.52.1",
     "@opentelemetry/sdk-logs": "0.55.0",
     "@sentry/nextjs": "^10.75.2",
     "@sentry/opentelemetry": "8.22.0",
     "@vercel/otel": "1.10.0",
-    "ai": "workspace:*",
+    "@alran/sdk": "workspace:*",
     "next": "^16.4.6",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",

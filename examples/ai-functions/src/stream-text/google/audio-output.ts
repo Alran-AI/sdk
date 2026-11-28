@@ -1,5 +1,9 @@
-import { google, type GoogleLanguageModelOptions } from '@ai-sdk/google';
-import { streamText, type GeneratedAudioFile, type GeneratedFile } from 'ai';
+import { google, type GoogleLanguageModelOptions } from '@alran/google';
+import {
+  streamText,
+  type GeneratedAudioFile,
+  type GeneratedFile,
+} from '@alran/sdk';
 import { saveAudioFile } from '../../lib/save-audio';
 import { run } from '../../lib/run';
 

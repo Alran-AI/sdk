@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { generateText, isStepCount } from 'ai';
+import { openai } from '@alran/openai';
+import { generateText, isStepCount } from '@alran/sdk';
 import * as fs from 'node:fs/promises';
 import * as path from 'node:path';
 import { createApplyPatchExecutor } from '../../lib/apply-patch-file-editor';

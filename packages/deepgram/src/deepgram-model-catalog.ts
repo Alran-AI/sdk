@@ -2,7 +2,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { DeepgramSpeechModelOptions } from './deepgram-speech-model-options';
 import type { DeepgramTranscriptionModelOptions } from './deepgram-transcription-model-options';
 

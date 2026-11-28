@@ -1,7 +1,7 @@
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { codex } from '@ai-sdk/harness-codex';
-import { createVercelSandbox } from '@ai-sdk/sandbox-vercel';
-import type { InferUITools, UIMessage } from 'ai';
+import { HarnessAgent } from '@alran/harness/agent';
+import { codex } from '@alran/harness-codex';
+import { createVercelSandbox } from '@alran/sandbox-vercel';
+import type { InferUITools, UIMessage } from '@alran/sdk';
 import {
   aiSdkCodingSandboxBootstrapHash,
   aiSdkCodingSandboxWorkDir,

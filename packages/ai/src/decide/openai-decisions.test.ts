@@ -1,5 +1,5 @@
-import { createOpenAI } from '@ai-sdk/openai';
-import { InvalidResponseDataError } from '@ai-sdk/provider';
+import { createOpenAI } from '@alran/openai';
+import { InvalidResponseDataError } from '@alran/provider';
 import { expect, it, vi } from 'vitest';
 import { decide } from './decide';
 

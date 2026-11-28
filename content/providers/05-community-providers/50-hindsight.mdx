@@ -62,8 +62,8 @@ const tools = createHindsightTools({
 ```ts
 import { HindsightClient } from '@vectorize-io/hindsight-client';
 import { createHindsightTools } from '@vectorize-io/hindsight-ai-sdk';
-import { generateText, isStepCount } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText, isStepCount } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 const client = new HindsightClient({ baseUrl: process.env.HINDSIGHT_API_URL });
 const tools = createHindsightTools({ client, bankId: 'user-123' });
@@ -80,8 +80,8 @@ const { text } = await generateText({
 ### ToolLoopAgent
 
 ```ts
-import { ToolLoopAgent } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { ToolLoopAgent } from '@alran/sdk';
+import { openai } from '@alran/openai';
 import { HindsightClient } from '@vectorize-io/hindsight-client';
 import { createHindsightTools } from '@vectorize-io/hindsight-ai-sdk';
 
@@ -110,8 +110,8 @@ import {
   isStepCount,
   convertToModelMessages,
   toUIMessageStream,
-} from 'ai';
-import { openai } from '@ai-sdk/openai';
+} from '@alran/sdk';
+import { openai } from '@alran/openai';
 import { HindsightClient } from '@vectorize-io/hindsight-client';
 import { createHindsightTools } from '@vectorize-io/hindsight-ai-sdk';
 

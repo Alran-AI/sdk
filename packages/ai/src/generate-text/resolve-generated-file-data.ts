@@ -1,5 +1,5 @@
-import type { LanguageModelV4Content } from '@ai-sdk/provider';
-import { DownloadError } from '@ai-sdk/provider-utils';
+import type { LanguageModelV4Content } from '@alran/provider';
+import { DownloadError } from '@alran/provider-utils';
 import { download as defaultDownload } from '../util/download/download';
 import type { DownloadFunction } from '../util/download/download-function';
 

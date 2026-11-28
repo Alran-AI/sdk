@@ -1,5 +1,5 @@
-import { xai } from '@ai-sdk/xai';
-import { isStepCount, streamText, tool, type ModelMessage } from 'ai';
+import { xai } from '@alran/xai';
+import { isStepCount, streamText, tool, type ModelMessage } from '@alran/sdk';
 import * as readline from 'node:readline/promises';
 import { z } from 'zod';
 import { run } from '../../lib/run';

@@ -1,6 +1,6 @@
-import { createFireworks } from '@ai-sdk/fireworks';
-import { APICallError } from '@ai-sdk/provider';
-import { streamText } from 'ai';
+import { createFireworks } from '@alran/fireworks';
+import { APICallError } from '@alran/provider';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 const MODEL = 'accounts/fireworks/models/kimi-k3';

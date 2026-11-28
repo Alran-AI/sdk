@@ -1,5 +1,5 @@
 import type { Attributes, AttributeValue } from '@opentelemetry/api';
-import type { LanguageModelCallOptions } from 'ai';
+import type { LanguageModelCallOptions } from '@alran/sdk';
 import { getRuntimeContextAttributes } from './supplemental-attributes';
 
 export function getBaseTelemetryAttributes({

@@ -1,4 +1,4 @@
-import type { OpenAILanguageModelResponsesOptions } from '@ai-sdk/openai';
+import type { OpenAILanguageModelResponsesOptions } from '@alran/openai';
 import {
   convertToModelMessages,
   Output,
@@ -8,7 +8,7 @@ import {
   streamText,
   toTextStream,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 import 'dotenv/config';
 import express, { type Request, type Response } from 'express';
 import { z } from 'zod';

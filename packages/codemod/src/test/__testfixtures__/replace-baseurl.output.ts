@@ -1,7 +1,7 @@
 // @ts-nocheck
-import { createAnthropic } from '@ai-sdk/anthropic';
-import { createOpenAI } from '@ai-sdk/openai';
-import { createMistral } from '@ai-sdk/mistral';
+import { createAnthropic } from '@alran/anthropic';
+import { createOpenAI } from '@alran/openai';
+import { createMistral } from '@alran/mistral';
 
 const anthropic = createAnthropic({
   baseURL: 'https://api.anthropic.com'

@@ -1,4 +1,4 @@
-import { LoadAPIKeyError } from '@ai-sdk/provider';
+import { LoadAPIKeyError } from '@alran/provider';
 
 export function loadApiKey({
   apiKey,

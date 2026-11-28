@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { customProvider, experimental_decide } from 'ai';
+import { openai } from '@alran/openai';
+import { customProvider, experimental_decide } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 // Configure once at application startup; this also affects other AI SDK functions.

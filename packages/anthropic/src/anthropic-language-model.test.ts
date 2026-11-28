@@ -8,13 +8,13 @@ import {
   type LanguageModelV4Prompt,
   type LanguageModelV4StreamPart,
   type LanguageModelV4StreamResult,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   convertReadableStreamToArray,
   mockId,
-} from '@ai-sdk/provider-utils/test';
-import { asSchema } from '@ai-sdk/provider-utils';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+} from '@alran/provider-utils/test';
+import { asSchema } from '@alran/provider-utils';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import fs from 'node:fs';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { z } from 'zod/v4';

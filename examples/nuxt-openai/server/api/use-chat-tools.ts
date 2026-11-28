@@ -1,11 +1,11 @@
-import { createOpenAI } from '@ai-sdk/openai';
+import { createOpenAI } from '@alran/openai';
 import {
   convertToModelMessages,
   createUIMessageStreamResponse,
   isStepCount,
   streamText,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 import { z } from 'zod';
 
 export default defineLazyEventHandler(async () => {

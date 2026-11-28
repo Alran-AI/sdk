@@ -1,8 +1,8 @@
-import { OpenTelemetry } from '@ai-sdk/otel';
-import { typeSafeAi } from '@ai-sdk/typesafe-ai';
+import { OpenTelemetry } from '@alran/otel';
+import { typeSafeAi } from '@alran/typesafe-ai';
 import { NodeSDK } from '@opentelemetry/sdk-node';
 import { ConsoleSpanExporter } from '@opentelemetry/sdk-trace-node';
-import { experimental_decide, registerTelemetry } from 'ai';
+import { experimental_decide, registerTelemetry } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 const sdk = new NodeSDK({ traceExporter: new ConsoleSpanExporter() });

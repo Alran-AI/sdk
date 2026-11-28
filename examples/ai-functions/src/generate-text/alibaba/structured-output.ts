@@ -1,5 +1,5 @@
-import { alibaba } from '@ai-sdk/alibaba';
-import { generateText, Output } from 'ai';
+import { alibaba } from '@alran/alibaba';
+import { generateText, Output } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

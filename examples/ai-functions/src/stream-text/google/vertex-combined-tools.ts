@@ -1,5 +1,5 @@
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { isStepCount, streamText, tool } from 'ai';
+import { googleVertex } from '@alran/google-vertex';
+import { isStepCount, streamText, tool } from '@alran/sdk';
 import { z } from 'zod';
 import { print } from '../../lib/print';
 import { run } from '../../lib/run';

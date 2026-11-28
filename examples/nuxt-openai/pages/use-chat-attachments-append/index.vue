@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { Chat } from '@ai-sdk/vue';
-import { convertFileListToFileUIParts } from 'ai';
+import { Chat } from '@alran/vue';
+import { convertFileListToFileUIParts } from '@alran/sdk';
 import { computed, ref } from 'vue';
 
 const chat = new Chat({});

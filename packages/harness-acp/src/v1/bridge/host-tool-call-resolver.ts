@@ -1,5 +1,5 @@
 import type { ToolCallUpdate } from '@agentclientprotocol/sdk';
-import type { BridgeTurn } from '@ai-sdk/harness/bridge';
+import type { BridgeTurn } from '@alran/harness/bridge';
 import type { ACPToolCall } from '../../acp-tool-call';
 import { mergeObservedToolCall } from './merge-observed-tool-call';
 

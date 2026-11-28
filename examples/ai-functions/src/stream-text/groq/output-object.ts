@@ -1,5 +1,5 @@
-import { groq } from '@ai-sdk/groq';
-import { Output, streamText } from 'ai';
+import { groq } from '@alran/groq';
+import { Output, streamText } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

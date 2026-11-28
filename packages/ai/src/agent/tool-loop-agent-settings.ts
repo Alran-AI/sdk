@@ -7,7 +7,7 @@ import type {
   MaybePromiseLike,
   ProviderOptions,
   ToolSet,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { ActiveTools } from '../generate-text/active-tools';
 import type {
   GenerateTextOnEndCallback,

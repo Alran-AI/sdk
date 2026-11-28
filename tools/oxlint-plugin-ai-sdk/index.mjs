@@ -4,7 +4,7 @@
  * `ai-sdk/require-validate-url`: every `getFromApi` call must pass an inline
  * options object with an explicit `validateUrl` property. The option is
  * optional in the public type (a required property would break external
- * callers of `@ai-sdk/provider-utils`), so this rule restores the forcing
+ * callers of `@alran/provider-utils`), so this rule restores the forcing
  * function for in-repo code: omitting the flag skips URL validation, and that
  * decision must be visible at the call site.
  * See contributing/secure-url-handling.md.

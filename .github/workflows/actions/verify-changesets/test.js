@@ -30,7 +30,7 @@ test('happy path', async () => {
 
   const readFile = mockReadFile(
     async () =>
-      `---\nai: patch\n@ai-sdk/provider: patch\n---\n## Test changeset`,
+      `---\n@alran/sdk: patch\n@alran/provider: patch\n---\n## Test changeset`,
   );
   const lstat = mockLstat();
 
@@ -124,10 +124,10 @@ test('minor update', async () => {
 
   const readFile = mockReadFile(async path => {
     if (path.endsWith('patch-update.md')) {
-      return `---\nai: patch\n---\n## Test changeset`;
+      return `---\n@alran/sdk: patch\n---\n## Test changeset`;
     }
 
-    return `---\n@ai-sdk/provider: minor\n---\n## Test changeset`;
+    return `---\n@alran/provider: minor\n---\n## Test changeset`;
   });
   const lstat = mockLstat();
 
@@ -135,11 +135,11 @@ test('minor update', async () => {
     () => verifyChangesets(event, env, readFile, lstat),
     Object.assign(
       new Error(
-        `Invalid .changeset file - invalid version bump (only "patch" is allowed, see https://ai-sdk.dev/docs/migration-guides/versioning). To bypass, add one of the following labels: minor, major`,
+        `Invalid .changeset file - invalid version bump (only "patch" is allowed, see the repository versioning guidelines). To bypass, add one of the following labels: minor, major`,
       ),
       {
         path: '.changeset/minor-update.md',
-        frontmatter: '---\n@ai-sdk/provider: minor\n---',
+        frontmatter: '---\n@alran/provider: minor\n---',
       },
     ),
   );
@@ -171,10 +171,10 @@ test('minor update - with "minor" label', async () => {
 
   const readFile = mock.fn(async path => {
     if (path.endsWith('patch-update.md')) {
-      return `---\nai: patch\n---\n## Test changeset`;
+      return `---\n@alran/sdk: patch\n---\n## Test changeset`;
     }
 
-    return `---\n@ai-sdk/provider: minor\n---\n## Test changeset`;
+    return `---\n@alran/provider: minor\n---\n## Test changeset`;
   });
 
   const message = await verifyChangesets(event, env, readFile);
@@ -200,10 +200,10 @@ test('major update - with "major" label', async () => {
 
   const readFile = mock.fn(async path => {
     if (path.endsWith('patch-update.md')) {
-      return `---\nai: patch\n---\n## Test changeset`;
+      return `---\n@alran/sdk: patch\n---\n## Test changeset`;
     }
 
-    return `---\n@ai-sdk/provider: major\n---\n## Test changeset`;
+    return `---\n@alran/provider: major\n---\n## Test changeset`;
   });
 
   const message = await verifyChangesets(event, env, readFile);
@@ -228,7 +228,7 @@ test('major update - allowed when pre-release mode is active', async () => {
       return '{"mode":"pre","tag":"beta"}';
     }
 
-    return `---\n@ai-sdk/provider: major\n---\n## Test changeset`;
+    return `---\n@alran/provider: major\n---\n## Test changeset`;
   });
   const lstat = mockLstat();
 
@@ -277,7 +277,7 @@ test('major update - rejected when not in pre-release mode', async () => {
   };
 
   const readFile = mockReadFile(async () => {
-    return `---\n@ai-sdk/provider: minor\n---\n## Test changeset`;
+    return `---\n@alran/provider: minor\n---\n## Test changeset`;
   });
   const lstat = mockLstat();
 
@@ -324,7 +324,7 @@ test('error does not include raw file content', async () => {
   };
 
   const readFile = mockReadFile(
-    async () => '---\n@ai-sdk/provider: minor\n---\nSensitive content here',
+    async () => '---\n@alran/provider: minor\n---\nSensitive content here',
   );
   const lstat = mockLstat();
 
@@ -333,7 +333,7 @@ test('error does not include raw file content', async () => {
     assert.fail('Expected error to be thrown');
   } catch (error) {
     // Should have frontmatter (safe to display), not full content
-    assert.strictEqual(error.frontmatter, '---\n@ai-sdk/provider: minor\n---');
+    assert.strictEqual(error.frontmatter, '---\n@alran/provider: minor\n---');
     assert.strictEqual(error.content, undefined);
   }
 });
@@ -347,10 +347,10 @@ test('package code change with matching changeset', async () => {
 
   const readFile = mockReadFile(async path => {
     if (path.endsWith('package.json')) {
-      return JSON.stringify({ name: 'ai' });
+      return JSON.stringify({ name: '@alran/sdk' });
     }
 
-    return `---\nai: patch\n---\n## New feature`;
+    return `---\n@alran/sdk: patch\n---\n## New feature`;
   });
   const lstat = mockLstat();
 
@@ -366,10 +366,10 @@ test('package code change with quoted package name in changeset', async () => {
 
   const readFile = mockReadFile(async path => {
     if (path.endsWith('package.json')) {
-      return JSON.stringify({ name: '@ai-sdk/openai' });
+      return JSON.stringify({ name: '@alran/openai' });
     }
 
-    return `---\n'@ai-sdk/openai': patch\n---\n## New feature`;
+    return `---\n'@alran/openai': patch\n---\n## New feature`;
   });
   const lstat = mockLstat();
 
@@ -385,7 +385,7 @@ test('package code change without any changeset file', async () => {
 
   const readFile = mockReadFile(async path => {
     if (path.endsWith('package.json')) {
-      return JSON.stringify({ name: 'ai' });
+      return JSON.stringify({ name: '@alran/sdk' });
     }
   });
   const lstat = mockLstat();
@@ -408,20 +408,20 @@ test('package code change but changeset missing that package', async () => {
 
   const readFile = mockReadFile(async path => {
     if (path.includes('packages/ai/')) {
-      return JSON.stringify({ name: 'ai' });
+      return JSON.stringify({ name: '@alran/sdk' });
     }
     if (path.includes('packages/openai/')) {
-      return JSON.stringify({ name: '@ai-sdk/openai' });
+      return JSON.stringify({ name: '@alran/openai' });
     }
 
-    return `---\nai: patch\n---\n## Partial changeset`;
+    return `---\n@alran/sdk: patch\n---\n## Partial changeset`;
   });
   const lstat = mockLstat();
 
   await assert.rejects(
     () => verifyChangesets(event, env, readFile, lstat),
     new Error(
-      `Missing changeset entries for packages: @ai-sdk/openai. Make sure all modified packages are listed in a .changeset/*.md file.`,
+      `Missing changeset entries for packages: @alran/openai. Make sure all modified packages are listed in a .changeset/*.md file.`,
     ),
   );
 });
@@ -451,7 +451,7 @@ test('package script and source changes still require changeset', async () => {
 
   const readFile = mockReadFile(async path => {
     if (path.endsWith('package.json')) {
-      return JSON.stringify({ name: 'ai' });
+      return JSON.stringify({ name: '@alran/sdk' });
     }
   });
   const lstat = mockLstat();
@@ -506,7 +506,7 @@ test('package example and docs changes do not require changesets', async t => {
 
         const readFile = mockReadFile(async path => {
           if (path.endsWith('package.json')) {
-            return JSON.stringify({ name: '@ai-sdk/devtools' });
+            return JSON.stringify({ name: '@alran/devtools' });
           }
         });
         const lstat = mockLstat();
@@ -529,7 +529,7 @@ test('package example and docs changes do not exempt source changes', async () =
 
   const readFile = mockReadFile(async path => {
     if (path.endsWith('package.json')) {
-      return JSON.stringify({ name: '@ai-sdk/devtools' });
+      return JSON.stringify({ name: '@alran/devtools' });
     }
   });
   const lstat = mockLstat();
@@ -553,11 +553,11 @@ test('package examples do not require an entry alongside other package changeset
   const readFile = mockReadFile(async path => {
     if (path.endsWith('package.json')) {
       return JSON.stringify({
-        name: path.includes('packages/ai/') ? 'ai' : '@ai-sdk/devtools',
+        name: path.includes('packages/ai/') ? '@alran/sdk' : '@alran/devtools',
       });
     }
 
-    return `---\nai: patch\n---\n## New feature`;
+    return `---\n@alran/sdk: patch\n---\n## New feature`;
   });
   const lstat = mockLstat();
 
@@ -580,7 +580,7 @@ test('other source directories still require changesets', async t => {
 
       const readFile = mockReadFile(async path => {
         if (path.endsWith('package.json')) {
-          return JSON.stringify({ name: 'ai' });
+          return JSON.stringify({ name: '@alran/sdk' });
         }
       });
       const lstat = mockLstat();
@@ -629,4 +629,45 @@ test('private package code change does not require changeset', async () => {
   const lstat = mockLstat();
 
   await verifyChangesets(event, env, readFile, lstat);
+});
+
+test('loads large changed-file lists from git instead of environment variables', async () => {
+  const event = {
+    pull_request: {
+      labels: [],
+      base: { sha: 'base-sha' },
+    },
+  };
+  const env = { GITHUB_SHA: 'head-sha' };
+  const gitDiff = mock.fn(({ pathspec }) => {
+    if (pathspec === '.changeset/*.md') return '.changeset/initial-fork.md\n';
+    return 'packages/ai/src/index.ts\n';
+  });
+  const readFile = mockReadFile(async path => {
+    if (path.endsWith('package.json')) {
+      return JSON.stringify({ name: '@alran/sdk' });
+    }
+    return `---\n@alran/sdk: patch\n---\n## Initial fork`;
+  });
+
+  await verifyChangesets(event, env, readFile, mockLstat(), gitDiff);
+
+  assert.strictEqual(gitDiff.mock.callCount(), 2);
+  assert.deepStrictEqual(
+    gitDiff.mock.calls.map(call => call.arguments[0]),
+    [
+      {
+        baseSha: 'base-sha',
+        headSha: 'head-sha',
+        pathspec: '.changeset/*.md',
+        diffFilter: 'dr',
+      },
+      {
+        baseSha: 'base-sha',
+        headSha: 'head-sha',
+        pathspec: 'packages/**',
+        diffFilter: undefined,
+      },
+    ],
+  );
 });

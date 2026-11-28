@@ -1,8 +1,8 @@
 import {
   createTestServer,
   TestResponseController,
-} from '@ai-sdk/test-server/with-vitest';
-import { mockId } from '@ai-sdk/provider-utils/test';
+} from '@alran/test-server/with-vitest';
+import { mockId } from '@alran/provider-utils/test';
 import {
   DefaultChatTransport,
   isStaticToolUIPart,
@@ -10,7 +10,7 @@ import {
   type ChatTransport,
   type UIMessage,
   type UIMessageChunk,
-} from 'ai';
+} from '@alran/sdk';
 import { flushSync } from 'svelte';
 import { Chat } from './chat.svelte.js';
 import { promiseWithResolvers } from './utils.svelte.js';

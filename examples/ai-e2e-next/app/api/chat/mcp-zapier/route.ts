@@ -1,12 +1,12 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import {
   convertToModelMessages,
   createUIMessageStreamResponse,
   isStepCount,
   streamText,
   toUIMessageStream,
-} from 'ai';
-import { createMCPClient } from '@ai-sdk/mcp';
+} from '@alran/sdk';
+import { createMCPClient } from '@alran/mcp';
 
 export const maxDuration = 30;
 

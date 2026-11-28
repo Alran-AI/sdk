@@ -1,15 +1,19 @@
 import type {
   LanguageModelV4Prompt,
   SharedV4ProviderMetadata,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   experimental_streamLanguageModelCall as streamModelCall,
   gateway,
   NoOutputGeneratedError,
   type LanguageModel,
   type ToolSet,
-} from 'ai';
-import { isOutputChunk, logWarnings, prepareRetries } from 'ai/internal';
+} from '@alran/sdk';
+import {
+  isOutputChunk,
+  logWarnings,
+  prepareRetries,
+} from '@alran/sdk/internal';
 import { languageModelPromptToModelMessages } from './language-model-prompt-to-model-messages.js';
 import {
   createModelCallTimeouts,

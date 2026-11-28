@@ -1,4 +1,4 @@
-import { AISDKError } from '@ai-sdk/provider';
+import { AISDKError } from '@alran/provider';
 import type { TranscriptionModelResponseMetadata } from '../types/transcription-model-response-metadata';
 
 const name = 'AI_NoTranscriptGeneratedError';

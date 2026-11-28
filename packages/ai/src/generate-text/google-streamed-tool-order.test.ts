@@ -1,4 +1,4 @@
-import { createGoogle } from '@ai-sdk/google';
+import { createGoogle } from '@alran/google';
 import { generateText, jsonSchema, streamText } from '..';
 import { describe, expect, it } from 'vitest';
 

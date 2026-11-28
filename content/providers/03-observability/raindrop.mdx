@@ -21,10 +21,10 @@ Set your Raindrop write key (create one in the [Raindrop dashboard](https://www.
 RAINDROP_WRITE_KEY="..."
 ```
 
-Then register Raindrop once at application startup. `raindrop()` reads `RAINDROP_WRITE_KEY` automatically and needs no `@ai-sdk/otel` or OpenTelemetry setup:
+Then register Raindrop once at application startup. `raindrop()` reads `RAINDROP_WRITE_KEY` automatically and needs no `@alran/otel` or OpenTelemetry setup:
 
 ```ts filename="instrumentation.ts"
-import { registerTelemetry } from 'ai';
+import { registerTelemetry } from '@alran/sdk';
 import { raindrop } from '@raindrop-ai/ai-sdk';
 
 registerTelemetry(raindrop());
@@ -35,8 +35,8 @@ registerTelemetry(raindrop());
 Once registered, AI SDK calls emit telemetry automatically. Use the `telemetry` option for function-level settings such as `functionId`:
 
 ```ts
-import { generateText } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 const { text } = await generateText({
   model: openai('gpt-6-luna'),
@@ -54,8 +54,8 @@ Raindrop records an event once a `userId` is available, so set the Raindrop `con
 If Raindrop event fields such as `userId`, `convoId`, or `eventName` change per request, pass a Raindrop integration through `telemetry.integrations` for that call:
 
 ```ts highlight="8-10,15-19,21"
-import { generateText } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText } from '@alran/sdk';
+import { openai } from '@alran/openai';
 import { raindrop } from '@raindrop-ai/ai-sdk';
 
 const userId = 'user_123';
@@ -94,8 +94,8 @@ import {
   streamText,
   toUIMessageStream,
   type UIMessage,
-} from 'ai';
-import { openai } from '@ai-sdk/openai';
+} from '@alran/sdk';
+import { openai } from '@alran/openai';
 import { raindrop } from '@raindrop-ai/ai-sdk';
 
 export async function POST(req: Request) {

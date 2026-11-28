@@ -1,7 +1,7 @@
-import type * as AnthropicModule from '@ai-sdk/anthropic';
-import { anthropicTools } from '@ai-sdk/anthropic/internal';
-import { loadOptionalSetting, loadSetting } from '@ai-sdk/provider-utils';
-import type * as ProviderUtilsModule from '@ai-sdk/provider-utils';
+import type * as AnthropicModule from '@alran/anthropic';
+import { anthropicTools } from '@alran/anthropic/internal';
+import { loadOptionalSetting, loadSetting } from '@alran/provider-utils';
+import type * as ProviderUtilsModule from '@alran/provider-utils';
 import { describe, it, expect, vi, beforeEach, type Mock } from 'vitest';
 import { AmazonBedrockChatLanguageModel } from './amazon-bedrock-chat-language-model';
 import { AmazonBedrockEmbeddingModel } from './amazon-bedrock-embedding-model';
@@ -43,7 +43,7 @@ vi.mock('./amazon-bedrock-sigv4-fetch', () => ({
   createApiKeyFetchFunction: vi.fn(),
 }));
 
-vi.mock('@ai-sdk/anthropic', async importOriginal => {
+vi.mock('@alran/anthropic', async importOriginal => {
   const original = await importOriginal<typeof AnthropicModule>();
   return {
     ...original,
@@ -52,7 +52,7 @@ vi.mock('@ai-sdk/anthropic', async importOriginal => {
   };
 });
 
-vi.mock('@ai-sdk/provider-utils', async importOriginal => {
+vi.mock('@alran/provider-utils', async importOriginal => {
   const original = await importOriginal<typeof ProviderUtilsModule>();
   return {
     ...original,

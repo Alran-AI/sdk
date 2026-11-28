@@ -1,11 +1,11 @@
-import { HarnessAgent, type HarnessAgentSession } from '@ai-sdk/harness/agent';
+import { HarnessAgent, type HarnessAgentSession } from '@alran/harness/agent';
 import { createCursorACP } from './_create';
-import { tool, type ToolApprovalRequestOutput } from 'ai';
+import { tool, type ToolApprovalRequestOutput } from '@alran/sdk';
 import { z } from 'zod';
 import { printFullStream } from '../../lib/print-full-stream';
 import { run } from '../../lib/run';
 import { createToolApprovalResponsesMessages } from '../../lib/harness-tool-approval';
-import { createVercelNetworkSandboxSession } from '@ai-sdk/sandbox-vercel';
+import { createVercelNetworkSandboxSession } from '@alran/sandbox-vercel';
 
 const cursorACP = createCursorACP();
 

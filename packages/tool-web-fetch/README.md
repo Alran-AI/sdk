@@ -5,14 +5,14 @@ A first-party, provider-independent web fetch tool for the [AI SDK](https://ai-s
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/tool-web-fetch
+npm i ai @alran/tool-web-fetch
 ```
 
 ## Usage
 
 ```ts
-import { experimental_createWebFetchTool as createWebFetchTool } from '@ai-sdk/tool-web-fetch';
-import { generateText, isStepCount } from 'ai';
+import { experimental_createWebFetchTool as createWebFetchTool } from '@alran/tool-web-fetch';
+import { generateText, isStepCount } from '@alran/sdk';
 
 const result = await generateText({
   model, // Your configured model with function calling support.

@@ -1,238 +1,62 @@
-![hero illustration](https://github.com/vercel/ai/blob/HEAD/assets/hero.gif)
+# Ottili AI SDK
 
-# AI SDK
+The independent Alran/Ottili fork of the TypeScript AI SDK. The SDK core, model abstractions, streaming runtime, tool execution, multimodal handling, and provider architecture live in this repository and are maintained here.
 
-The [AI SDK](https://ai-sdk.dev/docs) is a provider-agnostic TypeScript toolkit designed to help you build AI-powered applications and agents using popular UI frameworks like Next.js, React, Svelte, Vue, Angular, and runtimes like Node.js.
+The original Vercel AI SDK is the upstream source project. This repository is a source fork, not a wrapper around its published ai package and not a wrapper around @alran/openai-compatible.
 
-To learn more about how to use the AI SDK, check out our [API Reference](https://ai-sdk.dev/docs/reference) and [Documentation](https://ai-sdk.dev/docs).
+## Install
 
-## Installation
+    npm install @alran/sdk zod
 
-You will need Node.js 22+ and npm (or another package manager) installed on your local development machine.
+## Ottili quick start
 
-```shell
-npm install ai
-```
+    import { createOttili, generateText } from '@alran/sdk';
 
-## Skill for Coding Agents
+    const ottili = createOttili({
+      apiKey: process.env.OTTILI_API_KEY!,
+    });
 
-If you use coding agents such as Claude Code or Cursor, we highly recommend adding the AI SDK skill to your repository:
+    const result = await generateText({
+      model: ottili(),
+      prompt: 'Explain what an AI agent is in two sentences.',
+    });
 
-```shell
-npx skills add vercel/ai
-```
+    console.log(result.text);
 
-## Unified Provider Architecture
+The default endpoint is https://ai.ottili.one/v1 and the default model is ottili/werk-1.1. Select another platform model by passing its id to the provider:
 
-The AI SDK provides a [unified API](https://ai-sdk.dev/docs/foundations/providers-and-models) to interact with model providers like [OpenAI](https://ai-sdk.dev/providers/ai-sdk-providers/openai), [Anthropic](https://ai-sdk.dev/providers/ai-sdk-providers/anthropic), [Google](https://ai-sdk.dev/providers/ai-sdk-providers/google), and [more](https://ai-sdk.dev/providers/ai-sdk-providers).
+    const model = ottili('ottili/auto');
 
-By default, the AI SDK uses the [Vercel AI Gateway](https://vercel.com/docs/ai-gateway) to give you access to all major providers out of the box. Just pass a model string for any supported model:
+## Alran
 
-```ts
-const result = await generateText({
-  model: 'anthropic/claude-opus-5.5', // or 'openai/gpt-6-astra', 'google/gemini-3.8-flash', etc.
-  prompt: 'Hello!',
-});
-```
+    import { createAlran, generateText } from '@alran/sdk';
 
-You can also connect to providers directly using their SDK packages:
+    const alran = createAlran({
+      apiKey: process.env.ALRAN_API_KEY!,
+    });
 
-```shell
-npm install @ai-sdk/openai @ai-sdk/anthropic @ai-sdk/google
-```
-
-```ts
-import { anthropic } from '@ai-sdk/anthropic';
-
-const result = await generateText({
-  model: anthropic('claude-opus-5-5'), // or openai('gpt-6-astra'), google('gemini-3.8-flash'), etc.
-  prompt: 'Hello!',
-});
-```
-
-## Usage
-
-### Generating Text
-
-```ts
-import { generateText } from 'ai';
-
-const { text } = await generateText({
-  model: 'openai/gpt-6-astra', // use Vercel AI Gateway
-  prompt: 'What is an agent?',
-});
-```
-
-### Generating Structured Data
-
-```ts
-import { generateText, Output } from 'ai';
-import { z } from 'zod';
-
-const { output } = await generateText({
-  model: 'openai/gpt-6-astra',
-  output: Output.object({
-    schema: z.object({
-      recipe: z.object({
-        name: z.string(),
-        ingredients: z.array(
-          z.object({ name: z.string(), amount: z.string() }),
-        ),
-        steps: z.array(z.string()),
-      }),
-    }),
-  }),
-  prompt: 'Generate a lasagna recipe.',
-});
-```
-
-### Agents
-
-```ts
-import { ToolLoopAgent } from 'ai';
-
-const sandboxAgent = new ToolLoopAgent({
-  model: 'openai/gpt-6-astra',
-  system: 'You are an agent with access to a shell environment.',
-  tools: {
-    shell: openai.tools.localShell({
-      execute: async ({ action }) => {
-        const [cmd, ...args] = action.command;
-        const sandbox = await getSandbox(); // Vercel Sandbox
-        const command = await sandbox.runCommand({ cmd, args });
-        return { output: await command.stdout() };
+    const result = await generateText({
+      model: alran(),
+      prompt: 'Write a concise release note.',
+      providerOptions: {
+        alran: { reasoningEffort: 'high' },
       },
-    }),
-  },
-});
-```
+    });
 
-### UI Integration
+The Ottili provider uses the ottili provider-options namespace. Both providers use the native model runtime in this fork; neither imports the published Vercel ai package nor the published @alran/openai-compatible package.
 
-The [AI SDK UI](https://ai-sdk.dev/docs/ai-sdk-ui/overview) module provides a set of hooks that help you build chatbots and generative user interfaces. These hooks are framework agnostic, so they can be used in Next.js, React, Svelte, and Vue.
+## Development
 
-You need to install the package for your framework, e.g.:
+Requirements: Node.js 22+ and pnpm 12+.
 
-```shell
-npm install @ai-sdk/react
-```
+    pnpm install
+    pnpm --filter @alran/sdk type-check
+    pnpm --filter @alran/sdk test:node
 
-#### Agent @/agent/image-generation-agent.ts
+The monorepo contains the core SDK, provider contracts and utilities, model providers, framework integrations, examples, and documentation.
 
-```ts
-import { openai } from '@ai-sdk/openai';
-import { ToolLoopAgent, InferAgentUIMessage } from 'ai';
+## Upstream and licensing
 
-export const imageGenerationAgent = new ToolLoopAgent({
-  model: 'openai/gpt-6-astra',
-  tools: {
-    generateImage: openai.tools.imageGeneration({
-      partialImages: 3,
-    }),
-  },
-});
+This repository is forked from vercel/ai. The upstream Apache-2.0 license and required notices are retained. See UPSTREAM.md for the source baseline, fork policy, and upstream synchronization process.
 
-export type ImageGenerationAgentMessage = InferAgentUIMessage<
-  typeof imageGenerationAgent
->;
-```
-
-#### Route (Next.js App Router) @/app/api/chat/route.ts
-
-```tsx
-import { imageGenerationAgent } from '@/agent/image-generation-agent';
-import { createAgentUIStreamResponse } from 'ai';
-
-export async function POST(req: Request) {
-  const { messages } = await req.json();
-
-  return createAgentUIStreamResponse({
-    agent: imageGenerationAgent,
-    messages,
-  });
-}
-```
-
-#### UI Component for Tool @/component/image-generation-view.tsx
-
-```tsx
-import { openai } from '@ai-sdk/openai';
-import { UIToolInvocation } from 'ai';
-
-export default function ImageGenerationView({
-  invocation,
-}: {
-  invocation: UIToolInvocation<ReturnType<typeof openai.tools.imageGeneration>>;
-}) {
-  switch (invocation.state) {
-    case 'input-available':
-      return <div>Generating image...</div>;
-    case 'output-available':
-      return <img src={`data:image/png;base64,${invocation.output.result}`} />;
-  }
-}
-```
-
-#### Page @/app/page.tsx
-
-```tsx
-'use client';
-
-import { ImageGenerationAgentMessage } from '@/agent/image-generation-agent';
-import ImageGenerationView from '@/component/image-generation-view';
-import { useChat } from '@ai-sdk/react';
-
-export default function Page() {
-  const { messages, status, sendMessage } =
-    useChat<ImageGenerationAgentMessage>();
-
-  const [input, setInput] = useState('');
-  const handleSubmit = e => {
-    e.preventDefault();
-    sendMessage({ text: input });
-    setInput('');
-  };
-
-  return (
-    <div>
-      {messages.map(message => (
-        <div key={message.id}>
-          <strong>{`${message.role}: `}</strong>
-          {message.parts.map((part, index) => {
-            switch (part.type) {
-              case 'text':
-                return <div key={index}>{part.text}</div>;
-              case 'tool-generateImage':
-                return <ImageGenerationView key={index} invocation={part} />;
-            }
-          })}
-        </div>
-      ))}
-
-      <form onSubmit={handleSubmit}>
-        <input
-          value={input}
-          onChange={e => setInput(e.target.value)}
-          disabled={status !== 'ready'}
-        />
-      </form>
-    </div>
-  );
-}
-```
-
-## Templates
-
-We've built [templates](https://ai-sdk.dev/docs/introduction#templates) that include AI SDK integrations for different use cases, providers, and frameworks. You can use these templates to get started with your AI-powered application.
-
-## Community
-
-The AI SDK community can be found on [the Vercel Community](https://community.vercel.com/c/ai-sdk/62) where you can ask questions, voice ideas, and share your projects with other people.
-
-## Contributing
-
-Contributions to the AI SDK are welcome and highly appreciated. However, before you jump right into it, we would like you to review our [Contribution Guidelines](https://github.com/vercel/ai/blob/main/CONTRIBUTING.md) to make sure you have smooth experience contributing to AI SDK.
-
-## Authors
-
-This library is created by [Vercel](https://vercel.com) and [Next.js](https://nextjs.org) team members, with contributions from the [Open Source Community](https://github.com/vercel/ai/graphs/contributors).
+This is an independent community fork maintained by Alran AI. It is not affiliated with or endorsed by Vercel.

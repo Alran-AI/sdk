@@ -8,7 +8,7 @@ import type {
   LanguageModelV4StreamResult,
   LanguageModelV4Usage,
   SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   type Resolvable,
   resolve,
@@ -26,7 +26,7 @@ import {
   type FetchFunction,
   type InferSchema,
   type ParseResult,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { getResponseMetadata } from '../get-response-metadata';
 import { getXaiLanguageModelEntry } from '../xai-model-catalog';
 import type { webSearchOutputSchema } from '../tool/web-search';

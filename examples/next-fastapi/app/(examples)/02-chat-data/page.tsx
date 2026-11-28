@@ -1,8 +1,8 @@
 'use client';
 
 import { Card } from '@/app/components';
-import { useChat } from '@ai-sdk/react';
-import { getStaticToolName, isStaticToolUIPart } from 'ai';
+import { useChat } from '@alran/react';
+import { getStaticToolName, isStaticToolUIPart } from '@alran/sdk';
 import { GeistMono } from 'geist/font/mono';
 import { useState } from 'react';
 

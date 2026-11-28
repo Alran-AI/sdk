@@ -1,5 +1,5 @@
-import { createAzure } from '@ai-sdk/azure';
-import { streamText } from 'ai';
+import { createAzure } from '@alran/azure';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 const azure = createAzure({

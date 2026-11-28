@@ -13,13 +13,13 @@ import {
   type HarnessV1Session,
   type HarnessV1StartOptions,
   type HarnessV1StreamPart,
-} from '@ai-sdk/harness';
+} from '@alran/harness';
 import {
   extractHarnessPromptContent,
   getRestrictedSandboxSession,
   isSandboxWriteProtectedPath,
-} from '@ai-sdk/harness/utils';
-import { asSchema, secureJsonParse } from '@ai-sdk/provider-utils';
+} from '@alran/harness/utils';
+import { asSchema, secureJsonParse } from '@alran/provider-utils';
 import path from 'node:path';
 import type { FxHarnessSettings } from './fx-harness';
 import { createFxMcpRuntime } from './fx-mcp';

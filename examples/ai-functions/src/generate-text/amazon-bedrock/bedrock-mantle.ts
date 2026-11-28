@@ -1,5 +1,5 @@
-import { bedrockMantle } from '@ai-sdk/amazon-bedrock/mantle';
-import { generateText } from 'ai';
+import { bedrockMantle } from '@alran/amazon-bedrock/mantle';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

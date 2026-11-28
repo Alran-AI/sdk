@@ -1,4 +1,4 @@
-import type { FetchFunction, Resolvable } from '@ai-sdk/provider-utils';
+import type { FetchFunction, Resolvable } from '@alran/provider-utils';
 
 export interface GoogleVertexConfig {
   provider: string;

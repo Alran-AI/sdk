@@ -7,7 +7,7 @@ The **QuiverAI provider** for the [AI SDK](https://ai-sdk.dev/docs) adds Arrow l
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/quiverai
+npm i ai @alran/quiverai
 ```
 
 ## Skill for Coding Agents
@@ -21,8 +21,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { quiverai } from '@ai-sdk/quiverai';
-import { generateImage } from 'ai';
+import { quiverai } from '@alran/quiverai';
+import { generateImage } from '@alran/sdk';
 import fs from 'fs';
 
 const { image } = await generateImage({

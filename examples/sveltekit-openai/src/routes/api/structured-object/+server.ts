@@ -1,6 +1,11 @@
-import { Output, createTextStreamResponse, streamText, toTextStream } from 'ai';
+import {
+  Output,
+  createTextStreamResponse,
+  streamText,
+  toTextStream,
+} from '@alran/sdk';
 import { notificationSchema } from '../../structured-object/schema.js';
-import { createOpenAI } from '@ai-sdk/openai';
+import { createOpenAI } from '@alran/openai';
 import { OPENAI_API_KEY } from '$app/env/private';
 
 const openai = createOpenAI({

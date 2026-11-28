@@ -1,5 +1,5 @@
-import { amazonBedrock } from '@ai-sdk/amazon-bedrock';
-import { generateText } from 'ai';
+import { amazonBedrock } from '@alran/amazon-bedrock';
+import { generateText } from '@alran/sdk';
 import 'dotenv/config';
 import fs from 'node:fs';
 import { run } from '../../lib/run';

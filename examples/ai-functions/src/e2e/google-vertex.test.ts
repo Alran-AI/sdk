@@ -1,10 +1,10 @@
-import { googleVertex as vertexNode } from '@ai-sdk/google-vertex';
-import { googleVertex as vertexEdge } from '@ai-sdk/google-vertex/edge';
+import { googleVertex as vertexNode } from '@alran/google-vertex';
+import { googleVertex as vertexEdge } from '@alran/google-vertex/edge';
 import {
   defaultSettingsMiddleware,
   wrapLanguageModel,
   type APICallError,
-} from 'ai';
+} from '@alran/sdk';
 import 'dotenv/config';
 import { describe, expect } from 'vitest';
 import {

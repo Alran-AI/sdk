@@ -1,4 +1,4 @@
-import { HarnessSandboxAuthenticationError } from '@ai-sdk/harness';
+import { HarnessSandboxAuthenticationError } from '@alran/harness';
 import { Sandbox, Snapshot } from '@vercel/sandbox';
 
 /**

@@ -2,7 +2,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { TopazImageModelOptions } from './topaz-image-model-options';
 import type { TopazVideoModelOptions } from './topaz-video-model-options';
 

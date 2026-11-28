@@ -1,4 +1,4 @@
-import type { StreamTextResult } from 'ai';
+import type { StreamTextResult } from '@alran/sdk';
 import fs from 'fs';
 
 export async function saveRawChunks({

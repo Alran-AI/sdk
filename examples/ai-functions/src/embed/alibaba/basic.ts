@@ -1,5 +1,5 @@
-import { alibaba, type AlibabaEmbeddingModelOptions } from '@ai-sdk/alibaba';
-import { embed } from 'ai';
+import { alibaba, type AlibabaEmbeddingModelOptions } from '@alran/alibaba';
+import { embed } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

@@ -19,7 +19,7 @@ This recipe shows how to track usage across steps and make it available througho
 First, set up a basic `ToolLoopAgent` with a tool. Define an `AgentUIMessage` type using `InferAgentUIMessage` to get type-safe messages on the frontend, including typed tool calls and results.
 
 ```typescript filename='ai/agent.ts'
-import { type InferAgentUIMessage, ToolLoopAgent, tool } from 'ai';
+import { type InferAgentUIMessage, ToolLoopAgent, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 export const agent = new ToolLoopAgent({
@@ -43,7 +43,7 @@ import {
   convertToModelMessages,
   createUIMessageStreamResponse,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 import { type AgentUIMessage, agent } from '@/ai/agent';
 
 export async function POST(req: Request) {
@@ -65,7 +65,7 @@ And a basic chat interface using `useChat`. Pass `AgentUIMessage` as a generic t
 'use client';
 
 import { type AgentUIMessage } from '@/ai/agent';
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import { useState } from 'react';
 
 export default function Chat() {
@@ -106,7 +106,7 @@ import {
   type LanguageModelUsage,
   ToolLoopAgent,
   tool,
-} from 'ai';
+} from '@alran/sdk';
 import { z } from 'zod';
 
 export const agent = new ToolLoopAgent({
@@ -132,7 +132,7 @@ import {
   createUIMessageStreamResponse,
   toUIMessageStream,
   type ToolSet,
-} from 'ai';
+} from '@alran/sdk';
 import { type AgentUIMessage, agent } from '@/ai/agent';
 
 export async function POST(req: Request) {
@@ -161,7 +161,7 @@ Now you can access the metadata on the client. The `AgentUIMessage` type already
 'use client';
 
 import { type AgentUIMessage } from '@/ai/agent';
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import { useState } from 'react';
 
 export default function Chat() {
@@ -205,7 +205,7 @@ import {
   type LanguageModelUsage,
   ToolLoopAgent,
   tool,
-} from 'ai';
+} from '@alran/sdk';
 import { z } from 'zod';
 
 export const agent = new ToolLoopAgent({
@@ -240,7 +240,7 @@ import {
   createUIMessageStreamResponse,
   toUIMessageStream,
   type ToolSet,
-} from 'ai';
+} from '@alran/sdk';
 import { type AgentUIMessage, agent } from '@/ai/agent';
 
 export async function POST(req: Request) {
@@ -280,7 +280,7 @@ import {
   type LanguageModelUsage,
   ToolLoopAgent,
   tool,
-} from 'ai';
+} from '@alran/sdk';
 import { z } from 'zod';
 
 type TContext = {

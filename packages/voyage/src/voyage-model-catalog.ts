@@ -2,7 +2,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { VoyageEmbeddingModelOptions } from './voyage-embedding-model-options';
 import type { VoyageRerankingModelOptions } from './reranking/voyage-reranking-model-options';
 /** Known options accepted under providerOptions; open-ended extension keys remain undeclared. */

@@ -1,10 +1,10 @@
-import { cohere } from '@ai-sdk/cohere';
+import { cohere } from '@alran/cohere';
 import {
   streamText,
   type ModelMessage,
   type ToolCallPart,
   type ToolResultPart,
-} from 'ai';
+} from '@alran/sdk';
 import { weatherTool } from '../../tools/weather-tool';
 import { run } from '../../lib/run';
 

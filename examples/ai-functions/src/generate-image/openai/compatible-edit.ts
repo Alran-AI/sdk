@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
-import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
-import { generateImage } from 'ai';
+import { createOpenAICompatible } from '@alran/openai-compatible';
+import { generateImage } from '@alran/sdk';
 import { presentImages } from '../../lib/present-image';
 import { run } from '../../lib/run';
 

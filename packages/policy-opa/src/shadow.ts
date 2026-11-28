@@ -3,8 +3,8 @@ import type {
   ModelMessage,
   Tool,
   ToolSet,
-} from '@ai-sdk/provider-utils';
-import type { ToolApprovalConfiguration } from 'ai';
+} from '@alran/provider-utils';
+import type { ToolApprovalConfiguration } from '@alran/sdk';
 import {
   applyApprovalFallback,
   type ApprovalFallbackStatus,
@@ -55,8 +55,8 @@ export interface PolicyDecisionEvent {
  *
  * @example
  * ```ts
- * import { shadow } from '@ai-sdk/policy-opa';
- * import { opaPolicy, wasmPolicyClient } from '@ai-sdk/policy-opa';
+ * import { shadow } from '@alran/policy-opa';
+ * import { opaPolicy, wasmPolicyClient } from '@alran/policy-opa';
  *
  * const client = await wasmPolicyClient({ wasm });
  *

@@ -1,6 +1,6 @@
-import { vertexAnthropic } from '@ai-sdk/google-vertex/anthropic';
-import type { AnthropicLanguageModelOptions } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { vertexAnthropic } from '@alran/google-vertex/anthropic';
+import type { AnthropicLanguageModelOptions } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

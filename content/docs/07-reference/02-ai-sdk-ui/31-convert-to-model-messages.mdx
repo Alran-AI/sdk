@@ -13,7 +13,7 @@ import {
   createUIMessageStreamResponse,
   streamText,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 export async function POST(req: Request) {
@@ -32,7 +32,7 @@ export async function POST(req: Request) {
 
 ## Import
 
-<Snippet text={`import { convertToModelMessages } from "ai"`} prompt={false} />
+<Snippet text={`import { convertToModelMessages } from "@alran/sdk"`} prompt={false} />
 
 ## API Signature
 
@@ -96,7 +96,7 @@ version, when `rawInput` will be removed.
 The `convertToModelMessages` function supports tools that can return multi-modal content. This is useful when tools need to return non-text content like images.
 
 ```ts
-import { tool } from 'ai';
+import { tool } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 import { z } from 'zod';
 
@@ -135,7 +135,7 @@ import {
   streamText,
   toUIMessageStream,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 
 type CustomUIMessage = UIMessage<
   never,

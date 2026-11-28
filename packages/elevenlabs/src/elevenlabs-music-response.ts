@@ -1,11 +1,11 @@
-import { InvalidResponseDataError } from '@ai-sdk/provider';
+import { InvalidResponseDataError } from '@alran/provider';
 import {
   extractResponseHeaders,
   lazySchema,
   safeParseJSON,
   zodSchema,
   type ResponseHandler,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 
 export type ElevenLabsMusicTimestampsResponse = {

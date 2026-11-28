@@ -1,4 +1,4 @@
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import fs from 'node:fs';
 import { createVoyage } from './voyage-provider';
 import { beforeEach, describe, it, expect, vi } from 'vitest';

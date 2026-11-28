@@ -1,5 +1,5 @@
-import type { EmbeddingModelV4Embedding } from '@ai-sdk/provider';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import type { EmbeddingModelV4Embedding } from '@alran/provider';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { createMistral } from './mistral-provider';
 import { describe, it, expect, vi } from 'vitest';
 

@@ -1,4 +1,4 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import {
   createUIMessageStreamResponse,
   streamText,
@@ -6,8 +6,8 @@ import {
   convertToModelMessages,
   isStepCount,
   toUIMessageStream,
-} from 'ai';
-import { createMCPClient, ElicitationRequestSchema } from '@ai-sdk/mcp';
+} from '@alran/sdk';
+import { createMCPClient, ElicitationRequestSchema } from '@alran/mcp';
 import type { MCPElicitationUIMessage } from './types';
 import { createPendingElicitation } from './elicitation-store';
 

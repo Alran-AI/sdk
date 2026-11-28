@@ -1,4 +1,4 @@
-import { AISDKError, getErrorMessage } from '@ai-sdk/provider';
+import { AISDKError, getErrorMessage } from '@alran/provider';
 import type { InvalidToolInputError } from './invalid-tool-input-error';
 import type { NoSuchToolError } from './no-such-tool-error';
 

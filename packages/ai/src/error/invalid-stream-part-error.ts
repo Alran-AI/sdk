@@ -1,4 +1,4 @@
-import { AISDKError } from '@ai-sdk/provider';
+import { AISDKError } from '@alran/provider';
 import type { LanguageModelStreamPart } from '../generate-text/stream-language-model-call';
 
 const name = 'AI_InvalidStreamPartError';

@@ -1,21 +1,21 @@
 # AI SDK - Grok Build Harness
 
-The **[@ai-sdk/harness-grok-build](https://www.npmjs.com/package/@ai-sdk/harness-grok-build)** package adapts [Grok Build](https://x.ai/cli) to the AI SDK harness abstraction through the Agent Client Protocol (ACP).
+The **[@alran/harness-grok-build](https://www.npmjs.com/package/@alran/harness-grok-build)** package adapts [Grok Build](https://x.ai/cli) to the AI SDK harness abstraction through the Agent Client Protocol (ACP).
 
 -> **Note**: This package is experimental.
 
 ## Setup
 
 ```bash
-npm i @ai-sdk/harness-grok-build @ai-sdk/harness @ai-sdk/sandbox-vercel
+npm i @alran/harness-grok-build @alran/harness @alran/sandbox-vercel
 ```
 
 ## Usage
 
 ```ts
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { grokBuild } from '@ai-sdk/harness-grok-build';
-import { createVercelNetworkSandboxSession } from '@ai-sdk/sandbox-vercel';
+import { HarnessAgent } from '@alran/harness/agent';
+import { grokBuild } from '@alran/harness-grok-build';
+import { createVercelNetworkSandboxSession } from '@alran/sandbox-vercel';
 
 const agent = new HarnessAgent({
   harness: grokBuild,

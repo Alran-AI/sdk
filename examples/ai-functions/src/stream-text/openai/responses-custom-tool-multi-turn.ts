@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { streamText, isStepCount } from 'ai';
+import { openai } from '@alran/openai';
+import { streamText, isStepCount } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

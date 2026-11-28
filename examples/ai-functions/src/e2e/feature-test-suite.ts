@@ -1,4 +1,4 @@
-import type { GoogleProviderMetadata } from '@ai-sdk/google';
+import type { GoogleProviderMetadata } from '@alran/google';
 import type {
   EmbeddingModelV3,
   EmbeddingModelV4,
@@ -6,7 +6,7 @@ import type {
   ImageModelV4,
   LanguageModelV3,
   LanguageModelV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   APICallError,
   embed,
@@ -16,7 +16,7 @@ import {
   Output,
   isStepCount,
   streamText,
-} from 'ai';
+} from '@alran/sdk';
 import fs from 'fs';
 import { describe, expect, it, vi } from 'vitest';
 import { z } from 'zod';

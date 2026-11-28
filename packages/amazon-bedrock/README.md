@@ -8,7 +8,7 @@ contains language model support for the Amazon Bedrock [converse API](https://do
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/amazon-bedrock
+npm i ai @alran/amazon-bedrock
 ```
 
 ## Skill for Coding Agents
@@ -22,8 +22,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { bedrock } from '@ai-sdk/amazon-bedrock';
-import { generateText } from 'ai';
+import { bedrock } from '@alran/amazon-bedrock';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: bedrock('meta.llama3-8b-instruct-v1:0'),

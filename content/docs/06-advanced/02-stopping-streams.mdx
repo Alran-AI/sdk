@@ -17,7 +17,7 @@ You would use this if you want to cancel a stream from the server side to the LL
 forwarding the `abortSignal` from the request.
 
 ```tsx highlight="10,11,12-16"
-import { createTextStreamResponse, streamText, toTextStream } from 'ai';
+import { createTextStreamResponse, streamText, toTextStream } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 export async function POST(req: Request) {
@@ -56,7 +56,7 @@ This aborts the HTTP request from the client. To also stop the model request on 
 ```tsx file="app/page.tsx" highlight="6,11-14"
 'use client';
 
-import { useCompletion } from '@ai-sdk/react';
+import { useCompletion } from '@alran/react';
 
 export default function Chat() {
   const { input, completion, stop, status, handleSubmit, handleInputChange } =
@@ -113,7 +113,7 @@ Unlike `onEnd`, which is called when a stream completes normally, `onAbort` is s
 </Note>
 
 ```tsx highlight="8-12"
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const result = streamText({
@@ -165,7 +165,7 @@ for await (const part of result.stream) {
 When using `toUIMessageStream`, you need to handle stream abortion slightly differently. The `onEnd` callback receives an `isAborted` parameter, and you should pass `consumeStream` to `createUIMessageStreamResponse` to ensure proper abort handling:
 
 ```tsx highlight="3,21,24-30,34"
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import {
   consumeStream,
   convertToModelMessages,
@@ -173,7 +173,7 @@ import {
   streamText,
   toUIMessageStream,
   UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 export async function POST(req: Request) {

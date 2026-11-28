@@ -7,7 +7,7 @@ The **[Prodia provider](https://ai-sdk.dev/providers/ai-sdk-providers/prodia)** 
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/prodia
+npm i ai @alran/prodia
 ```
 
 ## Skill for Coding Agents
@@ -22,8 +22,8 @@ npx skills add vercel/ai
 
 ```ts
 import fs from 'node:fs';
-import { prodia } from '@ai-sdk/prodia';
-import { generateImage } from 'ai';
+import { prodia } from '@alran/prodia';
+import { generateImage } from '@alran/sdk';
 
 const { image } = await generateImage({
   model: prodia.image('inference.flux-fast.schnell.txt2img.v2'),

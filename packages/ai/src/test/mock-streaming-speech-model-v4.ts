@@ -1,4 +1,4 @@
-import type { Experimental_StreamingSpeechModelV4 } from '@ai-sdk/provider';
+import type { Experimental_StreamingSpeechModelV4 } from '@alran/provider';
 import { notImplemented } from './not-implemented';
 
 export class MockStreamingSpeechModelV4 implements Experimental_StreamingSpeechModelV4 {

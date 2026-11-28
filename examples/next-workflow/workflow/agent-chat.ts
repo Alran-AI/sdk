@@ -1,10 +1,10 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { WorkflowAgent, type ModelCallStreamPart } from '@ai-sdk/workflow';
+import { anthropic } from '@alran/anthropic';
+import { WorkflowAgent, type ModelCallStreamPart } from '@alran/workflow';
 import {
   convertToModelMessages,
   type UIMessage,
   type ToolCallRepairFunction,
-} from 'ai';
+} from '@alran/sdk';
 import { getWritable } from 'workflow';
 import { z } from 'zod';
 

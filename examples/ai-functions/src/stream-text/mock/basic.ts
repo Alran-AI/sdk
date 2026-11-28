@@ -1,5 +1,8 @@
-import { streamText } from 'ai';
-import { convertArrayToReadableStream, MockLanguageModelV3 } from 'ai/test';
+import { streamText } from '@alran/sdk';
+import {
+  convertArrayToReadableStream,
+  MockLanguageModelV3,
+} from '@alran/sdk/test';
 import { run } from '../../lib/run';
 
 run(async () => {

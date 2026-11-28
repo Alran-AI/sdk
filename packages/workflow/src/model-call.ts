@@ -5,8 +5,8 @@ import type {
   LanguageModelV4Content,
   LanguageModelV4Source,
   SharedV4ProviderMetadata,
-} from '@ai-sdk/provider';
-import type { Context } from '@ai-sdk/provider-utils';
+} from '@alran/provider';
+import type { Context } from '@alran/provider-utils';
 import type {
   DurableTelemetryContext,
   LanguageModelStreamPart,
@@ -19,7 +19,7 @@ import type {
   ToolChoice,
   ToolOrder,
   ToolSet,
-} from 'ai';
+} from '@alran/sdk';
 import type { DownloadFunction, ProviderOptions } from './workflow-agent.js';
 
 export type ModelCallStreamPart<TTools extends ToolSet = ToolSet> =

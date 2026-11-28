@@ -2,12 +2,12 @@ import {
   APICallError,
   InvalidArgumentError,
   type SpeechModelV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   WORKFLOW_DESERIALIZE,
   WORKFLOW_SERIALIZE,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import {
   createAzure,

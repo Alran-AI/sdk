@@ -3,8 +3,8 @@ import type {
   InferToolSetContext,
   ModelMessage,
   ToolSet,
-} from '@ai-sdk/provider-utils';
-import type { ToolApprovalConfiguration } from 'ai';
+} from '@alran/provider-utils';
+import type { ToolApprovalConfiguration } from '@alran/sdk';
 import {
   applyApprovalFallback,
   type ApprovalFallbackStatus,
@@ -76,8 +76,8 @@ interface ResponseEvaluations {
  * is not satisfied by a call that has not run yet.
  *
  * ```ts
- * import { wasmPolicyClient } from '@ai-sdk/policy-opa';
- * import { opaPolicy } from '@ai-sdk/policy-opa';
+ * import { wasmPolicyClient } from '@alran/policy-opa';
+ * import { opaPolicy } from '@alran/policy-opa';
  *
  * const client = await wasmPolicyClient({ wasm });
  * const toolApproval = opaPolicy({ client, path: 'agent/call/decision' });
@@ -405,7 +405,7 @@ function errorMessage(cause: unknown): string {
  *
  * ```ts
  * import { readFile } from 'node:fs/promises';
- * import { optionalOpaPolicy, wasmPolicyClient } from '@ai-sdk/policy-opa';
+ * import { optionalOpaPolicy, wasmPolicyClient } from '@alran/policy-opa';
  *
  * const wasm = process.env.POLICY_WASM_PATH
  *   ? await readFile(process.env.POLICY_WASM_PATH)

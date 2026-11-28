@@ -1,7 +1,7 @@
 import { fileURLToPath } from 'node:url';
 import { execPath } from 'node:process';
 import type * as acp from '@agentclientprotocol/sdk';
-import { HarnessBridgeCapabilityUnsupportedError } from '@ai-sdk/harness/bridge';
+import { HarnessBridgeCapabilityUnsupportedError } from '@alran/harness/bridge';
 import type { ACPHostToolMCPTransport } from '../acp-v1-settings';
 import type { HostToolRelay } from './host-tool-relay';
 

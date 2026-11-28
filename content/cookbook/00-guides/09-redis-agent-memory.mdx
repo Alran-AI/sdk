@@ -87,7 +87,7 @@ meal-planner/
 Start with a small catalog so you can see how recalled preferences affect the results. Create `recipes.ts`:
 
 ```ts filename="recipes.ts"
-import { tool } from 'ai';
+import { tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const recipes = [
@@ -197,7 +197,7 @@ Create `agent.ts`. Initialize `createRedisAgentMemory` once, then create tools s
 
 ```ts filename="agent.ts"
 import 'dotenv/config';
-import { ToolLoopAgent, isStepCount } from 'ai';
+import { ToolLoopAgent, isStepCount } from '@alran/sdk';
 import { createRedisAgentMemory } from '@redis/vercel-ai-sdk';
 import { searchRecipes } from './recipes';
 
@@ -267,7 +267,7 @@ Create `chat.ts`. Keep the current conversation in a `ModelMessage[]` and provid
 ```ts filename="chat.ts"
 import { createInterface } from 'node:readline/promises';
 import { stdin, stdout } from 'node:process';
-import type { ModelMessage } from 'ai';
+import type { ModelMessage } from '@alran/sdk';
 import { createMealPlanner } from './agent';
 
 const userId = process.env.DEMO_USER_ID ?? 'meal-planner-demo';

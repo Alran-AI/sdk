@@ -1,4 +1,4 @@
-# @ai-sdk/devtools
+# @alran/devtools
 
 ## 1.0.88
 
@@ -96,7 +96,7 @@
 - Updated dependencies [718824c]
 - Updated dependencies [d99098a]
   - ai@7.0.174
-  - @ai-sdk/provider@4.0.39
+  - @alran/provider@4.0.39
 
 ## 1.0.76
 
@@ -127,7 +127,7 @@
 - Updated dependencies [ceeee29]
 - Updated dependencies [1a94af3]
   - ai@7.0.171
-  - @ai-sdk/provider@4.0.38
+  - @alran/provider@4.0.38
 
 ## 1.0.73
 
@@ -175,7 +175,7 @@
 - Updated dependencies [6d21e8e]
 - Updated dependencies [c70adf6]
   - ai@7.0.165
-  - @ai-sdk/provider@4.0.37
+  - @alran/provider@4.0.37
 
 ## 1.0.67
 
@@ -203,7 +203,7 @@
 - Updated dependencies [4bb73b0]
 - Updated dependencies [2e44144]
   - ai@7.0.163
-  - @ai-sdk/provider@4.0.36
+  - @alran/provider@4.0.36
 
 ## 1.0.65
 
@@ -245,7 +245,7 @@
 - Updated dependencies [5c247e9]
 - Updated dependencies [dcd2f8d]
   - ai@7.0.158
-  - @ai-sdk/provider@4.0.35
+  - @alran/provider@4.0.35
 
 ## 1.0.60
 
@@ -286,7 +286,7 @@
 - e729d58: chore(docs): update `README.md` for consistent format and to avoid duplication
 - Updated dependencies [5475347]
 - Updated dependencies [e729d58]
-  - @ai-sdk/provider@4.0.34
+  - @alran/provider@4.0.34
   - ai@7.0.153
 
 ## 1.0.55
@@ -308,7 +308,7 @@
 - Updated dependencies [8e18d59]
 - Updated dependencies [85d84a1]
   - ai@7.0.150
-  - @ai-sdk/provider@4.0.33
+  - @alran/provider@4.0.33
 
 ## 1.0.52
 
@@ -318,7 +318,7 @@
 - Updated dependencies [0a5d0e7]
 - Updated dependencies [10026d1]
   - ai@7.0.149
-  - @ai-sdk/provider@4.0.32
+  - @alran/provider@4.0.32
 
 ## 1.0.51
 
@@ -341,7 +341,7 @@
 - Updated dependencies [3785b2e]
 - Updated dependencies [ab8eb61]
   - ai@7.0.146
-  - @ai-sdk/provider@4.0.31
+  - @alran/provider@4.0.31
 
 ## 1.0.48
 
@@ -355,7 +355,7 @@
 
 - Updated dependencies [60cc252]
 - Updated dependencies [0ed59e2]
-  - @ai-sdk/provider@4.0.30
+  - @alran/provider@4.0.30
   - ai@7.0.144
 
 ## 1.0.46
@@ -366,14 +366,14 @@
 - Updated dependencies [894e130]
 - Updated dependencies [0957554]
   - ai@7.0.143
-  - @ai-sdk/provider@4.0.29
+  - @alran/provider@4.0.29
 
 ## 1.0.45
 
 ### Patch Changes
 
 - Updated dependencies [130e871]
-  - @ai-sdk/provider@4.0.28
+  - @alran/provider@4.0.28
   - ai@7.0.142
 
 ## 1.0.44
@@ -410,7 +410,7 @@
 - Updated dependencies [9aef724]
 - Updated dependencies [7d0458b]
   - ai@7.0.138
-  - @ai-sdk/provider@4.0.27
+  - @alran/provider@4.0.27
 
 ## 1.0.40
 
@@ -436,7 +436,7 @@
 - Updated dependencies [ff18b73]
 - Updated dependencies [9be846c]
   - ai@7.0.135
-  - @ai-sdk/provider@4.0.26
+  - @alran/provider@4.0.26
 
 ## 1.0.37
 
@@ -452,7 +452,7 @@
 
 - Updated dependencies [9184a35]
   - ai@7.0.133
-  - @ai-sdk/provider@4.0.25
+  - @alran/provider@4.0.25
 
 ## 1.0.35
 
@@ -474,7 +474,7 @@
 - Updated dependencies [6f6b9c0]
 - Updated dependencies [d3bcad9]
   - ai@7.0.130
-  - @ai-sdk/provider@4.0.24
+  - @alran/provider@4.0.24
 
 ## 1.0.32
 
@@ -492,7 +492,7 @@
 - Updated dependencies [0af2f7c]
 - Updated dependencies [4c6979c]
   - ai@7.0.129
-  - @ai-sdk/provider@4.0.23
+  - @alran/provider@4.0.23
 
 ## 1.0.31
 
@@ -505,7 +505,7 @@
 - Updated dependencies [ed6e72d]
 - Updated dependencies [2136151]
   - ai@7.0.128
-  - @ai-sdk/provider@4.0.22
+  - @alran/provider@4.0.22
 
 ## 1.0.30
 
@@ -539,7 +539,7 @@
   provider usage propagation and experimental streaming lifecycle callbacks
 - Updated dependencies [8c65988]
   - ai@7.0.124
-  - @ai-sdk/provider@4.0.21
+  - @alran/provider@4.0.21
 
 ## 1.0.26
 
@@ -552,14 +552,14 @@
 - Updated dependencies [2a625cf]
 - Updated dependencies [50a26d5]
   - ai@7.0.123
-  - @ai-sdk/provider@4.0.20
+  - @alran/provider@4.0.20
 
 ## 1.0.25
 
 ### Patch Changes
 
 - Updated dependencies [525efc5]
-  - @ai-sdk/provider@4.0.19
+  - @alran/provider@4.0.19
 
 ## 1.0.24
 
@@ -572,14 +572,14 @@
 ### Patch Changes
 
 - Updated dependencies [ffb0e76]
-  - @ai-sdk/provider@4.0.18
+  - @alran/provider@4.0.18
 
 ## 1.0.22
 
 ### Patch Changes
 
 - Updated dependencies [a7dd893]
-  - @ai-sdk/provider@4.0.17
+  - @alran/provider@4.0.17
 
 ## 1.0.21
 
@@ -587,7 +587,7 @@
 
 - Updated dependencies [d06bb2a]
 - Updated dependencies [123d71f]
-  - @ai-sdk/provider@4.0.16
+  - @alran/provider@4.0.16
 
 ## 1.0.20
 
@@ -595,7 +595,7 @@
 
 - Updated dependencies [5c0054d]
 - Updated dependencies [39535af]
-  - @ai-sdk/provider@4.0.15
+  - @alran/provider@4.0.15
 
 ## 1.0.19
 
@@ -603,21 +603,21 @@
 
 - Updated dependencies [5ec21a6]
 - Updated dependencies [7469a3b]
-  - @ai-sdk/provider@4.0.14
+  - @alran/provider@4.0.14
 
 ## 1.0.18
 
 ### Patch Changes
 
 - Updated dependencies [9942196]
-  - @ai-sdk/provider@4.0.13
+  - @alran/provider@4.0.13
 
 ## 1.0.17
 
 ### Patch Changes
 
 - Updated dependencies [912fb01]
-  - @ai-sdk/provider@4.0.12
+  - @alran/provider@4.0.12
 
 ## 1.0.16
 
@@ -625,49 +625,49 @@
 
 - Updated dependencies [a4ba394]
 - Updated dependencies [45099da]
-  - @ai-sdk/provider@4.0.11
+  - @alran/provider@4.0.11
 
 ## 1.0.15
 
 ### Patch Changes
 
 - Updated dependencies [5190b67]
-  - @ai-sdk/provider@4.0.10
+  - @alran/provider@4.0.10
 
 ## 1.0.14
 
 ### Patch Changes
 
 - Updated dependencies [aa45741]
-  - @ai-sdk/provider@4.0.9
+  - @alran/provider@4.0.9
 
 ## 1.0.13
 
 ### Patch Changes
 
 - Updated dependencies [591d25b]
-  - @ai-sdk/provider@4.0.8
+  - @alran/provider@4.0.8
 
 ## 1.0.12
 
 ### Patch Changes
 
 - Updated dependencies [ad6a650]
-  - @ai-sdk/provider@4.0.7
+  - @alran/provider@4.0.7
 
 ## 1.0.11
 
 ### Patch Changes
 
 - Updated dependencies [3469d0c]
-  - @ai-sdk/provider@4.0.6
+  - @alran/provider@4.0.6
 
 ## 1.0.10
 
 ### Patch Changes
 
 - Updated dependencies [79e133c]
-  - @ai-sdk/provider@4.0.5
+  - @alran/provider@4.0.5
 
 ## 1.0.9
 
@@ -680,7 +680,7 @@
 ### Patch Changes
 
 - Updated dependencies [1e2f324]
-  - @ai-sdk/provider@4.0.4
+  - @alran/provider@4.0.4
 
 ## 1.0.7
 
@@ -711,7 +711,7 @@
 ### Patch Changes
 
 - Updated dependencies [0f93c57]
-  - @ai-sdk/provider@4.0.3
+  - @alran/provider@4.0.3
 
 ## 1.0.2
 
@@ -719,14 +719,14 @@
 
 - 5c5c0f5: Add experimental streaming transcription support for transcription models, including OpenAI `gpt-realtime-whisper` and xAI WebSocket STT.
 - Updated dependencies [5c5c0f5]
-  - @ai-sdk/provider@4.0.2
+  - @alran/provider@4.0.2
 
 ## 1.0.1
 
 ### Patch Changes
 
 - Updated dependencies [0274f34]
-  - @ai-sdk/provider@4.0.1
+  - @alran/provider@4.0.1
 
 ## 1.0.0
 
@@ -763,7 +763,7 @@
 ### Patch Changes
 
 - Updated dependencies [0416e3e]
-  - @ai-sdk/provider@4.0.0-beta.20
+  - @alran/provider@4.0.0-beta.20
 
 ## 1.0.0-beta.32
 
@@ -777,7 +777,7 @@
 
 - b8396f0: trigger initial beta release
 - Updated dependencies [b8396f0]
-  - @ai-sdk/provider@4.0.0-beta.19
+  - @alran/provider@4.0.0-beta.19
 
 ## 1.0.0-canary.30
 
@@ -803,7 +803,7 @@
 ### Patch Changes
 
 - Updated dependencies [ce769dd]
-  - @ai-sdk/provider@4.0.0-canary.18
+  - @alran/provider@4.0.0-canary.18
 
 ## 1.0.0-canary.26
 
@@ -811,7 +811,7 @@
 
 - 7fc6bd6: Raise minimum supported Node.js version to 22. Supported versions: 22, 24, and 26.
 - Updated dependencies [7fc6bd6]
-  - @ai-sdk/provider@4.0.0-canary.17
+  - @alran/provider@4.0.0-canary.17
 
 ## 1.0.0-canary.25
 
@@ -842,7 +842,7 @@
 ### Patch Changes
 
 - Updated dependencies [5463d0d]
-  - @ai-sdk/provider@4.0.0-canary.16
+  - @alran/provider@4.0.0-canary.16
 
 ## 1.0.0-canary.20
 
@@ -850,7 +850,7 @@
 
 - 0c4c275: trigger initial canary release
 - Updated dependencies [0c4c275]
-  - @ai-sdk/provider@4.0.0-canary.15
+  - @alran/provider@4.0.0-canary.15
 
 ## 1.0.0-beta.19
 
@@ -859,14 +859,14 @@
 - 258c093: chore: ensure consistent import handling and avoid import duplicates or cycles
 - Updated dependencies [9bd6512]
 - Updated dependencies [258c093]
-  - @ai-sdk/provider@4.0.0-beta.14
+  - @alran/provider@4.0.0-beta.14
 
 ## 1.0.0-beta.18
 
 ### Patch Changes
 
 - Updated dependencies [9f0e36c]
-  - @ai-sdk/provider@4.0.0-beta.13
+  - @alran/provider@4.0.0-beta.13
 
 ## 1.0.0-beta.17
 
@@ -897,14 +897,14 @@
 ### Patch Changes
 
 - Updated dependencies [ff5eba1]
-  - @ai-sdk/provider@4.0.0-beta.12
+  - @alran/provider@4.0.0-beta.12
 
 ## 1.0.0-beta.13
 
 ### Patch Changes
 
 - Updated dependencies [ef992f8]
-  - @ai-sdk/provider@4.0.0-beta.11
+  - @alran/provider@4.0.0-beta.11
 
 ## 1.0.0-beta.12
 
@@ -923,14 +923,14 @@
 ### Patch Changes
 
 - Updated dependencies [176466a]
-  - @ai-sdk/provider@4.0.0-beta.10
+  - @alran/provider@4.0.0-beta.10
 
 ## 1.0.0-beta.9
 
 ### Patch Changes
 
 - Updated dependencies [e311194]
-  - @ai-sdk/provider@4.0.0-beta.9
+  - @alran/provider@4.0.0-beta.9
 
 ## 1.0.0-beta.8
 
@@ -938,56 +938,56 @@
 
 - Updated dependencies [34bd95d]
 - Updated dependencies [008271d]
-  - @ai-sdk/provider@4.0.0-beta.8
+  - @alran/provider@4.0.0-beta.8
 
 ## 1.0.0-beta.7
 
 ### Patch Changes
 
 - Updated dependencies [6fd51c0]
-  - @ai-sdk/provider@4.0.0-beta.7
+  - @alran/provider@4.0.0-beta.7
 
 ## 1.0.0-beta.6
 
 ### Patch Changes
 
 - Updated dependencies [c29a26f]
-  - @ai-sdk/provider@4.0.0-beta.6
+  - @alran/provider@4.0.0-beta.6
 
 ## 1.0.0-beta.5
 
 ### Patch Changes
 
 - Updated dependencies [1f509d4]
-  - @ai-sdk/provider@4.0.0-beta.5
+  - @alran/provider@4.0.0-beta.5
 
 ## 1.0.0-beta.4
 
 ### Patch Changes
 
 - Updated dependencies [3887c70]
-  - @ai-sdk/provider@4.0.0-beta.4
+  - @alran/provider@4.0.0-beta.4
 
 ## 1.0.0-beta.3
 
 ### Patch Changes
 
 - Updated dependencies [776b617]
-  - @ai-sdk/provider@4.0.0-beta.3
+  - @alran/provider@4.0.0-beta.3
 
 ## 1.0.0-beta.2
 
 ### Patch Changes
 
 - Updated dependencies [f7d4f01]
-  - @ai-sdk/provider@4.0.0-beta.2
+  - @alran/provider@4.0.0-beta.2
 
 ## 1.0.0-beta.1
 
 ### Patch Changes
 
 - Updated dependencies [5c2a5a2]
-  - @ai-sdk/provider@4.0.0-beta.1
+  - @alran/provider@4.0.0-beta.1
 
 ## 1.0.0-beta.0
 
@@ -998,7 +998,7 @@
 ### Patch Changes
 
 - Updated dependencies [8359612]
-  - @ai-sdk/provider@4.0.0-beta.0
+  - @alran/provider@4.0.0-beta.0
 
 ## 0.0.15
 
@@ -1023,21 +1023,21 @@
 ### Patch Changes
 
 - Updated dependencies [7168375]
-  - @ai-sdk/provider@3.0.8
+  - @alran/provider@3.0.8
 
 ## 0.0.11
 
 ### Patch Changes
 
 - Updated dependencies [53f6731]
-  - @ai-sdk/provider@3.0.7
+  - @alran/provider@3.0.7
 
 ## 0.0.10
 
 ### Patch Changes
 
 - Updated dependencies [2810850]
-  - @ai-sdk/provider@3.0.6
+  - @alran/provider@3.0.6
 
 ## 0.0.9
 
@@ -1051,7 +1051,7 @@
 
 - 4de5a1d: chore: excluded tests from src folder in npm package
 - Updated dependencies [4de5a1d]
-  - @ai-sdk/provider@3.0.5
+  - @alran/provider@3.0.5
 
 ## 0.0.7
 
@@ -1064,21 +1064,21 @@
 ### Patch Changes
 
 - Updated dependencies [5c090e7]
-  - @ai-sdk/provider@3.0.4
+  - @alran/provider@3.0.4
 
 ## 0.0.5
 
 ### Patch Changes
 
 - Updated dependencies [1b11dcb]
-  - @ai-sdk/provider@3.0.3
+  - @alran/provider@3.0.3
 
 ## 0.0.4
 
 ### Patch Changes
 
 - Updated dependencies [d937c8f]
-  - @ai-sdk/provider@3.0.2
+  - @alran/provider@3.0.2
 
 ## 0.0.3
 
@@ -1086,7 +1086,7 @@
 
 - 863d34f: fix: trigger release to update `@latest`
 - Updated dependencies [863d34f]
-  - @ai-sdk/provider@3.0.1
+  - @alran/provider@3.0.1
 
 ## 0.0.2
 
@@ -1101,49 +1101,49 @@
 - 8e9300f: Initial release of package
 - 4e9f4f5: fix: handle extended token usage format with cache and reasoning breakdowns
 - Updated dependencies
-  - @ai-sdk/provider@3.0.0
+  - @alran/provider@3.0.0
 
 ## 0.0.1-beta.7
 
 ### Patch Changes
 
 - Updated dependencies [475189e]
-  - @ai-sdk/provider@3.0.0-beta.32
+  - @alran/provider@3.0.0-beta.32
 
 ## 0.0.1-beta.6
 
 ### Patch Changes
 
 - Updated dependencies [2625a04]
-  - @ai-sdk/provider@3.0.0-beta.31
+  - @alran/provider@3.0.0-beta.31
 
 ## 0.0.1-beta.5
 
 ### Patch Changes
 
 - Updated dependencies [cbf52cd]
-  - @ai-sdk/provider@3.0.0-beta.30
+  - @alran/provider@3.0.0-beta.30
 
 ## 0.0.1-beta.4
 
 ### Patch Changes
 
 - Updated dependencies [9549c9e]
-  - @ai-sdk/provider@3.0.0-beta.29
+  - @alran/provider@3.0.0-beta.29
 
 ## 0.0.1-beta.3
 
 ### Patch Changes
 
 - Updated dependencies [9061dc0]
-  - @ai-sdk/provider@3.0.0-beta.28
+  - @alran/provider@3.0.0-beta.28
 
 ## 0.0.1-beta.2
 
 ### Patch Changes
 
 - Updated dependencies [366f50b]
-  - @ai-sdk/provider@3.0.0-beta.27
+  - @alran/provider@3.0.0-beta.27
 
 ## 0.0.1-beta.1
 

@@ -4,7 +4,7 @@ import {
   type Experimental_VideoModelV4 as VideoModelV4,
   type LanguageModelV4,
   type ProviderV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   type FetchFunction,
   loadApiKey,
@@ -14,7 +14,7 @@ import {
   resolveWith,
   withoutTrailingSlash,
   withUserAgentSuffix,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { TencentChatLanguageModel } from './tencent-chat-language-model';
 import type { TencentChatModelId } from './tencent-chat-options';
 import {

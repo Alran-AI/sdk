@@ -1,5 +1,5 @@
-import { alibaba } from '@ai-sdk/alibaba';
-import { isStepCount, streamText, tool, type ModelMessage } from 'ai';
+import { alibaba } from '@alran/alibaba';
+import { isStepCount, streamText, tool, type ModelMessage } from '@alran/sdk';
 import * as readline from 'node:readline/promises';
 import { z } from 'zod';
 import { run } from '../../lib/run';

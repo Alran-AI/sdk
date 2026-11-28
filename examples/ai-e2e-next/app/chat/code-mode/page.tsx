@@ -4,8 +4,8 @@ import type { CodeModeMessage } from '@/agent/code-mode/code-mode-agent';
 import { Response } from '@/components/ai-elements/response';
 import ChatInput from '@/components/chat-input';
 import CodeModeView from '@/components/tool/code-mode-view';
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 
 export default function ChatCodeMode() {
   const { error, status, sendMessage, messages, regenerate } =

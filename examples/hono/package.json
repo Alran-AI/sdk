@@ -3,9 +3,9 @@
   "version": "0.0.0",
   "private": true,
   "dependencies": {
-    "@ai-sdk/openai": "workspace:*",
+    "@alran/openai": "workspace:*",
     "@hono/node-server": "2.1.6",
-    "ai": "workspace:*",
+    "@alran/sdk": "workspace:*",
     "dotenv": "16.4.5",
     "hono": "4.13.16"
   },

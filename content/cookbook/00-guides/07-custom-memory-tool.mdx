@@ -104,7 +104,7 @@ Use this when you want predictable, explicit operations (`view`, `create`, `upda
 Define a schema and route every request through your own `runMemoryCommand` handler:
 
 ```ts
-import { tool } from 'ai';
+import { tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const memoryInputSchema = z.object({
@@ -165,7 +165,7 @@ This keeps memory operations predictable because the model can only call predefi
 Use this when you want maximum flexibility in reads, writes, and ad-hoc search.
 
 ```ts
-import { tool } from 'ai';
+import { tool } from '@alran/sdk';
 import { Bash, ReadWriteFs } from 'just-bash';
 import { z } from 'zod';
 
@@ -234,7 +234,7 @@ The rest of this recipe (agent wiring, `prepareCall`, and run loop) works for ei
 Wire everything together with `ToolLoopAgent`. The `prepareCall` hook reads core memory fresh before every LLM call and injects it into the system prompt:
 
 ```ts
-import { ToolLoopAgent } from 'ai';
+import { ToolLoopAgent } from '@alran/sdk';
 
 const today = new Date().toISOString().slice(0, 10);
 

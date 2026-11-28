@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { ToolResultOutput } from '@ai-sdk/provider-utils';
+import type { ToolResultOutput } from '@alran/provider-utils';
 import { HarnessCapabilityUnsupportedError } from '../errors/harness-capability-unsupported-error';
 import { normalizeHarnessToolModelOutput } from './normalize-harness-tool-model-output';
 

@@ -1,8 +1,8 @@
 import {
   openai,
   type OpenAILanguageModelResponsesOptions,
-} from '@ai-sdk/openai';
-import { streamText } from 'ai';
+} from '@alran/openai';
+import { streamText } from '@alran/sdk';
 import { performance } from 'node:perf_hooks';
 import { run } from '../../lib/run';
 

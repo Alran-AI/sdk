@@ -1,4 +1,4 @@
-import { createAgentUIStreamResponse } from 'ai';
+import { createAgentUIStreamResponse } from '@alran/sdk';
 import { azureImageGenerationAgent } from '@/agent/azure/image-generation-agent';
 
 export async function POST(req: Request) {

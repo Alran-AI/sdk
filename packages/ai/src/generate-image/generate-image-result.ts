@@ -1,4 +1,4 @@
-import type { ImageModelV4ProviderMetadata } from '@ai-sdk/provider';
+import type { ImageModelV4ProviderMetadata } from '@alran/provider';
 import type { GeneratedFile } from '../generate-text';
 import type { ImageModelProviderMetadata } from '../types/image-model';
 import type { ImageModelResponseMetadata } from '../types/image-model-response-metadata';

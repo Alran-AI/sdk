@@ -1,9 +1,9 @@
-import { deepgram } from '@ai-sdk/deepgram';
-import { openai } from '@ai-sdk/openai';
+import { deepgram } from '@alran/deepgram';
+import { openai } from '@alran/openai';
 import {
   experimental_streamTranscribe as streamTranscribe,
   generateSpeech,
-} from 'ai';
+} from '@alran/sdk';
 import { setTimeout as delay } from 'node:timers/promises';
 import { run } from '../../lib/run';
 

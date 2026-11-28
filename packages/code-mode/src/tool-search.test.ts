@@ -1,5 +1,5 @@
-import { generateText, isStepCount, tool, toolSearch } from 'ai';
-import { MockLanguageModelV4 } from 'ai/test';
+import { generateText, isStepCount, tool, toolSearch } from '@alran/sdk';
+import { MockLanguageModelV4 } from '@alran/sdk/test';
 import { describe, expect, it, vi } from 'vitest';
 import { z } from 'zod/v4';
 import { experimental_codeModeTool as codeModeTool } from './index.js';

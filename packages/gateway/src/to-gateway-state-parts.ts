@@ -1,8 +1,8 @@
 import {
   UnsupportedFunctionalityError,
   type Experimental_DecisionModelV4State as DecisionModelV4State,
-} from '@ai-sdk/provider';
-import { convertUint8ArrayToBase64 } from '@ai-sdk/provider-utils';
+} from '@alran/provider';
+import { convertUint8ArrayToBase64 } from '@alran/provider-utils';
 
 /** Converts inline file bytes to base64 and rejects file data that cannot be sent. */
 export function toGatewayStateParts({

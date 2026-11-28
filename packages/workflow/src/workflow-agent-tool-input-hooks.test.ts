@@ -1,6 +1,9 @@
-import type { LanguageModelV4StreamPart } from '@ai-sdk/provider';
-import { ToolLoopAgent, tool, type ToolSet } from 'ai';
-import { MockLanguageModelV4, convertArrayToReadableStream } from 'ai/test';
+import type { LanguageModelV4StreamPart } from '@alran/provider';
+import { ToolLoopAgent, tool, type ToolSet } from '@alran/sdk';
+import {
+  MockLanguageModelV4,
+  convertArrayToReadableStream,
+} from '@alran/sdk/test';
 import { describe, expect, it } from 'vitest';
 import { z } from 'zod/v4';
 import { WorkflowAgent } from './workflow-agent.js';

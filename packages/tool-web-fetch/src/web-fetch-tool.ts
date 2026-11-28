@@ -2,13 +2,13 @@ import {
   getRuntimeEnvironmentUserAgent,
   withUserAgentSuffix,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   InvalidArgumentError,
   tool,
   type Tool,
   type ToolExecuteFunction,
-} from 'ai';
+} from '@alran/sdk';
 import { z } from 'zod/v4';
 import { classifyContent, decodeText, getMediaType } from './content-type';
 import { createDomainFilter, normalizeDomains } from './domain-filter';

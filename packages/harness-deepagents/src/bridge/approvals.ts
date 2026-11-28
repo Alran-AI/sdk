@@ -1,5 +1,5 @@
 import type { StartMessage } from '../deepagents-bridge-protocol';
-import { isWriteProtectedPath } from '@ai-sdk/harness/bridge';
+import { isWriteProtectedPath } from '@alran/harness/bridge';
 import type { InterruptOnConfig } from 'langchain';
 import path from 'node:path';
 import { areFileToolPathsTrusted } from './permission-paths';

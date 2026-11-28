@@ -1,11 +1,11 @@
 import type { Citation } from '../types/citation';
-import type { JSONObject } from '@ai-sdk/provider';
+import type { JSONObject } from '@alran/provider';
 import type {
   Context,
   IdGenerator,
   ToolSet,
   UserModelMessage,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { ServerResponse } from 'node:http';
 import type {
   CallWarning,

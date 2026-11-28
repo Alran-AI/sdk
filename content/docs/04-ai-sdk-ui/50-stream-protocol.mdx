@@ -40,8 +40,8 @@ Here is a Next.js example that uses the text stream protocol:
 ```tsx filename='app/page.tsx'
 'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { TextStreamChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { TextStreamChatTransport } from '@alran/sdk';
 import { useState } from 'react';
 
 export default function Chat() {
@@ -90,7 +90,7 @@ import {
   streamText,
   toTextStream,
   UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 // Allow streaming responses up to 30 seconds
@@ -534,7 +534,7 @@ Here is a Next.js example that uses the UI message stream protocol:
 ```tsx filename='app/page.tsx'
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import { useState } from 'react';
 
 export default function Chat() {
@@ -581,7 +581,7 @@ import {
   streamText,
   toUIMessageStream,
   UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 // Allow streaming responses up to 30 seconds

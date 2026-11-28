@@ -1,8 +1,8 @@
 'use client';
 
 import ChatInput from '@/components/chat-input';
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport, type UIMessage } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport, type UIMessage } from '@alran/sdk';
 import type { ExampleMetadata } from '@/agent/openai/metadata-agent';
 
 type MyMessage = UIMessage<ExampleMetadata>;

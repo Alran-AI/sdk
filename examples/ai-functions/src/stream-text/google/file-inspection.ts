@@ -1,5 +1,5 @@
-import { google, type GoogleFilePartOptions } from '@ai-sdk/google';
-import { streamText } from 'ai';
+import { google, type GoogleFilePartOptions } from '@alran/google';
+import { streamText } from '@alran/sdk';
 import fs from 'node:fs';
 import { printFullStream } from '../../lib/print-full-stream';
 import { run } from '../../lib/run';

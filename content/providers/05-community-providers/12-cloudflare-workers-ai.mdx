@@ -58,7 +58,7 @@ You can use Cloudflare Workers AI language models to generate text with the **`g
 
 ```typescript
 import { createWorkersAI } from 'workers-ai-provider';
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 type Env = {
   AI: Ai;
@@ -81,7 +81,7 @@ export default {
 
 ```typescript
 import { createWorkersAI } from 'workers-ai-provider';
-import { createTextStreamResponse, streamText, toTextStream } from 'ai';
+import { createTextStreamResponse, streamText, toTextStream } from '@alran/sdk';
 
 type Env = {
   AI: Ai;
@@ -115,7 +115,7 @@ Some Cloudflare Workers AI language models also support structured data generati
 
 ```typescript
 import { createWorkersAI } from 'workers-ai-provider';
-import { generateText, Output } from 'ai';
+import { generateText, Output } from '@alran/sdk';
 import { z } from 'zod';
 
 type Env = {

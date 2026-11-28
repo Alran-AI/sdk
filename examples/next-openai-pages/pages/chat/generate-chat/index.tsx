@@ -1,4 +1,4 @@
-import type { ModelMessage } from 'ai';
+import type { ModelMessage } from '@alran/sdk';
 import { useState } from 'react';
 
 export default function Page() {

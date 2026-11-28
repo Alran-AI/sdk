@@ -1,4 +1,4 @@
-import { OpenAICompatibleChatLanguageModel } from '@ai-sdk/openai-compatible';
+import { OpenAICompatibleChatLanguageModel } from '@alran/openai-compatible';
 import type {
   LanguageModelV4,
   LanguageModelV4CallOptions,
@@ -7,7 +7,7 @@ import type {
   LanguageModelV4StreamPart,
   LanguageModelV4StreamResult,
   SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   type Resolvable,
   parseProviderOptions,
@@ -15,7 +15,7 @@ import {
   WORKFLOW_DESERIALIZE,
   WORKFLOW_SERIALIZE,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { ZaiChatModelId } from './zai-chat-options';
 import { zaiLanguageModelChatOptions } from './zai-chat-language-model-options';
 import { zaiErrorStructure } from './zai-error';

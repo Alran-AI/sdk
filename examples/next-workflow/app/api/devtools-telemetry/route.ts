@@ -1,5 +1,5 @@
-import { DevToolsTelemetry } from '@ai-sdk/devtools';
-import type { Telemetry } from 'ai';
+import { DevToolsTelemetry } from '@alran/devtools';
+import type { Telemetry } from '@alran/sdk';
 
 const INTEGRATION_KEY = '__nextWorkflowDevToolsIntegration';
 

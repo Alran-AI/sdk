@@ -4,7 +4,7 @@ import {
   zodSchema,
   type InferSchema,
   createJsonErrorResponseHandler,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 
 /**
  * ElevenLabs reports errors under `detail`: an object for API errors, FastAPI's

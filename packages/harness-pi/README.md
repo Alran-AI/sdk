@@ -7,16 +7,16 @@
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/harness-pi @ai-sdk/harness @ai-sdk/sandbox-vercel zod
+npm i ai @alran/harness-pi @alran/harness @alran/sandbox-vercel zod
 ```
 
 ## Usage
 
 ```ts
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { createPi } from '@ai-sdk/harness-pi';
-import { createVercelNetworkSandboxSession } from '@ai-sdk/sandbox-vercel';
-import { tool } from 'ai';
+import { HarnessAgent } from '@alran/harness/agent';
+import { createPi } from '@alran/harness-pi';
+import { createVercelNetworkSandboxSession } from '@alran/sandbox-vercel';
+import { tool } from '@alran/sdk';
 import { z } from 'zod/v4';
 
 const agent = new HarnessAgent({

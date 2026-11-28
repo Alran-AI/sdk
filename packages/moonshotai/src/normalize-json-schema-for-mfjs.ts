@@ -1,5 +1,5 @@
-import { UnsupportedFunctionalityError } from '@ai-sdk/provider';
-import { isRecord } from '@ai-sdk/provider-utils';
+import { UnsupportedFunctionalityError } from '@alran/provider';
+import { isRecord } from '@alran/provider-utils';
 
 const ROOT_ERROR =
   'tool and response schemas must be a JSON Schema object with type "object" for moonshotai (MFJS)';

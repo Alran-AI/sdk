@@ -18,7 +18,7 @@ import {
   type ToolSet,
   type UIMessage,
   type UIMessageChunk,
-} from 'ai';
+} from '@alran/sdk';
 
 let testRenderer: AgentTUIRenderer | undefined;
 let terminalRendererOptions: unknown[] = [];

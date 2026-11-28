@@ -1,4 +1,4 @@
-import type { UIMessageChunk } from 'ai';
+import type { UIMessageChunk } from '@alran/sdk';
 import { describe, expect, it } from 'vitest';
 import type { ModelCallStreamPart } from './do-stream-step.js';
 import { normalizeUIMessageStreamParts } from './normalize-ui-message-stream.js';

@@ -1,7 +1,7 @@
 import type {
   Experimental_DecisionModelV4State as DecisionModelV4State,
   Experimental_ExtractionModelV4Source as ExtractionModelV4Source,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 
 export function convertScaleDownExtractionSource(
   entity: { text: string; start?: number | null; end?: number | null },

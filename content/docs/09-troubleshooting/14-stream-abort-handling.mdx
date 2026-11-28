@@ -52,7 +52,7 @@ import {
   consumeStream,
   createUIMessageStreamResponse,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 
 export async function POST(req: Request) {
   const { messages } = await req.json();

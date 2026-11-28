@@ -1,9 +1,9 @@
 import type {
   GoogleLanguageModelOptions,
   GoogleProviderMetadata,
-} from '@ai-sdk/google';
-import { googleVertex } from '@ai-sdk/google-vertex';
-import { generateText } from 'ai';
+} from '@alran/google';
+import { googleVertex } from '@alran/google-vertex';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

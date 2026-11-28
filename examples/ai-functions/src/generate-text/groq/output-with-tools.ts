@@ -1,5 +1,11 @@
-import { groq } from '@ai-sdk/groq';
-import { generateText, isStepCount, Output, streamText, tool } from 'ai';
+import { groq } from '@alran/groq';
+import {
+  generateText,
+  isStepCount,
+  Output,
+  streamText,
+  tool,
+} from '@alran/sdk';
 import * as z from 'zod/v4';
 import { run } from '../../lib/run';
 

@@ -3,8 +3,8 @@ import {
   streamText,
   toUIMessageStream,
   type ModelMessage,
-} from 'ai';
-import { openai } from '@ai-sdk/openai';
+} from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 export async function POST(req: Request) {
   const { messages }: { messages: ModelMessage[] } = await req.json();

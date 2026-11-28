@@ -10,7 +10,7 @@ Streams text generations from a language model.
 You can use the streamText function for interactive use cases such as chat bots and other real-time applications. You can also generate UI components with tools.
 
 ```ts
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { textStream } = streamText({
@@ -37,7 +37,7 @@ retain the content their contracts require.
 
 ## Import
 
-<Snippet text={`import { streamText } from "ai"`} prompt={false} />
+<Snippet text={`import { streamText } from "@alran/sdk"`} prompt={false} />
 
 ## API Signature
 
@@ -647,7 +647,7 @@ retain the content their contracts require.
       type: 'Experimental_ToolCallers<TOOLS>',
       isOptional: true,
       description:
-        'Configures which caller tools may invoke each tool. Pass an object keyed by callee tool name whose values list caller-capable tool names. Include `DIRECT_TOOL_CALL` from `@ai-sdk/code-mode` to keep a configured tool directly callable by the model. Local-only callees are hidden from direct model calls and bound to their local caller for each generation step. Provider caller names are translated to provider-native allowed-caller options. Tools without an entry keep their existing direct tool-calling behavior.',
+        'Configures which caller tools may invoke each tool. Pass an object keyed by callee tool name whose values list caller-capable tool names. Include `DIRECT_TOOL_CALL` from `@alran/code-mode` to keep a configured tool directly callable by the model. Local-only callees are hidden from direct model calls and bound to their local caller for each generation step. Provider caller names are translated to provider-native allowed-caller options. Tools without an entry keep their existing direct tool-calling behavior.',
     },
     {
       name: 'experimental_refineToolInput',

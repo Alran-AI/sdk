@@ -13,12 +13,12 @@ and other data sources for retrieval augmented generation (RAG).
 stateful, multi-actor applications. It enables you to define complex agent workflows as graphs,
 with support for cycles, persistence, and human-in-the-loop patterns.
 
-The `@ai-sdk/langchain` adapter provides seamless integration between LangChain, LangGraph, and the AI SDK,
+The `@alran/langchain` adapter provides seamless integration between LangChain, LangGraph, and the AI SDK,
 enabling you to use LangChain models and LangGraph agents with AI SDK UI components.
 
 ## Installation
 
-<InstallPackages packages="@ai-sdk/langchain @langchain/core" />
+<InstallPackages packages="@alran/langchain @langchain/core" />
 
 <Note>`@langchain/core` is a required peer dependency.</Note>
 
@@ -36,9 +36,9 @@ enabling you to use LangChain models and LangGraph agents with AI SDK UI compone
 Here is a basic example that uses both the AI SDK and LangChain together with the [Next.js](https://nextjs.org/docs) App Router.
 
 ```tsx filename="app/api/chat/route.ts"
-import { toBaseMessages, toUIMessageStream } from '@ai-sdk/langchain';
+import { toBaseMessages, toUIMessageStream } from '@alran/langchain';
 import { ChatOpenAI } from '@langchain/openai';
-import { createUIMessageStreamResponse, UIMessage } from 'ai';
+import { createUIMessageStreamResponse, UIMessage } from '@alran/sdk';
 
 export const maxDuration = 30;
 
@@ -68,7 +68,7 @@ Then, use the AI SDK's [`useChat`](/docs/ai-sdk-ui/chatbot) hook in the page com
 ```tsx filename="app/page.tsx"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 
 export default function Chat() {
   const { messages, sendMessage, status } = useChat();
@@ -107,10 +107,10 @@ export default function Chat() {
 Create agents with tools using LangChain's [`createAgent`](https://docs.langchain.com/oss/javascript/langchain/agents):
 
 ```tsx filename="app/api/agent/route.ts"
-import { createUIMessageStreamResponse, UIMessage } from 'ai';
+import { createUIMessageStreamResponse, UIMessage } from '@alran/sdk';
 import { createAgent } from 'langchain';
 import { ChatOpenAI, tools } from '@langchain/openai';
-import { toBaseMessages, toUIMessageStream } from '@ai-sdk/langchain';
+import { toBaseMessages, toUIMessageStream } from '@alran/langchain';
 
 export const maxDuration = 60;
 
@@ -156,9 +156,9 @@ Use the `tools` stream mode to stream LangGraph tool progress. The adapter conve
 Use the adapter with [LangGraph](https://docs.langchain.com/oss/javascript/langgraph/overview) to build agent workflows:
 
 ```tsx filename="app/api/langgraph/route.ts"
-import { toBaseMessages, toUIMessageStream } from '@ai-sdk/langchain';
+import { toBaseMessages, toUIMessageStream } from '@alran/langchain';
 import { ChatOpenAI } from '@langchain/openai';
-import { createUIMessageStreamResponse, UIMessage } from 'ai';
+import { createUIMessageStreamResponse, UIMessage } from '@alran/sdk';
 import { StateGraph, MessagesAnnotation } from '@langchain/langgraph';
 
 export const maxDuration = 30;
@@ -204,9 +204,9 @@ export async function POST(req: Request) {
 LangChain's [`streamEvents()`](https://docs.langchain.com/oss/javascript/langchain/streaming) method provides granular, semantic events with metadata. This is useful for debugging, observability, and migrating existing LCEL applications:
 
 ```tsx filename="app/api/stream-events/route.ts"
-import { toBaseMessages, toUIMessageStream } from '@ai-sdk/langchain';
+import { toBaseMessages, toUIMessageStream } from '@alran/langchain';
 import { ChatOpenAI } from '@langchain/openai';
-import { createUIMessageStreamResponse, UIMessage } from 'ai';
+import { createUIMessageStreamResponse, UIMessage } from '@alran/sdk';
 
 export const maxDuration = 30;
 
@@ -247,10 +247,10 @@ export async function POST(req: Request) {
 LangChain tools can emit custom data events using `config.writer()`. The adapter converts these to typed `data-{type}` parts that can be rendered in the UI or handled via the `onData` callback:
 
 ```tsx filename="app/api/custom-data/route.ts"
-import { createUIMessageStreamResponse, UIMessage } from 'ai';
+import { createUIMessageStreamResponse, UIMessage } from '@alran/sdk';
 import { createAgent, tool, type ToolRuntime } from 'langchain';
 import { ChatOpenAI } from '@langchain/openai';
-import { toBaseMessages, toUIMessageStream } from '@ai-sdk/langchain';
+import { toBaseMessages, toUIMessageStream } from '@alran/langchain';
 import { z } from 'zod';
 
 export const maxDuration = 60;
@@ -322,7 +322,7 @@ Handle custom data on the client with the `onData` callback or render persistent
 ```tsx filename="app/page.tsx"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 
 export default function Chat() {
   const { messages, sendMessage } = useChat({
@@ -374,8 +374,8 @@ Connect directly to a LangGraph deployment from the browser using `LangSmithDepl
 ```tsx filename="app/langsmith/page.tsx"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { LangSmithDeploymentTransport } from '@ai-sdk/langchain';
+import { useChat } from '@alran/react';
+import { LangSmithDeploymentTransport } from '@alran/langchain';
 import { useMemo } from 'react';
 
 export default function LangSmithChat() {
@@ -435,7 +435,7 @@ The `LangSmithDeploymentTransport` constructor accepts the following options:
 Converts AI SDK `UIMessage` objects to LangChain `BaseMessage` objects.
 
 ```ts
-import { toBaseMessages } from '@ai-sdk/langchain';
+import { toBaseMessages } from '@alran/langchain';
 
 const langchainMessages = await toBaseMessages(uiMessages);
 ```
@@ -451,7 +451,7 @@ const langchainMessages = await toBaseMessages(uiMessages);
 Converts AI SDK `ModelMessage` objects to LangChain `BaseMessage` objects. Useful when you already have model messages from `convertToModelMessages`.
 
 ```ts
-import { convertModelMessages } from '@ai-sdk/langchain';
+import { convertModelMessages } from '@alran/langchain';
 
 const langchainMessages = convertModelMessages(modelMessages);
 ```
@@ -467,8 +467,8 @@ const langchainMessages = convertModelMessages(modelMessages);
 Converts a LangChain/LangGraph stream to an AI SDK `UIMessageStream`. Automatically detects the stream type and handles direct model streams, LangGraph streams, and `streamEvents()` output.
 
 ```ts
-import { toUIMessageStream } from '@ai-sdk/langchain';
-import { createUIMessageStreamResponse } from 'ai';
+import { toUIMessageStream } from '@alran/langchain';
+import { createUIMessageStreamResponse } from '@alran/sdk';
 
 // Works with direct model streams
 const modelStream = await model.stream(messages);
@@ -510,8 +510,8 @@ boundaries. All converted text, reasoning, tool, data, and step chunks remain
 unchanged.
 
 ```ts
-import { toUIMessageStream } from '@ai-sdk/langchain';
-import { createUIMessageStream } from 'ai';
+import { toUIMessageStream } from '@alran/langchain';
+import { createUIMessageStream } from '@alran/sdk';
 
 const stream = createUIMessageStream({
   async execute({ writer }) {
@@ -542,8 +542,8 @@ it when the final stream protocol requires it.
 A `ChatTransport` implementation for LangSmith/LangGraph deployments. Use this with the `useChat` hook's `transport` option.
 
 ```ts
-import { LangSmithDeploymentTransport } from '@ai-sdk/langchain';
-import { useChat } from '@ai-sdk/react';
+import { LangSmithDeploymentTransport } from '@alran/langchain';
+import { useChat } from '@alran/react';
 import { useMemo } from 'react';
 
 const transport = useMemo(

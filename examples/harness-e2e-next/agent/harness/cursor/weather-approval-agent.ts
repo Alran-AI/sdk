@@ -9,9 +9,9 @@ import {
   HarnessAgent,
   createFileReporter,
   createTraceTreeReporter,
-} from '@ai-sdk/harness/agent';
-import { cursor } from '@ai-sdk/harness-cursor';
-import type { InferUITools, UIMessage } from 'ai';
+} from '@alran/harness/agent';
+import { cursor } from '@alran/harness-cursor';
+import type { InferUITools, UIMessage } from '@alran/sdk';
 
 export const weatherApprovalCursorHarnessAgent = new HarnessAgent({
   harness: cursor,

@@ -7,7 +7,7 @@ tools with AI SDK functions like `generateText` and `streamText`.
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/mcp
+npm i ai @alran/mcp
 ```
 
 ## Skill for Coding Agents
@@ -22,8 +22,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { createMCPClient } from '@ai-sdk/mcp';
-import { generateText, isStepCount } from 'ai';
+import { createMCPClient } from '@alran/mcp';
+import { generateText, isStepCount } from '@alran/sdk';
 
 const mcpClient = await createMCPClient({
   transport: {

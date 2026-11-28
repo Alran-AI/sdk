@@ -22,7 +22,7 @@ DevTools is composed of two parts:
 Install the DevTools package:
 
 ```bash
-pnpm add @ai-sdk/devtools
+pnpm add @alran/devtools
 ```
 
 ## Requirements
@@ -37,8 +37,8 @@ pnpm add @ai-sdk/devtools
 Register `DevToolsTelemetry` globally so it captures all AI SDK calls:
 
 ```ts
-import { registerTelemetry } from 'ai';
-import { DevToolsTelemetry } from '@ai-sdk/devtools';
+import { registerTelemetry } from '@alran/sdk';
+import { DevToolsTelemetry } from '@alran/devtools';
 
 registerTelemetry(DevToolsTelemetry());
 ```
@@ -46,7 +46,7 @@ registerTelemetry(DevToolsTelemetry());
 Telemetry is enabled automatically once an integration is registered — no per-call configuration is needed:
 
 ```ts
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: openai('gpt-6-astra'),
@@ -57,8 +57,8 @@ const result = await generateText({
 You can also pass the integration to individual calls instead of registering it globally:
 
 ```ts highlight="7-9"
-import { streamText } from 'ai';
-import { DevToolsTelemetry } from '@ai-sdk/devtools';
+import { streamText } from '@alran/sdk';
+import { DevToolsTelemetry } from '@alran/devtools';
 
 const result = streamText({
   model: openai('gpt-6-astra'),
@@ -74,7 +74,7 @@ const result = streamText({
 Start the DevTools viewer:
 
 ```bash
-npx @ai-sdk/devtools@latest
+npx @alran/devtools@latest
 ```
 
 Open [http://localhost:4983](http://localhost:4983) to view your AI SDK interactions.
@@ -93,7 +93,7 @@ For example, if your API is in `apps/api`, run:
 
 ```bash
 cd apps/api
-npx @ai-sdk/devtools@latest
+npx @alran/devtools@latest
 ```
 
 The explicit `@latest` tag ensures that `npx` installs an executable copy
@@ -125,7 +125,7 @@ normal JSON representation.
 For example, a tool can return media through `toModelOutput`:
 
 ```ts
-import { tool } from 'ai';
+import { tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const captureScreenshot = tool({

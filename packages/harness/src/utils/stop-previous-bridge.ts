@@ -1,4 +1,4 @@
-import type { Experimental_SandboxSession } from '@ai-sdk/provider-utils';
+import type { Experimental_SandboxSession } from '@alran/provider-utils';
 import { readBridgeMeta } from './bridge-ready';
 import { sleep } from './sleep';
 

@@ -16,7 +16,7 @@ in patch releases. Pass an extraction model instance, resolve a model through a
 provider registry, or use a string ID resolved by the default provider.
 
 ```ts
-import { experimental_extract, type Experimental_ExtractionModel } from 'ai';
+import { experimental_extract, type Experimental_ExtractionModel } from '@alran/sdk';
 
 async function readInvoice(model: Experimental_ExtractionModel, text: string) {
   return experimental_extract({
@@ -65,7 +65,7 @@ import {
   createDownload,
   experimental_extract,
   type Experimental_ExtractionModel,
-} from 'ai';
+} from '@alran/sdk';
 
 async function readInvoiceFile(model: Experimental_ExtractionModel, url: URL) {
   const fetch = createGuardedFetch();
@@ -136,13 +136,13 @@ Use `customProvider` to give extraction models application-specific names, then
 register providers with `createProviderRegistry`:
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
-import { openai } from '@ai-sdk/openai';
+import { anthropic } from '@alran/anthropic';
+import { openai } from '@alran/openai';
 import {
   createProviderRegistry,
   customProvider,
   experimental_extract,
-} from 'ai';
+} from '@alran/sdk';
 
 const registry = createProviderRegistry({
   invoices: customProvider({
@@ -231,11 +231,11 @@ the OpenTelemetry spans.
 
 ## Testing
 
-Use `Experimental_ExtractionMockModelV4` from `ai/test`:
+Use `Experimental_ExtractionMockModelV4` from `@alran/sdk/test`:
 
 ```ts
-import { experimental_extract } from 'ai';
-import { Experimental_ExtractionMockModelV4 } from 'ai/test';
+import { experimental_extract } from '@alran/sdk';
+import { Experimental_ExtractionMockModelV4 } from '@alran/sdk/test';
 
 const result = await experimental_extract({
   model: new Experimental_ExtractionMockModelV4({
@@ -251,6 +251,6 @@ const result = await experimental_extract({
 
 ## Provider specification
 
-`Experimental_ExtractionModelV4` is exported from `@ai-sdk/provider` and declares
+`Experimental_ExtractionModelV4` is exported from `@alran/provider` and declares
 `specificationVersion: 'v4'`, `provider`, `modelId`, `supportedFieldTypes`, and
 `doExtract(options)`. Extraction models are isolated from stable `ProviderV4`.

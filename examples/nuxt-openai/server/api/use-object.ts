@@ -1,5 +1,10 @@
-import { createOpenAI } from '@ai-sdk/openai';
-import { createTextStreamResponse, Output, streamText, toTextStream } from 'ai';
+import { createOpenAI } from '@alran/openai';
+import {
+  createTextStreamResponse,
+  Output,
+  streamText,
+  toTextStream,
+} from '@alran/sdk';
 import { notificationSchema } from '~/shared/notification-schema';
 
 export default defineLazyEventHandler(async () => {

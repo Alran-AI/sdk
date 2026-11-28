@@ -1,4 +1,4 @@
-import { uploadSkill } from 'ai';
+import { uploadSkill } from '@alran/sdk';
 import { readFileSync } from 'fs';
 import { deleteUploadedAnthropicSkill } from '../lib/delete-uploaded-skill';
 import { run } from '../lib/run';

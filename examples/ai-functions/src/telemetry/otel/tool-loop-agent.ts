@@ -1,9 +1,9 @@
-import { openai } from '@ai-sdk/openai';
-import { LegacyOpenTelemetry } from '@ai-sdk/otel';
+import { openai } from '@alran/openai';
+import { LegacyOpenTelemetry } from '@alran/otel';
 import { getNodeAutoInstrumentations } from '@opentelemetry/auto-instrumentations-node';
 import { NodeSDK } from '@opentelemetry/sdk-node';
 import { ConsoleSpanExporter } from '@opentelemetry/sdk-trace-node';
-import { registerTelemetry, tool, ToolLoopAgent } from 'ai';
+import { registerTelemetry, tool, ToolLoopAgent } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

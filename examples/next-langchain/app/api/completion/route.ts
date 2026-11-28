@@ -1,8 +1,8 @@
-import { createUIMessageStreamResponse } from 'ai';
+import { createUIMessageStreamResponse } from '@alran/sdk';
 import { NextResponse } from 'next/server';
 
 import { ChatOpenAI } from '@langchain/openai';
-import { toUIMessageStream } from '@ai-sdk/langchain';
+import { toUIMessageStream } from '@alran/langchain';
 
 /**
  * Allow streaming responses up to 30 seconds

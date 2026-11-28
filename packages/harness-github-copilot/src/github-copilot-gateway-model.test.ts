@@ -3,7 +3,7 @@ import type {
   HarnessV1PromptControl,
   HarnessV1Session,
   HarnessV1StreamPart,
-} from '@ai-sdk/harness';
+} from '@alran/harness';
 import { describe, expect, it, vi } from 'vitest';
 import { withGitHubCopilotGatewayModel } from './github-copilot-gateway-model';
 

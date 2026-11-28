@@ -1,4 +1,4 @@
-import type { FetchFunction } from '@ai-sdk/provider-utils';
+import type { FetchFunction } from '@alran/provider-utils';
 import { download as internalDownload } from './download';
 import type { DownloadFunction } from './download-function';
 

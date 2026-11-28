@@ -1,5 +1,5 @@
-import { createGoogleVertex } from '@ai-sdk/google-vertex';
-import { streamText, tool } from 'ai';
+import { createGoogleVertex } from '@alran/google-vertex';
+import { streamText, tool } from '@alran/sdk';
 import { z } from 'zod/v4';
 import { print } from '../../lib/print';
 import { run } from '../../lib/run';

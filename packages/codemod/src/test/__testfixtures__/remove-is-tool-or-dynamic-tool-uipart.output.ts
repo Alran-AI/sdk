@@ -1,5 +1,5 @@
 // @ts-ignore v6 API fixture for removed export.
-import { isToolUIPart } from 'ai';
+import { isToolUIPart } from '@alran/sdk';
 
 declare const part: any;
 

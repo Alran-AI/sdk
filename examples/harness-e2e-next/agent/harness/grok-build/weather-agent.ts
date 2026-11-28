@@ -9,9 +9,9 @@ import {
   HarnessAgent,
   createFileReporter,
   createTraceTreeReporter,
-} from '@ai-sdk/harness/agent';
-import { grokBuild } from '@ai-sdk/harness-grok-build';
-import type { InferUITools, UIMessage } from 'ai';
+} from '@alran/harness/agent';
+import { grokBuild } from '@alran/harness-grok-build';
+import type { InferUITools, UIMessage } from '@alran/sdk';
 
 export const weatherGrokBuildHarnessAgent = new HarnessAgent({
   harness: grokBuild,

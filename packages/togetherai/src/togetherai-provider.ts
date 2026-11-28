@@ -3,14 +3,14 @@ import {
   OpenAICompatibleChatLanguageModel,
   OpenAICompatibleCompletionLanguageModel,
   OpenAICompatibleEmbeddingModel,
-} from '@ai-sdk/openai-compatible';
+} from '@alran/openai-compatible';
 import type {
   EmbeddingModelV4,
   ImageModelV4,
   LanguageModelV4,
   ProviderV4,
   RerankingModelV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   type Resolvable,
   resolveWith,
@@ -18,7 +18,7 @@ import {
   withoutTrailingSlash,
   withUserAgentSuffix,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { TogetherAIRerankingModel } from './reranking/togetherai-reranking-model';
 import type { TogetherAIRerankingModelId } from './reranking/togetherai-reranking-model-options';
 import type { TogetherAIChatModelId } from './togetherai-chat-options';

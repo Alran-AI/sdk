@@ -3,7 +3,7 @@ import {
   type EmbeddingModelV4,
   type RerankingModelV4,
   type ProviderV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolveWith,
   type Resolvable,
@@ -11,7 +11,7 @@ import {
   withoutTrailingSlash,
   withUserAgentSuffix,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { VoyageEmbeddingModel } from './voyage-embedding-model';
 import type { VoyageEmbeddingModelId } from './voyage-embedding-model-options';
 import type { VoyageRerankingModelId } from './reranking/voyage-reranking-model-options';

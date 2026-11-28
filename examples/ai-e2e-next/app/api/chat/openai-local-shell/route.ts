@@ -1,5 +1,5 @@
 import { openaiLocalShellAgent } from '@/agent/openai/local-shell-agent';
-import { createAgentUIStreamResponse } from 'ai';
+import { createAgentUIStreamResponse } from '@alran/sdk';
 import { isLocalDevelopmentRequest } from '../../code-execution-files/is-local-development-request';
 
 export async function POST(req: Request) {

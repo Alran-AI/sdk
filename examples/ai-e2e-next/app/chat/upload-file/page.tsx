@@ -1,8 +1,8 @@
 'use client';
 
 import ChatInput from '@/components/chat-input';
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport, generateId, type FileUIPart } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport, generateId, type FileUIPart } from '@alran/sdk';
 import { useRef, useState } from 'react';
 
 const MODELS = [

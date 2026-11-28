@@ -1,9 +1,9 @@
 import { describe, it, expect } from 'vitest';
 import { GatewayImageModel } from './gateway-image-model';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import type { GatewayConfig } from './gateway-config';
 import { GatewayResponseError } from './errors';
-import { convertUint8ArrayToBase64 } from '@ai-sdk/provider-utils';
+import { convertUint8ArrayToBase64 } from '@alran/provider-utils';
 
 const TEST_MODEL_ID = 'openai/gpt-image-1';
 

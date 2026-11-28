@@ -84,7 +84,7 @@ The provider allows using a ton of popular open-source models from Huggingface w
 #### `@browser-ai/core`
 
 ```ts
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 import { browserAI } from '@browser-ai/core';
 
 const result = streamText({
@@ -100,7 +100,7 @@ for await (const chunk of result.textStream) {
 #### `@browser-ai/web-llm`
 
 ```ts
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 import { webLLM } from '@browser-ai/web-llm';
 
 const result = streamText({
@@ -116,7 +116,7 @@ for await (const chunk of result.textStream) {
 #### `@browser-ai/transformers-js`
 
 ```ts
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 import { transformersJS } from '@browser-ai/transformers-js';
 
 const result = streamText({

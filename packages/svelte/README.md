@@ -5,14 +5,14 @@
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/svelte
+npm i ai @alran/svelte
 ```
 
 ## Usage
 
 ```svelte
 <script lang="ts">
-  import { Chat } from '@ai-sdk/svelte';
+  import { Chat } from '@alran/svelte';
 
   let input = '';
   const chat = new Chat({});

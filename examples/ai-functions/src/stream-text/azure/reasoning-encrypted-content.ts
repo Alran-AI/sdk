@@ -1,10 +1,10 @@
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 import {
   azure,
   type AzureResponsesReasoningProviderMetadata,
   type OpenAILanguageModelResponsesOptions,
-} from '@ai-sdk/azure';
+} from '@alran/azure';
 run(async () => {
   const result = streamText({
     model: azure('gpt-5'),

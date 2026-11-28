@@ -1,5 +1,5 @@
-import { DevToolsTelemetry } from '@ai-sdk/devtools';
-import { generateText, registerTelemetry } from 'ai';
+import { DevToolsTelemetry } from '@alran/devtools';
+import { generateText, registerTelemetry } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 registerTelemetry(DevToolsTelemetry());
@@ -16,6 +16,6 @@ run(async () => {
   console.log(text);
   console.log();
   console.log(
-    'Run `npx @ai-sdk/devtools@latest`, then use the theme button in the viewer header to switch between dark and light themes.',
+    'Run `npx @alran/devtools@latest`, then use the theme button in the viewer header to switch between dark and light themes.',
   );
 });

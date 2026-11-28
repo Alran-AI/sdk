@@ -1,7 +1,7 @@
 import type {
   SharedV4ProviderOptions,
   SpeechModelV4CallOptions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import { describe, expectTypeOf, it } from 'vitest';
 import type { ElevenLabsSpeechModelOptions } from '.';
 

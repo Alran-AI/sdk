@@ -1,4 +1,4 @@
-import type { Experimental_ExtractionModelV4 as ExtractionModelV4 } from '@ai-sdk/provider';
+import type { Experimental_ExtractionModelV4 as ExtractionModelV4 } from '@alran/provider';
 import { expectTypeOf, it } from 'vitest';
 import { ExtractionMockModelV4 } from '../test/extraction-mock-model-v4';
 import { MockProviderV4 } from '../test/mock-provider-v4';

@@ -1,5 +1,5 @@
-import { topaz, type TopazImageModelOptions } from '@ai-sdk/topaz';
-import { generateImage } from 'ai';
+import { topaz, type TopazImageModelOptions } from '@alran/topaz';
+import { generateImage } from '@alran/sdk';
 import { presentImages } from '../../lib/present-image';
 import { run } from '../../lib/run';
 

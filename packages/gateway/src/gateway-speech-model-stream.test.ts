@@ -1,8 +1,8 @@
 import {
   convertArrayToReadableStream,
   convertReadableStreamToArray,
-} from '@ai-sdk/provider-utils/test';
-import type { Experimental_SpeechModelV4StreamTextPart as SpeechModelV4StreamTextPart } from '@ai-sdk/provider';
+} from '@alran/provider-utils/test';
+import type { Experimental_SpeechModelV4StreamTextPart as SpeechModelV4StreamTextPart } from '@alran/provider';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { GatewayAuthenticationError, GatewayRateLimitError } from './errors';
 import type { GatewayConfig } from './gateway-config';

@@ -1,6 +1,6 @@
-import { openai } from '@ai-sdk/openai';
-import { experimental_createWebFetchTool as createWebFetchTool } from '@ai-sdk/tool-web-fetch';
-import { generateText, isStepCount } from 'ai';
+import { openai } from '@alran/openai';
+import { experimental_createWebFetchTool as createWebFetchTool } from '@alran/tool-web-fetch';
+import { generateText, isStepCount } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

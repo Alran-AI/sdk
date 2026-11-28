@@ -1,6 +1,6 @@
-import type { DeepPartial } from 'ai';
+import type { DeepPartial } from '@alran/sdk';
 import * as v from 'valibot';
-import { valibotSchema } from '@ai-sdk/valibot';
+import { valibotSchema } from '@alran/valibot';
 
 // define a schema for the notifications
 export const notificationSchema = valibotSchema(

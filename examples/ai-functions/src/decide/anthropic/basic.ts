@@ -1,5 +1,5 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { experimental_decide } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { experimental_decide } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

@@ -1,5 +1,5 @@
-import { topaz, type TopazVideoModelOptions } from '@ai-sdk/topaz';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { topaz, type TopazVideoModelOptions } from '@alran/topaz';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 import { presentVideos } from '../../lib/present-video';
 import { run } from '../../lib/run';
 import { withSpinner } from '../../lib/spinner';

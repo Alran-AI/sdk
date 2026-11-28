@@ -1,4 +1,4 @@
-import { AISDKError } from '@ai-sdk/provider';
+import { AISDKError } from '@alran/provider';
 import type { VideoModelResponseMetadata } from '../types/video-model-response-metadata';
 
 const name = 'AI_NoVideoGeneratedError';

@@ -1,4 +1,4 @@
-import type { Experimental_SandboxSession } from '@ai-sdk/provider-utils';
+import type { Experimental_SandboxSession } from '@alran/provider-utils';
 
 /**
  * File and path stubs and an unimplemented spawn method on `Experimental_SandboxSession`,

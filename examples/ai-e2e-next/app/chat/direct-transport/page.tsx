@@ -1,14 +1,14 @@
 'use client';
 
-import { useChat, type UIMessage } from '@ai-sdk/react';
+import { useChat, type UIMessage } from '@alran/react';
 import ChatInput from '@/components/chat-input';
 import {
   convertToModelMessages,
   streamText,
   toUIMessageStream,
   type ChatTransport,
-} from 'ai';
-import { createOpenAI } from '@ai-sdk/openai';
+} from '@alran/sdk';
+import { createOpenAI } from '@alran/openai';
 
 // Note: this needs a client-side OpenAI API key to work.
 // DO NOT USE THIS IN ENVIRONMENTS WHERE THE API KEY IS CONFIDENTIAL.

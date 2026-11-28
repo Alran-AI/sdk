@@ -1,5 +1,5 @@
-import { InvalidArgumentError } from '@ai-sdk/provider';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import { InvalidArgumentError } from '@alran/provider';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import fs from 'node:fs';
 import { describe, expect, it, vi } from 'vitest';
 import { createMistral } from './mistral-provider';

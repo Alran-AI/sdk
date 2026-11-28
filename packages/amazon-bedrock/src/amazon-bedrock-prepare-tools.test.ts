@@ -1,9 +1,9 @@
-import type * as AnthropicInternal from '@ai-sdk/anthropic/internal';
-import { prepareTools as prepareAnthropicTools } from '@ai-sdk/anthropic/internal';
+import type * as AnthropicInternal from '@alran/anthropic/internal';
+import { prepareTools as prepareAnthropicTools } from '@alran/anthropic/internal';
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { prepareTools } from './amazon-bedrock-prepare-tools';
 
-vi.mock('@ai-sdk/anthropic/internal', async importOriginal => {
+vi.mock('@alran/anthropic/internal', async importOriginal => {
   const original = await importOriginal<typeof AnthropicInternal>();
   return {
     ...original,

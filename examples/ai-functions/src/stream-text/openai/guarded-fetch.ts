@@ -1,5 +1,5 @@
-import { createOpenAI } from '@ai-sdk/openai';
-import { streamText } from 'ai';
+import { createOpenAI } from '@alran/openai';
+import { streamText } from '@alran/sdk';
 import { createGuardedFetch } from 'guarded-fetch';
 import { run } from '../../lib/run';
 

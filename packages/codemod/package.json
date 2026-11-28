@@ -1,5 +1,5 @@
 {
-  "name": "@ai-sdk/codemod",
+  "name": "@alran/codemod",
   "version": "4.0.4",
   "license": "Apache-2.0",
   "sideEffects": false,
@@ -34,7 +34,7 @@
     "@types/semver": "^7.7.1",
     "@vercel/ai-tsconfig": "workspace:*",
     "@vercel/ai-tsdown-config": "workspace:*",
-    "ai": "workspace:*",
+    "@alran/sdk": "workspace:*",
     "msw": "2.6.4",
     "tsdown": "^0.23.0",
     "tsx": "4.23.12",
@@ -51,14 +51,14 @@
     "access": "public",
     "provenance": true
   },
-  "homepage": "https://ai-sdk.dev/docs",
+  "homepage": "https://github.com/Alran-AI/sdk#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/vercel/ai",
+    "url": "https://github.com/Alran-AI/sdk.git",
     "directory": "packages/codemod"
   },
   "bugs": {
-    "url": "https://github.com/vercel/ai/issues"
+    "url": "https://github.com/Alran-AI/sdk/issues"
   },
   "keywords": [
     "ai"

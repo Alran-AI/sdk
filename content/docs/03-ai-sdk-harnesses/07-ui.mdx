@@ -18,8 +18,8 @@ history into a model.
 ```tsx filename='app/page.tsx'
 'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 import { useState } from 'react';
 
 export default function Page() {
@@ -80,8 +80,8 @@ export default function Page() {
 Define the `HarnessAgent` on the server:
 
 ```ts filename='app/api/chat/agent.ts'
-import { HarnessAgent } from '@ai-sdk/harness/agent';
-import { claudeCode } from '@ai-sdk/harness-claude-code';
+import { HarnessAgent } from '@alran/harness/agent';
+import { claudeCode } from '@alran/harness-claude-code';
 
 export const agent = new HarnessAgent({
   harness: claudeCode,
@@ -98,11 +98,11 @@ the continuation state internally. The chat ID can also be the harness
 you do not derive one, persist the returned `sandboxSession.id` separately.
 
 ```ts filename='app/api/chat/session-store.ts'
-import type { HarnessAgentResumeSessionState } from '@ai-sdk/harness/agent';
+import type { HarnessAgentResumeSessionState } from '@alran/harness/agent';
 import {
   createVercelNetworkSandboxSession,
   resumeVercelNetworkSandboxSession,
-} from '@ai-sdk/sandbox-vercel';
+} from '@alran/sandbox-vercel';
 
 const states: Record<string, HarnessAgentResumeSessionState | undefined> = {};
 
@@ -154,14 +154,14 @@ result stream back to a UI message stream:
 ```ts filename='app/api/chat/route.ts'
 import { agent } from './agent';
 import { detachAndPersist, resumeOrCreateSession } from './session-store';
-import { getHarnessErrorMessage } from '@ai-sdk/harness/agent';
+import { getHarnessErrorMessage } from '@alran/harness/agent';
 import {
   convertToModelMessages,
   createUIMessageStream,
   createUIMessageStreamResponse,
   toUIMessageStream,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 
 export async function POST(request: Request) {
   const body: {
@@ -245,7 +245,7 @@ Until `HarnessAgent` session options are part of the base `Agent` call
 parameters, infer UI tools from `agent.tools`:
 
 ```ts
-import type { InferUITools, UIMessage } from 'ai';
+import type { InferUITools, UIMessage } from '@alran/sdk';
 import { agent } from './agent';
 
 export type HarnessMessage = UIMessage<

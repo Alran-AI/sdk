@@ -3,7 +3,7 @@ import {
   runBridge,
   type BridgeEvent,
   type BridgeTurn,
-} from '@ai-sdk/harness/bridge';
+} from '@alran/harness/bridge';
 import * as acp from '@agentclientprotocol/sdk';
 import { spawn, type ChildProcessWithoutNullStreams } from 'node:child_process';
 import { writeFile } from 'node:fs/promises';

@@ -1,6 +1,6 @@
-import { HarnessAgent, type HarnessAgentSession } from '@ai-sdk/harness/agent';
-import type { SandboxChannelDebugEvent } from '@ai-sdk/harness/utils';
-import { createVercelNetworkSandboxSession } from '@ai-sdk/sandbox-vercel';
+import { HarnessAgent, type HarnessAgentSession } from '@alran/harness/agent';
+import type { SandboxChannelDebugEvent } from '@alran/harness/utils';
+import { createVercelNetworkSandboxSession } from '@alran/sandbox-vercel';
 import { createClaudeCode } from './_create';
 import { run } from '../../lib/run';
 

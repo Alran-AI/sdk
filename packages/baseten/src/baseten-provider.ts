@@ -2,7 +2,7 @@ import { basetenRequestDefaults } from './baseten-model-catalog';
 import {
   OpenAICompatibleChatLanguageModel,
   OpenAICompatibleEmbeddingModel,
-} from '@ai-sdk/openai-compatible';
+} from '@alran/openai-compatible';
 import {
   NoSuchModelError,
   type EmbeddingModelV4,
@@ -10,7 +10,7 @@ import {
   type LanguageModelV4,
   type ProviderV4,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   type Resolvable,
   resolveWith,
@@ -19,7 +19,7 @@ import {
   withoutTrailingSlash,
   withUserAgentSuffix,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { BasetenChatModelId } from './baseten-chat-options';
 import { DecisionBasetenModel } from './baseten-decision-model';
 import type { BasetenDecisionModelId } from './baseten-decision-model-options';

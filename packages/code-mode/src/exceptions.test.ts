@@ -1,4 +1,4 @@
-import { tool } from 'ai';
+import { tool } from '@alran/sdk';
 import { describe, expect, it, vi } from 'vitest';
 import { z } from 'zod/v4';
 import {

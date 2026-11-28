@@ -1,4 +1,9 @@
-import { createTextStreamResponse, Output, streamText, toTextStream } from 'ai';
+import {
+  createTextStreamResponse,
+  Output,
+  streamText,
+  toTextStream,
+} from '@alran/sdk';
 import { notificationSchema } from './schema';
 
 // Allow streaming responses up to 30 seconds

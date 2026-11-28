@@ -1,11 +1,11 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import {
   generateText,
   isStepCount,
   tool,
   type ModelMessage,
   type ToolApprovalResponse,
-} from 'ai';
+} from '@alran/sdk';
 import * as readline from 'node:readline/promises';
 import { z } from 'zod/v4';
 import { run } from '../../lib/run';

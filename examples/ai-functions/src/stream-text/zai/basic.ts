@@ -1,5 +1,5 @@
-import { zai } from '@ai-sdk/zai';
-import { streamText } from 'ai';
+import { zai } from '@alran/zai';
+import { streamText } from '@alran/sdk';
 import { printFullStream } from '../../lib/print-full-stream';
 import { run } from '../../lib/run';
 

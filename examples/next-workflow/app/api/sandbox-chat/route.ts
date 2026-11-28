@@ -1,4 +1,4 @@
-import { createUIMessageStreamResponse, type UIMessage } from 'ai';
+import { createUIMessageStreamResponse, type UIMessage } from '@alran/sdk';
 import { start } from 'workflow/api';
 import { sandboxChat, toUIMessageStream } from '@/workflow/sandbox-agent';
 

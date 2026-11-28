@@ -6,10 +6,10 @@ description: Learn how to use Baseten with AI Gateway and the direct provider.
 # Baseten Provider
 
 [Baseten](https://baseten.co/) is an inference platform for serving frontier, enterprise-grade opensource AI models via their [API](https://docs.baseten.co/overview).
-Start with [AI Gateway](/providers/ai-sdk-providers/ai-gateway) for models in its catalog (recommended), or use `@ai-sdk/baseten` to connect directly to Baseten.
+Start with [AI Gateway](/providers/ai-sdk-providers/ai-gateway) for models in its catalog (recommended), or use `@alran/baseten` to connect directly to Baseten.
 
 ```ts provider="baseten" model="openai/gpt-oss-120b"
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { text } = await generateText({
@@ -40,11 +40,11 @@ The example sets `providerOptions.gateway.order` to `['baseten']`. This sends th
 
 The dropdown lists models served by Baseten through Gateway with a corresponding direct-provider example. Provider availability depends on the model and your team's [Provider Allowlist](https://vercel.com/docs/ai-gateway/models-and-providers/provider-filtering-and-ordering).
 
-## Using `@ai-sdk/baseten`
+## Using `@alran/baseten`
 
-For direct access to Baseten, install `ai` and `@ai-sdk/baseten`:
+For direct access to Baseten, install `ai` and `@alran/baseten`:
 
-<InstallPackages packages="ai @ai-sdk/baseten" />
+<InstallPackages packages="ai @alran/baseten" />
 
 Set your Baseten API credential in the `BASETEN_API_KEY` environment variable:
 
@@ -52,27 +52,27 @@ Set your Baseten API credential in the `BASETEN_API_KEY` environment variable:
 export BASETEN_API_KEY=your_api_key_here
 ```
 
-AI Gateway does not expose every API in `@ai-sdk/baseten`. Use the direct provider for provider-specific APIs or custom connection settings.
+AI Gateway does not expose every API in `@alran/baseten`. Use the direct provider for provider-specific APIs or custom connection settings.
 
 <Note>
-  The following sections document the direct `@ai-sdk/baseten` provider,
+  The following sections document the direct `@alran/baseten` provider,
   including its model factories and settings. Gateway model and feature
   availability can differ.
 </Note>
 
 ## Provider Instance
 
-You can import the default provider instance `baseten` from `@ai-sdk/baseten`:
+You can import the default provider instance `baseten` from `@alran/baseten`:
 
 ```ts
-import { baseten } from '@ai-sdk/baseten';
+import { baseten } from '@alran/baseten';
 ```
 
-If you need a customized setup, you can import `createBaseten` from `@ai-sdk/baseten`
+If you need a customized setup, you can import `createBaseten` from `@alran/baseten`
 and create a provider instance with your settings:
 
 ```ts
-import { createBaseten } from '@ai-sdk/baseten';
+import { createBaseten } from '@alran/baseten';
 
 const baseten = createBaseten({
   apiKey: process.env.BASETEN_API_KEY ?? '',
@@ -130,8 +130,8 @@ const model = baseten('moonshotai/Kimi-K2-Instruct-0905');
 You can use Baseten language models to generate text with the `generateText` function:
 
 ```ts
-import { baseten } from '@ai-sdk/baseten';
-import { generateText } from 'ai';
+import { baseten } from '@alran/baseten';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: baseten('moonshotai/Kimi-K2-Instruct-0905'),
@@ -160,7 +160,7 @@ Baseten supports dedicated model URLs for both chat and embedding models. You ha
 For models deployed with Baseten's OpenAI-compatible endpoints:
 
 ```ts
-import { createBaseten } from '@ai-sdk/baseten';
+import { createBaseten } from '@alran/baseten';
 
 const baseten = createBaseten({
   modelURL: 'https://model-{MODEL_ID}.api.baseten.co/sync/v1',
@@ -188,8 +188,8 @@ You can create models that call the Baseten embeddings API using the `.embedding
 </Note>
 
 ```ts
-import { createBaseten } from '@ai-sdk/baseten';
-import { embed, embedMany } from 'ai';
+import { createBaseten } from '@alran/baseten';
+import { embed, embedMany } from '@alran/sdk';
 
 const baseten = createBaseten({
   modelURL: 'https://model-{MODEL_ID}.api.baseten.co/sync',
@@ -244,7 +244,7 @@ npm i @basetenlabs/performance-client
 ```
 
 ```ts
-import { createBaseten } from '@ai-sdk/baseten';
+import { createBaseten } from '@alran/baseten';
 import { PerformanceClient } from '@basetenlabs/performance-client';
 
 const baseten = createBaseten({
@@ -267,8 +267,8 @@ through the Model APIs
 This API is experimental and may change in patch releases.
 
 ```ts
-import { baseten } from '@ai-sdk/baseten';
-import { experimental_decide as decide } from 'ai';
+import { baseten } from '@alran/baseten';
+import { experimental_decide as decide } from '@alran/sdk';
 
 const result = await decide({
   model: baseten.decisionModel('decision-models/baseten-bison-latest'),
@@ -393,8 +393,8 @@ sent to the API.
 The Baseten provider includes built-in error handling for common API errors:
 
 ```ts
-import { baseten } from '@ai-sdk/baseten';
-import { generateText } from 'ai';
+import { baseten } from '@alran/baseten';
+import { generateText } from '@alran/sdk';
 
 try {
   const { text } = await generateText({

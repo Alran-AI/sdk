@@ -23,7 +23,7 @@ The ToolLoopAgent class provides a single place to define your agent's behavior.
 Define an agent by instantiating the ToolLoopAgent class with your desired configuration:
 
 ```ts
-import { ToolLoopAgent } from 'ai';
+import { ToolLoopAgent } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const myAgent = new ToolLoopAgent({
@@ -42,7 +42,7 @@ The ToolLoopAgent accepts all the same settings as `generateText` and `streamTex
 ### Model and System Instructions
 
 ```ts
-import { ToolLoopAgent } from 'ai';
+import { ToolLoopAgent } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const agent = new ToolLoopAgent({
@@ -56,7 +56,7 @@ const agent = new ToolLoopAgent({
 Provide tools that the agent can use to accomplish tasks:
 
 ```ts
-import { ToolLoopAgent, tool } from 'ai';
+import { ToolLoopAgent, tool } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 import { z } from 'zod';
 
@@ -88,7 +88,7 @@ them with the tool's `contextSchema`.
 Set `runtimeContext` and `toolsContext` in the `ToolLoopAgent` constructor.
 
 ```ts
-import { ToolLoopAgent, tool } from 'ai';
+import { ToolLoopAgent, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const agent = new ToolLoopAgent({
@@ -222,7 +222,7 @@ By default, agents run for 20 steps (`stopWhen: isStepCount(20)`). In each step,
 You can configure `stopWhen` differently to allow more steps. After each tool execution, the agent triggers a new generation where the model can call another tool or generate text:
 
 ```ts
-import { ToolLoopAgent, isStepCount } from 'ai';
+import { ToolLoopAgent, isStepCount } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const agent = new ToolLoopAgent({
@@ -241,7 +241,7 @@ Each step represents one generation (which results in either text or a tool call
 You can combine multiple conditions:
 
 ```ts
-import { ToolLoopAgent, isStepCount } from 'ai';
+import { ToolLoopAgent, isStepCount } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const agent = new ToolLoopAgent({
@@ -260,7 +260,7 @@ Learn more about [loop control and stop conditions](/docs/agents/loop-control).
 Control how the agent uses tools:
 
 ```ts
-import { ToolLoopAgent } from 'ai';
+import { ToolLoopAgent } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const agent = new ToolLoopAgent({
@@ -277,7 +277,7 @@ const agent = new ToolLoopAgent({
 You can also force the use of a specific tool:
 
 ```ts
-import { ToolLoopAgent } from 'ai';
+import { ToolLoopAgent } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const agent = new ToolLoopAgent({
@@ -298,7 +298,7 @@ const agent = new ToolLoopAgent({
 Define structured output schemas:
 
 ```ts
-import { ToolLoopAgent, Output } from 'ai';
+import { ToolLoopAgent, Output } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 import { z } from 'zod';
 
@@ -454,7 +454,7 @@ Use `createAgentUIStreamResponse()` to create API responses for client applicati
 
 ```ts
 // In your API route (e.g., app/api/chat/route.ts)
-import { createAgentUIStreamResponse } from 'ai';
+import { createAgentUIStreamResponse } from '@alran/sdk';
 
 export async function POST(request: Request) {
   const { messages } = await request.json();
@@ -555,7 +555,7 @@ const result = await agent.generate({
 You can infer types for your agent's `UIMessage`s:
 
 ```ts
-import { ToolLoopAgent, InferAgentUIMessage } from 'ai';
+import { ToolLoopAgent, InferAgentUIMessage } from '@alran/sdk';
 
 const myAgent = new ToolLoopAgent({
   // ... configuration
@@ -570,7 +570,7 @@ Use this type in your client components with `useChat`:
 ```tsx filename="components/chat.tsx"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import type { MyAgentUIMessage } from '@/agent/my-agent';
 
 export function Chat() {

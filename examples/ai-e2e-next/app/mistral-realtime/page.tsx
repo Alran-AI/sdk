@@ -1,7 +1,7 @@
 'use client';
 
-import { mistral } from '@ai-sdk/mistral';
-import { experimental_useRealtime as useRealtime } from '@ai-sdk/react';
+import { mistral } from '@alran/mistral';
+import { experimental_useRealtime as useRealtime } from '@alran/react';
 import { useState } from 'react';
 import { rollDiceInputSchema } from './tools';
 

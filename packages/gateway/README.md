@@ -5,7 +5,7 @@ The Gateway provider for the [AI SDK](https://ai-sdk.dev/docs) allows the use of
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/gateway
+npm i ai @alran/gateway
 ```
 
 ## Skill for Coding Agents
@@ -19,8 +19,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { gateway } from '@ai-sdk/gateway';
-import { generateText } from 'ai';
+import { gateway } from '@alran/gateway';
+import { generateText } from '@alran/sdk';
 
 // Auth: a non-empty `AI_GATEWAY_API_KEY`, otherwise the Vercel OIDC token
 // (automatic on Vercel deployments; `vercel env pull` for local development).

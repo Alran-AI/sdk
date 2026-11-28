@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { generateText, type ModelMessage } from 'ai';
+import { openai } from '@alran/openai';
+import { generateText, type ModelMessage } from '@alran/sdk';
 import * as readline from 'node:readline/promises';
 import { weatherTool } from '../../tools/weather-tool';
 import { run } from '../../lib/run';

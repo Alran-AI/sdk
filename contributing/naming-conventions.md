@@ -76,7 +76,7 @@ export { AbstractRealtimeSession as Experimental_AbstractRealtimeSession } from 
 
 ```ts
 // consumer.ts — import under the unprefixed alias, then use the plain name
-import { Experimental_AbstractRealtimeSession as AbstractRealtimeSession } from 'ai';
+import { Experimental_AbstractRealtimeSession as AbstractRealtimeSession } from '@alran/sdk';
 
 class RealtimeStore extends AbstractRealtimeSession {
   /* … */

@@ -1,5 +1,5 @@
-import { anthropicAws } from '@ai-sdk/anthropic-aws';
-import { generateText, tool, stepCountIs } from 'ai';
+import { anthropicAws } from '@alran/anthropic-aws';
+import { generateText, tool, stepCountIs } from '@alran/sdk';
 import { z } from 'zod';
 import { weatherTool } from '../../tools/weather-tool';
 import { run } from '../../lib/run';

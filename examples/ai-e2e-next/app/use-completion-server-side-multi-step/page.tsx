@@ -1,6 +1,6 @@
 'use client';
 
-import { useCompletion } from '@ai-sdk/react';
+import { useCompletion } from '@alran/react';
 
 export default function Chat() {
   const { completion, input, handleInputChange, handleSubmit, error } =

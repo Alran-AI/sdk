@@ -1,15 +1,15 @@
-import { OpenAITranscriptionModel } from '@ai-sdk/openai/internal';
+import { OpenAITranscriptionModel } from '@alran/openai/internal';
 import {
   APICallError,
   InvalidArgumentError,
   UnsupportedFunctionalityError,
   type TranscriptionModelV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   WORKFLOW_DESERIALIZE,
   WORKFLOW_SERIALIZE,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import fs from 'node:fs';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import {

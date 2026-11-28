@@ -1,13 +1,13 @@
 import type {
   OpenAICompatibleLanguageModelChatOptions,
   OpenAICompatibleLanguageModelCompletionOptions,
-} from '@ai-sdk/openai-compatible';
+} from '@alran/openai-compatible';
 import type {
   ModelCapabilities,
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { GmicloudLanguageModelChatOptions } from './gmicloud-chat-language-model-options';
 const compatiblelanguageProviderOptions = {
   user: {

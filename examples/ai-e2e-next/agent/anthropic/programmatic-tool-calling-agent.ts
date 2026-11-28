@@ -3,8 +3,8 @@ import {
   anthropic,
   forwardAnthropicContainerIdFromLastStep,
   type AnthropicLanguageModelOptions,
-} from '@ai-sdk/anthropic';
-import { ToolLoopAgent, type InferAgentUIMessage } from 'ai';
+} from '@alran/anthropic';
+import { ToolLoopAgent, type InferAgentUIMessage } from '@alran/sdk';
 import { z } from 'zod';
 
 export const anthropicProgrammaticToolCallingAgent = new ToolLoopAgent({

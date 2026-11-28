@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { experimental_decide } from 'ai';
+import { openai } from '@alran/openai';
+import { experimental_decide } from '@alran/sdk';
 import { readFileSync } from 'node:fs';
 import { run } from '../../lib/run';
 

@@ -17,12 +17,12 @@ import type {
   HarnessV1Skill,
   HarnessV1StreamPart,
   HarnessV1ToolSpec,
-} from '@ai-sdk/harness';
+} from '@alran/harness';
 import {
   HarnessAgent,
   type HarnessAgentContinueTurnState,
-} from '@ai-sdk/harness/agent';
-import { tool, type ToolResultOutput } from '@ai-sdk/provider-utils';
+} from '@alran/harness/agent';
+import { tool, type ToolResultOutput } from '@alran/provider-utils';
 import { randomUUID } from 'node:crypto';
 import { existsSync } from 'node:fs';
 import { mkdir, rm, stat, writeFile } from 'node:fs/promises';

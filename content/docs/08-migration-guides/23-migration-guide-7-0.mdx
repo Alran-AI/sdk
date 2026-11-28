@@ -28,7 +28,7 @@ Use the migrate-ai-sdk-v6-to-v7 skill and migrate my app from AI SDK v6 to v7.
 An example upgrade command would be:
 
 ```
-pnpm install ai @ai-sdk/react @ai-sdk/openai @ai-sdk/otel
+pnpm install ai @alran/react @alran/openai @alran/otel
 ```
 
 ## Codemods
@@ -44,19 +44,19 @@ You can run all v7 codemods (v6 -> v7 migration) by running the following
 command from the root of your project:
 
 ```sh
-npx @ai-sdk/codemod v7
+npx @alran/codemod v7
 ```
 
 Individual codemods can be run by specifying the name of the codemod:
 
 ```sh
-npx @ai-sdk/codemod <codemod-name> <path>
+npx @alran/codemod <codemod-name> <path>
 ```
 
 For example, to run a specific v7 codemod:
 
 ```sh
-npx @ai-sdk/codemod v7/rename-system-to-instructions src/
+npx @alran/codemod v7/rename-system-to-instructions src/
 ```
 
 <Note>
@@ -128,12 +128,12 @@ If your project uses CommonJS (`require()`), switch to ESM `import` syntax:
 
 ```tsx filename="Before (CommonJS)"
 const { generateText } = require('ai');
-const { openai } = require('@ai-sdk/openai');
+const { openai } = require('@alran/openai');
 ```
 
 ```tsx filename="After (ESM)"
-import { generateText } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText } from '@alran/sdk';
+import { openai } from '@alran/openai';
 ```
 
 If your `package.json` does not already include `"type": "module"`, add it or rename your files to use the `.mjs` extension.
@@ -147,7 +147,7 @@ If your `package.json` does not already include `"type": "module"`, add it or re
 The deprecated `experimental_customProvider` export has been removed in AI SDK 7. Replace it with `customProvider`.
 
 ```tsx filename="AI SDK 6"
-import { experimental_customProvider } from 'ai';
+import { experimental_customProvider } from '@alran/sdk';
 
 export const myProvider = experimental_customProvider({
   languageModels: {
@@ -157,7 +157,7 @@ export const myProvider = experimental_customProvider({
 ```
 
 ```tsx filename="AI SDK 7"
-import { customProvider } from 'ai';
+import { customProvider } from '@alran/sdk';
 
 export const myProvider = customProvider({
   languageModels: {
@@ -179,7 +179,7 @@ The deprecated `Experimental_GenerateImageResult` type export has also been remo
 import {
   experimental_generateImage,
   type Experimental_GenerateImageResult,
-} from 'ai';
+} from '@alran/sdk';
 
 const result: Experimental_GenerateImageResult =
   await experimental_generateImage({
@@ -189,7 +189,7 @@ const result: Experimental_GenerateImageResult =
 ```
 
 ```tsx filename="AI SDK 7"
-import { generateImage, type GenerateImageResult } from 'ai';
+import { generateImage, type GenerateImageResult } from '@alran/sdk';
 
 const result: GenerateImageResult = await generateImage({
   model: yourImageModel,
@@ -207,7 +207,7 @@ been renamed to `TranscriptionResult`.
 import {
   experimental_transcribe as transcribe,
   type Experimental_TranscriptionResult,
-} from 'ai';
+} from '@alran/sdk';
 
 const result: Experimental_TranscriptionResult = await transcribe({
   model: yourTranscriptionModel,
@@ -216,7 +216,7 @@ const result: Experimental_TranscriptionResult = await transcribe({
 ```
 
 ```tsx filename="AI SDK 7"
-import { transcribe, type TranscriptionResult } from 'ai';
+import { transcribe, type TranscriptionResult } from '@alran/sdk';
 
 const result: TranscriptionResult = await transcribe({
   model: yourTranscriptionModel,
@@ -234,7 +234,7 @@ been renamed to `generateSpeech`. The `Experimental_SpeechResult` type has also
 been renamed to `SpeechResult`.
 
 ```tsx filename="AI SDK 6"
-import { experimental_generateSpeech as generateSpeech } from 'ai';
+import { experimental_generateSpeech as generateSpeech } from '@alran/sdk';
 
 const result = await generateSpeech({
   model: yourSpeechModel,
@@ -243,7 +243,7 @@ const result = await generateSpeech({
 ```
 
 ```tsx filename="AI SDK 7"
-import { generateSpeech } from 'ai';
+import { generateSpeech } from '@alran/sdk';
 
 const result = await generateSpeech({
   model: yourSpeechModel,
@@ -300,13 +300,13 @@ The deprecated `CallSettings` type remains available in AI SDK 7.
 Rename imports and usage in tool-loop stop conditions:
 
 ```tsx filename="Before"
-import { stepCountIs } from 'ai';
+import { stepCountIs } from '@alran/sdk';
 
 stopWhen: stepCountIs(3);
 ```
 
 ```tsx filename="After"
-import { isStepCount } from 'ai';
+import { isStepCount } from '@alran/sdk';
 
 stopWhen: isStepCount(3);
 ```
@@ -736,18 +736,18 @@ console.log(result.usage.outputTokenDetails.reasoningTokens);
 
 ### Telemetry
 
-#### OpenTelemetry Moved to `@ai-sdk/otel`
+#### OpenTelemetry Moved to `@alran/otel`
 
-OpenTelemetry span collection is no longer built into the `ai` package. To continue receiving OpenTelemetry traces, you must install the new `@ai-sdk/otel` package and register the `OpenTelemetry` instance globally.
+OpenTelemetry span collection is no longer built into the `ai` package. To continue receiving OpenTelemetry traces, you must install the new `@alran/otel` package and register the `OpenTelemetry` instance globally.
 
 ```bash
-pnpm install @ai-sdk/otel
+pnpm install @alran/otel
 ```
 
 Previously, OpenTelemetry spans were emitted automatically when `experimental_telemetry` was enabled:
 
 ```tsx filename="AI SDK 6"
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: yourModel,
@@ -756,11 +756,11 @@ const result = await generateText({
 });
 ```
 
-Now, you must install `@ai-sdk/otel` and register the `OpenTelemetry` instance once at application startup. For Next.js, place this in your `instrumentation.ts` file alongside your OpenTelemetry provider setup:
+Now, you must install `@alran/otel` and register the `OpenTelemetry` instance once at application startup. For Next.js, place this in your `instrumentation.ts` file alongside your OpenTelemetry provider setup:
 
 ```tsx filename="instrumentation"
-import { registerTelemetry } from 'ai';
-import { OpenTelemetry } from '@ai-sdk/otel';
+import { registerTelemetry } from '@alran/sdk';
+import { OpenTelemetry } from '@alran/otel';
 
 registerTelemetry(new OpenTelemetry());
 
@@ -776,7 +776,7 @@ This applies to all AI SDK functions that accept `experimental_telemetry`, inclu
 In AI SDK 6, telemetry was opt-in — you had to set `experimental_telemetry: { isEnabled: true }` on every call to emit events. In AI SDK 7, telemetry is opt-out: once you register a telemetry integration (for example `OpenTelemetry` or `DevToolsTelemetry`), all AI SDK calls emit telemetry events by default.
 
 ```tsx filename="AI SDK 6"
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: yourModel,
@@ -786,9 +786,9 @@ const result = await generateText({
 ```
 
 ```tsx filename="AI SDK 7"
-import { generateText } from 'ai';
-import { registerTelemetry } from 'ai';
-import { OpenTelemetry } from '@ai-sdk/otel';
+import { generateText } from '@alran/sdk';
+import { registerTelemetry } from '@alran/sdk';
+import { OpenTelemetry } from '@alran/otel';
 
 registerTelemetry(new OpenTelemetry());
 
@@ -840,7 +840,7 @@ This applies to all AI SDK functions that accept `experimental_telemetry`, inclu
 The `tracer` property on `experimental_telemetry` has been removed. If you were passing a custom OpenTelemetry `Tracer`, pass it to the `OpenTelemetry` constructor instead:
 
 ```tsx filename="AI SDK 6"
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 import { trace } from '@opentelemetry/api';
 
 const result = await generateText({
@@ -854,8 +854,8 @@ const result = await generateText({
 ```
 
 ```tsx filename="AI SDK 7"
-import { registerTelemetry } from 'ai';
-import { OpenTelemetry } from '@ai-sdk/otel';
+import { registerTelemetry } from '@alran/sdk';
+import { OpenTelemetry } from '@alran/otel';
 import { trace } from '@opentelemetry/api';
 
 registerTelemetry(
@@ -874,7 +874,7 @@ If you were not passing a custom `tracer` (relying on the default global tracer)
 The telemetry option has graduated out of experimental status and has been renamed to `telemetry`. The old name `experimental_telemetry` continues to work as a deprecated alias in AI SDK 7 and will be removed in a future major release.
 
 ```tsx filename="AI SDK 6"
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: yourModel,
@@ -886,7 +886,7 @@ const result = await generateText({
 ```
 
 ```tsx filename="AI SDK 7"
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: yourModel,
@@ -910,7 +910,7 @@ This also applies to the `type` field emitted on `AI_SDK_TELEMETRY_TRACING_CHANN
 Update telemetry integrations and tracing-channel subscribers to use `onRerankEnd`.
 
 ```tsx filename="AI SDK 6"
-import type { Telemetry } from 'ai';
+import type { Telemetry } from '@alran/sdk';
 
 const telemetry: Telemetry = {
   onRerankFinish(event) {
@@ -920,7 +920,7 @@ const telemetry: Telemetry = {
 ```
 
 ```tsx filename="AI SDK 7"
-import type { Telemetry } from 'ai';
+import type { Telemetry } from '@alran/sdk';
 
 const telemetry: Telemetry = {
   onRerankEnd(event) {
@@ -938,7 +938,7 @@ This also applies to the `type` field emitted on `AI_SDK_TELEMETRY_TRACING_CHANN
 Update telemetry integrations and tracing-channel subscribers to use `onEmbedEnd`.
 
 ```tsx filename="AI SDK 6"
-import type { Telemetry } from 'ai';
+import type { Telemetry } from '@alran/sdk';
 
 const telemetry: Telemetry = {
   onEmbedFinish(event) {
@@ -948,7 +948,7 @@ const telemetry: Telemetry = {
 ```
 
 ```tsx filename="AI SDK 7"
-import type { Telemetry } from 'ai';
+import type { Telemetry } from '@alran/sdk';
 
 const telemetry: Telemetry = {
   onEmbedEnd(event) {
@@ -1340,7 +1340,7 @@ The deprecated `ToolCallOptions` type has been removed in AI SDK 7. Replace all 
 If you already migrated away from the deprecated name in AI SDK 6, no changes are needed. Otherwise, update imports and type references:
 
 ```tsx filename="AI SDK 6"
-import { ToolCallOptions } from 'ai';
+import { ToolCallOptions } from '@alran/sdk';
 
 function executeWithOptions(options: ToolCallOptions) {
   // ...
@@ -1348,7 +1348,7 @@ function executeWithOptions(options: ToolCallOptions) {
 ```
 
 ```tsx filename="AI SDK 7"
-import { ToolExecutionOptions } from 'ai';
+import { ToolExecutionOptions } from '@alran/sdk';
 
 function executeWithOptions(options: ToolExecutionOptions) {
   // ...
@@ -1364,7 +1364,7 @@ The deprecated `isToolOrDynamicToolUIPart` function has been removed in AI SDK 7
 If you already migrated away from the deprecated name in AI SDK 6, no changes are needed. Otherwise, update imports and calls:
 
 ```tsx filename="AI SDK 6"
-import { isToolOrDynamicToolUIPart } from 'ai';
+import { isToolOrDynamicToolUIPart } from '@alran/sdk';
 
 if (isToolOrDynamicToolUIPart(part)) {
   console.log('Tool part found');
@@ -1372,7 +1372,7 @@ if (isToolOrDynamicToolUIPart(part)) {
 ```
 
 ```tsx filename="AI SDK 7"
-import { isToolUIPart } from 'ai';
+import { isToolUIPart } from '@alran/sdk';
 
 if (isToolUIPart(part)) {
   console.log('Tool part found');
@@ -1661,7 +1661,7 @@ const uiStream = result.toUIMessageStream({
 ```
 
 ```tsx filename="AI SDK 7"
-import { streamText, toUIMessageStream } from 'ai';
+import { streamText, toUIMessageStream } from '@alran/sdk';
 
 const result = streamText({ model, prompt });
 
@@ -1680,7 +1680,7 @@ return result.toUIMessageStreamResponse({ originalMessages });
 ```
 
 ```tsx filename="AI SDK 7"
-import { createUIMessageStreamResponse, toUIMessageStream } from 'ai';
+import { createUIMessageStreamResponse, toUIMessageStream } from '@alran/sdk';
 
 const uiStream = toUIMessageStream({
   stream: result.stream,
@@ -1701,7 +1701,7 @@ result.pipeUIMessageStreamToResponse(response, { originalMessages });
 ```
 
 ```tsx filename="AI SDK 7"
-import { pipeUIMessageStreamToResponse, toUIMessageStream } from 'ai';
+import { pipeUIMessageStreamToResponse, toUIMessageStream } from '@alran/sdk';
 
 const uiStream = toUIMessageStream({
   stream: result.stream,
@@ -1723,7 +1723,7 @@ return result.toTextStreamResponse();
 ```
 
 ```tsx filename="AI SDK 7"
-import { createTextStreamResponse, toTextStream } from 'ai';
+import { createTextStreamResponse, toTextStream } from '@alran/sdk';
 
 const textStream = toTextStream({
   stream: result.stream,
@@ -1739,7 +1739,7 @@ result.pipeTextStreamToResponse(response);
 ```
 
 ```tsx filename="AI SDK 7"
-import { pipeTextStreamToResponse, toTextStream } from 'ai';
+import { pipeTextStreamToResponse, toTextStream } from '@alran/sdk';
 
 const textStream = toTextStream({
   stream: result.stream,
@@ -1781,11 +1781,11 @@ If the MCP server you use does not issue redirects, no changes are needed — th
 
 ### `Chat` Class Deprecated in Favor of `useChat` Composable
 
-The `Chat` class exported from `@ai-sdk/vue` is deprecated in AI SDK 7 in favor of the new `useChat` composable. `useChat` exposes reactive refs for `messages`, `status`, and `error`, and automatically recreates the underlying chat when its init object changes — so reactive inputs (a route param, a selected model, etc.) flow through without manual orchestration.
+The `Chat` class exported from `@alran/vue` is deprecated in AI SDK 7 in favor of the new `useChat` composable. `useChat` exposes reactive refs for `messages`, `status`, and `error`, and automatically recreates the underlying chat when its init object changes — so reactive inputs (a route param, a selected model, etc.) flow through without manual orchestration.
 
 ```tsx filename="AI SDK 6"
 <script setup lang="ts">
-import { Chat } from '@ai-sdk/vue';
+import { Chat } from '@alran/vue';
 
 const chat = new Chat({});
 </script>
@@ -1800,7 +1800,7 @@ const chat = new Chat({});
 
 ```tsx filename="AI SDK 7"
 <script setup lang="ts">
-import { useChat } from '@ai-sdk/vue';
+import { useChat } from '@alran/vue';
 
 const { messages, sendMessage } = useChat({
   id: chatId,
@@ -1845,7 +1845,7 @@ If you want to keep reasoning summaries disabled, set `providerOptions.openai.re
 
 ### `providerMetadata.anthropic.cacheCreationInputTokens` Removed
 
-The Anthropic-specific `cacheCreationInputTokens` field on `providerMetadata.anthropic` has been removed from the responses of `generateText` and `streamText` (as well as the `@ai-sdk/google-vertex/anthropic` sub-provider). This duplicated information that is already available on the standard, provider-agnostic `usage` object.
+The Anthropic-specific `cacheCreationInputTokens` field on `providerMetadata.anthropic` has been removed from the responses of `generateText` and `streamText` (as well as the `@alran/google-vertex/anthropic` sub-provider). This duplicated information that is already available on the standard, provider-agnostic `usage` object.
 
 Use `result.usage.inputTokenDetails.cacheWriteTokens` to read the number of tokens written to the cache, and `result.usage.inputTokenDetails.cacheReadTokens` to read the number of tokens served from the cache:
 
@@ -1877,7 +1877,7 @@ If you need the raw Anthropic-shaped usage payload (including `cache_creation_in
 
 ### Renamed Types, Classes, and Functions: `GenerativeAI` Affix Removed
 
-Every type, class, and function in `@ai-sdk/google` that contained `GoogleGenerativeAI` has been renamed to use simply `Google` — for example, `createGoogleGenerativeAI` → `createGoogle` and `GoogleGenerativeAIProvider` → `GoogleProvider`.
+Every type, class, and function in `@alran/google` that contained `GoogleGenerativeAI` has been renamed to use simply `Google` — for example, `createGoogleGenerativeAI` → `createGoogle` and `GoogleGenerativeAIProvider` → `GoogleProvider`.
 
 The old names still work as deprecated aliases, but you should migrate to the new names, if you currently reference them.
 

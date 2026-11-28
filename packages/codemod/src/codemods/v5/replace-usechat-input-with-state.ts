@@ -9,11 +9,11 @@ export default createTransformer((fileInfo, api, options, context) => {
   // Replace old import path with new one and collect useChat import names
   root
     .find(j.ImportDeclaration, {
-      source: { value: 'ai/react' },
+      source: { value: '@alran/react' },
     })
     .forEach(path => {
       const importDeclaration = path.node;
-      importDeclaration.source.value = '@ai-sdk/react';
+      importDeclaration.source.value = '@alran/react';
 
       // Collect useChat import names
       importDeclaration.specifiers?.forEach(spec => {
@@ -29,10 +29,10 @@ export default createTransformer((fileInfo, api, options, context) => {
       context.hasChanges = true;
     });
 
-  // Also collect useChat names from existing @ai-sdk/react imports
+  // Also collect useChat names from existing @alran/react imports
   root
     .find(j.ImportDeclaration, {
-      source: { value: '@ai-sdk/react' },
+      source: { value: '@alran/react' },
     })
     .forEach(path => {
       const importDeclaration = path.node;

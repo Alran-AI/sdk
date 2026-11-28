@@ -1,5 +1,5 @@
-import { cerebras } from '@ai-sdk/cerebras';
-import { streamText } from 'ai';
+import { cerebras } from '@alran/cerebras';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

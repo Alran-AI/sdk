@@ -1,5 +1,5 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { customProvider, uploadSkill } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { customProvider, uploadSkill } from '@alran/sdk';
 import { readFileSync } from 'fs';
 import { deleteUploadedAnthropicSkill } from '../lib/delete-uploaded-skill';
 import { run } from '../lib/run';

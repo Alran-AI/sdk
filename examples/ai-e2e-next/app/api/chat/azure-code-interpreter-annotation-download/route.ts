@@ -2,7 +2,7 @@ import {
   azure,
   type AzureResponsesSourceDocumentProviderMetadata,
   type OpenAILanguageModelResponsesOptions,
-} from '@ai-sdk/azure';
+} from '@alran/azure';
 import {
   convertToModelMessages,
   createUIMessageStreamResponse,
@@ -13,7 +13,7 @@ import {
   type ToolSet,
   type UIDataTypes,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 const tools = {
   code_interpreter: azure.tools.codeInterpreter(),
 } satisfies ToolSet;

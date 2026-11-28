@@ -1,5 +1,5 @@
-import type { MetadataExtractor } from '@ai-sdk/openai-compatible';
-import { safeValidateTypes } from '@ai-sdk/provider-utils';
+import type { MetadataExtractor } from '@alran/openai-compatible';
+import { safeValidateTypes } from '@alran/provider-utils';
 import { z } from 'zod/v4';
 
 export const cerebrasMetadataExtractor: MetadataExtractor = {

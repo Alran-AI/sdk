@@ -1,4 +1,4 @@
-import type { ModelMessage } from 'ai';
+import type { ModelMessage } from '@alran/sdk';
 import { randomBytes, randomInt } from 'node:crypto';
 import sharp from 'sharp';
 

@@ -1,5 +1,8 @@
-import { streamText, tool } from 'ai';
-import { convertArrayToReadableStream, MockLanguageModelV4 } from 'ai/test';
+import { streamText, tool } from '@alran/sdk';
+import {
+  convertArrayToReadableStream,
+  MockLanguageModelV4,
+} from '@alran/sdk/test';
 import { z } from 'zod/v4';
 import { run } from '../../lib/run';
 

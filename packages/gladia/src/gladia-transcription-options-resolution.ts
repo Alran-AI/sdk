@@ -1,4 +1,4 @@
-import type { SharedV4Warning } from '@ai-sdk/provider';
+import type { SharedV4Warning } from '@alran/provider';
 import type { GladiaTranscriptionModelOptions } from './gladia-transcription-model-options';
 
 export type ResolvedLanguageConfig = {

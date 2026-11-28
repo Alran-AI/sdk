@@ -1,5 +1,5 @@
-import { AISDKError } from '@ai-sdk/provider';
-import { isProviderStreamError } from '@ai-sdk/provider-utils';
+import { AISDKError } from '@alran/provider';
+import { isProviderStreamError } from '@alran/provider-utils';
 import { StreamProviderError } from '../error/stream-provider-error';
 
 /**

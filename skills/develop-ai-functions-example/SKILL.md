@@ -56,8 +56,8 @@ All examples use the `run()` wrapper from `lib/run.ts` which:
 ### Basic Template
 
 ```typescript
-import { providerName } from '@ai-sdk/provider-name';
-import { generateText } from 'ai';
+import { providerName } from '@alran/provider-name';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {
@@ -75,8 +75,8 @@ run(async () => {
 ### Streaming Template
 
 ```typescript
-import { providerName } from '@ai-sdk/provider-name';
-import { streamText } from 'ai';
+import { providerName } from '@alran/provider-name';
+import { streamText } from '@alran/sdk';
 import { printFullStream } from '../../lib/print-full-stream';
 import { run } from '../../lib/run';
 
@@ -93,8 +93,8 @@ run(async () => {
 ### Tool Calling Template
 
 ```typescript
-import { providerName } from '@ai-sdk/provider-name';
-import { generateText, tool } from 'ai';
+import { providerName } from '@alran/provider-name';
+import { generateText, tool } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 
@@ -122,8 +122,8 @@ run(async () => {
 ### Structured Output Template
 
 ```typescript
-import { providerName } from '@ai-sdk/provider-name';
-import { generateObject } from 'ai';
+import { providerName } from '@alran/provider-name';
+import { generateObject } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

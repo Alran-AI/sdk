@@ -1,10 +1,10 @@
-import type { JSONSchema7 } from '@ai-sdk/provider';
+import type { JSONSchema7 } from '@alran/provider';
 import {
   jsonSchema,
   lazySchema,
   zodSchema,
   type FlexibleSchema,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { describe, expectTypeOf, it } from 'vitest';
 import * as z3 from 'zod/v3';
 import { z } from 'zod/v4';

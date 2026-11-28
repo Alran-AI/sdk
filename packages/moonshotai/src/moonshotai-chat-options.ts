@@ -1,6 +1,6 @@
 import type { MoonshotAIModelIds } from './moonshotai-model-catalog';
-import { lazySchema, zodSchema } from '@ai-sdk/provider-utils';
-import type { LanguageModelV4FunctionTool } from '@ai-sdk/provider';
+import { lazySchema, zodSchema } from '@alran/provider-utils';
+import type { LanguageModelV4FunctionTool } from '@alran/provider';
 import { z } from 'zod/v4';
 
 export type MoonshotAIChatModelId =

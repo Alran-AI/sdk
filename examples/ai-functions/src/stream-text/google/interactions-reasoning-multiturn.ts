@@ -1,8 +1,8 @@
 import {
   google,
   type GoogleLanguageModelInteractionsOptions,
-} from '@ai-sdk/google';
-import { streamText, type ModelMessage } from 'ai';
+} from '@alran/google';
+import { streamText, type ModelMessage } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

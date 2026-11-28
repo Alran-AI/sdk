@@ -5,11 +5,11 @@ import {
   InvalidResponseDataError,
   UnsupportedFunctionalityError,
   type Experimental_DecisionModelV4Question as DecisionQuestion,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   WORKFLOW_SERIALIZE,
   WORKFLOW_DESERIALIZE,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { readFileSync } from 'node:fs';
 import { expect, it, vi } from 'vitest';
 import { DecisionGoogleModel } from './google-decision-model';

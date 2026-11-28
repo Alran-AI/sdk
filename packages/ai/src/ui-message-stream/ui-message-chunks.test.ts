@@ -1,6 +1,6 @@
-import { TypeValidationError } from '@ai-sdk/provider';
-import { parseJsonEventStream, validateTypes } from '@ai-sdk/provider-utils';
-import { convertReadableStreamToArray } from '@ai-sdk/provider-utils/test';
+import { TypeValidationError } from '@alran/provider';
+import { parseJsonEventStream, validateTypes } from '@alran/provider-utils';
+import { convertReadableStreamToArray } from '@alran/provider-utils/test';
 import { describe, expect, expectTypeOf, it } from 'vitest';
 import { uiMessageChunkSchema, type UIMessageChunk } from './ui-message-chunks';
 

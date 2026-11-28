@@ -5,15 +5,15 @@ Allows you to use [Valibot](https://valibot.dev/) schemas with AI SDK.
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/valibot @ai-sdk/anthropic valibot
+npm i ai @alran/valibot @alran/anthropic valibot
 ```
 
 ## Usage
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
-import { valibotSchema } from '@ai-sdk/valibot';
-import { generateText, Output } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { valibotSchema } from '@alran/valibot';
+import { generateText, Output } from '@alran/sdk';
 import * as v from 'valibot';
 
 const result = await generateText({

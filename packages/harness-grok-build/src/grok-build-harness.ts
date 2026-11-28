@@ -8,20 +8,20 @@ import {
   type HarnessV1CredentialForwarding,
   type HarnessV1MintBridgeTokenCallback,
   type HarnessV1PortEndpoint,
-} from '@ai-sdk/harness';
+} from '@alran/harness';
 import {
   createCredentialRequestTransformation,
   resolveSandboxHomeDir,
   shellQuote,
   type SandboxChannelReconnectOptions,
-} from '@ai-sdk/harness/utils';
+} from '@alran/harness/utils';
 import {
   createACP,
   type ACPAuthenticationMode,
   type ACPHarnessSettings,
   type ACPResolveHostToolCall,
-} from '@ai-sdk/harness-acp';
-import { tool } from '@ai-sdk/provider-utils';
+} from '@alran/harness-acp';
+import { tool } from '@alran/provider-utils';
 import { parse, stringify } from '@iarna/toml';
 import { z } from 'zod/v4';
 import { VERSION } from './version';

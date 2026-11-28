@@ -1,10 +1,10 @@
 import { anthropicCodeExecutionAgent } from '@/agent/anthropic/code-execution-agent';
-import type { AnthropicMessageMetadata } from '@ai-sdk/anthropic';
+import type { AnthropicMessageMetadata } from '@alran/anthropic';
 import {
   createAgentUIStreamResponse,
   validateUIMessages,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 export async function POST(request: Request) {
   const { messages } = await request.json();
 

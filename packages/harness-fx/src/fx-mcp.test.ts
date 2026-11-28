@@ -1,9 +1,9 @@
-import { createMCPClient, type MCPClient } from '@ai-sdk/mcp';
-import { HarnessCapabilityUnsupportedError } from '@ai-sdk/harness';
+import { createMCPClient, type MCPClient } from '@alran/mcp';
+import { HarnessCapabilityUnsupportedError } from '@alran/harness';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { createFxMcpRuntime } from './fx-mcp';
 
-vi.mock('@ai-sdk/mcp', () => ({ createMCPClient: vi.fn() }));
+vi.mock('@alran/mcp', () => ({ createMCPClient: vi.fn() }));
 
 function createClient() {
   return {

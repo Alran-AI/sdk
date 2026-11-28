@@ -1,8 +1,8 @@
-import { google } from '@ai-sdk/google';
+import { google } from '@alran/google';
 import {
   experimental_streamTranslate as streamTranslate,
   generateSpeech,
-} from 'ai';
+} from '@alran/sdk';
 import { run } from '../../lib/run';
 import { createPacedAudioStream } from '../create-paced-audio-stream';
 import { resamplePcm16Mono } from './resample-pcm16-mono';

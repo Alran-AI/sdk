@@ -34,7 +34,7 @@ The `vercelEmbedding` function adapts any AI SDK embedding model for use with ve
 Here is an example of how to create an index using the `vercelEmbedding` function:
 
 ```ts
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import { vercelEmbedding } from '@vectorstores/vercel';
 import { VectorStoreIndex } from '@vectorstores/core';
 
@@ -50,8 +50,8 @@ const index = await VectorStoreIndex.fromDocuments(documents, {
 The `vercelTool` function wraps a vectorstores retriever as an AI SDK tool, enabling agents that can autonomously access data in vector databases.
 
 ```ts
-import { generateText } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText } from '@alran/sdk';
+import { openai } from '@alran/openai';
 import { vercelTool } from '@vectorstores/vercel';
 
 const { text } = await generateText({

@@ -9,7 +9,7 @@ import {
   handleAppServerRequest,
 } from './codex-app-server-driver';
 import type { StartMessage } from '../codex-bridge-protocol';
-import type { BridgeTurn } from '@ai-sdk/harness/bridge';
+import type { BridgeTurn } from '@alran/harness/bridge';
 import { createCodexStepTracker, defaultUsage } from './codex-step-tracker';
 import { createTrustedApplyPatchHook } from './codex-tool-filtering-hook';
 

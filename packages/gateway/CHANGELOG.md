@@ -1,4 +1,4 @@
-# @ai-sdk/gateway
+# @alran/gateway
 
 ## 4.0.157
 
@@ -12,7 +12,7 @@
 ### Patch Changes
 
 - Updated dependencies [80d778a]
-  - @ai-sdk/provider-utils@5.0.85
+  - @alran/provider-utils@5.0.85
 
 ## 4.0.155
 
@@ -26,7 +26,7 @@
   The limit also applies to the streams that `useChat` and `useCompletion` read. `parseJsonEventStream` has a new `maxEventSize` option to change it. The gateway video model uses it to accept a result event of up to 536,870,912 characters, because that event contains the generated videos.
 
 - Updated dependencies [aa7cb79]
-  - @ai-sdk/provider-utils@5.0.84
+  - @alran/provider-utils@5.0.84
 
 ## 4.0.154
 
@@ -59,7 +59,7 @@
 - a51981c: Derive model ID types from a single modality-specific catalog and update model generation to maintain the catalog.
 - 875de7b: feat(google): add the `gemini-4-neon` model ID with `xhigh` thinking support
 - Updated dependencies [1d2c2ff]
-  - @ai-sdk/provider-utils@5.0.83
+  - @alran/provider-utils@5.0.83
 
 ## 4.0.150
 
@@ -89,8 +89,8 @@
 - Updated dependencies [10ff0b1]
 - Updated dependencies [e878ab3]
 - Updated dependencies [d99098a]
-  - @ai-sdk/provider@4.0.39
-  - @ai-sdk/provider-utils@5.0.82
+  - @alran/provider@4.0.39
+  - @alran/provider-utils@5.0.82
 
 ## 4.0.146
 
@@ -103,7 +103,7 @@
 ### Patch Changes
 
 - Updated dependencies [6d50947]
-  - @ai-sdk/provider-utils@5.0.81
+  - @alran/provider-utils@5.0.81
 
 ## 4.0.144
 
@@ -113,8 +113,8 @@
 - 4e43721: Add the `gemini-4-hydrogen` model ID and support Hydrogen's `xhigh` thinking level in Google Generate Content and Interactions provider options. Map portable `reasoning: 'xhigh'` to `xhigh` only for Hydrogen models.
 - Updated dependencies [2ebc78b]
 - Updated dependencies [cb4fa52]
-  - @ai-sdk/provider-utils@5.0.80
-  - @ai-sdk/provider@4.0.38
+  - @alran/provider-utils@5.0.80
+  - @alran/provider@4.0.38
 
 ## 4.0.143
 
@@ -131,7 +131,7 @@
 - 838dd53: fix(provider/gateway): restore `export_pricing.free_rows` on `takoSearch` results as a deprecated optional field, so code that reads it compiles again. Tako always sends 0 and will stop sending it.
 - Updated dependencies [4311fa1]
 - Updated dependencies [4311fa1]
-  - @ai-sdk/provider-utils@5.0.79
+  - @alran/provider-utils@5.0.79
 
 ## 4.0.141
 
@@ -139,7 +139,7 @@
 
 - 5497ff7: chore(provider/gateway): update gateway model settings files
 - Updated dependencies [88b9575]
-  - @ai-sdk/provider-utils@5.0.78
+  - @alran/provider-utils@5.0.78
 
 ## 4.0.140
 
@@ -147,13 +147,13 @@
 
 - 8420810: feat(anthropic): add Claude Fable 5.2 support
 
-  - add the `claude-fable-5-2` model ID to `@ai-sdk/anthropic` and `@ai-sdk/google-vertex`, `anthropic.claude-fable-5-2`, `us.anthropic.claude-fable-5-2`, and `global.anthropic.claude-fable-5-2` to `@ai-sdk/amazon-bedrock`, and `anthropic/claude-fable-5.2` to `@ai-sdk/gateway`
+  - add the `claude-fable-5-2` model ID to `@alran/anthropic` and `@alran/google-vertex`, `anthropic.claude-fable-5-2`, `us.anthropic.claude-fable-5-2`, and `global.anthropic.claude-fable-5-2` to `@alran/amazon-bedrock`, and `anthropic/claude-fable-5.2` to `@alran/gateway`
   - recognize `claude-fable-5-2` as a known model with the same capabilities as `claude-fable-5-1`: 128k max output tokens, always-on adaptive thinking, all five effort levels, no sampling parameters, and no forced tool use
 
 - 6d65092: Add `meta/muse-ember` to the available language model IDs.
 - 0e869b4: feat(provider/gateway): add developer-only `variableCost`, `maxVariableCostUsd` and `extraBody` options to `takoSearch`, and type Tako placeholder cards, `relevance_score`, premium and variable-cost pricing fields, and `usage.variable_cost`. Remove the deprecated `export_pricing.free_rows` from the published types and schema; Tako always sends 0 and will drop it. Code that reads it must be updated, though the value still passes through at runtime while Tako sends it.
 - Updated dependencies [9f37b45]
-  - @ai-sdk/provider-utils@5.0.77
+  - @alran/provider-utils@5.0.77
 
 ## 4.0.139
 
@@ -169,8 +169,8 @@
 - Updated dependencies [f608c05]
 - Updated dependencies [cab9c1f]
 - Updated dependencies [c70adf6]
-  - @ai-sdk/provider-utils@5.0.76
-  - @ai-sdk/provider@4.0.37
+  - @alran/provider-utils@5.0.76
+  - @alran/provider@4.0.37
 
 ## 4.0.137
 
@@ -214,15 +214,15 @@
 - Updated dependencies [9754014]
 - Updated dependencies [4bb73b0]
 - Updated dependencies [2e44144]
-  - @ai-sdk/provider@4.0.36
-  - @ai-sdk/provider-utils@5.0.75
+  - @alran/provider@4.0.36
+  - @alran/provider-utils@5.0.75
 
 ## 4.0.135
 
 ### Patch Changes
 
 - Updated dependencies [fa15312]
-  - @ai-sdk/provider-utils@5.0.74
+  - @alran/provider-utils@5.0.74
 
 ## 4.0.134
 
@@ -231,7 +231,7 @@
 - Updated dependencies [51ca5b7]
 - Updated dependencies [dc6f1c3]
 - Updated dependencies [4ae6986]
-  - @ai-sdk/provider-utils@5.0.73
+  - @alran/provider-utils@5.0.73
 
 ## 4.0.133
 
@@ -263,8 +263,8 @@
 - Updated dependencies [7716e18]
 - Updated dependencies [5c247e9]
 - Updated dependencies [dcd2f8d]
-  - @ai-sdk/provider-utils@5.0.72
-  - @ai-sdk/provider@4.0.35
+  - @alran/provider-utils@5.0.72
+  - @alran/provider@4.0.35
 
 ## 4.0.130
 
@@ -272,7 +272,7 @@
 
 - 9ca8bcf: fix(gateway): Preserve AbortError and TimeoutError cancellation reasons instead of wrapping them in retryable GatewayResponseError errors with status 500. Propagate these errors from speech and transcription input streams to their output streams without leaving reads pending or causing unhandled rejections.
 - Updated dependencies [61a315e]
-  - @ai-sdk/provider-utils@5.0.71
+  - @alran/provider-utils@5.0.71
 
 ## 4.0.129
 
@@ -287,14 +287,14 @@
 - 01d7a03: feat(openai): add GPT-6.1 Terra model support
 - Updated dependencies [57086ff]
 - Updated dependencies [95348b3]
-  - @ai-sdk/provider-utils@5.0.70
+  - @alran/provider-utils@5.0.70
 
 ## 4.0.127
 
 ### Patch Changes
 
 - Updated dependencies [e64ed82]
-  - @ai-sdk/provider-utils@5.0.69
+  - @alran/provider-utils@5.0.69
 
 ## 4.0.126
 
@@ -303,8 +303,8 @@
 - e729d58: chore(docs): update `README.md` for consistent format and to avoid duplication
 - Updated dependencies [5475347]
 - Updated dependencies [e729d58]
-  - @ai-sdk/provider@4.0.34
-  - @ai-sdk/provider-utils@5.0.68
+  - @alran/provider@4.0.34
+  - @alran/provider-utils@5.0.68
 
 ## 4.0.125
 
@@ -324,12 +324,12 @@
 
 - 8202f5b: feat(gateway): implement experimental streaming speech in the gateway provider
 
-  `GatewaySpeechModel` implements `Experimental_StreamingSpeechModelV4` and streams speech over the AI Gateway speech WebSocket (`/speech-model`, `ai-gateway-speech.v1` subprotocol). `@ai-sdk/provider-utils` adds the experimental speech-stream envelope (`experimental_parseSpeechStreamClientFrame`, `experimental_serializeSpeechStreamPart`, `experimental_parseSpeechStreamPart`) shared by clients and servers, plus the `EXPERIMENTAL_SPEECH_STREAM_*` frame type constants and `Experimental_SpeechStream*` frame types. Text-delta frames carry each text part's `voice` and `providerOptions`; the start frame carries `outputFormat` as an audio format object. Adds `gateway.experimental_speech`, callable like `speech(modelId)`, with a server-side `getToken()` that mints a speech-bound short-lived client secret for browser use.
+  `GatewaySpeechModel` implements `Experimental_StreamingSpeechModelV4` and streams speech over the AI Gateway speech WebSocket (`/speech-model`, `ai-gateway-speech.v1` subprotocol). `@alran/provider-utils` adds the experimental speech-stream envelope (`experimental_parseSpeechStreamClientFrame`, `experimental_serializeSpeechStreamPart`, `experimental_parseSpeechStreamPart`) shared by clients and servers, plus the `EXPERIMENTAL_SPEECH_STREAM_*` frame type constants and `Experimental_SpeechStream*` frame types. Text-delta frames carry each text part's `voice` and `providerOptions`; the start frame carries `outputFormat` as an audio format object. Adds `gateway.experimental_speech`, callable like `speech(modelId)`, with a server-side `getToken()` that mints a speech-bound short-lived client secret for browser use.
 
 - Updated dependencies [8202f5b]
 - Updated dependencies [85d84a1]
-  - @ai-sdk/provider-utils@5.0.67
-  - @ai-sdk/provider@4.0.33
+  - @alran/provider-utils@5.0.67
+  - @alran/provider@4.0.33
 
 ## 4.0.122
 
@@ -345,8 +345,8 @@
 
 - 5893e99: chore(provider/gateway): update gateway model settings files
 - Updated dependencies [10026d1]
-  - @ai-sdk/provider@4.0.32
-  - @ai-sdk/provider-utils@5.0.66
+  - @alran/provider@4.0.32
+  - @alran/provider-utils@5.0.66
 
 ## 4.0.121
 
@@ -355,7 +355,7 @@
 - f1b550e: Defer construction of provider validation schemas until first use to reduce package import time.
 - Updated dependencies [b089ce8]
 - Updated dependencies [39a776b]
-  - @ai-sdk/provider-utils@5.0.65
+  - @alran/provider-utils@5.0.65
 
 ## 4.0.120
 
@@ -371,8 +371,8 @@
 - 0c2a9de: Add `maxOutputTokens` and `reasoning` to experimental decision calls and forward them to language-model-backed decisions. Language-model adapters keep reasoning disabled when omitted. Native decision providers warn when either setting is unsupported.
 - Updated dependencies [0c2a9de]
 - Updated dependencies [200c47f]
-  - @ai-sdk/provider@4.0.31
-  - @ai-sdk/provider-utils@5.0.64
+  - @alran/provider@4.0.31
+  - @alran/provider-utils@5.0.64
 
 ## 4.0.118
 
@@ -386,16 +386,16 @@
 
 - 6b7fb8f: chore(provider/gateway): update gateway model settings files
 - Updated dependencies [60cc252]
-  - @ai-sdk/provider@4.0.30
-  - @ai-sdk/provider-utils@5.0.63
+  - @alran/provider@4.0.30
+  - @alran/provider-utils@5.0.63
 
 ## 4.0.116
 
 ### Patch Changes
 
 - Updated dependencies [0957554]
-  - @ai-sdk/provider@4.0.29
-  - @ai-sdk/provider-utils@5.0.62
+  - @alran/provider@4.0.29
+  - @alran/provider-utils@5.0.62
 
 ## 4.0.115
 
@@ -403,8 +403,8 @@
 
 - 5bdb816: chore(provider/gateway): update gateway model settings files
 - Updated dependencies [130e871]
-  - @ai-sdk/provider@4.0.28
-  - @ai-sdk/provider-utils@5.0.61
+  - @alran/provider@4.0.28
+  - @alran/provider-utils@5.0.61
 
 ## 4.0.114
 
@@ -412,7 +412,7 @@
 
 - b658e85: chore(provider/gateway): update gateway model settings files
 - Updated dependencies [2e89fa4]
-  - @ai-sdk/provider-utils@5.0.60
+  - @alran/provider-utils@5.0.60
 
 ## 4.0.113
 
@@ -435,8 +435,8 @@
 - Updated dependencies [9667bf2]
 - Updated dependencies [e57803c]
 - Updated dependencies [81663cc]
-  - @ai-sdk/provider-utils@5.0.59
-  - @ai-sdk/provider@4.0.27
+  - @alran/provider-utils@5.0.59
+  - @alran/provider@4.0.27
 
 ## 4.0.110
 
@@ -451,8 +451,8 @@
 - 5cf13d2: feat: map the top level embedding dimensions to provider settings
 - 908fd12: chore(provider/gateway): update gateway model settings files
 - Updated dependencies [4dbc902]
-  - @ai-sdk/provider@4.0.26
-  - @ai-sdk/provider-utils@5.0.58
+  - @alran/provider@4.0.26
+  - @alran/provider-utils@5.0.58
 
 ## 4.0.108
 
@@ -469,8 +469,8 @@
   Preserve native JSON state in TypeSafe AI when state contains one JSON part. Label shared state in language-model decision prompts.
 
 - Updated dependencies [9184a35]
-  - @ai-sdk/provider@4.0.25
-  - @ai-sdk/provider-utils@5.0.57
+  - @alran/provider@4.0.25
+  - @alran/provider-utils@5.0.57
 
 ## 4.0.107
 
@@ -478,7 +478,7 @@
 
 - 866e884: feat(anthropic): add Claude Haiku 5.5 support
 
-  - add the `claude-haiku-5-5` model ID to `@ai-sdk/anthropic` and `@ai-sdk/google-vertex`, `anthropic.claude-haiku-5-5` and `us.anthropic.claude-haiku-5-5` to `@ai-sdk/amazon-bedrock`, and `anthropic/claude-haiku-5.5` to `@ai-sdk/gateway`
+  - add the `claude-haiku-5-5` model ID to `@alran/anthropic` and `@alran/google-vertex`, `anthropic.claude-haiku-5-5` and `us.anthropic.claude-haiku-5-5` to `@alran/amazon-bedrock`, and `anthropic/claude-haiku-5.5` to `@alran/gateway`
   - recognize `claude-haiku-5-5` as a known model with a 128k max output token limit, adaptive thinking, and all five effort levels; thinking can be disabled up to `high` effort, and `xhigh` and `max` are lowered to `high` with a warning when thinking is disabled
   - `claude-haiku-5-5` does not support thinking token budgets: `thinking: { type: 'enabled', budgetTokens }` is converted to adaptive thinking with a warning
   - use the JSON tool fallback for structured output on Amazon Bedrock for `claude-haiku-5-5`
@@ -491,8 +491,8 @@
 
 - d3bcad9: feat(provider): report decision refusals as refusal answers
 - Updated dependencies [d3bcad9]
-  - @ai-sdk/provider@4.0.24
-  - @ai-sdk/provider-utils@5.0.56
+  - @alran/provider@4.0.24
+  - @alran/provider-utils@5.0.56
 
 ## 4.0.105
 
@@ -506,8 +506,8 @@
 - Updated dependencies [5094ebd]
 - Updated dependencies [268225c]
 - Updated dependencies [0af2f7c]
-  - @ai-sdk/provider-utils@5.0.55
-  - @ai-sdk/provider@4.0.23
+  - @alran/provider-utils@5.0.55
+  - @alran/provider@4.0.23
 
 ## 4.0.104
 
@@ -518,8 +518,8 @@
 - 6ac923a: chore(provider/gateway): update gateway model settings files
 - Updated dependencies [2959d35]
 - Updated dependencies [59116e6]
-  - @ai-sdk/provider@4.0.22
-  - @ai-sdk/provider-utils@5.0.54
+  - @alran/provider@4.0.22
+  - @alran/provider-utils@5.0.54
 
 ## 4.0.103
 
@@ -540,8 +540,8 @@
 - e74afc5: chore(provider/gateway): update gateway model settings files
 - Updated dependencies [8c65988]
 - Updated dependencies [527a163]
-  - @ai-sdk/provider@4.0.21
-  - @ai-sdk/provider-utils@5.0.53
+  - @alran/provider@4.0.21
+  - @alran/provider-utils@5.0.53
 
 ## 4.0.101
 
@@ -550,8 +550,8 @@
 - 040033b: feat(openai): add GPT-6.1 Sol model support
 - ede5b89: chore: migrate package builds from tsup to tsdown
 - Updated dependencies [ede5b89]
-  - @ai-sdk/provider@4.0.20
-  - @ai-sdk/provider-utils@5.0.52
+  - @alran/provider@4.0.20
+  - @alran/provider-utils@5.0.52
 
 ## 4.0.100
 
@@ -567,7 +567,7 @@
 - dbddb5b: feat(provider/gateway): allow evaluation fallback conditions without a question
 - c2511c1: fix: use standards-compliant User-Agent header
 - Updated dependencies [c2511c1]
-  - @ai-sdk/provider-utils@5.0.51
+  - @alran/provider-utils@5.0.51
 
 ## 4.0.98
 
@@ -575,7 +575,7 @@
 
 - e361d39: feat(anthropic): add Claude Sonnet 5.5 support
 
-  - add the `claude-sonnet-5-5` model ID to `@ai-sdk/anthropic` and `@ai-sdk/google-vertex`, `anthropic.claude-sonnet-5-5` and `us.anthropic.claude-sonnet-5-5` to `@ai-sdk/amazon-bedrock`, and `anthropic/claude-sonnet-5.5` to `@ai-sdk/gateway`
+  - add the `claude-sonnet-5-5` model ID to `@alran/anthropic` and `@alran/google-vertex`, `anthropic.claude-sonnet-5-5` and `us.anthropic.claude-sonnet-5-5` to `@alran/amazon-bedrock`, and `anthropic/claude-sonnet-5.5` to `@alran/gateway`
   - add the `between_tools` thinking type (`thinking: { type: 'between_tools' }`), the lowest thinking setting on `claude-sonnet-5-5`; `xhigh` and `max` effort are lowered to `high` with a warning because the API rejects them with `between_tools`
   - `claude-sonnet-5-5` rejects disabled thinking: `thinking: { type: 'disabled' }` is replaced with `between_tools` thinking (with a warning), `reasoning: 'none'` maps to `between_tools` thinking, and budget-based thinking is converted to adaptive thinking
   - `claude-sonnet-5-5` rejects forced tool use: `required` and named tool choices fall back to `auto`, and `structuredOutputMode: 'jsonTool'` falls back to native structured outputs, each with a warning
@@ -586,8 +586,8 @@
 
 - Updated dependencies [e3605f6]
 - Updated dependencies [525efc5]
-  - @ai-sdk/provider-utils@5.0.50
-  - @ai-sdk/provider@4.0.19
+  - @alran/provider-utils@5.0.50
+  - @alran/provider@4.0.19
 
 ## 4.0.96
 
@@ -608,7 +608,7 @@
 
 - Updated dependencies [af9597b]
 - Updated dependencies [bc49f78]
-  - @ai-sdk/provider-utils@5.0.49
+  - @alran/provider-utils@5.0.49
 
 ## 4.0.93
 
@@ -617,7 +617,7 @@
 - 80b9100: feat (provider/gateway): add Browserbase Search and Fetch tool support
 - d3cc6ae: feat(provider/gateway): accept structured-output in the has provider option
 - Updated dependencies [be877ff]
-  - @ai-sdk/provider-utils@5.0.48
+  - @alran/provider-utils@5.0.48
 
 ## 4.0.92
 
@@ -637,7 +637,7 @@
 - Updated dependencies [fe07867]
 - Updated dependencies [a4b0940]
 - Updated dependencies [771e74b]
-  - @ai-sdk/provider-utils@5.0.47
+  - @alran/provider-utils@5.0.47
 
 ## 4.0.90
 
@@ -646,8 +646,8 @@
 - ed5a1d7: chore(provider/gateway): update gateway model settings files
 - 618dc11: feat: GPT-6 Sol and Luna model IDs
 - Updated dependencies [ffb0e76]
-  - @ai-sdk/provider@4.0.18
-  - @ai-sdk/provider-utils@5.0.46
+  - @alran/provider@4.0.18
+  - @alran/provider-utils@5.0.46
 
 ## 4.0.89
 
@@ -655,7 +655,7 @@
 
 - 49295bb: feat(anthropic): add Claude Opus 5.5 support
 
-  - add the `claude-opus-5-5` model ID to `@ai-sdk/anthropic` and `anthropic/claude-opus-5.5` to `@ai-sdk/gateway`
+  - add the `claude-opus-5-5` model ID to `@alran/anthropic` and `anthropic/claude-opus-5.5` to `@alran/gateway`
   - models that always use adaptive thinking (`claude-opus-5-5`, `claude-fable-5`, `claude-fable-5-1`) no longer receive `thinking: { type: 'disabled' }` or budget-based thinking; the provider drops the unsupported setting, maps `reasoning: 'none'` to `effort: 'low'`, and emits a warning
   - models that reject forced tool use (`claude-opus-5-5`, `claude-fable-5-1`) fall back to `auto` tool choice for `required` and named tool choices, and to native structured outputs when `structuredOutputMode: 'jsonTool'` is requested, each with a warning
   - add the `computerToolset_20260801` computer use tool (`computer_toolset_20260801`), which is required for computer use on `claude-opus-5-5`
@@ -678,7 +678,7 @@
 - Updated dependencies [2973485]
 - Updated dependencies [a4db5ea]
 - Updated dependencies [2937ea2]
-  - @ai-sdk/provider-utils@5.0.45
+  - @alran/provider-utils@5.0.45
 
 ## 4.0.86
 
@@ -686,7 +686,7 @@
 
 - 4fdf51e: chore(provider/gateway): update gateway model settings files
 - Updated dependencies [0455398]
-  - @ai-sdk/provider-utils@5.0.44
+  - @alran/provider-utils@5.0.44
 
 ## 4.0.85
 
@@ -704,8 +704,8 @@
 - Updated dependencies [a7dd893]
 - Updated dependencies [3456e2c]
 - Updated dependencies [c4e76de]
-  - @ai-sdk/provider-utils@5.0.43
-  - @ai-sdk/provider@4.0.17
+  - @alran/provider-utils@5.0.43
+  - @alran/provider@4.0.17
 
 ## 4.0.83
 
@@ -718,8 +718,8 @@
 - Updated dependencies [d06bb2a]
 - Updated dependencies [123d71f]
 - Updated dependencies [2fa5e0e]
-  - @ai-sdk/provider-utils@5.0.42
-  - @ai-sdk/provider@4.0.16
+  - @alran/provider-utils@5.0.42
+  - @alran/provider@4.0.16
 
 ## 4.0.82
 
@@ -727,8 +727,8 @@
 
 - Updated dependencies [5c0054d]
 - Updated dependencies [39535af]
-  - @ai-sdk/provider@4.0.15
-  - @ai-sdk/provider-utils@5.0.41
+  - @alran/provider@4.0.15
+  - @alran/provider-utils@5.0.41
 
 ## 4.0.81
 
@@ -760,16 +760,16 @@
 - Updated dependencies [7469a3b]
 - Updated dependencies [813bb36]
 - Updated dependencies [c43e4b7]
-  - @ai-sdk/provider@4.0.14
-  - @ai-sdk/provider-utils@5.0.40
+  - @alran/provider@4.0.14
+  - @alran/provider-utils@5.0.40
 
 ## 4.0.78
 
 ### Patch Changes
 
 - Updated dependencies [9942196]
-  - @ai-sdk/provider@4.0.13
-  - @ai-sdk/provider-utils@5.0.39
+  - @alran/provider@4.0.13
+  - @alran/provider-utils@5.0.39
 
 ## 4.0.77
 
@@ -778,8 +778,8 @@
 - aa4cc14: Preserve image-result retryability returned by the AI Gateway.
 - f102e41: chore(provider/gateway): update gateway model settings files
 - Updated dependencies [912fb01]
-  - @ai-sdk/provider@4.0.12
-  - @ai-sdk/provider-utils@5.0.38
+  - @alran/provider@4.0.12
+  - @alran/provider-utils@5.0.38
 
 ## 4.0.76
 
@@ -792,8 +792,8 @@
 - Updated dependencies [45099da]
 - Updated dependencies [9e1d1b2]
 - Updated dependencies [a495511]
-  - @ai-sdk/provider@4.0.11
-  - @ai-sdk/provider-utils@5.0.37
+  - @alran/provider@4.0.11
+  - @alran/provider-utils@5.0.37
 
 ## 4.0.75
 
@@ -821,15 +821,15 @@
 
 - 4d25a08: feat(anthropic): add fable 5.1 support
 - Updated dependencies [6bcc0f8]
-  - @ai-sdk/provider-utils@5.0.36
+  - @alran/provider-utils@5.0.36
 
 ## 4.0.71
 
 ### Patch Changes
 
 - Updated dependencies [5190b67]
-  - @ai-sdk/provider@4.0.10
-  - @ai-sdk/provider-utils@5.0.35
+  - @alran/provider@4.0.10
+  - @alran/provider-utils@5.0.35
 
 ## 4.0.70
 
@@ -843,8 +843,8 @@
 
 - d2507af: chore(provider/gateway): update gateway model settings files
 - Updated dependencies [aa45741]
-  - @ai-sdk/provider@4.0.9
-  - @ai-sdk/provider-utils@5.0.34
+  - @alran/provider@4.0.9
+  - @alran/provider-utils@5.0.34
 
 ## 4.0.68
 
@@ -853,7 +853,7 @@
 - 805bbfc: chore(provider/gateway): update gateway model settings files
 - 90192f1: Mark transient network errors that occur while reading successful response bodies as retryable.
 - Updated dependencies [90192f1]
-  - @ai-sdk/provider-utils@5.0.33
+  - @alran/provider-utils@5.0.33
 
 ## 4.0.67
 
@@ -861,7 +861,7 @@
 
 - 0e7994c: chore(provider/gateway): update gateway model settings files
 - Updated dependencies [3e125ba]
-  - @ai-sdk/provider-utils@5.0.32
+  - @alran/provider-utils@5.0.32
 
 ## 4.0.66
 
@@ -882,7 +882,7 @@
 - Updated dependencies [a9782e1]
 - Updated dependencies [35841f5]
 - Updated dependencies [d2f3353]
-  - @ai-sdk/provider-utils@5.0.31
+  - @alran/provider-utils@5.0.31
 
 ## 4.0.64
 
@@ -890,8 +890,8 @@
 
 - 591d25b: feat: add batch completion webhooks. `experimental_startTextBatch` accepts a `webhookUrl`, and the gateway provider registers it through the batch `callbackUrl` contract and exports typed async-job metadata. Direct Anthropic and OpenAI batch providers return an unsupported warning when the option is provided.
 - Updated dependencies [591d25b]
-  - @ai-sdk/provider@4.0.8
-  - @ai-sdk/provider-utils@5.0.30
+  - @alran/provider@4.0.8
+  - @alran/provider-utils@5.0.30
 
 ## 4.0.63
 
@@ -905,7 +905,7 @@
 
 - a371615: feat (provider/gateway): add Tako Search tool support
 - Updated dependencies [b74971f]
-  - @ai-sdk/provider-utils@5.0.29
+  - @alran/provider-utils@5.0.29
 
 ## 4.0.61
 
@@ -943,7 +943,7 @@
 ### Patch Changes
 
 - Updated dependencies [e6087c9]
-  - @ai-sdk/provider-utils@5.0.28
+  - @alran/provider-utils@5.0.28
 
 ## 4.0.55
 
@@ -987,7 +987,7 @@
 ### Patch Changes
 
 - Updated dependencies [7fbfc6d]
-  - @ai-sdk/provider-utils@5.0.27
+  - @alran/provider-utils@5.0.27
 
 ## 4.0.48
 
@@ -1001,7 +1001,7 @@
 
 - 7af9646: chore(provider/gateway): update gateway model settings files
 - Updated dependencies [401a4ba]
-  - @ai-sdk/provider-utils@5.0.26
+  - @alran/provider-utils@5.0.26
 
 ## 4.0.46
 
@@ -1011,15 +1011,15 @@
 - 81cd026: Reduce bundle size by making internal Zod v4 imports tree-shakeable.
 - Updated dependencies [ad6a650]
 - Updated dependencies [81cd026]
-  - @ai-sdk/provider@4.0.7
-  - @ai-sdk/provider-utils@5.0.25
+  - @alran/provider@4.0.7
+  - @alran/provider-utils@5.0.25
 
 ## 4.0.45
 
 ### Patch Changes
 
 - Updated dependencies [1937bef]
-  - @ai-sdk/provider-utils@5.0.24
+  - @alran/provider-utils@5.0.24
 
 ## 4.0.44
 
@@ -1041,8 +1041,8 @@
 ### Patch Changes
 
 - Updated dependencies [3469d0c]
-  - @ai-sdk/provider@4.0.6
-  - @ai-sdk/provider-utils@5.0.23
+  - @alran/provider@4.0.6
+  - @alran/provider-utils@5.0.23
 
 ## 4.0.42
 
@@ -1050,7 +1050,7 @@
 
 - 7aeab10: chore(provider/gateway): update gateway model settings files
 - Updated dependencies [2b60826]
-  - @ai-sdk/provider-utils@5.0.22
+  - @alran/provider-utils@5.0.22
 
 ## 4.0.41
 
@@ -1059,22 +1059,22 @@
 - 53c326e: chore(provider/gateway): update gateway model settings files
 - d765f82: Export the Gateway embedding and image model ID types.
 - Updated dependencies [1bec07d]
-  - @ai-sdk/provider-utils@5.0.21
+  - @alran/provider-utils@5.0.21
 
 ## 4.0.40
 
 ### Patch Changes
 
 - Updated dependencies [160ccdb]
-  - @ai-sdk/provider-utils@5.0.20
+  - @alran/provider-utils@5.0.20
 
 ## 4.0.39
 
 ### Patch Changes
 
 - Updated dependencies [79e133c]
-  - @ai-sdk/provider@4.0.5
-  - @ai-sdk/provider-utils@5.0.19
+  - @alran/provider@4.0.5
+  - @alran/provider-utils@5.0.19
 
 ## 4.0.38
 
@@ -1094,7 +1094,7 @@
 
 - Updated dependencies [5fc7da5]
 - Updated dependencies [93b2acd]
-  - @ai-sdk/provider-utils@5.0.18
+  - @alran/provider-utils@5.0.18
 
 ## 4.0.35
 
@@ -1107,7 +1107,7 @@
 ### Patch Changes
 
 - Updated dependencies [fa95504]
-  - @ai-sdk/provider-utils@5.0.17
+  - @alran/provider-utils@5.0.17
 
 ## 4.0.33
 
@@ -1116,7 +1116,7 @@
 - af3f400: chore(provider/gateway): update gateway model settings files
 - Updated dependencies [d8210b6]
 - Updated dependencies [b192878]
-  - @ai-sdk/provider-utils@5.0.16
+  - @alran/provider-utils@5.0.16
 
 ## 4.0.32
 
@@ -1125,7 +1125,7 @@
 - 0012529: chore(provider/gateway): update gateway model settings files
 - Updated dependencies [1659cd5]
 - Updated dependencies [6a5bdff]
-  - @ai-sdk/provider-utils@5.0.15
+  - @alran/provider-utils@5.0.15
 
 ## 4.0.31
 
@@ -1139,7 +1139,7 @@
 
 - Updated dependencies [0c464d9]
 - Updated dependencies [c49380c]
-  - @ai-sdk/provider-utils@5.0.14
+  - @alran/provider-utils@5.0.14
 
 ## 4.0.29
 
@@ -1147,8 +1147,8 @@
 
 - d9d2a11: chore(provider/gateway): update gateway model settings files
 - Updated dependencies [1e2f324]
-  - @ai-sdk/provider@4.0.4
-  - @ai-sdk/provider-utils@5.0.13
+  - @alran/provider@4.0.4
+  - @alran/provider-utils@5.0.13
 
 ## 4.0.28
 
@@ -1174,7 +1174,7 @@
 
 - Updated dependencies [02ffdcb]
 - Updated dependencies [76cb673]
-  - @ai-sdk/provider-utils@5.0.12
+  - @alran/provider-utils@5.0.12
 
 ## 4.0.24
 
@@ -1188,7 +1188,7 @@
 ### Patch Changes
 
 - Updated dependencies [cd06458]
-  - @ai-sdk/provider-utils@5.0.11
+  - @alran/provider-utils@5.0.11
 
 ## 4.0.22
 
@@ -1210,7 +1210,7 @@
 
 - 4d096f6: chore(provider/gateway): update gateway model settings files
 - Updated dependencies [31c7be8]
-  - @ai-sdk/provider-utils@5.0.10
+  - @alran/provider-utils@5.0.10
 
 ## 4.0.19
 
@@ -1226,18 +1226,18 @@
 
   Also closes range gaps in `validateDownloadUrl` (IPv4 `224.0.0.0/4` multicast and the TEST-NET documentation ranges `192.0.2.0/24`, `198.51.100.0/24`, `203.0.113.0/24`; IPv6 documentation ranges `2001:db8::/32` and `3fff::/20`), and follows only the fetch-spec redirect status codes (301/302/303/307/308) — a `Location` header on any other status is not followed. This guard performs string/literal checks only and does not resolve DNS; hostnames that resolve to private addresses and DNS rebinding remain out of scope and must be constrained at the network layer (or by injecting a Node `fetch` that pins the resolved IP at connect time) for server deployments handling untrusted URLs. See `contributing/secure-url-handling.md`.
 
-- f8e82fd: Add experimental streaming transcription support to the gateway provider (`GatewayTranscriptionModel.doStream`), speaking the shared transcription-stream WebSocket envelope from `@ai-sdk/provider-utils`. `experimental_streamTranscribe` now works with gateway string model IDs, e.g. `experimental_streamTranscribe({ model: 'openai/gpt-realtime-whisper', ... })`.
+- f8e82fd: Add experimental streaming transcription support to the gateway provider (`GatewayTranscriptionModel.doStream`), speaking the shared transcription-stream WebSocket envelope from `@alran/provider-utils`. `experimental_streamTranscribe` now works with gateway string model IDs, e.g. `experimental_streamTranscribe({ model: 'openai/gpt-realtime-whisper', ... })`.
 - Updated dependencies [4be62c1]
 - Updated dependencies [7805e4a]
 - Updated dependencies [cd12954]
-  - @ai-sdk/provider-utils@5.0.9
+  - @alran/provider-utils@5.0.9
 
 ## 4.0.18
 
 ### Patch Changes
 
 - Updated dependencies [e193290]
-  - @ai-sdk/provider-utils@5.0.8
+  - @alran/provider-utils@5.0.8
 
 ## 4.0.17
 
@@ -1261,15 +1261,15 @@
 - fdb6d5d: feat(provider/openai,provider/gateway): add gpt-5.6 model ids
 - d25a084: feat (provider/xai): add grok-4.5 model id
 - Updated dependencies [0f93c57]
-  - @ai-sdk/provider@4.0.3
-  - @ai-sdk/provider-utils@5.0.7
+  - @alran/provider@4.0.3
+  - @alran/provider-utils@5.0.7
 
 ## 4.0.14
 
 ### Patch Changes
 
 - Updated dependencies [ac306ed]
-  - @ai-sdk/provider-utils@5.0.6
+  - @alran/provider-utils@5.0.6
 
 ## 4.0.13
 
@@ -1290,8 +1290,8 @@
 
 - 5c5c0f5: Add experimental streaming transcription support for transcription models, including OpenAI `gpt-realtime-whisper` and xAI WebSocket STT.
 - Updated dependencies [5c5c0f5]
-  - @ai-sdk/provider@4.0.2
-  - @ai-sdk/provider-utils@5.0.5
+  - @alran/provider@4.0.2
+  - @alran/provider-utils@5.0.5
 
 ## 4.0.10
 
@@ -1305,14 +1305,14 @@
 
 - c6f5e62: Prevent prototype pollution when synchronously parsing provider JSON inputs and expose `secureJsonParse` from provider-utils.
 - Updated dependencies [c6f5e62]
-  - @ai-sdk/provider-utils@5.0.4
+  - @alran/provider-utils@5.0.4
 
 ## 4.0.8
 
 ### Patch Changes
 
 - Updated dependencies [8c616f0]
-  - @ai-sdk/provider-utils@5.0.3
+  - @alran/provider-utils@5.0.3
 
 ## 4.0.7
 
@@ -1327,8 +1327,8 @@
 
 - 0274f34: feat (video): add first-class `frameImages` and `inputReferences` call options for video generation
 - Updated dependencies [0274f34]
-  - @ai-sdk/provider@4.0.1
-  - @ai-sdk/provider-utils@5.0.2
+  - @alran/provider@4.0.1
+  - @alran/provider-utils@5.0.2
 
 ## 4.0.5
 
@@ -1341,7 +1341,7 @@
 ### Patch Changes
 
 - Updated dependencies [6a436e3]
-  - @ai-sdk/provider-utils@5.0.1
+  - @alran/provider-utils@5.0.1
 
 ## 4.0.3
 
@@ -1497,7 +1497,7 @@
 - 97e480a: chore(provider/gateway): update gateway model settings files
 - b3976a2: Add workflow serialization support to all provider models.
 
-  **`@ai-sdk/provider-utils`:** New `serializeModel()` helper that extracts only serializable properties from a model instance, filtering out functions and objects containing functions. Third-party provider authors can use this to add workflow support to their own models.
+  **`@alran/provider-utils`:** New `serializeModel()` helper that extracts only serializable properties from a model instance, filtering out functions and objects containing functions. Third-party provider authors can use this to add workflow support to their own models.
 
   **All providers:** `headers` is now optional in provider config types. This is non-breaking — existing code that passes `headers` continues to work. Custom provider implementations that construct model configs manually can now omit `headers`, which is useful when models are deserialized from a workflow step boundary where auth is provided separately.
 
@@ -1533,8 +1533,8 @@
 - a403276: chore(provider/gateway): update gateway model settings files
 - 0416e3e: feat (video): add first-class `generateAudio` call option
 - Updated dependencies [0416e3e]
-  - @ai-sdk/provider@4.0.0-beta.20
-  - @ai-sdk/provider-utils@5.0.0-beta.50
+  - @alran/provider@4.0.0-beta.20
+  - @alran/provider-utils@5.0.0-beta.50
 
 ## 4.0.0-beta.111
 
@@ -1574,8 +1574,8 @@
 
 - b8396f0: trigger initial beta release
 - Updated dependencies [b8396f0]
-  - @ai-sdk/provider-utils@5.0.0-beta.49
-  - @ai-sdk/provider@4.0.0-beta.19
+  - @alran/provider-utils@5.0.0-beta.49
+  - @alran/provider@4.0.0-beta.19
 
 ## 4.0.0-canary.107
 
@@ -1604,14 +1604,14 @@
 - Updated dependencies [aeda373]
 - Updated dependencies [375fdd7]
 - Updated dependencies [b4507d5]
-  - @ai-sdk/provider-utils@5.0.0-canary.48
+  - @alran/provider-utils@5.0.0-canary.48
 
 ## 4.0.0-canary.103
 
 ### Patch Changes
 
 - Updated dependencies [bae5e2b]
-  - @ai-sdk/provider-utils@5.0.0-canary.47
+  - @alran/provider-utils@5.0.0-canary.47
 
 ## 4.0.0-canary.102
 
@@ -1663,8 +1663,8 @@
 ### Patch Changes
 
 - Updated dependencies [ce769dd]
-  - @ai-sdk/provider@4.0.0-canary.18
-  - @ai-sdk/provider-utils@5.0.0-canary.46
+  - @alran/provider@4.0.0-canary.18
+  - @alran/provider-utils@5.0.0-canary.46
 
 ## 4.0.0-canary.98
 
@@ -1678,7 +1678,7 @@
 
 - Updated dependencies [ee798eb]
 - Updated dependencies [daf6637]
-  - @ai-sdk/provider-utils@5.0.0-canary.45
+  - @alran/provider-utils@5.0.0-canary.45
 
 ## 4.0.0-canary.96
 
@@ -1710,7 +1710,7 @@
 
 - Updated dependencies [6c93e36]
 - Updated dependencies [f617ac2]
-  - @ai-sdk/provider-utils@5.0.0-canary.44
+  - @alran/provider-utils@5.0.0-canary.44
 
 ## 4.0.0-canary.91
 
@@ -1755,8 +1755,8 @@
 
 - 7fc6bd6: Raise minimum supported Node.js version to 22. Supported versions: 22, 24, and 26.
 - Updated dependencies [7fc6bd6]
-  - @ai-sdk/provider-utils@5.0.0-canary.43
-  - @ai-sdk/provider@4.0.0-canary.17
+  - @alran/provider-utils@5.0.0-canary.43
+  - @alran/provider@4.0.0-canary.17
 
 ## 4.0.0-canary.84
 
@@ -1764,7 +1764,7 @@
 
 - 032c4a5: chore(provider/gateway): update gateway model settings files
 - Updated dependencies [a6617c5]
-  - @ai-sdk/provider-utils@5.0.0-canary.42
+  - @alran/provider-utils@5.0.0-canary.42
 
 ## 4.0.0-canary.83
 
@@ -1778,7 +1778,7 @@
 
 - Updated dependencies [28dfa06]
 - Updated dependencies [e93fa91]
-  - @ai-sdk/provider-utils@5.0.0-canary.41
+  - @alran/provider-utils@5.0.0-canary.41
 
 ## 4.0.0-canary.81
 
@@ -1791,14 +1791,14 @@
 ### Patch Changes
 
 - Updated dependencies [a7de9c9]
-  - @ai-sdk/provider-utils@5.0.0-canary.40
+  - @alran/provider-utils@5.0.0-canary.40
 
 ## 4.0.0-canary.79
 
 ### Patch Changes
 
 - Updated dependencies [105f95b]
-  - @ai-sdk/provider-utils@5.0.0-canary.39
+  - @alran/provider-utils@5.0.0-canary.39
 
 ## 4.0.0-canary.78
 
@@ -1812,7 +1812,7 @@
 ### Patch Changes
 
 - Updated dependencies [ca446f8]
-  - @ai-sdk/provider-utils@5.0.0-canary.38
+  - @alran/provider-utils@5.0.0-canary.38
 
 ## 4.0.0-canary.76
 
@@ -1825,21 +1825,21 @@
 ### Patch Changes
 
 - Updated dependencies [d848405]
-  - @ai-sdk/provider-utils@5.0.0-canary.37
+  - @alran/provider-utils@5.0.0-canary.37
 
 ## 4.0.0-canary.74
 
 ### Patch Changes
 
 - Updated dependencies [ca39020]
-  - @ai-sdk/provider-utils@5.0.0-canary.36
+  - @alran/provider-utils@5.0.0-canary.36
 
 ## 4.0.0-canary.73
 
 ### Patch Changes
 
 - Updated dependencies [f634bac]
-  - @ai-sdk/provider-utils@5.0.0-canary.35
+  - @alran/provider-utils@5.0.0-canary.35
 
 ## 4.0.0-canary.72
 
@@ -1847,22 +1847,22 @@
 
 - Updated dependencies [69254e0]
 - Updated dependencies [3015fc3]
-  - @ai-sdk/provider-utils@5.0.0-canary.34
+  - @alran/provider-utils@5.0.0-canary.34
 
 ## 4.0.0-canary.71
 
 ### Patch Changes
 
 - Updated dependencies [2427d88]
-  - @ai-sdk/provider-utils@5.0.0-canary.33
+  - @alran/provider-utils@5.0.0-canary.33
 
 ## 4.0.0-canary.70
 
 ### Patch Changes
 
 - Updated dependencies [5463d0d]
-  - @ai-sdk/provider-utils@5.0.0-canary.32
-  - @ai-sdk/provider@4.0.0-canary.16
+  - @alran/provider-utils@5.0.0-canary.32
+  - @alran/provider@4.0.0-canary.16
 
 ## 4.0.0-canary.69
 
@@ -1876,8 +1876,8 @@
 
 - 0c4c275: trigger initial canary release
 - Updated dependencies [0c4c275]
-  - @ai-sdk/provider-utils@5.0.0-canary.31
-  - @ai-sdk/provider@4.0.0-canary.15
+  - @alran/provider-utils@5.0.0-canary.31
+  - @alran/provider@4.0.0-canary.15
 
 ## 4.0.0-beta.67
 
@@ -1897,7 +1897,7 @@
 
 - be09425: chore(provider/gateway): update gateway model settings files
 - Updated dependencies [08d2129]
-  - @ai-sdk/provider-utils@5.0.0-beta.30
+  - @alran/provider-utils@5.0.0-beta.30
 
 ## 4.0.0-beta.65
 
@@ -1908,8 +1908,8 @@
 - Updated dependencies [9bd6512]
 - Updated dependencies [258c093]
 - Updated dependencies [b6783da]
-  - @ai-sdk/provider-utils@5.0.0-beta.29
-  - @ai-sdk/provider@4.0.0-beta.14
+  - @alran/provider-utils@5.0.0-beta.29
+  - @alran/provider@4.0.0-beta.14
 
 ## 4.0.0-beta.64
 
@@ -1917,8 +1917,8 @@
 
 - 9f0e36c: trigger release for all packages after provenance setup
 - Updated dependencies [9f0e36c]
-  - @ai-sdk/provider@4.0.0-beta.13
-  - @ai-sdk/provider-utils@5.0.0-beta.28
+  - @alran/provider@4.0.0-beta.13
+  - @alran/provider-utils@5.0.0-beta.28
 
 ## 4.0.0-beta.63
 
@@ -1932,35 +1932,35 @@
 - Updated dependencies [0458559]
 - Updated dependencies [5852c0a]
 - Updated dependencies [fc92055]
-  - @ai-sdk/provider-utils@5.0.0-beta.27
+  - @alran/provider-utils@5.0.0-beta.27
 
 ## 4.0.0-beta.62
 
 ### Patch Changes
 
 - Updated dependencies [2e98477]
-  - @ai-sdk/provider-utils@5.0.0-beta.26
+  - @alran/provider-utils@5.0.0-beta.26
 
 ## 4.0.0-beta.61
 
 ### Patch Changes
 
 - Updated dependencies [eea8d98]
-  - @ai-sdk/provider-utils@5.0.0-beta.25
+  - @alran/provider-utils@5.0.0-beta.25
 
 ## 4.0.0-beta.60
 
 ### Patch Changes
 
 - Updated dependencies [f807e45]
-  - @ai-sdk/provider-utils@5.0.0-beta.24
+  - @alran/provider-utils@5.0.0-beta.24
 
 ## 4.0.0-beta.59
 
 ### Patch Changes
 
 - Updated dependencies [350ea38]
-  - @ai-sdk/provider-utils@5.0.0-beta.23
+  - @alran/provider-utils@5.0.0-beta.23
 
 ## 4.0.0-beta.58
 
@@ -1973,7 +1973,7 @@
 ### Patch Changes
 
 - Updated dependencies [083947b]
-  - @ai-sdk/provider-utils@5.0.0-beta.22
+  - @alran/provider-utils@5.0.0-beta.22
 
 ## 4.0.0-beta.56
 
@@ -1986,7 +1986,7 @@
 ### Patch Changes
 
 - Updated dependencies [add1126]
-  - @ai-sdk/provider-utils@5.0.0-beta.21
+  - @alran/provider-utils@5.0.0-beta.21
 
 ## 4.0.0-beta.54
 
@@ -2018,7 +2018,7 @@
 
 - b3976a2: Add workflow serialization support to all provider models.
 
-  **`@ai-sdk/provider-utils`:** New `serializeModel()` helper that extracts only serializable properties from a model instance, filtering out functions and objects containing functions. Third-party provider authors can use this to add workflow support to their own models.
+  **`@alran/provider-utils`:** New `serializeModel()` helper that extracts only serializable properties from a model instance, filtering out functions and objects containing functions. Third-party provider authors can use this to add workflow support to their own models.
 
   **All providers:** `headers` is now optional in provider config types. This is non-breaking — existing code that passes `headers` continues to work. Custom provider implementations that construct model configs manually can now omit `headers`, which is useful when models are deserialized from a workflow step boundary where auth is provided separately.
 
@@ -2026,8 +2026,8 @@
 
 - Updated dependencies [b3976a2]
 - Updated dependencies [ff5eba1]
-  - @ai-sdk/provider-utils@5.0.0-beta.20
-  - @ai-sdk/provider@4.0.0-beta.12
+  - @alran/provider-utils@5.0.0-beta.20
+  - @alran/provider@4.0.0-beta.12
 
 ## 4.0.0-beta.49
 
@@ -2038,8 +2038,8 @@
 ### Patch Changes
 
 - Updated dependencies [ef992f8]
-  - @ai-sdk/provider@4.0.0-beta.11
-  - @ai-sdk/provider-utils@5.0.0-beta.19
+  - @alran/provider@4.0.0-beta.11
+  - @alran/provider-utils@5.0.0-beta.19
 
 ## 4.0.0-beta.48
 
@@ -2054,7 +2054,7 @@
 
 - 90e2d8a: chore: fix unused vars not being flagged by our lint tooling
 - Updated dependencies [90e2d8a]
-  - @ai-sdk/provider-utils@5.0.0-beta.18
+  - @alran/provider-utils@5.0.0-beta.18
 
 ## 4.0.0-beta.46
 
@@ -2067,7 +2067,7 @@
 ### Patch Changes
 
 - Updated dependencies [3ae1786]
-  - @ai-sdk/provider-utils@5.0.0-beta.17
+  - @alran/provider-utils@5.0.0-beta.17
 
 ## 4.0.0-beta.44
 
@@ -2080,16 +2080,16 @@
 ### Patch Changes
 
 - Updated dependencies [176466a]
-  - @ai-sdk/provider@4.0.0-beta.10
-  - @ai-sdk/provider-utils@5.0.0-beta.16
+  - @alran/provider@4.0.0-beta.10
+  - @alran/provider-utils@5.0.0-beta.16
 
 ## 4.0.0-beta.42
 
 ### Patch Changes
 
 - Updated dependencies [e311194]
-  - @ai-sdk/provider@4.0.0-beta.9
-  - @ai-sdk/provider-utils@5.0.0-beta.15
+  - @alran/provider@4.0.0-beta.9
+  - @alran/provider-utils@5.0.0-beta.15
 
 ## 4.0.0-beta.41
 
@@ -2115,8 +2115,8 @@
 
 - Updated dependencies [34bd95d]
 - Updated dependencies [008271d]
-  - @ai-sdk/provider@4.0.0-beta.8
-  - @ai-sdk/provider-utils@5.0.0-beta.14
+  - @alran/provider@4.0.0-beta.8
+  - @alran/provider-utils@5.0.0-beta.14
 
 ## 4.0.0-beta.37
 
@@ -2124,7 +2124,7 @@
 
 - Updated dependencies [b0c2869]
 - Updated dependencies [7e26e81]
-  - @ai-sdk/provider-utils@5.0.0-beta.13
+  - @alran/provider-utils@5.0.0-beta.13
 
 ## 4.0.0-beta.36
 
@@ -2138,7 +2138,7 @@
 ### Patch Changes
 
 - Updated dependencies [46d1149]
-  - @ai-sdk/provider-utils@5.0.0-beta.12
+  - @alran/provider-utils@5.0.0-beta.12
 
 ## 4.0.0-beta.34
 
@@ -2151,8 +2151,8 @@
 ### Patch Changes
 
 - Updated dependencies [6fd51c0]
-  - @ai-sdk/provider-utils@5.0.0-beta.11
-  - @ai-sdk/provider@4.0.0-beta.7
+  - @alran/provider-utils@5.0.0-beta.11
+  - @alran/provider@4.0.0-beta.7
 
 ## 4.0.0-beta.32
 
@@ -2165,8 +2165,8 @@
 ### Patch Changes
 
 - Updated dependencies [c29a26f]
-  - @ai-sdk/provider-utils@5.0.0-beta.10
-  - @ai-sdk/provider@4.0.0-beta.6
+  - @alran/provider-utils@5.0.0-beta.10
+  - @alran/provider@4.0.0-beta.6
 
 ## 4.0.0-beta.30
 
@@ -2179,7 +2179,7 @@
 ### Patch Changes
 
 - Updated dependencies [2e17091]
-  - @ai-sdk/provider-utils@5.0.0-beta.9
+  - @alran/provider-utils@5.0.0-beta.9
 
 ## 4.0.0-beta.28
 
@@ -2187,7 +2187,7 @@
 
 - Updated dependencies [986c6fd]
 - Updated dependencies [493295c]
-  - @ai-sdk/provider-utils@5.0.0-beta.8
+  - @alran/provider-utils@5.0.0-beta.8
 
 ## 4.0.0-beta.27
 
@@ -2230,8 +2230,8 @@
 ### Patch Changes
 
 - Updated dependencies [1f509d4]
-  - @ai-sdk/provider-utils@5.0.0-beta.7
-  - @ai-sdk/provider@4.0.0-beta.5
+  - @alran/provider-utils@5.0.0-beta.7
+  - @alran/provider@4.0.0-beta.5
 
 ## 4.0.0-beta.20
 
@@ -2256,23 +2256,23 @@
 ### Patch Changes
 
 - Updated dependencies [3887c70]
-  - @ai-sdk/provider-utils@5.0.0-beta.6
-  - @ai-sdk/provider@4.0.0-beta.4
+  - @alran/provider-utils@5.0.0-beta.6
+  - @alran/provider@4.0.0-beta.4
 
 ## 4.0.0-beta.16
 
 ### Patch Changes
 
 - Updated dependencies [776b617]
-  - @ai-sdk/provider-utils@5.0.0-beta.5
-  - @ai-sdk/provider@4.0.0-beta.3
+  - @alran/provider-utils@5.0.0-beta.5
+  - @alran/provider@4.0.0-beta.3
 
 ## 4.0.0-beta.15
 
 ### Patch Changes
 
 - Updated dependencies [61753c3]
-  - @ai-sdk/provider-utils@5.0.0-beta.4
+  - @alran/provider-utils@5.0.0-beta.4
 
 ## 4.0.0-beta.14
 
@@ -2291,16 +2291,16 @@
 ### Patch Changes
 
 - Updated dependencies [f7d4f01]
-  - @ai-sdk/provider-utils@5.0.0-beta.3
-  - @ai-sdk/provider@4.0.0-beta.2
+  - @alran/provider-utils@5.0.0-beta.3
+  - @alran/provider@4.0.0-beta.2
 
 ## 4.0.0-beta.11
 
 ### Patch Changes
 
 - Updated dependencies [5c2a5a2]
-  - @ai-sdk/provider@4.0.0-beta.1
-  - @ai-sdk/provider-utils@5.0.0-beta.2
+  - @alran/provider@4.0.0-beta.1
+  - @alran/provider-utils@5.0.0-beta.2
 
 ## 4.0.0-beta.10
 
@@ -2356,7 +2356,7 @@
 ### Patch Changes
 
 - Updated dependencies [531251e]
-  - @ai-sdk/provider-utils@5.0.0-beta.1
+  - @alran/provider-utils@5.0.0-beta.1
 
 ## 4.0.0-beta.1
 
@@ -2374,22 +2374,22 @@
 ### Patch Changes
 
 - Updated dependencies [8359612]
-  - @ai-sdk/provider@4.0.0-beta.0
-  - @ai-sdk/provider-utils@5.0.0-beta.0
+  - @alran/provider@4.0.0-beta.0
+  - @alran/provider-utils@5.0.0-beta.0
 
 ## 3.0.66
 
 ### Patch Changes
 
 - Updated dependencies [ad4cfc2]
-  - @ai-sdk/provider-utils@4.0.19
+  - @alran/provider-utils@4.0.19
 
 ## 3.0.65
 
 ### Patch Changes
 
 - Updated dependencies [824b295]
-  - @ai-sdk/provider-utils@4.0.18
+  - @alran/provider-utils@4.0.18
 
 ## 3.0.64
 
@@ -2415,7 +2415,7 @@
 ### Patch Changes
 
 - Updated dependencies [08336f1]
-  - @ai-sdk/provider-utils@4.0.17
+  - @alran/provider-utils@4.0.17
 
 ## 3.0.60
 
@@ -2428,7 +2428,7 @@
 ### Patch Changes
 
 - Updated dependencies [58bc42d]
-  - @ai-sdk/provider-utils@4.0.16
+  - @alran/provider-utils@4.0.16
 
 ## 3.0.58
 
@@ -2519,7 +2519,7 @@
 ### Patch Changes
 
 - Updated dependencies [4024a3a]
-  - @ai-sdk/provider-utils@4.0.15
+  - @alran/provider-utils@4.0.15
 
 ## 3.0.43
 
@@ -2562,8 +2562,8 @@
 ### Patch Changes
 
 - Updated dependencies [7168375]
-  - @ai-sdk/provider@3.0.8
-  - @ai-sdk/provider-utils@4.0.14
+  - @alran/provider@3.0.8
+  - @alran/provider-utils@4.0.14
 
 ## 3.0.36
 
@@ -2594,15 +2594,15 @@
 ### Patch Changes
 
 - Updated dependencies [53f6731]
-  - @ai-sdk/provider@3.0.7
-  - @ai-sdk/provider-utils@4.0.13
+  - @alran/provider@3.0.7
+  - @alran/provider-utils@4.0.13
 
 ## 3.0.31
 
 ### Patch Changes
 
 - Updated dependencies [96936e5]
-  - @ai-sdk/provider-utils@4.0.12
+  - @alran/provider-utils@4.0.12
 
 ## 3.0.30
 
@@ -2615,8 +2615,8 @@
 ### Patch Changes
 
 - Updated dependencies [2810850]
-  - @ai-sdk/provider-utils@4.0.11
-  - @ai-sdk/provider@3.0.6
+  - @alran/provider-utils@4.0.11
+  - @alran/provider@3.0.6
 
 ## 3.0.28
 
@@ -2647,7 +2647,7 @@
 ### Patch Changes
 
 - Updated dependencies [462ad00]
-  - @ai-sdk/provider-utils@4.0.10
+  - @alran/provider-utils@4.0.10
 
 ## 3.0.23
 
@@ -2661,8 +2661,8 @@
 
 - 4de5a1d: chore: excluded tests from src folder in npm package
 - Updated dependencies [4de5a1d]
-  - @ai-sdk/provider@3.0.5
-  - @ai-sdk/provider-utils@4.0.9
+  - @alran/provider@3.0.5
+  - @alran/provider-utils@4.0.9
 
 ## 3.0.21
 
@@ -2699,23 +2699,23 @@
 ### Patch Changes
 
 - Updated dependencies [5c090e7]
-  - @ai-sdk/provider@3.0.4
-  - @ai-sdk/provider-utils@4.0.8
+  - @alran/provider@3.0.4
+  - @alran/provider-utils@4.0.8
 
 ## 3.0.15
 
 ### Patch Changes
 
 - Updated dependencies [46f46e4]
-  - @ai-sdk/provider-utils@4.0.7
+  - @alran/provider-utils@4.0.7
 
 ## 3.0.14
 
 ### Patch Changes
 
 - Updated dependencies [1b11dcb]
-  - @ai-sdk/provider-utils@4.0.6
-  - @ai-sdk/provider@3.0.3
+  - @alran/provider-utils@4.0.6
+  - @alran/provider@3.0.3
 
 ## 3.0.13
 
@@ -2728,7 +2728,7 @@
 ### Patch Changes
 
 - Updated dependencies [34d1c8a]
-  - @ai-sdk/provider-utils@4.0.5
+  - @alran/provider-utils@4.0.5
 
 ## 3.0.11
 
@@ -2747,8 +2747,8 @@
 ### Patch Changes
 
 - Updated dependencies [d937c8f]
-  - @ai-sdk/provider@3.0.2
-  - @ai-sdk/provider-utils@4.0.4
+  - @alran/provider@3.0.2
+  - @alran/provider-utils@4.0.4
 
 ## 3.0.8
 
@@ -2761,7 +2761,7 @@
 ### Patch Changes
 
 - Updated dependencies [0b429d4]
-  - @ai-sdk/provider-utils@4.0.3
+  - @alran/provider-utils@4.0.3
 
 ## 3.0.6
 
@@ -2781,8 +2781,8 @@
 
 - 863d34f: fix: trigger release to update `@latest`
 - Updated dependencies [863d34f]
-  - @ai-sdk/provider@3.0.1
-  - @ai-sdk/provider-utils@4.0.2
+  - @alran/provider@3.0.1
+  - @alran/provider-utils@4.0.2
 
 ## 3.0.3
 
@@ -2795,7 +2795,7 @@
 ### Patch Changes
 
 - Updated dependencies [29264a3]
-  - @ai-sdk/provider-utils@4.0.1
+  - @alran/provider-utils@4.0.1
 
 ## 3.0.1
 
@@ -2890,8 +2890,8 @@
 - 870297d: feat(google): gemini-3-flash
 - f0b2157: fix: revert zod import change
 - Updated dependencies
-  - @ai-sdk/provider@3.0.0
-  - @ai-sdk/provider-utils@4.0.0
+  - @alran/provider@3.0.0
+  - @alran/provider-utils@4.0.0
 
 ## 2.0.0-beta.93
 
@@ -2904,16 +2904,16 @@
 ### Patch Changes
 
 - Updated dependencies [475189e]
-  - @ai-sdk/provider@3.0.0-beta.32
-  - @ai-sdk/provider-utils@4.0.0-beta.59
+  - @alran/provider@3.0.0-beta.32
+  - @alran/provider-utils@4.0.0-beta.59
 
 ## 2.0.0-beta.91
 
 ### Patch Changes
 
 - Updated dependencies [2625a04]
-  - @ai-sdk/provider@3.0.0-beta.31
-  - @ai-sdk/provider-utils@4.0.0-beta.58
+  - @alran/provider@3.0.0-beta.31
+  - @alran/provider-utils@4.0.0-beta.58
 
 ## 2.0.0-beta.90
 
@@ -2921,23 +2921,23 @@
 
 - cbf52cd: feat: expose raw finish reason
 - Updated dependencies [cbf52cd]
-  - @ai-sdk/provider@3.0.0-beta.30
-  - @ai-sdk/provider-utils@4.0.0-beta.57
+  - @alran/provider@3.0.0-beta.30
+  - @alran/provider-utils@4.0.0-beta.57
 
 ## 2.0.0-beta.89
 
 ### Patch Changes
 
 - Updated dependencies [9549c9e]
-  - @ai-sdk/provider@3.0.0-beta.29
-  - @ai-sdk/provider-utils@4.0.0-beta.56
+  - @alran/provider@3.0.0-beta.29
+  - @alran/provider-utils@4.0.0-beta.56
 
 ## 2.0.0-beta.88
 
 ### Patch Changes
 
 - Updated dependencies [50b70d6]
-  - @ai-sdk/provider-utils@4.0.0-beta.55
+  - @alran/provider-utils@4.0.0-beta.55
 
 ## 2.0.0-beta.87
 
@@ -2951,8 +2951,8 @@
 
 - 9061dc0: feat: image editing
 - Updated dependencies [9061dc0]
-  - @ai-sdk/provider-utils@4.0.0-beta.54
-  - @ai-sdk/provider@3.0.0-beta.28
+  - @alran/provider-utils@4.0.0-beta.54
+  - @alran/provider@3.0.0-beta.28
 
 ## 2.0.0-beta.85
 
@@ -2966,43 +2966,43 @@
 
 - 366f50b: chore(provider): add deprecated textEmbeddingModel and textEmbedding aliases
 - Updated dependencies [366f50b]
-  - @ai-sdk/provider@3.0.0-beta.27
-  - @ai-sdk/provider-utils@4.0.0-beta.53
+  - @alran/provider@3.0.0-beta.27
+  - @alran/provider-utils@4.0.0-beta.53
 
 ## 2.0.0-beta.83
 
 ### Patch Changes
 
 - Updated dependencies [763d04a]
-  - @ai-sdk/provider-utils@4.0.0-beta.52
+  - @alran/provider-utils@4.0.0-beta.52
 
 ## 2.0.0-beta.82
 
 ### Patch Changes
 
 - Updated dependencies [c1efac4]
-  - @ai-sdk/provider-utils@4.0.0-beta.51
+  - @alran/provider-utils@4.0.0-beta.51
 
 ## 2.0.0-beta.81
 
 ### Patch Changes
 
 - Updated dependencies [32223c8]
-  - @ai-sdk/provider-utils@4.0.0-beta.50
+  - @alran/provider-utils@4.0.0-beta.50
 
 ## 2.0.0-beta.80
 
 ### Patch Changes
 
 - Updated dependencies [83e5744]
-  - @ai-sdk/provider-utils@4.0.0-beta.49
+  - @alran/provider-utils@4.0.0-beta.49
 
 ## 2.0.0-beta.79
 
 ### Patch Changes
 
 - Updated dependencies [960ec8f]
-  - @ai-sdk/provider-utils@4.0.0-beta.48
+  - @alran/provider-utils@4.0.0-beta.48
 
 ## 2.0.0-beta.78
 
@@ -3015,7 +3015,7 @@
 ### Patch Changes
 
 - Updated dependencies [e9e157f]
-  - @ai-sdk/provider-utils@4.0.0-beta.47
+  - @alran/provider-utils@4.0.0-beta.47
 
 ## 2.0.0-beta.76
 
@@ -3028,46 +3028,46 @@
 ### Patch Changes
 
 - Updated dependencies [81e29ab]
-  - @ai-sdk/provider-utils@4.0.0-beta.46
+  - @alran/provider-utils@4.0.0-beta.46
 
 ## 2.0.0-beta.74
 
 ### Patch Changes
 
 - Updated dependencies [3bd2689]
-  - @ai-sdk/provider@3.0.0-beta.26
-  - @ai-sdk/provider-utils@4.0.0-beta.45
+  - @alran/provider@3.0.0-beta.26
+  - @alran/provider-utils@4.0.0-beta.45
 
 ## 2.0.0-beta.73
 
 ### Patch Changes
 
 - Updated dependencies [53f3368]
-  - @ai-sdk/provider@3.0.0-beta.25
-  - @ai-sdk/provider-utils@4.0.0-beta.44
+  - @alran/provider@3.0.0-beta.25
+  - @alran/provider-utils@4.0.0-beta.44
 
 ## 2.0.0-beta.72
 
 ### Patch Changes
 
 - Updated dependencies [dce03c4]
-  - @ai-sdk/provider-utils@4.0.0-beta.43
-  - @ai-sdk/provider@3.0.0-beta.24
+  - @alran/provider-utils@4.0.0-beta.43
+  - @alran/provider@3.0.0-beta.24
 
 ## 2.0.0-beta.71
 
 ### Patch Changes
 
 - Updated dependencies [3ed5519]
-  - @ai-sdk/provider-utils@4.0.0-beta.42
+  - @alran/provider-utils@4.0.0-beta.42
 
 ## 2.0.0-beta.70
 
 ### Patch Changes
 
 - Updated dependencies [1bd7d32]
-  - @ai-sdk/provider-utils@4.0.0-beta.41
-  - @ai-sdk/provider@3.0.0-beta.23
+  - @alran/provider-utils@4.0.0-beta.41
+  - @alran/provider@3.0.0-beta.23
 
 ## 2.0.0-beta.69
 
@@ -3080,23 +3080,23 @@
 ### Patch Changes
 
 - Updated dependencies [544d4e8]
-  - @ai-sdk/provider-utils@4.0.0-beta.40
-  - @ai-sdk/provider@3.0.0-beta.22
+  - @alran/provider-utils@4.0.0-beta.40
+  - @alran/provider@3.0.0-beta.22
 
 ## 2.0.0-beta.67
 
 ### Patch Changes
 
 - Updated dependencies [954c356]
-  - @ai-sdk/provider-utils@4.0.0-beta.39
-  - @ai-sdk/provider@3.0.0-beta.21
+  - @alran/provider-utils@4.0.0-beta.39
+  - @alran/provider@3.0.0-beta.21
 
 ## 2.0.0-beta.66
 
 ### Patch Changes
 
 - Updated dependencies [03849b0]
-  - @ai-sdk/provider-utils@4.0.0-beta.38
+  - @alran/provider-utils@4.0.0-beta.38
 
 ## 2.0.0-beta.65
 
@@ -3110,8 +3110,8 @@
 
 - 457318b: chore(provider,ai): switch to SharedV3Warning and unified warnings
 - Updated dependencies [457318b]
-  - @ai-sdk/provider@3.0.0-beta.20
-  - @ai-sdk/provider-utils@4.0.0-beta.37
+  - @alran/provider@3.0.0-beta.20
+  - @alran/provider-utils@4.0.0-beta.37
 
 ## 2.0.0-beta.63
 
@@ -3132,16 +3132,16 @@
   ```
 
 - Updated dependencies [8d9e8ad]
-  - @ai-sdk/provider@3.0.0-beta.19
-  - @ai-sdk/provider-utils@4.0.0-beta.36
+  - @alran/provider@3.0.0-beta.19
+  - @alran/provider-utils@4.0.0-beta.36
 
 ## 2.0.0-beta.62
 
 ### Patch Changes
 
 - Updated dependencies [10d819b]
-  - @ai-sdk/provider@3.0.0-beta.18
-  - @ai-sdk/provider-utils@4.0.0-beta.35
+  - @alran/provider@3.0.0-beta.18
+  - @alran/provider-utils@4.0.0-beta.35
 
 ## 2.0.0-beta.61
 
@@ -3154,8 +3154,8 @@
 ### Patch Changes
 
 - Updated dependencies [db913bd]
-  - @ai-sdk/provider@3.0.0-beta.17
-  - @ai-sdk/provider-utils@4.0.0-beta.34
+  - @alran/provider@3.0.0-beta.17
+  - @alran/provider-utils@4.0.0-beta.34
 
 ## 2.0.0-beta.59
 
@@ -3204,38 +3204,38 @@
 ### Patch Changes
 
 - Updated dependencies [b681d7d]
-  - @ai-sdk/provider@3.0.0-beta.16
-  - @ai-sdk/provider-utils@4.0.0-beta.33
+  - @alran/provider@3.0.0-beta.16
+  - @alran/provider-utils@4.0.0-beta.33
 
 ## 2.0.0-beta.51
 
 ### Patch Changes
 
 - Updated dependencies [32d8dbb]
-  - @ai-sdk/provider-utils@4.0.0-beta.32
+  - @alran/provider-utils@4.0.0-beta.32
 
 ## 2.0.0-beta.50
 
 ### Patch Changes
 
 - Updated dependencies [bb36798]
-  - @ai-sdk/provider@3.0.0-beta.15
-  - @ai-sdk/provider-utils@4.0.0-beta.31
+  - @alran/provider@3.0.0-beta.15
+  - @alran/provider-utils@4.0.0-beta.31
 
 ## 2.0.0-beta.49
 
 ### Patch Changes
 
 - Updated dependencies [4f16c37]
-  - @ai-sdk/provider-utils@4.0.0-beta.30
+  - @alran/provider-utils@4.0.0-beta.30
 
 ## 2.0.0-beta.48
 
 ### Patch Changes
 
 - Updated dependencies [af3780b]
-  - @ai-sdk/provider@3.0.0-beta.14
-  - @ai-sdk/provider-utils@4.0.0-beta.29
+  - @alran/provider@3.0.0-beta.14
+  - @alran/provider-utils@4.0.0-beta.29
 
 ## 2.0.0-beta.47
 
@@ -3248,15 +3248,15 @@
 ### Patch Changes
 
 - Updated dependencies [016b111]
-  - @ai-sdk/provider-utils@4.0.0-beta.28
+  - @alran/provider-utils@4.0.0-beta.28
 
 ## 2.0.0-beta.45
 
 ### Patch Changes
 
 - Updated dependencies [37c58a0]
-  - @ai-sdk/provider@3.0.0-beta.13
-  - @ai-sdk/provider-utils@4.0.0-beta.27
+  - @alran/provider@3.0.0-beta.13
+  - @alran/provider-utils@4.0.0-beta.27
 
 ## 2.0.0-beta.44
 
@@ -3269,16 +3269,16 @@
 ### Patch Changes
 
 - Updated dependencies [d1bdadb]
-  - @ai-sdk/provider@3.0.0-beta.12
-  - @ai-sdk/provider-utils@4.0.0-beta.26
+  - @alran/provider@3.0.0-beta.12
+  - @alran/provider-utils@4.0.0-beta.26
 
 ## 2.0.0-beta.42
 
 ### Patch Changes
 
 - Updated dependencies [4c44a5b]
-  - @ai-sdk/provider@3.0.0-beta.11
-  - @ai-sdk/provider-utils@4.0.0-beta.25
+  - @alran/provider@3.0.0-beta.11
+  - @alran/provider-utils@4.0.0-beta.25
 
 ## 2.0.0-beta.41
 
@@ -3286,30 +3286,30 @@
 
 - 0c3b58b: fix(provider): add specificationVersion to ProviderV3
 - Updated dependencies [0c3b58b]
-  - @ai-sdk/provider@3.0.0-beta.10
-  - @ai-sdk/provider-utils@4.0.0-beta.24
+  - @alran/provider@3.0.0-beta.10
+  - @alran/provider-utils@4.0.0-beta.24
 
 ## 2.0.0-beta.40
 
 ### Patch Changes
 
 - Updated dependencies [a755db5]
-  - @ai-sdk/provider@3.0.0-beta.9
-  - @ai-sdk/provider-utils@4.0.0-beta.23
+  - @alran/provider@3.0.0-beta.9
+  - @alran/provider-utils@4.0.0-beta.23
 
 ## 2.0.0-beta.39
 
 ### Patch Changes
 
 - Updated dependencies [58920e0]
-  - @ai-sdk/provider-utils@4.0.0-beta.22
+  - @alran/provider-utils@4.0.0-beta.22
 
 ## 2.0.0-beta.38
 
 ### Patch Changes
 
 - Updated dependencies [293a6b7]
-  - @ai-sdk/provider-utils@4.0.0-beta.21
+  - @alran/provider-utils@4.0.0-beta.21
 
 ## 2.0.0-beta.37
 
@@ -3322,15 +3322,15 @@
 ### Patch Changes
 
 - Updated dependencies [fca786b]
-  - @ai-sdk/provider-utils@4.0.0-beta.20
+  - @alran/provider-utils@4.0.0-beta.20
 
 ## 2.0.0-beta.35
 
 ### Patch Changes
 
 - Updated dependencies [3794514]
-  - @ai-sdk/provider-utils@4.0.0-beta.19
-  - @ai-sdk/provider@3.0.0-beta.8
+  - @alran/provider-utils@4.0.0-beta.19
+  - @alran/provider@3.0.0-beta.8
 
 ## 2.0.0-beta.34
 
@@ -3349,15 +3349,15 @@
 ### Patch Changes
 
 - Updated dependencies [81d4308]
-  - @ai-sdk/provider@3.0.0-beta.7
-  - @ai-sdk/provider-utils@4.0.0-beta.18
+  - @alran/provider@3.0.0-beta.7
+  - @alran/provider-utils@4.0.0-beta.18
 
 ## 2.0.0-beta.31
 
 ### Patch Changes
 
 - Updated dependencies [703459a]
-  - @ai-sdk/provider-utils@4.0.0-beta.17
+  - @alran/provider-utils@4.0.0-beta.17
 
 ## 2.0.0-beta.30
 
@@ -3370,7 +3370,7 @@
 ### Patch Changes
 
 - Updated dependencies [6306603]
-  - @ai-sdk/provider-utils@4.0.0-beta.16
+  - @alran/provider-utils@4.0.0-beta.16
 
 ## 2.0.0-beta.28
 
@@ -3378,28 +3378,28 @@
 
 - f0b2157: fix: revert zod import change
 - Updated dependencies [f0b2157]
-  - @ai-sdk/provider-utils@4.0.0-beta.15
+  - @alran/provider-utils@4.0.0-beta.15
 
 ## 2.0.0-beta.27
 
 ### Patch Changes
 
 - Updated dependencies [3b1d015]
-  - @ai-sdk/provider-utils@4.0.0-beta.14
+  - @alran/provider-utils@4.0.0-beta.14
 
 ## 2.0.0-beta.26
 
 ### Patch Changes
 
 - Updated dependencies [d116b4b]
-  - @ai-sdk/provider-utils@4.0.0-beta.13
+  - @alran/provider-utils@4.0.0-beta.13
 
 ## 2.0.0-beta.25
 
 ### Patch Changes
 
 - Updated dependencies [7e32fea]
-  - @ai-sdk/provider-utils@4.0.0-beta.12
+  - @alran/provider-utils@4.0.0-beta.12
 
 ## 2.0.0-beta.24
 
@@ -3419,7 +3419,7 @@
 
 - 95f65c2: chore: use import \* from zod/v4
 - Updated dependencies
-  - @ai-sdk/provider-utils@4.0.0-beta.11
+  - @alran/provider-utils@4.0.0-beta.11
 
 ## 2.0.0-beta.21
 
@@ -3438,22 +3438,22 @@
 ### Patch Changes
 
 - Updated dependencies [dee8b05]
-  - @ai-sdk/provider@3.0.0-beta.6
-  - @ai-sdk/provider-utils@4.0.0-beta.10
+  - @alran/provider@3.0.0-beta.6
+  - @alran/provider-utils@4.0.0-beta.10
 
 ## 1.1.0-beta.19
 
 ### Patch Changes
 
 - Updated dependencies [521c537]
-  - @ai-sdk/provider-utils@3.1.0-beta.9
+  - @alran/provider-utils@3.1.0-beta.9
 
 ## 1.1.0-beta.18
 
 ### Patch Changes
 
 - Updated dependencies [e06565c]
-  - @ai-sdk/provider-utils@3.1.0-beta.8
+  - @alran/provider-utils@3.1.0-beta.8
 
 ## 1.1.0-beta.17
 
@@ -3466,8 +3466,8 @@
 ### Patch Changes
 
 - Updated dependencies
-  - @ai-sdk/provider@2.1.0-beta.5
-  - @ai-sdk/provider-utils@3.1.0-beta.7
+  - @alran/provider@2.1.0-beta.5
+  - @alran/provider-utils@3.1.0-beta.7
 
 ## 1.1.0-beta.15
 
@@ -3487,8 +3487,8 @@
 
 - 0adc679: feat(provider): shared spec v3
 - Updated dependencies
-  - @ai-sdk/provider-utils@3.1.0-beta.6
-  - @ai-sdk/provider@2.1.0-beta.4
+  - @alran/provider-utils@3.1.0-beta.6
+  - @alran/provider@2.1.0-beta.4
 
 ## 1.1.0-beta.12
 
@@ -3514,8 +3514,8 @@
 
 - 8dac895: feat: `LanguageModelV3`
 - Updated dependencies [8dac895]
-  - @ai-sdk/provider-utils@3.1.0-beta.5
-  - @ai-sdk/provider@2.1.0-beta.3
+  - @alran/provider-utils@3.1.0-beta.5
+  - @alran/provider@2.1.0-beta.3
 
 ## 1.1.0-beta.8
 
@@ -3529,7 +3529,7 @@
 
 - 4616b86: chore: update zod peer depenedency version
 - Updated dependencies [4616b86]
-  - @ai-sdk/provider-utils@3.1.0-beta.4
+  - @alran/provider-utils@3.1.0-beta.4
 
 ## 1.1.0-beta.6
 
@@ -3538,8 +3538,8 @@
 - aaf5ebf: feat(provider/gateway): Add new Qwen models to Gateway model string autocomplete
 - ed329cb: feat: `Provider-V3`
 - Updated dependencies
-  - @ai-sdk/provider@2.1.0-beta.2
-  - @ai-sdk/provider-utils@3.1.0-beta.3
+  - @alran/provider@2.1.0-beta.2
+  - @alran/provider-utils@3.1.0-beta.3
 
 ## 1.1.0-beta.5
 
@@ -3549,8 +3549,8 @@
 - 0c4822d: feat: `EmbeddingModelV3`
 - 1cad0ab: feat: add provider version to user-agent header
 - Updated dependencies [0c4822d]
-  - @ai-sdk/provider@2.1.0-beta.1
-  - @ai-sdk/provider-utils@3.1.0-beta.2
+  - @alran/provider@2.1.0-beta.1
+  - @alran/provider-utils@3.1.0-beta.2
 
 ## 1.1.0-beta.4
 
@@ -3577,7 +3577,7 @@
 ### Patch Changes
 
 - Updated dependencies [cbb1d35]
-  - @ai-sdk/provider-utils@3.1.0-beta.1
+  - @alran/provider-utils@3.1.0-beta.1
 
 ## 1.1.0-beta.0
 
@@ -3588,8 +3588,8 @@
 ### Patch Changes
 
 - Updated dependencies [78928cb]
-  - @ai-sdk/provider@2.1.0-beta.0
-  - @ai-sdk/provider-utils@3.1.0-beta.0
+  - @alran/provider@2.1.0-beta.0
+  - @alran/provider-utils@3.1.0-beta.0
 
 ## 1.0.23
 
@@ -3602,7 +3602,7 @@
 ### Patch Changes
 
 - Updated dependencies [0294b58]
-  - @ai-sdk/provider-utils@3.0.9
+  - @alran/provider-utils@3.0.9
 
 ## 1.0.21
 
@@ -3640,7 +3640,7 @@
 ### Patch Changes
 
 - Updated dependencies [99964ed]
-  - @ai-sdk/provider-utils@3.0.8
+  - @alran/provider-utils@3.0.8
 
 ## 1.0.15
 
@@ -3654,7 +3654,7 @@
 ### Patch Changes
 
 - Updated dependencies [886e7cd]
-  - @ai-sdk/provider-utils@3.0.7
+  - @alran/provider-utils@3.0.7
 
 ## 1.0.13
 
@@ -3662,7 +3662,7 @@
 
 - c9994f9: feat(provider/gateway): Add cache pricing fields to model metadata
 - Updated dependencies [1b5a3d3]
-  - @ai-sdk/provider-utils@3.0.6
+  - @alran/provider-utils@3.0.6
 
 ## 1.0.12
 
@@ -3683,7 +3683,7 @@
 ### Patch Changes
 
 - Updated dependencies [0857788]
-  - @ai-sdk/provider-utils@3.0.5
+  - @alran/provider-utils@3.0.5
 
 ## 1.0.9
 
@@ -3696,7 +3696,7 @@
 ### Patch Changes
 
 - Updated dependencies [68751f9]
-  - @ai-sdk/provider-utils@3.0.4
+  - @alran/provider-utils@3.0.4
 
 ## 1.0.7
 
@@ -3710,7 +3710,7 @@
 
 - eefa730: refactor(provider/gateway): Make claude-sonnet-4 and similar the primary model slug for Anthropic v4 models
 - Updated dependencies
-  - @ai-sdk/provider-utils@3.0.3
+  - @alran/provider-utils@3.0.3
 
 ## 1.0.5
 
@@ -3718,7 +3718,7 @@
 
 - cf7b2ad: feat(provider/gateway): Add GLM-4.5V
 - Updated dependencies [38ac190]
-  - @ai-sdk/provider-utils@3.0.2
+  - @alran/provider-utils@3.0.2
 
 ## 1.0.4
 
@@ -3745,7 +3745,7 @@
 - 028fb9c: refactor(provider/gateway): Cleanup old gateway-embedding-options file
 - 6331826: feat(provider/gateway): Hide Cohere embedding models with no pricing info
 - Updated dependencies [90d212f]
-  - @ai-sdk/provider-utils@3.0.1
+  - @alran/provider-utils@3.0.1
 
 ## 1.0.0
 
@@ -3778,8 +3778,8 @@
 - e001ea1: fix (provider/gateway): remove unnecessary 'x-' prefix on auth method header
 - 27deb4d: feat (provider/gateway): Add providerMetadata to embeddings response
 - Updated dependencies
-  - @ai-sdk/provider-utils@3.0.0
-  - @ai-sdk/provider@2.0.0
+  - @alran/provider-utils@3.0.0
+  - @alran/provider@2.0.0
 
 ## 1.0.0-beta.19
 
@@ -3787,7 +3787,7 @@
 
 - 721775e: feat(provider/gateway): Generate new Gateway embedding model settings file
 - Updated dependencies [88a8ee5]
-  - @ai-sdk/provider-utils@3.0.0-beta.10
+  - @alran/provider-utils@3.0.0-beta.10
 
 ## 1.0.0-beta.18
 
@@ -3795,15 +3795,15 @@
 
 - 27deb4d: feat (provider/gateway): Add providerMetadata to embeddings response
 - Updated dependencies [27deb4d]
-  - @ai-sdk/provider@2.0.0-beta.2
-  - @ai-sdk/provider-utils@3.0.0-beta.9
+  - @alran/provider@2.0.0-beta.2
+  - @alran/provider-utils@3.0.0-beta.9
 
 ## 1.0.0-beta.17
 
 ### Patch Changes
 
 - Updated dependencies [dd5fd43]
-  - @ai-sdk/provider-utils@3.0.0-beta.8
+  - @alran/provider-utils@3.0.0-beta.8
 
 ## 1.0.0-beta.16
 
@@ -3816,14 +3816,14 @@
 ### Patch Changes
 
 - Updated dependencies [e7fcc86]
-  - @ai-sdk/provider-utils@3.0.0-beta.7
+  - @alran/provider-utils@3.0.0-beta.7
 
 ## 1.0.0-beta.14
 
 ### Patch Changes
 
 - Updated dependencies [ac34802]
-  - @ai-sdk/provider-utils@3.0.0-beta.6
+  - @alran/provider-utils@3.0.0-beta.6
 
 ## 1.0.0-beta.13
 
@@ -3851,7 +3851,7 @@
 ### Patch Changes
 
 - Updated dependencies
-  - @ai-sdk/provider-utils@3.0.0-beta.5
+  - @alran/provider-utils@3.0.0-beta.5
 
 ## 1.0.0-beta.9
 
@@ -3859,14 +3859,14 @@
 
 - 205077b: fix: improve Zod compatibility
 - Updated dependencies [205077b]
-  - @ai-sdk/provider-utils@3.0.0-beta.4
+  - @alran/provider-utils@3.0.0-beta.4
 
 ## 1.0.0-beta.8
 
 ### Patch Changes
 
 - Updated dependencies [05d2819]
-  - @ai-sdk/provider-utils@3.0.0-beta.3
+  - @alran/provider-utils@3.0.0-beta.3
 
 ## 1.0.0-beta.7
 
@@ -3906,7 +3906,7 @@
 - c91586a: chore (providers/gateway): update language model ids
 - d1a034f: feature: using Zod 4 for internal stuff
 - Updated dependencies
-  - @ai-sdk/provider-utils@3.0.0-beta.2
+  - @alran/provider-utils@3.0.0-beta.2
 
 ## 1.0.0-beta.1
 
@@ -3914,8 +3914,8 @@
 
 - f77bc38: chore (providers/gateway): update language model ids
 - Updated dependencies
-  - @ai-sdk/provider@2.0.0-beta.1
-  - @ai-sdk/provider-utils@3.0.0-beta.1
+  - @alran/provider@2.0.0-beta.1
+  - @alran/provider-utils@3.0.0-beta.1
 
 ## 1.0.0-alpha.15
 
@@ -3923,24 +3923,24 @@
 
 - c145d62: feat (providers/gateway): add createGateway shorthand alias for createGatewayProvider
 - Updated dependencies
-  - @ai-sdk/provider@2.0.0-alpha.15
-  - @ai-sdk/provider-utils@3.0.0-alpha.15
+  - @alran/provider@2.0.0-alpha.15
+  - @alran/provider-utils@3.0.0-alpha.15
 
 ## 1.0.0-alpha.14
 
 ### Patch Changes
 
 - Updated dependencies
-  - @ai-sdk/provider@2.0.0-alpha.14
-  - @ai-sdk/provider-utils@3.0.0-alpha.14
+  - @alran/provider@2.0.0-alpha.14
+  - @alran/provider-utils@3.0.0-alpha.14
 
 ## 1.0.0-alpha.13
 
 ### Patch Changes
 
 - Updated dependencies [68ecf2f]
-  - @ai-sdk/provider@2.0.0-alpha.13
-  - @ai-sdk/provider-utils@3.0.0-alpha.13
+  - @alran/provider@2.0.0-alpha.13
+  - @alran/provider-utils@3.0.0-alpha.13
 
 ## 1.0.0-alpha.12
 
@@ -3948,24 +3948,24 @@
 
 - e2aceaf: feat: add raw chunk support
 - Updated dependencies [e2aceaf]
-  - @ai-sdk/provider@2.0.0-alpha.12
-  - @ai-sdk/provider-utils@3.0.0-alpha.12
+  - @alran/provider@2.0.0-alpha.12
+  - @alran/provider-utils@3.0.0-alpha.12
 
 ## 1.0.0-alpha.11
 
 ### Patch Changes
 
 - Updated dependencies [c1e6647]
-  - @ai-sdk/provider@2.0.0-alpha.11
-  - @ai-sdk/provider-utils@3.0.0-alpha.11
+  - @alran/provider@2.0.0-alpha.11
+  - @alran/provider-utils@3.0.0-alpha.11
 
 ## 1.0.0-alpha.10
 
 ### Patch Changes
 
 - Updated dependencies [c4df419]
-  - @ai-sdk/provider@2.0.0-alpha.10
-  - @ai-sdk/provider-utils@3.0.0-alpha.10
+  - @alran/provider@2.0.0-alpha.10
+  - @alran/provider-utils@3.0.0-alpha.10
 
 ## 1.0.0-alpha.9
 
@@ -3973,8 +3973,8 @@
 
 - 26b6dd0: feat (providers/gateway): include deployment and request id
 - Updated dependencies [811dff3]
-  - @ai-sdk/provider@2.0.0-alpha.9
-  - @ai-sdk/provider-utils@3.0.0-alpha.9
+  - @alran/provider@2.0.0-alpha.9
+  - @alran/provider-utils@3.0.0-alpha.9
 
 ## 1.0.0-alpha.8
 
@@ -3984,16 +3984,16 @@
 - 989ac75: chore (providers/gateway): update chat model ids
 - 7742ba3: feat (providers/gateway): add gateway error types with error detail
 - Updated dependencies
-  - @ai-sdk/provider-utils@3.0.0-alpha.8
-  - @ai-sdk/provider@2.0.0-alpha.8
+  - @alran/provider-utils@3.0.0-alpha.8
+  - @alran/provider@2.0.0-alpha.8
 
 ## 1.0.0-alpha.7
 
 ### Patch Changes
 
 - Updated dependencies [5c56081]
-  - @ai-sdk/provider@2.0.0-alpha.7
-  - @ai-sdk/provider-utils@3.0.0-alpha.7
+  - @alran/provider@2.0.0-alpha.7
+  - @alran/provider-utils@3.0.0-alpha.7
 
 ## 1.0.0-alpha.6
 
@@ -4001,5 +4001,5 @@
 
 - 6c2c708: feat (providers/gateway): initial gateway provider
 - Updated dependencies [0d2c085]
-  - @ai-sdk/provider@2.0.0-alpha.6
-  - @ai-sdk/provider-utils@3.0.0-alpha.6
+  - @alran/provider@2.0.0-alpha.6
+  - @alran/provider-utils@3.0.0-alpha.6

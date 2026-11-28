@@ -18,7 +18,7 @@ apply request size and message history limits appropriate for your application.
 Simple validation without custom schemas:
 
 ```typescript
-import { validateUIMessages } from 'ai';
+import { validateUIMessages } from '@alran/sdk';
 
 const messages = [
   {
@@ -38,7 +38,7 @@ const validatedMessages = await validateUIMessages({
 Comprehensive validation with custom metadata, data parts, and tools:
 
 ```typescript
-import { validateUIMessages, tool } from 'ai';
+import { validateUIMessages, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 // Define schemas

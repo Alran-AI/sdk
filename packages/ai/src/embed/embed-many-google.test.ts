@@ -1,5 +1,5 @@
-import { createGoogle } from '@ai-sdk/google';
-import type { FetchFunction } from '@ai-sdk/provider-utils';
+import { createGoogle } from '@alran/google';
+import type { FetchFunction } from '@alran/provider-utils';
 import { describe, expect, it, vi } from 'vitest';
 import { wrapEmbeddingModel } from '../middleware/wrap-embedding-model';
 import { embedMany } from './embed-many';

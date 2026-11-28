@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { streamText, registerTelemetry } from 'ai';
+import { openai } from '@alran/openai';
+import { streamText, registerTelemetry } from '@alran/sdk';
 import { run } from '../../lib/run';
 import { consoleTelemetry } from './console-telemetry';
 

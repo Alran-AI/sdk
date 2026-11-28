@@ -9,12 +9,12 @@ import {
   type GoogleGenerativeAIVideoModelId,
   type GoogleGenerativeAIProviderMetadata,
   type GoogleGenerativeAIProviderSettings,
-} from '@ai-sdk/google';
+} from '@alran/google';
 export { createGoogleGenerativeAI };
 export { createGoogleGenerativeAI as customGoogle };
-export { createGoogleGenerativeAI } from '@ai-sdk/google';
+export { createGoogleGenerativeAI } from '@alran/google';
 export { createGoogleGenerativeAI as otherGoogle } from 'other-provider';
-export type { GoogleGenerativeAIProviderOptions } from '@ai-sdk/google';
+export type { GoogleGenerativeAIProviderOptions } from '@alran/google';
 const object = { createGoogleGenerativeAI, createGoogleGenerativeAIKey: true };
 const properties = { createGoogleGenerativeAI: 'application key' };
 console.log(object.createGoogleGenerativeAI, object['createGoogleGenerativeAI']);

@@ -1,6 +1,6 @@
-import { commonTool } from '@ai-sdk/harness';
-import type { SandboxChannelReconnectOptions } from '@ai-sdk/harness/utils';
-import type { Experimental_SandboxSession } from '@ai-sdk/provider-utils';
+import { commonTool } from '@alran/harness';
+import type { SandboxChannelReconnectOptions } from '@alran/harness/utils';
+import type { Experimental_SandboxSession } from '@alran/provider-utils';
 import type { ToolCall } from '@agentclientprotocol/sdk';
 import { describe, expectTypeOf, test } from 'vitest';
 import { z } from 'zod/v4';

@@ -16,8 +16,8 @@ Braintrust natively supports OpenTelemetry and works out of the box with the AI 
 If you are using Next.js, use the Braintrust exporter with `@vercel/otel`:
 
 ```typescript filename="instrumentation"
-import { registerTelemetry } from 'ai';
-import { LegacyOpenTelemetry } from '@ai-sdk/otel';
+import { registerTelemetry } from '@alran/sdk';
+import { LegacyOpenTelemetry } from '@alran/otel';
 import { registerOTel } from '@vercel/otel';
 import { BraintrustExporter } from 'braintrust';
 
@@ -39,8 +39,8 @@ Traced LLM calls will appear under the Braintrust project or experiment provided
 Once the integration is registered, telemetry is captured automatically. You can pass additional metadata via the `context` option:
 
 ```typescript
-import { generateText } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 const result = await generateText({
   model: openai('gpt-6-luna'),
@@ -56,8 +56,8 @@ const result = await generateText({
 The integration supports streaming functions like `streamText`. Each streamed call will produce `ai.streamText` spans in Braintrust.
 
 ```typescript
-import { openai } from '@ai-sdk/openai';
-import { streamText } from 'ai';
+import { openai } from '@alran/openai';
+import { streamText } from '@alran/sdk';
 
 export async function POST(req: Request) {
   const { prompt } = await req.json();
@@ -80,16 +80,16 @@ If you are using Node.js without a framework, you must configure the `NodeSDK` d
 First, install the necessary dependencies:
 
 ```bash
-npm install ai @ai-sdk/openai @ai-sdk/otel braintrust @opentelemetry/sdk-node @opentelemetry/sdk-trace-base zod
+npm install ai @alran/openai @alran/otel braintrust @opentelemetry/sdk-node @opentelemetry/sdk-trace-base zod
 ```
 
 Then, set up the OpenTelemetry SDK:
 
 ```typescript
 import { NodeSDK } from '@opentelemetry/sdk-node';
-import { registerTelemetry, generateText, tool, isStepCount } from 'ai';
-import { LegacyOpenTelemetry } from '@ai-sdk/otel';
-import { openai } from '@ai-sdk/openai';
+import { registerTelemetry, generateText, tool, isStepCount } from '@alran/sdk';
+import { LegacyOpenTelemetry } from '@alran/otel';
+import { openai } from '@alran/openai';
 import { z } from 'zod';
 import { BraintrustSpanProcessor } from 'braintrust';
 

@@ -1,5 +1,5 @@
-import { tencent } from '@ai-sdk/tencent';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { tencent } from '@alran/tencent';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 import fs from 'node:fs';
 import { presentVideos } from '../../lib/present-video';
 import { run } from '../../lib/run';

@@ -1,8 +1,8 @@
 import {
   perplexity,
   type PerplexityLanguageModelOptions,
-} from '@ai-sdk/perplexity';
-import { generateText, Output } from 'ai';
+} from '@alran/perplexity';
+import { generateText, Output } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

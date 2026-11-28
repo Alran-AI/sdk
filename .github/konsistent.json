@@ -353,7 +353,7 @@
             "importTypes": [
               {
                 "name": "HarnessV1",
-                "from": "@ai-sdk/harness"
+                "from": "@alran/harness"
               }
             ],
             "exportFunctions": [
@@ -403,19 +403,19 @@
             "importValues": [
               {
                 "name": "createBridgeAuthKeyPair",
-                "from": "@ai-sdk/harness/utils"
+                "from": "@alran/harness/utils"
               },
               {
                 "name": "createBridgeWebSocketConnect",
-                "from": "@ai-sdk/harness/utils"
+                "from": "@alran/harness/utils"
               },
               {
                 "name": "resolveBridgeEndpoint",
-                "from": "@ai-sdk/harness/utils"
+                "from": "@alran/harness/utils"
               },
               {
                 "name": "resolveSandboxCredentialEnvironment",
-                "from": "@ai-sdk/harness/utils"
+                "from": "@alran/harness/utils"
               }
             ],
             "callFunction": [
@@ -426,7 +426,7 @@
             "importTypes": [
               {
                 "name": "SandboxChannelReconnectOptions",
-                "from": "@ai-sdk/harness/utils"
+                "from": "@alran/harness/utils"
               }
             ],
             "exportTypes": [
@@ -461,7 +461,7 @@
           "if": {
             "hasValueImport": {
               "name": "createACP",
-              "from": "@ai-sdk/harness-acp"
+              "from": "@alran/harness-acp"
             }
           },
           "must": {
@@ -495,7 +495,7 @@
             "importTypes": [
               {
                 "name": "SandboxChannelReconnectOptions",
-                "from": "@ai-sdk/harness/utils"
+                "from": "@alran/harness/utils"
               }
             ],
             "exportTypes": [
@@ -536,11 +536,11 @@
             "importValues": [
               {
                 "name": "createBridgeToken",
-                "from": "@ai-sdk/harness/utils"
+                "from": "@alran/harness/utils"
               },
               {
                 "name": "resolveBridgeEndpoint",
-                "from": "@ai-sdk/harness/utils"
+                "from": "@alran/harness/utils"
               }
             ],
             "callFunction": ["resolveBridgeEndpoint"]
@@ -555,7 +555,7 @@
             "importValues": [
               {
                 "name": "writeSkills",
-                "from": "@ai-sdk/harness/utils"
+                "from": "@alran/harness/utils"
               }
             ]
           }
@@ -569,7 +569,7 @@
             "importValues": [
               {
                 "name": "writeSkills",
-                "from": "@ai-sdk/harness/utils"
+                "from": "@alran/harness/utils"
               }
             ]
           }
@@ -612,7 +612,7 @@
             "importValues": [
               {
                 "name": "getAiGatewayAuthFromEnv",
-                "from": "@ai-sdk/harness/utils"
+                "from": "@alran/harness/utils"
               }
             ],
             "exportTypes": ["${harnessId.toPascalCase()}AuthenticationMode"],
@@ -637,11 +637,11 @@
             "importTypes": [
               {
                 "name": "HarnessV1RequestTransformation",
-                "from": "@ai-sdk/harness"
+                "from": "@alran/harness"
               },
               {
                 "name": "HarnessV1RequestTransformationSources",
-                "from": "@ai-sdk/harness"
+                "from": "@alran/harness"
               }
             ],
             "exportConstants": [
@@ -695,13 +695,13 @@
             "importValues": [
               {
                 "name": "createReadBridgeAsset",
-                "from": "@ai-sdk/harness/utils"
+                "from": "@alran/harness/utils"
               }
             ],
             "importTypes": [
               {
                 "name": "HarnessV1Bootstrap",
-                "from": "@ai-sdk/harness"
+                "from": "@alran/harness"
               }
             ],
             "declareConstants": ["readBridgeAsset"],
@@ -724,7 +724,7 @@
             "importValues": [
               {
                 "name": "runBridge",
-                "from": "@ai-sdk/harness/bridge"
+                "from": "@alran/harness/bridge"
               },
               {
                 "name": "createEmitStreamEvent",
@@ -738,11 +738,11 @@
               },
               {
                 "name": "BridgeEvent",
-                "from": "@ai-sdk/harness/bridge"
+                "from": "@alran/harness/bridge"
               },
               {
                 "name": "BridgeTurn",
-                "from": "@ai-sdk/harness/bridge"
+                "from": "@alran/harness/bridge"
               }
             ],
             "declareFunctions": [
@@ -763,7 +763,7 @@
             "importValues": [
               {
                 "name": "runBridge",
-                "from": "@ai-sdk/harness/bridge"
+                "from": "@alran/harness/bridge"
               },
               {
                 "name": "createEmitStreamEvent",
@@ -777,11 +777,11 @@
               },
               {
                 "name": "BridgeEvent",
-                "from": "@ai-sdk/harness/bridge"
+                "from": "@alran/harness/bridge"
               },
               {
                 "name": "BridgeTurn",
-                "from": "@ai-sdk/harness/bridge"
+                "from": "@alran/harness/bridge"
               }
             ],
             "declareFunctions": [
@@ -864,20 +864,20 @@
             "importTypes": [
               {
                 "name": "HarnessV1NetworkSandboxSession",
-                "from": "@ai-sdk/harness"
+                "from": "@alran/harness"
               },
               {
                 "name": "HarnessV1SandboxSessionCreateOptions",
-                "from": "@ai-sdk/harness"
+                "from": "@alran/harness"
               },
               {
                 "name": "HarnessV1SandboxSessionResumeOptions",
-                "from": "@ai-sdk/harness"
+                "from": "@alran/harness"
               },
               {
                 "name": "Experimental_SandboxSession",
                 "alias": "SandboxSession",
-                "from": "@ai-sdk/provider-utils"
+                "from": "@alran/provider-utils"
               }
             ],
             "exportFunctions": [
@@ -947,12 +947,12 @@
               {
                 "name": "Experimental_SandboxSession",
                 "alias": "SandboxSession",
-                "from": "@ai-sdk/provider-utils"
+                "from": "@alran/provider-utils"
               },
               {
                 "name": "Experimental_SandboxProcess",
                 "alias": "SandboxProcess",
-                "from": "@ai-sdk/provider-utils"
+                "from": "@alran/provider-utils"
               }
             ],
             "exportClasses": [
@@ -971,12 +971,12 @@
             "importTypes": [
               {
                 "name": "HarnessV1NetworkSandboxSession",
-                "from": "@ai-sdk/harness"
+                "from": "@alran/harness"
               },
               {
                 "name": "Experimental_SandboxSession",
                 "alias": "SandboxSession",
-                "from": "@ai-sdk/provider-utils"
+                "from": "@alran/provider-utils"
               }
             ],
             "importValues": [
@@ -1002,17 +1002,17 @@
       "paths": ["packages/harness-*/src/**/bridge/*.ts"],
       "mustNot": {
         "importValuesFrom": [
-          "ai",
+          "@alran/sdk",
           "ai/*",
-          "@ai-sdk/*",
-          "!@ai-sdk/harness/bridge"
+          "@alran/*",
+          "!@alran/harness/bridge"
         ],
         "importTypesFrom": [
-          "ai",
+          "@alran/sdk",
           "ai/*",
-          "@ai-sdk/*",
-          "!@ai-sdk/harness",
-          "!@ai-sdk/harness/bridge"
+          "@alran/*",
+          "!@alran/harness",
+          "!@alran/harness/bridge"
         ]
       }
     },
@@ -1035,12 +1035,12 @@
           "for": { "files": "src/${toolId}-tool.ts" },
           "must": {
             "importValues": [
-              { "name": "tool", "from": "ai" },
+              { "name": "tool", "from": "@alran/sdk" },
               { "name": "z", "from": "zod/v4" }
             ],
             "importTypes": [
-              { "name": "Tool", "from": "ai" },
-              { "name": "ToolExecuteFunction", "from": "ai" }
+              { "name": "Tool", "from": "@alran/sdk" },
+              { "name": "ToolExecuteFunction", "from": "@alran/sdk" }
             ],
             "declareTypes": [
               {

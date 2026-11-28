@@ -6,10 +6,10 @@ description: Learn how to use Kling AI with AI Gateway and the direct provider.
 # Kling AI Provider
 
 The [Kling AI](https://klingai.com/) provider contains support for Kling AI's video generation models, including text-to-video, image-to-video, motion control, and multi-shot video generation.
-You can use Kling AI models through [AI Gateway](/providers/ai-sdk-providers/ai-gateway) (recommended) or connect directly with `@ai-sdk/klingai`.
+You can use Kling AI models through [AI Gateway](/providers/ai-sdk-providers/ai-gateway) (recommended) or connect directly with `@alran/klingai`.
 
 ```ts provider="klingai" model="klingai/kling-v3.0-t2v"
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 import { writeFile } from 'node:fs/promises';
 
@@ -40,11 +40,11 @@ See the [AI Gateway provider documentation](/providers/ai-sdk-providers/ai-gatew
 
 Gateway feature and provider-option support depends on the model and the provider serving the request. See [Gateway provider options](https://vercel.com/docs/ai-gateway/models-and-providers/provider-options).
 
-## Using `@ai-sdk/klingai`
+## Using `@alran/klingai`
 
-For direct access to Kling AI, install `ai` and `@ai-sdk/klingai`:
+For direct access to Kling AI, install `ai` and `@alran/klingai`:
 
-<InstallPackages packages="ai @ai-sdk/klingai" />
+<InstallPackages packages="ai @alran/klingai" />
 
 Set your Kling AI API key:
 
@@ -54,26 +54,26 @@ export KLINGAI_API_KEY=your_api_key_here
 
 Legacy access-key and secret-key authentication is documented in [Provider Instance](#provider-instance).
 
-AI Gateway does not expose every API in `@ai-sdk/klingai`. Use the direct provider for provider-specific APIs or custom connection settings.
+AI Gateway does not expose every API in `@alran/klingai`. Use the direct provider for provider-specific APIs or custom connection settings.
 
 <Note>
-  The following sections document the direct `@ai-sdk/klingai` provider,
+  The following sections document the direct `@alran/klingai` provider,
   including its model factories and settings. Gateway model and feature
   availability can differ.
 </Note>
 
 ## Provider Instance
 
-You can import the default provider instance `klingai` from `@ai-sdk/klingai`:
+You can import the default provider instance `klingai` from `@alran/klingai`:
 
 ```ts
-import { klingai } from '@ai-sdk/klingai';
+import { klingai } from '@alran/klingai';
 ```
 
-If you need a customized setup, you can import `createKlingAI` from `@ai-sdk/klingai` and create a provider instance with your settings:
+If you need a customized setup, you can import `createKlingAI` from `@alran/klingai` and create a provider instance with your settings:
 
 ```ts
-import { createKlingAI } from '@ai-sdk/klingai';
+import { createKlingAI } from '@alran/klingai';
 
 const klingai = createKlingAI({
   apiKey: 'your-api-key',
@@ -154,8 +154,8 @@ This provider currently supports four video generation modes: text-to-video, ima
 Generate videos from text prompts:
 
 ```ts
-import { klingai, type KlingAIVideoModelOptions } from '@ai-sdk/klingai';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { klingai, type KlingAIVideoModelOptions } from '@alran/klingai';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { videos } = await generateVideo({
   model: klingai.video('kling-v3.0-t2v'),
@@ -175,8 +175,8 @@ const { videos } = await generateVideo({
 Generate videos from a start frame image with an optional text prompt. The popular start+end frame feature is available via the `imageTail` option:
 
 ```ts
-import { klingai, type KlingAIVideoModelOptions } from '@ai-sdk/klingai';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { klingai, type KlingAIVideoModelOptions } from '@alran/klingai';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { videos } = await generateVideo({
   model: klingai.video('kling-v3.0-i2v'),
@@ -201,8 +201,8 @@ const { videos } = await generateVideo({
 Generate videos with multiple storyboard shots, each with its own prompt and duration (Kling v3.0+):
 
 ```ts
-import { klingai, type KlingAIVideoModelOptions } from '@ai-sdk/klingai';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { klingai, type KlingAIVideoModelOptions } from '@alran/klingai';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { videos } = await generateVideo({
   model: klingai.video('kling-v3.0-t2v'),
@@ -244,8 +244,8 @@ Multi-shot also works with image-to-video by combining a start frame image with 
 Generate a video that combines reference images using the top-level `inputReferences` option.
 
 ```ts
-import { klingai, type KlingAIVideoModelOptions } from '@ai-sdk/klingai';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { klingai, type KlingAIVideoModelOptions } from '@alran/klingai';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { videos } = await generateVideo({
   model: klingai.video('kling-v1.6-i2v'),
@@ -269,8 +269,8 @@ const { videos } = await generateVideo({
 Generate video by transferring motion from a reference video to a character image:
 
 ```ts
-import { klingai, type KlingAIVideoModelOptions } from '@ai-sdk/klingai';
-import { experimental_generateVideo as generateVideo } from 'ai';
+import { klingai, type KlingAIVideoModelOptions } from '@alran/klingai';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 
 const { videos } = await generateVideo({
   model: klingai.video('kling-v3.0-motion-control'),

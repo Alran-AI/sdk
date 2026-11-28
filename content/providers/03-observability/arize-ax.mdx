@@ -33,14 +33,14 @@ In Next.js applications, use one of the OpenInference span processors with `regi
 First, install the required dependencies for the AI SDK, OpenTelemetry and OpenInference.
 
 ```bash
-npm install ai @ai-sdk/openai @ai-sdk/otel @vercel/otel @arizeai/openinference-vercel @opentelemetry/exporter-trace-otlp-proto
+npm install ai @alran/openai @alran/otel @vercel/otel @arizeai/openinference-vercel @opentelemetry/exporter-trace-otlp-proto
 ```
 
 Then, in your `instrumentation.ts` file add the following, including the AI SDK telemetry integration registration:
 
 ```typescript filename="instrumentation"
-import { registerTelemetry } from 'ai';
-import { LegacyOpenTelemetry } from '@ai-sdk/otel';
+import { registerTelemetry } from '@alran/sdk';
+import { LegacyOpenTelemetry } from '@alran/otel';
 import { registerOTel } from '@vercel/otel';
 import {
   isOpenInferenceSpan,
@@ -78,8 +78,8 @@ Spans will show up in Arize AX under the project specified in the `model_id` fie
 Once the integration is registered, telemetry is emitted automatically for all AI SDK calls:
 
 ```typescript
-import { generateText } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 const result = await generateText({
   model: openai('gpt-6-luna'),
@@ -96,14 +96,14 @@ In Node.js you can use the `NodeSDK` or the `NodeTraceProvider`.
 First, install the required dependencies for the AI SDK, OpenTelemetry and OpenInference.
 
 ```bash
-npm install ai @ai-sdk/openai @ai-sdk/otel @opentelemetry/sdk-node @arizeai/openinference-vercel @opentelemetry/exporter-trace-otlp-proto @opentelemetry/resources
+npm install ai @alran/openai @alran/otel @opentelemetry/sdk-node @arizeai/openinference-vercel @opentelemetry/exporter-trace-otlp-proto @opentelemetry/resources
 ```
 
 Then, in your instrumentation.ts file add the following:
 
 ```typescript
-import { registerTelemetry } from 'ai';
-import { LegacyOpenTelemetry } from '@ai-sdk/otel';
+import { registerTelemetry } from '@alran/sdk';
+import { LegacyOpenTelemetry } from '@alran/otel';
 import {
   isOpenInferenceSpan,
   OpenInferenceSimpleSpanProcessor,
@@ -151,14 +151,14 @@ const result = await generateText({
 First, install the required dependencies for the AI SDK, OpenTelemetry and OpenInference.
 
 ```bash
-npm install ai @ai-sdk/openai @ai-sdk/otel @opentelemetry/sdk-trace-node @arizeai/openinference-vercel @opentelemetry/exporter-trace-otlp-proto @opentelemetry/resources
+npm install ai @alran/openai @alran/otel @opentelemetry/sdk-trace-node @arizeai/openinference-vercel @opentelemetry/exporter-trace-otlp-proto @opentelemetry/resources
 ```
 
 Then, in your instrumentation.ts file add the following:
 
 ```typescript
-import { registerTelemetry } from 'ai';
-import { LegacyOpenTelemetry } from '@ai-sdk/otel';
+import { registerTelemetry } from '@alran/sdk';
+import { LegacyOpenTelemetry } from '@alran/otel';
 import {
   isOpenInferenceSpan,
   OpenInferenceSimpleSpanProcessor,

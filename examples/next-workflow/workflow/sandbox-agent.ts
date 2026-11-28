@@ -2,13 +2,13 @@ import {
   createModelCallToUIChunkTransform,
   WorkflowAgent,
   type ModelCallStreamPart,
-} from '@ai-sdk/workflow';
+} from '@alran/workflow';
 import {
   convertToModelMessages,
   tool,
   type Experimental_SandboxSession as SandboxSession,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 import { getWritable } from 'workflow';
 import { z } from 'zod';
 import { mockSequenceModel } from './mock-model';

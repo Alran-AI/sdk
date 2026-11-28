@@ -2,8 +2,8 @@ import {
   openai,
   type OpenaiResponsesSourceDocumentProviderMetadata,
   type OpenaiResponsesTextProviderMetadata,
-} from '@ai-sdk/openai';
-import { streamText } from 'ai';
+} from '@alran/openai';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 import { downloadOpenaiContainerFile } from '../../lib/download-openai-container-file';
 

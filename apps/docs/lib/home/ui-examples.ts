@@ -10,8 +10,8 @@ export const UI_EXAMPLES: CodeExample[] = [
     'chat.tsx',
     `'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 import { useState } from 'react';
 
 export default function Chat() {
@@ -54,7 +54,7 @@ export default function Chat() {
     'completion.tsx',
     `'use client';
 
-import { useCompletion } from '@ai-sdk/react';
+import { useCompletion } from '@alran/react';
 
 export default function Completion() {
   const {
@@ -86,7 +86,7 @@ export default function Completion() {
 
 import {
   experimental_useObject as useObject,
-} from '@ai-sdk/react';
+} from '@alran/react';
 import { z } from 'zod/v4';
 
 const notificationSchema = z.object({
@@ -126,8 +126,8 @@ export default function Notifications() {
     'chat-tools.tsx',
     `'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 import { useState } from 'react';
 
 export default function Chat() {
@@ -167,8 +167,8 @@ export default function Chat() {
     'generative-ui.tsx',
     `'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport, type UIMessage } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport, type UIMessage } from '@alran/sdk';
 import { useState } from 'react';
 
 type WeatherProps = {
@@ -239,8 +239,8 @@ export default function Chat() {
     'streaming-data.tsx',
     `'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport, type UIMessage } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport, type UIMessage } from '@alran/sdk';
 
 type DataMessage = UIMessage<unknown, {
   notification: { message: string };
@@ -285,8 +285,8 @@ export default function Chat() {
     'chat-persistence.tsx',
     `'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport, type UIMessage } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport, type UIMessage } from '@alran/sdk';
 import { useState } from 'react';
 
 export default function Chat({
@@ -334,8 +334,8 @@ export default function Chat({
     'stream-status.tsx',
     `'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 import { useState } from 'react';
 
 export default function Chat() {

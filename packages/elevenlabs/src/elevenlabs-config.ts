@@ -2,7 +2,7 @@ import type {
   Resolvable,
   FetchFunction,
   WebSocketConstructor,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 
 export type ElevenLabsConfig = {
   provider: string;

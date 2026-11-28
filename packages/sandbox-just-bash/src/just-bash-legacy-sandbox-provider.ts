@@ -1,8 +1,8 @@
 import type {
   HarnessV1NetworkSandboxSession,
   HarnessV1SandboxProvider,
-} from '@ai-sdk/harness';
-import type { Experimental_SandboxSession as SandboxSession } from '@ai-sdk/provider-utils';
+} from '@alran/harness';
+import type { Experimental_SandboxSession as SandboxSession } from '@alran/provider-utils';
 import { Sandbox } from 'just-bash';
 import { JustBashNetworkSandboxSession } from './just-bash-network-sandbox-session';
 import { ensureRealpath } from './utils';

@@ -1,5 +1,5 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { generateText, type ModelMessage } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { generateText, type ModelMessage } from '@alran/sdk';
 import { print } from '../../lib/print';
 import { run } from '../../lib/run';
 

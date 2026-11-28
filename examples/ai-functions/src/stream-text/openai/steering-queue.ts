@@ -1,5 +1,10 @@
-import { openai } from '@ai-sdk/openai';
-import { experimental_createSteering, isStepCount, streamText, tool } from 'ai';
+import { openai } from '@alran/openai';
+import {
+  experimental_createSteering,
+  isStepCount,
+  streamText,
+  tool,
+} from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

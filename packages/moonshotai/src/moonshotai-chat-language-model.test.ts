@@ -3,10 +3,10 @@ import {
   UnsupportedFunctionalityError,
   type JSONSchema7,
   type LanguageModelV4Prompt,
-} from '@ai-sdk/provider';
-import { isProviderStreamError } from '@ai-sdk/provider-utils';
-import { convertReadableStreamToArray } from '@ai-sdk/provider-utils/test';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+} from '@alran/provider';
+import { isProviderStreamError } from '@alran/provider-utils';
+import { convertReadableStreamToArray } from '@alran/provider-utils/test';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import fs from 'node:fs';
 import { beforeEach, describe, expect, it } from 'vitest';
 import type {

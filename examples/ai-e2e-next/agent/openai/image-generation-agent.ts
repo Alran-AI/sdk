@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { ToolLoopAgent, type InferAgentUIMessage } from 'ai';
+import { openai } from '@alran/openai';
+import { ToolLoopAgent, type InferAgentUIMessage } from '@alran/sdk';
 export const openaiImageGenerationAgent = new ToolLoopAgent({
   model: openai('gpt-5.4-nano'),
   tools: {

@@ -5,7 +5,7 @@ import {
   resolve,
   type FetchFunction,
   type Resolvable,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { replicateFailedResponseHandler } from './replicate-error';
 
 /**

@@ -7,7 +7,7 @@ The **[Google provider](https://ai-sdk.dev/providers/ai-sdk-providers/google)** 
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/google
+npm i ai @alran/google
 ```
 
 ## Skill for Coding Agents
@@ -21,8 +21,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { google } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: google('gemini-3.1-pro-preview'),

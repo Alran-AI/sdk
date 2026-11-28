@@ -3,7 +3,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { TypeSafeAiDecisionModelOptions } from './typesafe-ai-decision-model-options';
 
 export const typeSafeAiProviderOptions = {

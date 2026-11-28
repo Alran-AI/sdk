@@ -1,5 +1,5 @@
 import vm from 'node:vm';
-import { UnsupportedFunctionalityError } from '@ai-sdk/provider';
+import { UnsupportedFunctionalityError } from '@alran/provider';
 import { describe, expect, it, vi } from 'vitest';
 import { convertInlineFileDataToUint8Array } from './convert-inline-file-data-to-uint8-array';
 

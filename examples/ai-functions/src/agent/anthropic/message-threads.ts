@@ -1,5 +1,5 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { stepCountIs, ToolLoopAgent } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { stepCountIs, ToolLoopAgent } from '@alran/sdk';
 import { run } from '../../lib/run';
 import { weatherTool } from '../../tools/weather-tool';
 

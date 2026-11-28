@@ -1,4 +1,4 @@
-import type { TextStreamPart, ToolSet } from 'ai';
+import type { TextStreamPart, ToolSet } from '@alran/sdk';
 import { describe, expect, it } from 'vitest';
 import type { HarnessV1StreamPart } from '../../v1';
 import { translateStreamPart } from './translate-stream-part';

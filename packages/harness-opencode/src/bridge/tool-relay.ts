@@ -1,5 +1,5 @@
 import { createServer, type Server } from 'node:http';
-import type { BridgeTurn } from '@ai-sdk/harness/bridge';
+import type { BridgeTurn } from '@alran/harness/bridge';
 import { ToolRelayAuthorizer, type ToolRelayCall } from './tool-relay-auth';
 
 export type ToolRelay = {

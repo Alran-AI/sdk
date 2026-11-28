@@ -1,5 +1,5 @@
-import { HarnessCapabilityUnsupportedError } from '@ai-sdk/harness';
-import { createMCPClient, type MCPClient } from '@ai-sdk/mcp';
+import { HarnessCapabilityUnsupportedError } from '@alran/harness';
+import { createMCPClient, type MCPClient } from '@alran/mcp';
 import { z } from 'zod/v4';
 import type { FxTool } from './fx-runtime';
 

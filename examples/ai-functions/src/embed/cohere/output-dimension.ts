@@ -1,5 +1,5 @@
-import { cohere, type CohereEmbeddingModelOptions } from '@ai-sdk/cohere';
-import { embed } from 'ai';
+import { cohere, type CohereEmbeddingModelOptions } from '@alran/cohere';
+import { embed } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

@@ -51,7 +51,7 @@ Let's create a simple React component that will call the `generate` function whe
 
 import { useState } from 'react';
 import { generate } from './actions';
-import { readStreamableValue } from '@ai-sdk/rsc';
+import { readStreamableValue } from '@alran/rsc';
 
 // Allow streaming responses up to 30 seconds
 export const maxDuration = 30;
@@ -90,8 +90,8 @@ Now let's implement the `generate` function. We'll use the `streamText` function
 ```typescript filename='app/actions.ts'
 'use server';
 
-import { streamText, Output } from 'ai';
-import { createStreamableValue } from '@ai-sdk/rsc';
+import { streamText, Output } from '@alran/sdk';
+import { createStreamableValue } from '@alran/rsc';
 import { z } from 'zod';
 
 export async function generate(input: string) {

@@ -1,9 +1,9 @@
 import {
   openai,
   type OpenAILanguageModelResponsesOptions,
-} from '@ai-sdk/openai';
+} from '@alran/openai';
 import { weatherTool } from '../../tools/weather-tool';
-import { isStepCount, streamText, tool } from 'ai';
+import { isStepCount, streamText, tool } from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

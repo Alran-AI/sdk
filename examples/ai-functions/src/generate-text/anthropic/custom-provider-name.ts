@@ -2,8 +2,8 @@ import {
   createAnthropic,
   anthropic,
   type AnthropicLanguageModelOptions,
-} from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+} from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 import { print } from '../../lib/print';
 

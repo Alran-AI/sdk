@@ -1,5 +1,5 @@
-import { gateway } from '@ai-sdk/gateway';
-import type { EmbeddingModelV2, LanguageModelV2 } from '@ai-sdk/provider';
+import { gateway } from '@alran/gateway';
+import type { EmbeddingModelV2, LanguageModelV2 } from '@alran/provider';
 import { beforeEach, afterEach, describe, expect, it, vi } from 'vitest';
 
 import { MockEmbeddingModelV3 } from '../test/mock-embedding-model-v3';

@@ -64,7 +64,7 @@ You can also use the default `telnyx` export when `TELNYX_API_KEY` is set in you
 
 ```typescript
 import { telnyx } from '@telnyx/ai-sdk-provider';
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: telnyx('Qwen/Qwen3-235B-A22B'),
@@ -78,7 +78,7 @@ console.log(text);
 
 ```typescript
 import { telnyx } from '@telnyx/ai-sdk-provider';
-import { embed } from 'ai';
+import { embed } from '@alran/sdk';
 
 const { embedding } = await embed({
   model: telnyx.embeddingModel('thenlper/gte-large'),
@@ -92,7 +92,7 @@ console.log(embedding);
 
 ```typescript
 import { telnyx } from '@telnyx/ai-sdk-provider';
-import { transcribe } from 'ai';
+import { transcribe } from '@alran/sdk';
 import { readFile } from 'node:fs/promises';
 
 const result = await transcribe({
@@ -107,7 +107,7 @@ console.log(result.text);
 
 ```typescript
 import { telnyx } from '@telnyx/ai-sdk-provider';
-import { generateSpeech } from 'ai';
+import { generateSpeech } from '@alran/sdk';
 
 const { audio } = await generateSpeech({
   model: telnyx.speech('Telnyx.NaturalHD.astra'),

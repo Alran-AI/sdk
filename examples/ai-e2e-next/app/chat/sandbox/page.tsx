@@ -2,11 +2,11 @@
 
 import type { SandboxAgentUIMessage } from '@/agent/openai/sandbox-agent';
 import SandboxShellView from '@/components/tool/sandbox-shell-view';
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import {
   DefaultChatTransport,
   lastAssistantMessageIsCompleteWithApprovalResponses,
-} from 'ai';
+} from '@alran/sdk';
 import { useState } from 'react';
 
 export default function Chat() {

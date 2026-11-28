@@ -1,5 +1,5 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { generateText, Output } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { generateText, Output } from '@alran/sdk';
 import { z as z4 } from 'zod/v4';
 import { print } from '../../lib/print';
 import { run } from '../../lib/run';

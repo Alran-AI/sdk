@@ -12,7 +12,7 @@ The `useChat` transport system provides fine-grained control over how messages a
 By default, `useChat` uses HTTP POST requests to send messages to `/api/chat`:
 
 ```tsx
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 
 // Uses default HTTP transport
 const { messages, sendMessage } = useChat();
@@ -21,8 +21,8 @@ const { messages, sendMessage } = useChat();
 This is equivalent to:
 
 ```tsx
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 
 const { messages, sendMessage } = useChat({
   transport: new DefaultChatTransport({
@@ -36,8 +36,8 @@ const { messages, sendMessage } = useChat({
 Configure the default transport with custom options:
 
 ```tsx
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 
 const { messages, sendMessage } = useChat({
   transport: new DefaultChatTransport({
@@ -104,8 +104,8 @@ useful for chats with frequent client-side tool results or other multi-step
 interactions.
 
 ```tsx
-import { useChat } from '@ai-sdk/react';
-import { WebSocketChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { WebSocketChatTransport } from '@alran/sdk';
 import { useMemo } from 'react';
 
 export default function Chat() {
@@ -180,8 +180,8 @@ This is useful for:
 - **Single-process applications**: Desktop or CLI apps where client and agent run together
 
 ```tsx
-import { useChat } from '@ai-sdk/react';
-import { DirectChatTransport, ToolLoopAgent } from 'ai';
+import { useChat } from '@alran/react';
+import { DirectChatTransport, ToolLoopAgent } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const agent = new ToolLoopAgent({
@@ -231,11 +231,11 @@ For complete API details, see the [DirectChatTransport reference](/docs/referenc
 
 ## Workflow Transport
 
-For chat apps built on the [Workflow SDK](/docs/agents/workflow-agent), `WorkflowChatTransport` from `@ai-sdk/workflow` provides automatic stream reconnection. It handles the common scenario where a workflow function times out mid-stream — the transport detects the missing `finish` event and reconnects to resume from where it left off.
+For chat apps built on the [Workflow SDK](/docs/agents/workflow-agent), `WorkflowChatTransport` from `@alran/workflow` provides automatic stream reconnection. It handles the common scenario where a workflow function times out mid-stream — the transport detects the missing `finish` event and reconnects to resume from where it left off.
 
 ```tsx
-import { useChat } from '@ai-sdk/react';
-import { WorkflowChatTransport } from '@ai-sdk/workflow/client';
+import { useChat } from '@alran/react';
+import { WorkflowChatTransport } from '@alran/workflow/client';
 import { useMemo } from 'react';
 
 export default function Chat() {
@@ -275,7 +275,7 @@ For the full API reference, see [`WorkflowChatTransport`](/docs/reference/ai-sdk
 
 The [Chat SDK](https://chat-sdk.dev) Web adapter (`@chat-adapter/web`) serves a `useChat` endpoint from a Chat SDK bot. It speaks the [UI message stream protocol](/docs/ai-sdk-ui/stream-protocol), so the default transport works without changes. Use it when the same bot also runs on Slack, Microsoft Teams, Discord, or other [chat platforms](/docs/agents/chat-platforms), and you want one set of handlers for all of them.
 
-<InstallPackages packages="ai @ai-sdk/react chat @chat-adapter/web @chat-adapter/state-redis" />
+<InstallPackages packages="ai @alran/react chat @chat-adapter/web @chat-adapter/state-redis" />
 
 On the server, register the Web adapter and handle messages with `onDirectMessage`. Each browser conversation is a direct message thread:
 
@@ -284,7 +284,7 @@ import { Chat } from 'chat';
 import { toAiMessages } from 'chat/ai';
 import { createWebAdapter } from '@chat-adapter/web';
 import { createRedisState } from '@chat-adapter/state-redis';
-import { ToolLoopAgent } from 'ai';
+import { ToolLoopAgent } from '@alran/sdk';
 import { getSession } from './session'; // your app's auth
 
 const agent = new ToolLoopAgent({
@@ -337,8 +337,8 @@ On the client, point the default transport at the route:
 ```tsx filename="app/page.tsx"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 
 export default function Chat() {
   const { messages, sendMessage } = useChat({

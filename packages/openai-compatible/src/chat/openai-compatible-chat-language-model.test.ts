@@ -5,9 +5,9 @@ import {
   TypeValidationError,
   type LanguageModelV4CallOptions,
   type LanguageModelV4Prompt,
-} from '@ai-sdk/provider';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
-import { convertReadableStreamToArray } from '@ai-sdk/provider-utils/test';
+} from '@alran/provider';
+import { createTestServer } from '@alran/test-server/with-vitest';
+import { convertReadableStreamToArray } from '@alran/provider-utils/test';
 import { createOpenAICompatible } from '../openai-compatible-provider';
 import { OpenAICompatibleChatLanguageModel } from './openai-compatible-chat-language-model';
 

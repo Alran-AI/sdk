@@ -8,7 +8,7 @@ import {
   type LanguageModelV4Prompt,
   type LanguageModelV4ProviderTool,
   type LanguageModelV4Usage,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   DelayedPromise,
   dynamicTool,
@@ -20,9 +20,9 @@ import {
   type Experimental_SandboxSession as SandboxSession,
   type ToolExecuteFunction,
   type ToolResultOutput,
-} from '@ai-sdk/provider-utils';
-import { GatewayAuthenticationError } from '@ai-sdk/gateway';
-import { mockId } from '@ai-sdk/provider-utils/test';
+} from '@alran/provider-utils';
+import { GatewayAuthenticationError } from '@alran/gateway';
+import { mockId } from '@alran/provider-utils/test';
 import {
   afterEach,
   assert,

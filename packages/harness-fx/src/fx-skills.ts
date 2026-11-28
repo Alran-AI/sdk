@@ -1,4 +1,4 @@
-import type { HarnessV1Skill } from '@ai-sdk/harness';
+import type { HarnessV1Skill } from '@alran/harness';
 
 export async function createFxSkillsRuntime({
   skills,

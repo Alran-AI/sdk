@@ -1,26 +1,26 @@
 ---
 title: Terminal UI
-description: Use @ai-sdk/tui with HarnessAgent.
+description: Use @alran/tui with HarnessAgent.
 ---
 
 # Harnesses with Terminal UI
 
-`@ai-sdk/tui` can render harness streams, tool calls, reasoning sections, and
+`@alran/tui` can render harness streams, tool calls, reasoning sections, and
 approval prompts in a terminal. Because `HarnessAgent` requires a session for
 `generate` and `stream` calls, wrap it with a small `AgentTUIAgent` adapter that injects one
 session for the lifetime of the terminal UI.
 
 ## Installation
 
-<InstallPackages packages="@ai-sdk/tui @ai-sdk/harness @ai-sdk/harness-codex @ai-sdk/sandbox-vercel" />
+<InstallPackages packages="@alran/tui @alran/harness @alran/harness-codex @alran/sandbox-vercel" />
 
 ## Example
 
 ```ts filename='tui.ts'
-import { HarnessAgent, type HarnessAgentSession } from '@ai-sdk/harness/agent';
-import { codex } from '@ai-sdk/harness-codex';
-import { createVercelNetworkSandboxSession } from '@ai-sdk/sandbox-vercel';
-import { runAgentTUI, type AgentTUIAgent } from '@ai-sdk/tui';
+import { HarnessAgent, type HarnessAgentSession } from '@alran/harness/agent';
+import { codex } from '@alran/harness-codex';
+import { createVercelNetworkSandboxSession } from '@alran/sandbox-vercel';
+import { runAgentTUI, type AgentTUIAgent } from '@alran/tui';
 
 const agent = new HarnessAgent({
   harness: codex,

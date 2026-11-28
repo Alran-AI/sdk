@@ -7,7 +7,7 @@ The **[Anthropic provider](https://ai-sdk.dev/providers/ai-sdk-providers/anthrop
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/anthropic
+npm i ai @alran/anthropic
 ```
 
 ## Skill for Coding Agents
@@ -21,8 +21,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { anthropic } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: anthropic('claude-haiku-5-5'),

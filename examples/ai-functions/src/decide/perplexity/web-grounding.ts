@@ -1,8 +1,8 @@
 import {
   perplexity,
   type PerplexityDecisionModelOptions,
-} from '@ai-sdk/perplexity';
-import { experimental_decide } from 'ai';
+} from '@alran/perplexity';
+import { experimental_decide } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

@@ -1,4 +1,4 @@
-import { type Resolvable, type FetchFunction } from '@ai-sdk/provider-utils';
+import { type Resolvable, type FetchFunction } from '@alran/provider-utils';
 
 export type HuggingFaceConfig = {
   provider: string;

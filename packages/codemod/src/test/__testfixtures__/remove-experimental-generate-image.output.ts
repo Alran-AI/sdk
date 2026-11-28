@@ -1,5 +1,5 @@
 // @ts-ignore v6 API fixture for removed exports.
-import { generateImage, type GenerateImageResult } from 'ai';
+import { generateImage, type GenerateImageResult } from '@alran/sdk';
 
 declare const imageModel: any;
 

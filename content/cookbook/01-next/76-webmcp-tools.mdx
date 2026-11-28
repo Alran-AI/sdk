@@ -16,7 +16,7 @@ The [runnable shopping cart](https://github.com/vercel/ai/tree/main/examples/ai-
 
 In a Next.js App Router application, install:
 
-<Snippet text="pnpm add ai @ai-sdk/react @ai-sdk/mcp @ai-sdk/openai zod" />
+<Snippet text="pnpm add ai @alran/react @alran/mcp @alran/openai zod" />
 
 Set `OPENAI_API_KEY` in `.env.local` and run `pnpm exec next dev --hostname 127.0.0.1`.
 
@@ -108,7 +108,7 @@ import {
   createMCPClient,
   Experimental_WebMCPTransport as WebMCPTransport,
   type MCPClient,
-} from '@ai-sdk/mcp';
+} from '@alran/mcp';
 import { registerCartTools } from './cart-tools';
 
 const client = useRef<MCPClient>();
@@ -160,15 +160,15 @@ Use **[`createMCPTools`](/docs/reference/ai-sdk-core/create-mcp-tools)** to vali
 This local demo rejects attachments and nonlocal requests. Copy the example's [local request guard](https://github.com/vercel/ai/blob/main/examples/ai-e2e-next/app/api/code-execution-files/is-local-development-request.ts) to the path imported below.
 
 ```ts filename="app/api/chat/webmcp/route.ts"
-import { createMCPTools, MCPClientError } from '@ai-sdk/mcp';
-import { openai } from '@ai-sdk/openai';
+import { createMCPTools, MCPClientError } from '@alran/mcp';
+import { openai } from '@alran/openai';
 import {
   convertToModelMessages,
   createUIMessageStreamResponse,
   safeValidateUIMessages,
   streamText,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 import { isLocalDevelopmentRequest } from '../../code-execution-files/is-local-development-request';
 
 export async function POST(request: Request) {
@@ -241,11 +241,11 @@ The API key stays on the server. The tools have no `execute` function here: exec
 In the same client component, discover the current tools before each request. Handle model tool calls with the browser client and return results through `addToolOutput`:
 
 ```tsx
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import {
   DefaultChatTransport,
   lastAssistantMessageIsCompleteWithToolCalls,
-} from 'ai';
+} from '@alran/sdk';
 
 const { messages, sendMessage, addToolOutput, status } = useChat({
   transport: new DefaultChatTransport({

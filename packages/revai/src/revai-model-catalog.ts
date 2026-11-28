@@ -2,7 +2,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { RevaiTranscriptionModelOptions } from './revai-transcription-model-options';
 
 export const revaiProviderOptions = {

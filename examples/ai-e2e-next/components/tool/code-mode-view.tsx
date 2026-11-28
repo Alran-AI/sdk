@@ -1,5 +1,5 @@
-import type { CodeModeTool } from '@ai-sdk/code-mode';
-import type { UIToolInvocation } from 'ai';
+import type { CodeModeTool } from '@alran/code-mode';
+import type { UIToolInvocation } from '@alran/sdk';
 
 type CodeModeInvocation = UIToolInvocation<CodeModeTool>;
 

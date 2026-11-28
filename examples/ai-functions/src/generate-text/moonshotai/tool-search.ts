@@ -1,4 +1,4 @@
-import { generateText, isStepCount, tool, toolSearch } from 'ai';
+import { generateText, isStepCount, tool, toolSearch } from '@alran/sdk';
 import { z } from 'zod/v4';
 import { run } from '../../lib/run';
 

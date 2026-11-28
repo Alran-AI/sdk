@@ -1,7 +1,7 @@
 import type {
   HarnessV1RequestTransformation,
   HarnessV1NetworkPolicy,
-} from '@ai-sdk/harness';
+} from '@alran/harness';
 import type {
   NetworkPolicy,
   NetworkPolicyRule,

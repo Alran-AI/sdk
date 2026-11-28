@@ -2,10 +2,10 @@ import {
   HarnessAgent,
   createFileReporter,
   createTraceTreeReporter,
-} from '@ai-sdk/harness/agent';
-import { cline } from '@ai-sdk/harness-cline';
+} from '@alran/harness/agent';
+import { cline } from '@alran/harness-cline';
 import { getUserNameTool } from '@/lib/tools/get-user-name-tool';
-import type { InferUITools, UIMessage } from 'ai';
+import type { InferUITools, UIMessage } from '@alran/sdk';
 
 export const clineHarnessAgent = new HarnessAgent({
   harness: cline,

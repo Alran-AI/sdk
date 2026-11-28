@@ -1,4 +1,4 @@
-import { APICallError } from '@ai-sdk/provider';
+import { APICallError } from '@alran/provider';
 import {
   createJsonErrorResponseHandler,
   createJsonResponseHandler,
@@ -7,7 +7,7 @@ import {
   lazySchema,
   type ResponseHandler,
   zodSchema,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 
 export const tencentTokenHubErrorDataSchema = lazySchema(() =>

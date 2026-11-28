@@ -1,5 +1,5 @@
-import { experimental_decide } from 'ai';
-import { Experimental_DecisionMockModelV4 } from 'ai/test';
+import { experimental_decide } from '@alran/sdk';
+import { Experimental_DecisionMockModelV4 } from '@alran/sdk/test';
 import { run } from '../../lib/run';
 
 run(async () => {

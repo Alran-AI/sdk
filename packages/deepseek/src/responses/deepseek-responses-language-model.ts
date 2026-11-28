@@ -10,7 +10,7 @@ import {
   type LanguageModelV4StreamResult,
   type SharedV4ProviderMetadata,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   type Resolvable,
   resolve,
@@ -31,7 +31,7 @@ import {
   type InferSchema,
   type ParseResult,
   type ResponseHandler,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { deepSeekErrorSchema } from '../chat/deepseek-chat-api-types';
 import { convertToDeepSeekResponsesInput } from './convert-to-deepseek-responses-input';
 import {

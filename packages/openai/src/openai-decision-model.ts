@@ -6,7 +6,7 @@ import {
   type Experimental_DecisionModelV4Input as DecisionModelV4Input,
   type JSONObject,
   type JSONValue,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   resolve,
   lazySchema,
@@ -21,7 +21,7 @@ import {
   serializeModelOptions,
   WORKFLOW_DESERIALIZE,
   WORKFLOW_SERIALIZE,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import {
   prepareOpenAIConfigForWorkflowDeserialize,

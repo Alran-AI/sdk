@@ -4,16 +4,16 @@ import type {
   LanguageModelV4CallOptions,
   LanguageModelV4GenerateResult,
   LanguageModelV4Prompt,
-} from '@ai-sdk/provider';
-import { EXPERIMENTAL_EMBEDDING_MODEL_MAX_INPUT_BYTES_PER_CALL } from '@ai-sdk/provider-utils';
+} from '@alran/provider';
+import { EXPERIMENTAL_EMBEDDING_MODEL_MAX_INPUT_BYTES_PER_CALL } from '@alran/provider-utils';
 import {
   convertReadableStreamToArray,
   mockId,
-} from '@ai-sdk/provider-utils/test';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+} from '@alran/provider-utils/test';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import fs from 'node:fs';
 import { beforeEach, describe, it, expect, vi } from 'vitest';
-import { OpenAIResponsesLanguageModel } from '@ai-sdk/openai/internal';
+import { OpenAIResponsesLanguageModel } from '@alran/openai/internal';
 import { createAzure, type AzureDeepSeekLanguageModelOptions } from './index';
 
 vi.mock('./version', () => ({

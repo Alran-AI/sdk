@@ -1,5 +1,5 @@
-import { createAnthropicAws } from '@ai-sdk/anthropic-aws';
-import { generateText } from 'ai';
+import { createAnthropicAws } from '@alran/anthropic-aws';
+import { generateText } from '@alran/sdk';
 import { print } from '../../lib/print';
 import { run } from '../../lib/run';
 

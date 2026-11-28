@@ -1,5 +1,5 @@
-import { mistral } from '@ai-sdk/mistral';
-import { generateText, type ModelMessage } from 'ai';
+import { mistral } from '@alran/mistral';
+import { generateText, type ModelMessage } from '@alran/sdk';
 import { print } from '../../lib/print';
 import { run } from '../../lib/run';
 

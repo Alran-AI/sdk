@@ -1,6 +1,6 @@
 import { run } from '../../lib/run';
-import { vertexAnthropic } from '@ai-sdk/google-vertex/anthropic';
-import { generateText, isStepCount } from 'ai';
+import { vertexAnthropic } from '@alran/google-vertex/anthropic';
+import { generateText, isStepCount } from '@alran/sdk';
 
 run(async () => {
   let editorContent = `

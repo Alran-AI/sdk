@@ -4,11 +4,11 @@ import type {
   EmbeddingModelV4,
   ProviderV4,
   ImageModelV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   OpenAICompatibleCompletionLanguageModel,
   OpenAICompatibleEmbeddingModel,
-} from '@ai-sdk/openai-compatible';
+} from '@alran/openai-compatible';
 import {
   type Resolvable,
   resolveWith,
@@ -16,7 +16,7 @@ import {
   withoutTrailingSlash,
   withUserAgentSuffix,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import type { DeepInfraChatModelId } from './deepinfra-chat-options';
 import type { DeepInfraEmbeddingModelId } from './deepinfra-embedding-options';
 import type { DeepInfraCompletionModelId } from './deepinfra-completion-options';

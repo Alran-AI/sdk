@@ -1,4 +1,7 @@
-import { createUIMessageStreamResponse, simulateReadableStream } from 'ai';
+import {
+  createUIMessageStreamResponse,
+  simulateReadableStream,
+} from '@alran/sdk';
 
 // Echoes the `subagent` value received so the stale-transport fix (#7819) can be verified
 export async function POST(req: Request) {

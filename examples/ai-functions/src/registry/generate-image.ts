@@ -1,4 +1,4 @@
-import { generateImage } from 'ai';
+import { generateImage } from '@alran/sdk';
 import { myImageModels } from './setup-registry';
 import { presentImages } from '../lib/present-image';
 import { run } from '../lib/run';

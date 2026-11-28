@@ -1,9 +1,9 @@
-import type { FilePart } from 'ai';
+import type { FilePart } from '@alran/sdk';
 import {
   stringifyForTelemetry,
   stringifyDecisionStateForTelemetry,
 } from './stringify-for-telemetry';
-import type { LanguageModelV4Prompt } from '@ai-sdk/provider';
+import type { LanguageModelV4Prompt } from '@alran/provider';
 import { describe, it, expect } from 'vitest';
 
 describe('stringifyForTelemetry', () => {

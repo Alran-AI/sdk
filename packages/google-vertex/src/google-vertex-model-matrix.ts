@@ -1,4 +1,4 @@
-import type { ModelCapability } from '@ai-sdk/provider';
+import type { ModelCapability } from '@alran/provider';
 
 export type VertexRequestConfig = {
   language?: { endpoint: boolean; maxOutputTokens?: number };
@@ -32,7 +32,7 @@ export type VertexRequestConfig = {
  * builder applies the Vertex AI restrictions on top of its capabilities.
  */
 export type GoogleVertexLanguageModelRow = {
-  /** Model ID in the `@ai-sdk/google` catalog that this model extends. */
+  /** Model ID in the `@alran/google` catalog that this model extends. */
   googleModelId: string;
 };
 

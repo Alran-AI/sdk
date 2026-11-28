@@ -7,7 +7,7 @@ The **[Hugging Face Inference Providers](https://huggingface.co/docs/inference-p
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/huggingface
+npm i ai @alran/huggingface
 ```
 
 ## Skill for Coding Agents
@@ -21,8 +21,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { huggingface } from '@ai-sdk/huggingface';
-import { generateText } from 'ai';
+import { huggingface } from '@alran/huggingface';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: huggingface('meta-llama/Llama-3.1-8B-Instruct'),

@@ -1,5 +1,5 @@
-import { convertUint8ArrayToBase64 } from '@ai-sdk/provider-utils';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import { convertUint8ArrayToBase64 } from '@alran/provider-utils';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { describe, expect, it, vi } from 'vitest';
 import { createPerplexity } from './perplexity-provider';
 

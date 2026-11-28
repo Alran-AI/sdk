@@ -2,7 +2,7 @@ import {
   lazySchema,
   zodSchema,
   createProviderExecutedToolFactory,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 
 const codeExecutionOutputSchema = lazySchema(() =>

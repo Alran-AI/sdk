@@ -1,8 +1,8 @@
 import {
   DIRECT_TOOL_CALL,
   experimental_codeModeTool as codeModeTool,
-} from '@ai-sdk/code-mode';
-import { isStepCount, streamText, tool } from 'ai';
+} from '@alran/code-mode';
+import { isStepCount, streamText, tool } from '@alran/sdk';
 import { z } from 'zod';
 import { printFullStream } from '../../lib/print-full-stream';
 import { run } from '../../lib/run';

@@ -1,4 +1,4 @@
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 import { registry } from './setup-registry';
 import { run } from '../lib/run';
 

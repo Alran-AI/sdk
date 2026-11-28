@@ -1,6 +1,6 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import assert from 'node:assert/strict';
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 const blockedDomain = 'wikipedia.org';

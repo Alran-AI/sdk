@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { UIMessage, UIMessageChunk } from 'ai';
+import type { UIMessage, UIMessageChunk } from '@alran/sdk';
 import { MockScreen, MockUserInput } from '../test/mock-terminal';
 import { TerminalRenderer } from './terminal-renderer';
 

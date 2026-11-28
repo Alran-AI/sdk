@@ -1,5 +1,5 @@
-import { google } from '@ai-sdk/google';
-import { experimental_decide } from 'ai';
+import { google } from '@alran/google';
+import { experimental_decide } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

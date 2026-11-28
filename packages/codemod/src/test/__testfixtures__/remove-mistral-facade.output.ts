@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { createMistral } from '@ai-sdk/mistral';
+import { createMistral } from '@alran/mistral';
 
 const mistral = createMistral({
   apiKey: 'key',

@@ -6,10 +6,10 @@ description: Learn how to use Cohere with AI Gateway and the direct provider.
 # Cohere Provider
 
 The [Cohere](https://cohere.com/) provider contains language and embedding model support for the Cohere chat API.
-You can use Cohere models through [AI Gateway](/providers/ai-sdk-providers/ai-gateway) (recommended) or connect directly with `@ai-sdk/cohere`.
+You can use Cohere models through [AI Gateway](/providers/ai-sdk-providers/ai-gateway) (recommended) or connect directly with `@alran/cohere`.
 
 ```ts provider="cohere" model="cohere/command-a"
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const { text } = await generateText({
@@ -37,11 +37,11 @@ See the [AI Gateway provider documentation](/providers/ai-sdk-providers/ai-gatew
 
 Gateway feature and provider-option support depends on the model and the provider serving the request. See [Gateway provider options](https://vercel.com/docs/ai-gateway/models-and-providers/provider-options).
 
-## Using `@ai-sdk/cohere`
+## Using `@alran/cohere`
 
-For direct access to Cohere, install `ai` and `@ai-sdk/cohere`:
+For direct access to Cohere, install `ai` and `@alran/cohere`:
 
-<InstallPackages packages="ai @ai-sdk/cohere" />
+<InstallPackages packages="ai @alran/cohere" />
 
 Set your Cohere API credential in the `COHERE_API_KEY` environment variable:
 
@@ -49,27 +49,27 @@ Set your Cohere API credential in the `COHERE_API_KEY` environment variable:
 export COHERE_API_KEY=your_api_key_here
 ```
 
-AI Gateway does not expose every API in `@ai-sdk/cohere`. Use the direct provider for provider-specific APIs or custom connection settings.
+AI Gateway does not expose every API in `@alran/cohere`. Use the direct provider for provider-specific APIs or custom connection settings.
 
 <Note>
-  The following sections document the direct `@ai-sdk/cohere` provider,
+  The following sections document the direct `@alran/cohere` provider,
   including its model factories and settings. Gateway model and feature
   availability can differ.
 </Note>
 
 ## Provider Instance
 
-You can import the default provider instance `cohere` from `@ai-sdk/cohere`:
+You can import the default provider instance `cohere` from `@alran/cohere`:
 
 ```ts
-import { cohere } from '@ai-sdk/cohere';
+import { cohere } from '@alran/cohere';
 ```
 
-If you need a customized setup, you can import `createCohere` from `@ai-sdk/cohere`
+If you need a customized setup, you can import `createCohere` from `@alran/cohere`
 and create a provider instance with your settings:
 
 ```ts
-import { createCohere } from '@ai-sdk/cohere';
+import { createCohere } from '@alran/cohere';
 
 const cohere = createCohere({
   // custom settings
@@ -123,8 +123,8 @@ const model = cohere('command-a-03-2025');
 You can use Cohere language models to generate text with the `generateText` function:
 
 ```ts
-import { cohere } from '@ai-sdk/cohere';
-import { generateText } from 'ai';
+import { cohere } from '@alran/cohere';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: cohere('command-a-03-2025'),
@@ -170,8 +170,8 @@ and support structured data generation with [`Output`](/docs/reference/ai-sdk-co
 Vision-capable Cohere models such as `command-a-vision-07-2025` accept image inputs as part of the message content. You can pass images as raw bytes, base64-encoded strings, or URLs:
 
 ```ts
-import { cohere } from '@ai-sdk/cohere';
-import { generateText } from 'ai';
+import { cohere } from '@alran/cohere';
+import { generateText } from '@alran/sdk';
 import { readFileSync } from 'node:fs';
 
 const { text } = await generateText({
@@ -195,8 +195,8 @@ const { text } = await generateText({
 You can use the `cohere` provider option on a file part to set the [image input detail](https://docs.cohere.com/docs/image-inputs) to `high`, `low`, or `auto`:
 
 ```ts highlight="2,16-18"
-import { cohere } from '@ai-sdk/cohere';
-import { generateText } from 'ai';
+import { cohere } from '@alran/cohere';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: cohere('command-a-vision-07-2025'),
@@ -226,8 +226,8 @@ const { text } = await generateText({
 Cohere has introduced reasoning with the `command-a-reasoning-08-2025` model. You can learn more at https://docs.cohere.com/docs/reasoning.
 
 ```ts
-import { cohere, type CohereLanguageModelChatOptions } from '@ai-sdk/cohere';
-import { generateText } from 'ai';
+import { cohere, type CohereLanguageModelChatOptions } from '@alran/cohere';
+import { generateText } from '@alran/sdk';
 
 async function main() {
   const { text, reasoning } = await generateText({
@@ -261,8 +261,8 @@ the cited text span as a source.
 With `generateText`, cited documents are available in `result.sources`:
 
 ```ts
-import { cohere } from '@ai-sdk/cohere';
-import { generateText } from 'ai';
+import { cohere } from '@alran/cohere';
+import { generateText } from '@alran/sdk';
 import { readFileSync } from 'node:fs';
 
 const model = cohere('command-a-03-2025');
@@ -291,7 +291,7 @@ console.log(sources);
 With `streamText`, the same citations are emitted as `source` stream parts:
 
 ```ts
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 
 const result = streamText({
   model,
@@ -333,8 +333,8 @@ const model = cohere.embedding('embed-v4.0');
 You can use Cohere embedding models to generate embeddings with the `embed` function:
 
 ```ts
-import { cohere, type CohereEmbeddingModelOptions } from '@ai-sdk/cohere';
-import { embed } from 'ai';
+import { cohere, type CohereEmbeddingModelOptions } from '@alran/cohere';
+import { embed } from '@alran/sdk';
 
 const { embedding } = await embed({
   model: cohere.embedding('embed-v4.0'),
@@ -350,8 +350,8 @@ const { embedding } = await embed({
 Cohere embedding models support additional provider options that can be passed via `providerOptions.cohere`:
 
 ```ts
-import { cohere, type CohereEmbeddingModelOptions } from '@ai-sdk/cohere';
-import { embed } from 'ai';
+import { cohere, type CohereEmbeddingModelOptions } from '@alran/cohere';
+import { embed } from '@alran/sdk';
 
 const { embedding } = await embed({
   model: cohere.embedding('embed-v4.0'),
@@ -446,8 +446,8 @@ const model = cohere.reranking('rerank-v4.0-pro');
 You can use Cohere reranking models to rerank documents with the `rerank` function:
 
 ```ts
-import { cohere } from '@ai-sdk/cohere';
-import { rerank } from 'ai';
+import { cohere } from '@alran/cohere';
+import { rerank } from '@alran/sdk';
 
 const documents = [
   'sunny day at the beach',
@@ -472,8 +472,8 @@ console.log(ranking);
 Cohere reranking models support additional provider options that can be passed via `providerOptions.cohere`:
 
 ```ts
-import { cohere, type CohereRerankingModelOptions } from '@ai-sdk/cohere';
-import { rerank } from 'ai';
+import { cohere, type CohereRerankingModelOptions } from '@alran/cohere';
+import { rerank } from '@alran/sdk';
 
 const { ranking } = await rerank({
   model: cohere.reranking('rerank-v4.0-pro'),

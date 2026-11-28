@@ -1,6 +1,14 @@
-import type { LanguageModelV3StreamPart } from '@ai-sdk/provider';
-import { experimental_createSteering, isStepCount, streamText, tool } from 'ai';
-import { convertArrayToReadableStream, MockLanguageModelV3 } from 'ai/test';
+import type { LanguageModelV3StreamPart } from '@alran/provider';
+import {
+  experimental_createSteering,
+  isStepCount,
+  streamText,
+  tool,
+} from '@alran/sdk';
+import {
+  convertArrayToReadableStream,
+  MockLanguageModelV3,
+} from '@alran/sdk/test';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

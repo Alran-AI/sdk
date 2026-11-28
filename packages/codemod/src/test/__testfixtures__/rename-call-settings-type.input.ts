@@ -1,3 +1,3 @@
-import { type CallSettings } from 'ai';
+import { type CallSettings } from '@alran/sdk';
 
 let settings: CallSettings;

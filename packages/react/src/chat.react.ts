@@ -4,7 +4,7 @@ import {
   type ChatState,
   type ChatStatus,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 import { throttle } from './throttle';
 
 function cloneMetadata<METADATA>(metadata: METADATA): METADATA {

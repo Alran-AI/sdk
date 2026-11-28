@@ -1,5 +1,5 @@
-import type { MCPAppResource } from '@ai-sdk/mcp';
-import type { DynamicToolUIPart, ToolUIPart, UITools } from 'ai';
+import type { MCPAppResource } from '@alran/mcp';
+import type { DynamicToolUIPart, ToolUIPart, UITools } from '@alran/sdk';
 import type { CSSProperties, ReactNode } from 'react';
 import type { MCPAppPermission } from './sandbox';
 

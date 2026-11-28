@@ -7,7 +7,7 @@ The **[Baseten provider](https://ai-sdk.dev/providers/ai-sdk-providers/baseten)*
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/baseten
+npm i ai @alran/baseten
 ```
 
 ## Skill for Coding Agents
@@ -21,8 +21,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { baseten } from '@ai-sdk/baseten';
-import { generateText } from 'ai';
+import { baseten } from '@alran/baseten';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: baseten('deepseek-ai/DeepSeek-V3-0324'),

@@ -1,6 +1,6 @@
-import { moonshotai } from '@ai-sdk/moonshotai';
-import type { JSONSchema7 } from '@ai-sdk/provider';
-import { generateText, jsonSchema, Output } from 'ai';
+import { moonshotai } from '@alran/moonshotai';
+import type { JSONSchema7 } from '@alran/provider';
+import { generateText, jsonSchema, Output } from '@alran/sdk';
 import { print } from '../../lib/print';
 import { run } from '../../lib/run';
 

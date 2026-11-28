@@ -1,5 +1,5 @@
-import { deepgram } from '@ai-sdk/deepgram';
-import { generateSpeech } from 'ai';
+import { deepgram } from '@alran/deepgram';
+import { generateSpeech } from '@alran/sdk';
 import { saveAudioFile } from '../../lib/save-audio';
 import { run } from '../../lib/run';
 

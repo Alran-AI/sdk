@@ -1,9 +1,9 @@
-import { TypeValidationError } from '@ai-sdk/provider';
-import { type Context, tool } from '@ai-sdk/provider-utils';
+import { TypeValidationError } from '@alran/provider';
+import { type Context, tool } from '@alran/provider-utils';
 import {
   convertArrayToReadableStream,
   convertReadableStreamToArray,
-} from '@ai-sdk/provider-utils/test';
+} from '@alran/provider-utils/test';
 import { describe, expect, it, vi } from 'vitest';
 import { z } from 'zod/v4';
 import { MockLanguageModelV4 } from '../test/mock-language-model-v4';

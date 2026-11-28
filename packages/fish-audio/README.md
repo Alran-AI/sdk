@@ -8,7 +8,7 @@ contains speech generation (S1 and S2 models) and speech-to-text transcription s
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/fish-audio
+npm i ai @alran/fish-audio
 ```
 
 ## Skill for Coding Agents
@@ -22,8 +22,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { fishAudio } from '@ai-sdk/fish-audio';
-import { generateSpeech } from 'ai';
+import { fishAudio } from '@alran/fish-audio';
+import { generateSpeech } from '@alran/sdk';
 
 const { audio } = await generateSpeech({
   model: fishAudio.speech('s1'),

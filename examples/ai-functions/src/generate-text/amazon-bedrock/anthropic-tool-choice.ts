@@ -1,5 +1,5 @@
-import { bedrockAnthropic } from '@ai-sdk/amazon-bedrock/anthropic';
-import { generateText, tool } from 'ai';
+import { bedrockAnthropic } from '@alran/amazon-bedrock/anthropic';
+import { generateText, tool } from '@alran/sdk';
 import { z } from 'zod';
 import { weatherTool } from '../../tools/weather-tool';
 import { run } from '../../lib/run';

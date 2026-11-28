@@ -11,7 +11,7 @@ Codemods are transformations that run on your codebase programmatically, allowin
 To run all codemods:
 
 ```sh
-npx @ai-sdk/codemod upgrade
+npx @alran/codemod upgrade
 ```
 
 This will automatically detect and transform all applicable code patterns in your project.
@@ -21,13 +21,13 @@ This will automatically detect and transform all applicable code patterns in you
 To run codemods for a specific version:
 
 ```sh
-npx @ai-sdk/codemod v4
+npx @alran/codemod v4
 
-npx @ai-sdk/codemod v5
+npx @alran/codemod v5
 
-npx @ai-sdk/codemod v6
+npx @alran/codemod v6
 
-npx @ai-sdk/codemod upgrade
+npx @alran/codemod upgrade
 ```
 
 ### Run Individual Codemods
@@ -35,20 +35,20 @@ npx @ai-sdk/codemod upgrade
 To run a specific codemod:
 
 ```sh
-npx @ai-sdk/codemod <codemod-name> <path>
+npx @alran/codemod <codemod-name> <path>
 ```
 
 Examples:
 
 ```sh
 # Transform a specific file
-npx @ai-sdk/codemod v4/remove-experimental-ai-fn-exports src/app/api/chat/route.ts
+npx @alran/codemod v4/remove-experimental-ai-fn-exports src/app/api/chat/route.ts
 
 # Transform a directory
-npx @ai-sdk/codemod v4/replace-baseurl src/lib/
+npx @alran/codemod v4/replace-baseurl src/lib/
 
 # Transform entire project
-npx @ai-sdk/codemod v5/rename-format-stream-part .
+npx @alran/codemod v5/rename-format-stream-part .
 ```
 
 ## Available Codemods
@@ -155,7 +155,7 @@ npx @ai-sdk/codemod v5/rename-format-stream-part .
 ### Commands
 
 ```sh
-npx @ai-sdk/codemod@beta <command> [options]
+npx @alran/codemod@beta <command> [options]
 ```
 
 **Available Commands:**
@@ -176,22 +176,22 @@ npx @ai-sdk/codemod@beta <command> [options]
 
 ```sh
 # Preview all changes without applying
-npx @ai-sdk/codemod@beta --dry upgrade
+npx @alran/codemod@beta --dry upgrade
 
 # Preview v4 changes only
-npx @ai-sdk/codemod@beta --dry v4
+npx @alran/codemod@beta --dry v4
 
 # Preview v5 changes only
-npx @ai-sdk/codemod@beta --dry v5
+npx @alran/codemod@beta --dry v5
 
 # Preview v6 changes only
-npx @ai-sdk/codemod@beta --dry v6
+npx @alran/codemod@beta --dry v6
 
 # Show verbose output for specific codemod
-npx @ai-sdk/codemod@beta --verbose v4/remove-experimental-ai-fn-exports src/
+npx @alran/codemod@beta --verbose v4/remove-experimental-ai-fn-exports src/
 
 # Print transformed code for specific codemod
-npx @ai-sdk/codemod@beta --print v4/replace-baseurl src/config.ts
+npx @alran/codemod@beta --print v4/replace-baseurl src/config.ts
 ```
 
 ## Best Practices
@@ -251,14 +251,14 @@ pnpm test:watch
 ## Support
 
 - **Documentation**: [AI SDK Migration Guides](https://ai-sdk.dev/docs/migration-guides)
-- **Issues**: [GitHub Issues](https://github.com/vercel/ai/issues)
+- **Issues**: [GitHub Issues](https://github.com/Alran-AI/sdk/issues)
 - **Community**: [Discord](https://discord.gg/vercel)
 
 ## Version Compatibility
 
 - **AI SDK 6.0**: All codemods in this package
 - **AI SDK 5.0**: Use v4 + v5 codemods
-- **AI SDK 4.x**: Use `@ai-sdk/codemod@1.x`
+- **AI SDK 4.x**: Use `@alran/codemod@1.x`
 - **AI SDK 3.x**: Manual migration required
 
 ---

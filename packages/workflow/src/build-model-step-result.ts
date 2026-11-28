@@ -1,18 +1,18 @@
 import { restoreTelemetryBody } from './serializable-telemetry-body.js';
-import type { LanguageModelV4Content } from '@ai-sdk/provider';
+import type { LanguageModelV4Content } from '@alran/provider';
 import {
   convertLanguageModelContent,
   DefaultStepResult,
   calculateTokensPerSecond,
-} from 'ai/internal';
-import type { Context } from '@ai-sdk/provider-utils';
+} from '@alran/sdk/internal';
+import type { Context } from '@alran/provider-utils';
 import {
   DefaultGeneratedFile,
   type LanguageModelUsage,
   type ModelMessage,
   type StepResult,
   type ToolSet,
-} from 'ai';
+} from '@alran/sdk';
 import type {
   ModelCallRawResult,
   ModelCallFinish,

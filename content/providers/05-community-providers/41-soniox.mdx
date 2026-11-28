@@ -21,7 +21,7 @@ Get your API key from the [Soniox Console](https://console.soniox.com).
 
 ```ts
 import { soniox } from '@soniox/vercel-ai-sdk-provider';
-import { transcribe } from 'ai';
+import { transcribe } from '@alran/sdk';
 
 const { text } = await transcribe({
   model: soniox.transcription('stt-async-v3'),

@@ -2,15 +2,15 @@ import type {
   LanguageModelV4CallOptions,
   LanguageModelV4GenerateResult,
   LanguageModelV4StreamResult,
-} from '@ai-sdk/provider';
-import { OpenAICompatibleChatLanguageModel } from '@ai-sdk/openai-compatible';
+} from '@alran/provider';
+import { OpenAICompatibleChatLanguageModel } from '@alran/openai-compatible';
 import {
   type Resolvable,
   serializeModelOptions,
   WORKFLOW_SERIALIZE,
   WORKFLOW_DESERIALIZE,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 type DeepInfraChatConfig = {
   provider: string;
   url: (options: { path: string; modelId?: string }) => string;

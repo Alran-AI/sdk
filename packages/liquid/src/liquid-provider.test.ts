@@ -1,4 +1,4 @@
-import { NoSuchModelError } from '@ai-sdk/provider';
+import { NoSuchModelError } from '@alran/provider';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { createLiquid } from './liquid-provider';
 import { VERSION } from './version';

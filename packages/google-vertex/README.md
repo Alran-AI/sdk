@@ -7,7 +7,7 @@ The **[Google Vertex provider](https://ai-sdk.dev/providers/ai-sdk-providers/goo
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/google-vertex
+npm i ai @alran/google-vertex
 ```
 
 ## Skill for Coding Agents
@@ -21,8 +21,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { vertex } from '@ai-sdk/google-vertex';
-import { generateText } from 'ai';
+import { vertex } from '@alran/google-vertex';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: vertex('gemini-4-hydrogen'),

@@ -1,6 +1,6 @@
-import type { MoonshotAILanguageModelOptions } from '@ai-sdk/moonshotai';
-import { gateway } from '@ai-sdk/gateway';
-import { isStepCount, streamText } from 'ai';
+import type { MoonshotAILanguageModelOptions } from '@alran/moonshotai';
+import { gateway } from '@alran/gateway';
+import { isStepCount, streamText } from '@alran/sdk';
 import { printFullStream } from '../../lib/print-full-stream';
 import { run } from '../../lib/run';
 import { weatherTool } from '../../tools/weather-tool';

@@ -1,5 +1,8 @@
-import { byteDance } from '@ai-sdk/bytedance';
-import { APICallError, experimental_generateVideo as generateVideo } from 'ai';
+import { byteDance } from '@alran/bytedance';
+import {
+  APICallError,
+  experimental_generateVideo as generateVideo,
+} from '@alran/sdk';
 import { run } from '../../lib/run';
 import { withSpinner } from '../../lib/spinner';
 

@@ -1,5 +1,5 @@
-import type { HarnessV1Bootstrap } from '@ai-sdk/harness';
-import { createReadBridgeAsset } from '@ai-sdk/harness/utils';
+import type { HarnessV1Bootstrap } from '@alran/harness';
+import { createReadBridgeAsset } from '@alran/harness/utils';
 
 /*
  * Keep every asset URL literal so bundlers can emit each file separately.

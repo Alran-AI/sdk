@@ -3,7 +3,7 @@ Welcome to contributing to AI SDK! We're excited to see your changes.
 
 We suggest you read the following contributing guide we've created before submitting:
 
-https://github.com/vercel/ai/blob/main/CONTRIBUTING.md
+https://github.com/Alran-AI/sdk/blob/main/CONTRIBUTING.md
 
 We use our own specialized agents to work on open issues. Please avoid opening pull
 requests to fix bug reports or implement feature requests authored by someone else,

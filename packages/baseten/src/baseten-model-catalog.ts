@@ -2,13 +2,13 @@ import type {
   OpenAICompatibleLanguageModelChatOptions,
   OpenAICompatibleLanguageModelCompletionOptions,
   OpenAICompatibleEmbeddingModelOptions,
-} from '@ai-sdk/openai-compatible';
+} from '@alran/openai-compatible';
 import type {
   ModelCapabilities,
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { BasetenEmbeddingModelOptions } from './baseten-embedding-options';
 const compatiblelanguageProviderOptions = {
   user: {

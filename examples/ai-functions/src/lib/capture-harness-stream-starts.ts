@@ -2,8 +2,8 @@ import type {
   HarnessV1,
   HarnessV1Session,
   HarnessV1StreamPart,
-} from '@ai-sdk/harness';
-import type { ToolSet } from 'ai';
+} from '@alran/harness';
+import type { ToolSet } from '@alran/sdk';
 
 export type HarnessStreamStartPart = Extract<
   HarnessV1StreamPart,

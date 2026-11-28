@@ -3,7 +3,7 @@ import {
   zodSchema,
   type InferSchema,
   createJsonErrorResponseHandler,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 
 // Fish Audio returns `{ status, message }` for documented error responses

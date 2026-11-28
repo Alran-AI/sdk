@@ -1,8 +1,8 @@
 import {
   fishAudio,
   type FishAudioTranscriptionModelOptions,
-} from '@ai-sdk/fish-audio';
-import { transcribe } from 'ai';
+} from '@alran/fish-audio';
+import { transcribe } from '@alran/sdk';
 import { readFile } from 'node:fs/promises';
 import { run } from '../../lib/run';
 

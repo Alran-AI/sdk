@@ -1,7 +1,7 @@
 import type {
   Experimental_EvaluationModelV4,
   Experimental_DecisionModelV4Result,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import { afterEach, expect, it, vi } from 'vitest';
 import {
   experimental_decide,

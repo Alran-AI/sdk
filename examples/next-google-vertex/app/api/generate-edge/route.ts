@@ -1,5 +1,5 @@
-import { googleVertex } from '@ai-sdk/google-vertex/edge';
-import { generateText } from 'ai';
+import { googleVertex } from '@alran/google-vertex/edge';
+import { generateText } from '@alran/sdk';
 
 export const runtime = 'edge';
 

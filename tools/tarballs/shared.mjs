@@ -8,7 +8,7 @@ export const integrity = bytes =>
   `sha512-${createHash('sha512').update(bytes).digest('base64')}`;
 
 export function context(value) {
-  assert.equal(value.repository, 'vercel/ai');
+  assert.equal(value.repository, 'Alran-AI/sdk');
   assert.match(value.sha, /^[a-f0-9]{40}$/, 'Invalid commit SHA');
   assert(typeof value.branch === 'string' && value.branch.length <= 1024);
   assert(!/[\x00-\x1f\x7f]/.test(value.branch));
@@ -35,7 +35,7 @@ export function context(value) {
 export function vercelContext(env = process.env) {
   assert(env.VERCEL_URL, 'VERCEL_URL must identify the immutable deployment');
   return context({
-    repository: 'vercel/ai',
+    repository: 'Alran-AI/sdk',
     sha: env.VERCEL_GIT_COMMIT_SHA,
     branch: env.VERCEL_GIT_COMMIT_REF,
     origin: `https://${env.VERCEL_URL}`,
@@ -48,7 +48,7 @@ export function vercelContext(env = process.env) {
 export const previewVersion = c => `0.0.0-preview.${c.sha}`;
 
 export function packagePath(name) {
-  assert.match(name, /^(ai|@ai-sdk\/[a-z0-9]+(?:-[a-z0-9]+)*)$/);
+  assert.match(name, /^@alran\/[a-z0-9]+(?:-[a-z0-9]+)*$/);
   return `/pkg/${name.replace('@', '')}.tgz`;
 }
 

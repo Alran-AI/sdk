@@ -24,7 +24,7 @@ import {
   safeValidateTypes,
   zodSchema,
   type InferSchema,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 export async function createGatewayErrorFromResponse({
   response,
   statusCode,

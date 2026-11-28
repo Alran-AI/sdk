@@ -7,7 +7,7 @@ The **[Black Forest Labs provider](https://ai-sdk.dev/providers/ai-sdk-providers
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/black-forest-labs
+npm i ai @alran/black-forest-labs
 ```
 
 ## Skill for Coding Agents
@@ -22,8 +22,8 @@ npx skills add vercel/ai
 
 ```ts
 import fs from 'node:fs';
-import { blackForestLabs } from '@ai-sdk/black-forest-labs';
-import { generateImage } from 'ai';
+import { blackForestLabs } from '@alran/black-forest-labs';
+import { generateImage } from '@alran/sdk';
 
 const { image } = await generateImage({
   model: blackForestLabs.image('flux-pro-1.1'),

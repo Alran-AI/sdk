@@ -7,7 +7,7 @@ The **[Moonshot AI provider](https://ai-sdk.dev/providers/ai-sdk-providers/moons
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/moonshotai
+npm i ai @alran/moonshotai
 ```
 
 ## Skill for Coding Agents
@@ -21,8 +21,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { moonshotai } from '@ai-sdk/moonshotai';
-import { generateText } from 'ai';
+import { moonshotai } from '@alran/moonshotai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: moonshotai('kimi-k3'),

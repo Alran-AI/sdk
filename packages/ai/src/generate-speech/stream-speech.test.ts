@@ -4,12 +4,12 @@ import {
   type Experimental_SpeechModelV4StreamPart as SpeechModelV4StreamPart,
   type Experimental_SpeechModelV4StreamTextPart,
   type Experimental_StreamingSpeechModelV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   convertArrayToReadableStream,
   convertAsyncIterableToArray,
   convertReadableStreamToArray,
-} from '@ai-sdk/provider-utils/test';
+} from '@alran/provider-utils/test';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import * as logWarningsModule from '../logger/log-warnings';
 import { MockSpeechModelV4 } from '../test/mock-speech-model-v4';

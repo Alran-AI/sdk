@@ -8,10 +8,10 @@ description: Learn how to use TypeSafe with AI Gateway and the direct provider.
 The [TypeSafe](https://typesafe.ai) provider supports the experimental decision
 API with native Choice, Score, and Boolean answers. It sends all questions in one
 request against the same state.
-You can use TypeSafe models through [AI Gateway](/providers/ai-sdk-providers/ai-gateway) (recommended) or connect directly with `@ai-sdk/typesafe-ai`.
+You can use TypeSafe models through [AI Gateway](/providers/ai-sdk-providers/ai-gateway) (recommended) or connect directly with `@alran/typesafe-ai`.
 
 ```ts provider="typesafe-ai" model="typesafe-ai/jev"
-import { experimental_decide } from 'ai';
+import { experimental_decide } from '@alran/sdk';
 __PROVIDER_IMPORT__;
 
 const result = await experimental_decide({
@@ -45,11 +45,11 @@ See the [AI Gateway provider documentation](/providers/ai-sdk-providers/ai-gatew
 
 Gateway feature and provider-option support depends on the model and the provider serving the request. See [Gateway provider options](https://vercel.com/docs/ai-gateway/models-and-providers/provider-options).
 
-## Using `@ai-sdk/typesafe-ai`
+## Using `@alran/typesafe-ai`
 
-For direct access to TypeSafe, install `ai` and `@ai-sdk/typesafe-ai`:
+For direct access to TypeSafe, install `ai` and `@alran/typesafe-ai`:
 
-<InstallPackages packages="ai @ai-sdk/typesafe-ai" />
+<InstallPackages packages="ai @alran/typesafe-ai" />
 
 Set your TypeSafe API credential in the `TYPESAFE_AI_API_KEY` environment variable:
 
@@ -60,7 +60,7 @@ export TYPESAFE_AI_API_KEY=your_api_key_here
 Use the direct provider for a custom TypeSafe-compatible endpoint or direct TypeSafe authentication. Both examples use the experimental `experimental_decide` API.
 
 <Note>
-  The following sections document the direct `@ai-sdk/typesafe-ai` provider,
+  The following sections document the direct `@alran/typesafe-ai` provider,
   including its model factories and settings. Gateway model and feature
   availability can differ.
 </Note>
@@ -68,7 +68,7 @@ Use the direct provider for a custom TypeSafe-compatible endpoint or direct Type
 Import the default provider or configure an instance:
 
 ```ts
-import { createTypeSafeAi, typeSafeAi } from '@ai-sdk/typesafe-ai';
+import { createTypeSafeAi, typeSafeAi } from '@alran/typesafe-ai';
 
 const customTypeSafe = createTypeSafeAi({
   apiKey: 'your-api-key',
@@ -98,8 +98,8 @@ state and must implement the TypeSafe `POST /systemone` API.
 ## Decision
 
 ```ts
-import { typeSafeAi } from '@ai-sdk/typesafe-ai';
-import { experimental_decide } from 'ai';
+import { typeSafeAi } from '@alran/typesafe-ai';
+import { experimental_decide } from '@alran/sdk';
 
 const result = await experimental_decide({
   model: typeSafeAi.decisionModel('jev-latest'),
@@ -216,7 +216,7 @@ as slower and less accurate than staying within the default limits. Enable it
 only when needed; the provider does not estimate token counts or enable it
 automatically. See [TypeSafe's context documentation](https://docs.typesafe.ai/models#context-length).
 
-The `TypeSafeAiDecisionModelOptions` type is exported from `@ai-sdk/typesafe-ai`
+The `TypeSafeAiDecisionModelOptions` type is exported from `@alran/typesafe-ai`
 for typing request-level options.
 
 ### Image input
@@ -299,7 +299,7 @@ values, so choose distinctive names such as `[animal-photo]` to avoid accidental
 matches. The file's `filename` does not affect its reference.
 
 The `TypeSafeAiFilePartProviderOptions` type is exported from
-`@ai-sdk/typesafe-ai` for typing file-level options.
+`@alran/typesafe-ai` for typing file-level options.
 
 ### Rounded values and confidence
 

@@ -1,5 +1,10 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { convertToModelMessages, generateText, pruneMessages, tool } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import {
+  convertToModelMessages,
+  generateText,
+  pruneMessages,
+  tool,
+} from '@alran/sdk';
 import assert from 'node:assert/strict';
 import { z } from 'zod/v4';
 import { run } from '../../lib/run';

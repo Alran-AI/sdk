@@ -1,4 +1,8 @@
-import { isToolOutputErrorUIPart, type UIDataTypes, type UIMessage } from 'ai';
+import {
+  isToolOutputErrorUIPart,
+  type UIDataTypes,
+  type UIMessage,
+} from '@alran/sdk';
 
 type WeatherTools = {
   weather: {

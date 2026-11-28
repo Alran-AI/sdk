@@ -6,11 +6,11 @@ description: Learn how to set up the AssemblyAI provider and check AI Gateway av
 # AssemblyAI Provider
 
 The [AssemblyAI](https://assemblyai.com/) provider contains transcription model support for the AssemblyAI transcription API and speech model support for the AssemblyAI text-to-speech API.
-AssemblyAI models are not currently available through [AI Gateway](https://vercel.com/ai-gateway/models), so the opening example uses `@ai-sdk/assemblyai` directly. See [Using AI Gateway](#using-ai-gateway) below for supported alternatives.
+AssemblyAI models are not currently available through [AI Gateway](https://vercel.com/ai-gateway/models), so the opening example uses `@alran/assemblyai` directly. See [Using AI Gateway](#using-ai-gateway) below for supported alternatives.
 
 ```ts
-import { transcribe } from 'ai';
-import { assemblyai } from '@ai-sdk/assemblyai';
+import { transcribe } from '@alran/sdk';
+import { assemblyai } from '@alran/assemblyai';
 import { readFile } from 'node:fs/promises';
 
 const { text } = await transcribe({
@@ -25,7 +25,7 @@ The example transcribes an `audio.mp3` file from your project.
 
 ## Using AI Gateway
 
-The current [AI Gateway model catalog](https://vercel.com/ai-gateway/models) does not list AssemblyAI models. Use `@ai-sdk/assemblyai` for the APIs on this page. To use other transcription models through Gateway, install `ai` and configure a Gateway API key:
+The current [AI Gateway model catalog](https://vercel.com/ai-gateway/models) does not list AssemblyAI models. Use `@alran/assemblyai` for the APIs on this page. To use other transcription models through Gateway, install `ai` and configure a Gateway API key:
 
 <InstallPackages packages="ai" />
 
@@ -38,11 +38,11 @@ export AI_GATEWAY_API_KEY=your_api_key_here
 Vercel deployments can also use [OIDC authentication](/providers/ai-sdk-providers/ai-gateway#oidc-authentication-vercel-deployments).
 See the [Gateway documentation](/providers/ai-sdk-providers/ai-gateway) for supported models and APIs.
 
-## Using `@ai-sdk/assemblyai`
+## Using `@alran/assemblyai`
 
-For direct access to AssemblyAI, install `ai` and `@ai-sdk/assemblyai`:
+For direct access to AssemblyAI, install `ai` and `@alran/assemblyai`:
 
-<InstallPackages packages="ai @ai-sdk/assemblyai" />
+<InstallPackages packages="ai @alran/assemblyai" />
 
 Set your AssemblyAI API credential in the `ASSEMBLYAI_API_KEY` environment variable:
 
@@ -51,23 +51,23 @@ export ASSEMBLYAI_API_KEY=your_api_key_here
 ```
 
 <Note>
-  The following sections document the direct `@ai-sdk/assemblyai` provider,
+  The following sections document the direct `@alran/assemblyai` provider,
   including its model factories and settings. Gateway model and feature
   availability can differ.
 </Note>
 
 ## Provider Instance
 
-You can import the default provider instance `assemblyai` from `@ai-sdk/assemblyai`:
+You can import the default provider instance `assemblyai` from `@alran/assemblyai`:
 
 ```ts
-import { assemblyai } from '@ai-sdk/assemblyai';
+import { assemblyai } from '@alran/assemblyai';
 ```
 
-If you need a customized setup, you can import `createAssemblyAI` from `@ai-sdk/assemblyai` and create a provider instance with your settings:
+If you need a customized setup, you can import `createAssemblyAI` from `@alran/assemblyai` and create a provider instance with your settings:
 
 ```ts
-import { createAssemblyAI } from '@ai-sdk/assemblyai';
+import { createAssemblyAI } from '@alran/assemblyai';
 
 const assemblyai = createAssemblyAI({
   // custom settings, e.g.
@@ -126,9 +126,9 @@ request parameter.
 You can also pass additional provider-specific options using the `providerOptions` argument. For example, supplying the `contentSafety` option will enable content safety filtering.
 
 ```ts highlight="7"
-import { transcribe } from 'ai';
-import { assemblyai } from '@ai-sdk/assemblyai';
-import { type AssemblyAITranscriptionModelOptions } from '@ai-sdk/assemblyai';
+import { transcribe } from '@alran/sdk';
+import { assemblyai } from '@alran/assemblyai';
+import { type AssemblyAITranscriptionModelOptions } from '@alran/assemblyai';
 import { readFile } from 'fs/promises';
 
 const result = await transcribe({
@@ -409,8 +409,8 @@ Note: timings inside `providerMetadata` and `response.body` (e.g.
 whereas the top-level `segments` use **seconds**.
 
 ```ts
-import { transcribe } from 'ai';
-import { assemblyai } from '@ai-sdk/assemblyai';
+import { transcribe } from '@alran/sdk';
+import { assemblyai } from '@alran/assemblyai';
 import { readFile } from 'fs/promises';
 
 const result = await transcribe({
@@ -454,8 +454,8 @@ using the `.speech()` factory method.
 The first argument is the model id, e.g. `assemblyai-tts-1`.
 
 ```ts
-import { generateSpeech } from 'ai';
-import { assemblyai } from '@ai-sdk/assemblyai';
+import { generateSpeech } from '@alran/sdk';
+import { assemblyai } from '@alran/assemblyai';
 
 const result = await generateSpeech({
   model: assemblyai.speech('assemblyai-tts-1'),
@@ -484,11 +484,11 @@ with a warning.
 You can also pass additional provider-specific options using the `providerOptions` argument:
 
 ```ts highlight="7-12"
-import { generateSpeech } from 'ai';
+import { generateSpeech } from '@alran/sdk';
 import {
   assemblyai,
   type AssemblyAISpeechModelOptions,
-} from '@ai-sdk/assemblyai';
+} from '@alran/assemblyai';
 
 const result = await generateSpeech({
   model: assemblyai.speech('assemblyai-tts-1'),

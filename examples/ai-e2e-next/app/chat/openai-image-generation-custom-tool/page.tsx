@@ -3,8 +3,8 @@
 import type { OpenAIImageGenerationCustomToolMessage } from '@/agent/openai/image-generation-custom-tool-agent';
 import ChatInput from '@/components/chat-input';
 import GenerateImageView from '@/components/tool/generate-image-view';
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 
 export default function TestOpenAIWebSearch() {
   const { status, sendMessage, messages } =

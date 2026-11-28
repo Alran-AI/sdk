@@ -2,11 +2,11 @@ import {
   UnsupportedFunctionalityError,
   type SharedV4Warning,
   type LanguageModelV4Prompt,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   getTopLevelMediaType,
   resolveFullMediaType,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 
 export async function convertToHuggingFaceResponsesMessages({
   prompt,

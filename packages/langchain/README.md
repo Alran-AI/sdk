@@ -5,14 +5,14 @@ The **[AI SDK](https://ai-sdk.dev)** LangChain adapter provides seamless integra
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/langchain @langchain/core
+npm i ai @alran/langchain @langchain/core
 ```
 
 ## Usage
 
 ```ts
-import { toBaseMessages, toUIMessageStream } from '@ai-sdk/langchain';
-import { createUIMessageStreamResponse } from 'ai';
+import { toBaseMessages, toUIMessageStream } from '@alran/langchain';
+import { createUIMessageStreamResponse } from '@alran/sdk';
 
 // Convert messages and stream from a LangGraph graph
 const langchainMessages = await toBaseMessages(uiMessages);

@@ -1,14 +1,18 @@
 import {
   convertArrayToReadableStream,
   convertReadableStreamToArray,
-} from '@ai-sdk/provider-utils/test';
+} from '@alran/provider-utils/test';
 import {
   toUIMessageStream,
   toBaseMessages,
   convertModelMessages,
 } from './adapter';
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
-import { readUIMessageStream, type ModelMessage, type UIMessage } from 'ai';
+import {
+  readUIMessageStream,
+  type ModelMessage,
+  type UIMessage,
+} from '@alran/sdk';
 import {
   AIMessage,
   AIMessageChunk,

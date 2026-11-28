@@ -13,8 +13,8 @@ When building a chatbot, you may want to allow the user to generate an image. Th
 Let's create an endpoint at `/api/chat` that generates the assistant's response based on the conversation history. You will also define a tool called `generateImage` that will generate an image based on the assistant's response.
 
 ```typescript filename='tools/generate-image.ts'
-import { openai } from '@ai-sdk/openai';
-import { generateImage, tool } from 'ai';
+import { openai } from '@alran/openai';
+import { generateImage, tool } from '@alran/sdk';
 import z from 'zod';
 
 export const generateImageTool = tool({
@@ -42,7 +42,7 @@ import {
   streamText,
   toUIMessageStream,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 
 import { generateImageTool } from '@/tools/generate-image';
 
@@ -81,8 +81,8 @@ Let's create a simple chat interface with `useChat`. You will call the `/api/cha
 ```tsx filename='app/page.tsx'
 'use client';
 
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport, type UIMessage } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport, type UIMessage } from '@alran/sdk';
 import Image from 'next/image';
 import { type FormEvent, useState } from 'react';
 import type { ChatTools } from './api/chat/route';

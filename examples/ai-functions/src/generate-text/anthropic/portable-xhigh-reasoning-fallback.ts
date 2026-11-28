@@ -1,5 +1,5 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 // Claude Sonnet 4.6 has no `xhigh` effort, so `reasoning: 'xhigh'` is sent as

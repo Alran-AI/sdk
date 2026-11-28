@@ -1,4 +1,4 @@
-import { createAnthropic } from '@ai-sdk/anthropic';
+import { createAnthropic } from '@alran/anthropic';
 import { identityTokenFromFile } from '@anthropic-ai/sdk/lib/credentials/identity-token';
 import { oidcFederationProvider } from '@anthropic-ai/sdk/lib/credentials/oidc-federation';
 import { TokenCache } from '@anthropic-ai/sdk/lib/credentials/token-cache';

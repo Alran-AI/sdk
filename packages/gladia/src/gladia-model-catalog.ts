@@ -2,7 +2,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { GladiaTranscriptionModelOptions } from './gladia-transcription-model-options';
 
 export const gladiaProviderOptions = {

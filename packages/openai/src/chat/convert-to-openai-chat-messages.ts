@@ -3,7 +3,7 @@ import {
   type SharedV4Warning,
   type LanguageModelV4Prompt,
   type SharedV4ProviderOptions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { OpenAIChatPrompt } from './openai-chat-prompt';
 import {
   parseProviderOptions,
@@ -13,7 +13,7 @@ import {
   getTopLevelMediaType,
   resolveFullMediaType,
   resolveProviderReference,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 
 import { openaiChatMessageProviderOptions } from './openai-chat-language-model-options';
 

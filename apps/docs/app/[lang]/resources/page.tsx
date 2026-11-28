@@ -29,12 +29,12 @@ const featuredLinks = [
   {
     title: 'Submit a tool',
     description: 'Add an AI SDK tool package to the registry through GitHub.',
-    href: 'https://github.com/vercel/ai/blob/main/contributing/add-new-tool-to-registry.md',
+    href: 'https://github.com/Alran-AI/sdk/blob/main/contributing/add-new-tool-to-registry.md',
   },
   {
     title: 'Add your product',
     description: 'Share a product built with the AI SDK for the showcase.',
-    href: 'https://github.com/vercel/ai/discussions/1914',
+    href: 'https://github.com/Alran-AI/sdk/discussions/1914',
   },
 ];
 
@@ -97,7 +97,7 @@ const ResourcesPage = () => {
             <div className="flex flex-col gap-3 sm:flex-row">
               <Link
                 className="inline-flex items-center justify-center gap-2 rounded-lg border border-gray-alpha-400 bg-background-100 px-4 py-2 font-medium text-gray-1000 transition-colors hover:border-gray-500"
-                href="https://github.com/vercel/ai"
+                href="https://github.com/Alran-AI/sdk"
                 rel="noopener noreferrer"
                 target="_blank"
               >

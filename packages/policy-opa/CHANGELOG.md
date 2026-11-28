@@ -1,4 +1,4 @@
-# @ai-sdk/policy
+# @alran/policy
 
 ## 1.0.184
 
@@ -11,7 +11,7 @@
 ### Patch Changes
 
 - Updated dependencies [80d778a]
-  - @ai-sdk/provider-utils@5.0.85
+  - @alran/provider-utils@5.0.85
   - ai@7.0.183
 
 ## 1.0.182
@@ -20,7 +20,7 @@
 
 - Updated dependencies [aa7cb79]
 - Updated dependencies [ac22e59]
-  - @ai-sdk/provider-utils@5.0.84
+  - @alran/provider-utils@5.0.84
   - ai@7.0.182
 
 ## 1.0.181
@@ -63,7 +63,7 @@
 - Updated dependencies [2613bb4]
 - Updated dependencies [63593a7]
   - ai@7.0.178
-  - @ai-sdk/provider-utils@5.0.83
+  - @alran/provider-utils@5.0.83
 
 ## 1.0.177
 
@@ -97,8 +97,8 @@
 - Updated dependencies [e878ab3]
 - Updated dependencies [d99098a]
   - ai@7.0.174
-  - @ai-sdk/provider@4.0.39
-  - @ai-sdk/provider-utils@5.0.82
+  - @alran/provider@4.0.39
+  - @alran/provider-utils@5.0.82
 
 ## 1.0.173
 
@@ -118,7 +118,7 @@
 
 - Updated dependencies [6d50947]
 - Updated dependencies [79d2004]
-  - @ai-sdk/provider-utils@5.0.81
+  - @alran/provider-utils@5.0.81
   - ai@7.0.172
 
 ## 1.0.171
@@ -132,8 +132,8 @@
 - Updated dependencies [ceeee29]
 - Updated dependencies [1a94af3]
   - ai@7.0.171
-  - @ai-sdk/provider-utils@5.0.80
-  - @ai-sdk/provider@4.0.38
+  - @alran/provider-utils@5.0.80
+  - @alran/provider@4.0.38
 
 ## 1.0.170
 
@@ -150,7 +150,7 @@
 - Updated dependencies [4311fa1]
 - Updated dependencies [4311fa1]
 - Updated dependencies [d9dd2b7]
-  - @ai-sdk/provider-utils@5.0.79
+  - @alran/provider-utils@5.0.79
   - ai@7.0.169
 
 ## 1.0.168
@@ -161,7 +161,7 @@
 - Updated dependencies [8585d7e]
 - Updated dependencies [88b9575]
   - ai@7.0.168
-  - @ai-sdk/provider-utils@5.0.78
+  - @alran/provider-utils@5.0.78
 
 ## 1.0.167
 
@@ -169,7 +169,7 @@
 
 - Updated dependencies [9f37b45]
 - Updated dependencies [404ce3b]
-  - @ai-sdk/provider-utils@5.0.77
+  - @alran/provider-utils@5.0.77
   - ai@7.0.167
 
 ## 1.0.166
@@ -188,9 +188,9 @@
 - Updated dependencies [cab9c1f]
 - Updated dependencies [6d21e8e]
 - Updated dependencies [c70adf6]
-  - @ai-sdk/provider-utils@5.0.76
+  - @alran/provider-utils@5.0.76
   - ai@7.0.165
-  - @ai-sdk/provider@4.0.37
+  - @alran/provider@4.0.37
 
 ## 1.0.164
 
@@ -219,8 +219,8 @@
 - Updated dependencies [4bb73b0]
 - Updated dependencies [2e44144]
   - ai@7.0.163
-  - @ai-sdk/provider@4.0.36
-  - @ai-sdk/provider-utils@5.0.75
+  - @alran/provider@4.0.36
+  - @alran/provider-utils@5.0.75
 
 ## 1.0.162
 
@@ -229,7 +229,7 @@
 - Updated dependencies [fa15312]
 - Updated dependencies [857ca45]
 - Updated dependencies [4d6d830]
-  - @ai-sdk/provider-utils@5.0.74
+  - @alran/provider-utils@5.0.74
   - ai@7.0.162
 
 ## 1.0.161
@@ -243,7 +243,7 @@
 - Updated dependencies [dc6f1c3]
 - Updated dependencies [4ae6986]
   - ai@7.0.161
-  - @ai-sdk/provider-utils@5.0.73
+  - @alran/provider-utils@5.0.73
 
 ## 1.0.160
 
@@ -268,9 +268,9 @@
 - Updated dependencies [8ba3a5c]
 - Updated dependencies [5c247e9]
 - Updated dependencies [dcd2f8d]
-  - @ai-sdk/provider-utils@5.0.72
+  - @alran/provider-utils@5.0.72
   - ai@7.0.158
-  - @ai-sdk/provider@4.0.35
+  - @alran/provider@4.0.35
 
 ## 1.0.157
 
@@ -281,7 +281,7 @@
 - Updated dependencies [077cfb3]
 - Updated dependencies [eb768e2]
   - ai@7.0.157
-  - @ai-sdk/provider-utils@5.0.71
+  - @alran/provider-utils@5.0.71
 
 ## 1.0.156
 
@@ -296,7 +296,7 @@
 - Updated dependencies [57086ff]
 - Updated dependencies [b6b9dca]
 - Updated dependencies [95348b3]
-  - @ai-sdk/provider-utils@5.0.70
+  - @alran/provider-utils@5.0.70
   - ai@7.0.155
 
 ## 1.0.154
@@ -308,7 +308,7 @@
 - Updated dependencies [e64ed82]
 - Updated dependencies [1cf95c6]
   - ai@7.0.154
-  - @ai-sdk/provider-utils@5.0.69
+  - @alran/provider-utils@5.0.69
 
 ## 1.0.153
 
@@ -317,9 +317,9 @@
 - e729d58: chore(docs): update `README.md` for consistent format and to avoid duplication
 - Updated dependencies [5475347]
 - Updated dependencies [e729d58]
-  - @ai-sdk/provider@4.0.34
+  - @alran/provider@4.0.34
   - ai@7.0.153
-  - @ai-sdk/provider-utils@5.0.68
+  - @alran/provider-utils@5.0.68
 
 ## 1.0.152
 
@@ -340,9 +340,9 @@
 - Updated dependencies [8202f5b]
 - Updated dependencies [8e18d59]
 - Updated dependencies [85d84a1]
-  - @ai-sdk/provider-utils@5.0.67
+  - @alran/provider-utils@5.0.67
   - ai@7.0.150
-  - @ai-sdk/provider@4.0.33
+  - @alran/provider@4.0.33
 
 ## 1.0.149
 
@@ -352,8 +352,8 @@
 - Updated dependencies [0a5d0e7]
 - Updated dependencies [10026d1]
   - ai@7.0.149
-  - @ai-sdk/provider@4.0.32
-  - @ai-sdk/provider-utils@5.0.66
+  - @alran/provider@4.0.32
+  - @alran/provider-utils@5.0.66
 
 ## 1.0.148
 
@@ -361,7 +361,7 @@
 
 - Updated dependencies [b089ce8]
 - Updated dependencies [39a776b]
-  - @ai-sdk/provider-utils@5.0.65
+  - @alran/provider-utils@5.0.65
   - ai@7.0.148
 
 ## 1.0.147
@@ -380,8 +380,8 @@
 - Updated dependencies [3785b2e]
 - Updated dependencies [ab8eb61]
   - ai@7.0.146
-  - @ai-sdk/provider@4.0.31
-  - @ai-sdk/provider-utils@5.0.64
+  - @alran/provider@4.0.31
+  - @alran/provider-utils@5.0.64
 
 ## 1.0.145
 
@@ -395,9 +395,9 @@
 
 - Updated dependencies [60cc252]
 - Updated dependencies [0ed59e2]
-  - @ai-sdk/provider@4.0.30
+  - @alran/provider@4.0.30
   - ai@7.0.144
-  - @ai-sdk/provider-utils@5.0.63
+  - @alran/provider-utils@5.0.63
 
 ## 1.0.143
 
@@ -407,17 +407,17 @@
 - Updated dependencies [894e130]
 - Updated dependencies [0957554]
   - ai@7.0.143
-  - @ai-sdk/provider@4.0.29
-  - @ai-sdk/provider-utils@5.0.62
+  - @alran/provider@4.0.29
+  - @alran/provider-utils@5.0.62
 
 ## 1.0.142
 
 ### Patch Changes
 
 - Updated dependencies [130e871]
-  - @ai-sdk/provider@4.0.28
+  - @alran/provider@4.0.28
   - ai@7.0.142
-  - @ai-sdk/provider-utils@5.0.61
+  - @alran/provider-utils@5.0.61
 
 ## 1.0.141
 
@@ -425,7 +425,7 @@
 
 - Updated dependencies [2e89fa4]
 - Updated dependencies [88ea0d7]
-  - @ai-sdk/provider-utils@5.0.60
+  - @alran/provider-utils@5.0.60
   - ai@7.0.141
 
 ## 1.0.140
@@ -457,8 +457,8 @@
 - Updated dependencies [9aef724]
 - Updated dependencies [7d0458b]
   - ai@7.0.138
-  - @ai-sdk/provider-utils@5.0.59
-  - @ai-sdk/provider@4.0.27
+  - @alran/provider-utils@5.0.59
+  - @alran/provider@4.0.27
 
 ## 1.0.137
 
@@ -484,8 +484,8 @@
 - Updated dependencies [ff18b73]
 - Updated dependencies [9be846c]
   - ai@7.0.135
-  - @ai-sdk/provider@4.0.26
-  - @ai-sdk/provider-utils@5.0.58
+  - @alran/provider@4.0.26
+  - @alran/provider-utils@5.0.58
 
 ## 1.0.134
 
@@ -501,8 +501,8 @@
 
 - Updated dependencies [9184a35]
   - ai@7.0.133
-  - @ai-sdk/provider@4.0.25
-  - @ai-sdk/provider-utils@5.0.57
+  - @alran/provider@4.0.25
+  - @alran/provider-utils@5.0.57
 
 ## 1.0.132
 
@@ -524,8 +524,8 @@
 - Updated dependencies [6f6b9c0]
 - Updated dependencies [d3bcad9]
   - ai@7.0.130
-  - @ai-sdk/provider@4.0.24
-  - @ai-sdk/provider-utils@5.0.56
+  - @alran/provider@4.0.24
+  - @alran/provider-utils@5.0.56
 
 ## 1.0.129
 
@@ -543,9 +543,9 @@
 - Updated dependencies [19a127b]
 - Updated dependencies [0af2f7c]
 - Updated dependencies [4c6979c]
-  - @ai-sdk/provider-utils@5.0.55
+  - @alran/provider-utils@5.0.55
   - ai@7.0.129
-  - @ai-sdk/provider@4.0.23
+  - @alran/provider@4.0.23
 
 ## 1.0.128
 
@@ -559,8 +559,8 @@
 - Updated dependencies [59116e6]
 - Updated dependencies [2136151]
   - ai@7.0.128
-  - @ai-sdk/provider@4.0.22
-  - @ai-sdk/provider-utils@5.0.54
+  - @alran/provider@4.0.22
+  - @alran/provider-utils@5.0.54
 
 ## 1.0.127
 
@@ -593,8 +593,8 @@
 - Updated dependencies [8c65988]
 - Updated dependencies [527a163]
   - ai@7.0.124
-  - @ai-sdk/provider@4.0.21
-  - @ai-sdk/provider-utils@5.0.53
+  - @alran/provider@4.0.21
+  - @alran/provider-utils@5.0.53
 
 ## 1.0.123
 
@@ -607,8 +607,8 @@
 - Updated dependencies [2a625cf]
 - Updated dependencies [50a26d5]
   - ai@7.0.123
-  - @ai-sdk/provider@4.0.20
-  - @ai-sdk/provider-utils@5.0.52
+  - @alran/provider@4.0.20
+  - @alran/provider-utils@5.0.52
 
 ## 1.0.122
 
@@ -628,7 +628,7 @@
 - Updated dependencies [119536f]
 - Updated dependencies [9941f32]
   - ai@7.0.121
-  - @ai-sdk/provider-utils@5.0.51
+  - @alran/provider-utils@5.0.51
 
 ## 1.0.120
 
@@ -648,8 +648,8 @@
 - Updated dependencies [def4df8]
 - Updated dependencies [525efc5]
   - ai@7.0.119
-  - @ai-sdk/provider-utils@5.0.50
-  - @ai-sdk/provider@4.0.19
+  - @alran/provider-utils@5.0.50
+  - @alran/provider@4.0.19
 
 ## 1.0.118
 
@@ -670,7 +670,7 @@
 - Updated dependencies [af9597b]
 - Updated dependencies [bc49f78]
   - ai@7.0.116
-  - @ai-sdk/provider-utils@5.0.49
+  - @alran/provider-utils@5.0.49
 
 ## 1.0.115
 
@@ -678,7 +678,7 @@
 
 - Updated dependencies [be877ff]
 - Updated dependencies [be877ff]
-  - @ai-sdk/provider-utils@5.0.48
+  - @alran/provider-utils@5.0.48
   - ai@7.0.115
 
 ## 1.0.114
@@ -702,7 +702,7 @@
 - Updated dependencies [c93ee90]
 - Updated dependencies [771e74b]
   - ai@7.0.113
-  - @ai-sdk/provider-utils@5.0.47
+  - @alran/provider-utils@5.0.47
 
 ## 1.0.112
 
@@ -713,8 +713,8 @@
 - Updated dependencies [ffb0e76]
 - Updated dependencies [fde0d66]
   - ai@7.0.112
-  - @ai-sdk/provider@4.0.18
-  - @ai-sdk/provider-utils@5.0.46
+  - @alran/provider@4.0.18
+  - @alran/provider-utils@5.0.46
 
 ## 1.0.111
 
@@ -767,7 +767,7 @@
 - Updated dependencies [611d301]
 - Updated dependencies [c415657]
   - ai@7.0.107
-  - @ai-sdk/provider-utils@5.0.45
+  - @alran/provider-utils@5.0.45
 
 ## 1.0.106
 
@@ -788,7 +788,7 @@
 - Updated dependencies [2a5ed55]
 - Updated dependencies [0455398]
   - ai@7.0.106
-  - @ai-sdk/provider-utils@5.0.44
+  - @alran/provider-utils@5.0.44
 
 ## 1.0.105
 
@@ -807,9 +807,9 @@
 - Updated dependencies [227f3b0]
 - Updated dependencies [3456e2c]
 - Updated dependencies [c4e76de]
-  - @ai-sdk/provider-utils@5.0.43
+  - @alran/provider-utils@5.0.43
   - ai@7.0.104
-  - @ai-sdk/provider@4.0.17
+  - @alran/provider@4.0.17
 
 ## 1.0.103
 
@@ -821,9 +821,9 @@
 - Updated dependencies [d06bb2a]
 - Updated dependencies [123d71f]
 - Updated dependencies [2fa5e0e]
-  - @ai-sdk/provider-utils@5.0.42
+  - @alran/provider-utils@5.0.42
   - ai@7.0.103
-  - @ai-sdk/provider@4.0.16
+  - @alran/provider@4.0.16
 
 ## 1.0.102
 
@@ -834,9 +834,9 @@
 - Updated dependencies [8b92ba9]
 - Updated dependencies [4b306c2]
 - Updated dependencies [4b306c2]
-  - @ai-sdk/provider@4.0.15
+  - @alran/provider@4.0.15
   - ai@7.0.102
-  - @ai-sdk/provider-utils@5.0.41
+  - @alran/provider-utils@5.0.41
 
 ## 1.0.101
 
@@ -871,9 +871,9 @@
 - Updated dependencies [a5f449a]
 - Updated dependencies [813bb36]
 - Updated dependencies [c43e4b7]
-  - @ai-sdk/provider@4.0.14
+  - @alran/provider@4.0.14
   - ai@7.0.98
-  - @ai-sdk/provider-utils@5.0.40
+  - @alran/provider-utils@5.0.40
 
 ## 1.0.97
 
@@ -882,8 +882,8 @@
 - Updated dependencies [ef3bac4]
 - Updated dependencies [9942196]
   - ai@7.0.97
-  - @ai-sdk/provider@4.0.13
-  - @ai-sdk/provider-utils@5.0.39
+  - @alran/provider@4.0.13
+  - @alran/provider-utils@5.0.39
 
 ## 1.0.96
 
@@ -891,9 +891,9 @@
 
 - Updated dependencies [912fb01]
 - Updated dependencies [c595e6e]
-  - @ai-sdk/provider@4.0.12
+  - @alran/provider@4.0.12
   - ai@7.0.96
-  - @ai-sdk/provider-utils@5.0.38
+  - @alran/provider-utils@5.0.38
 
 ## 1.0.95
 
@@ -912,8 +912,8 @@
 - Updated dependencies [9e1d1b2]
 - Updated dependencies [a495511]
   - ai@7.0.94
-  - @ai-sdk/provider@4.0.11
-  - @ai-sdk/provider-utils@5.0.37
+  - @alran/provider@4.0.11
+  - @alran/provider-utils@5.0.37
 
 ## 1.0.93
 
@@ -953,7 +953,7 @@
 ### Patch Changes
 
 - Updated dependencies [6bcc0f8]
-  - @ai-sdk/provider-utils@5.0.36
+  - @alran/provider-utils@5.0.36
   - ai@7.0.90
 
 ## 1.0.89
@@ -961,8 +961,8 @@
 ### Patch Changes
 
 - Updated dependencies [5190b67]
-  - @ai-sdk/provider@4.0.10
-  - @ai-sdk/provider-utils@5.0.35
+  - @alran/provider@4.0.10
+  - @alran/provider-utils@5.0.35
   - ai@7.0.89
 
 ## 1.0.88
@@ -996,8 +996,8 @@
 - Updated dependencies [aa45741]
 - Updated dependencies [cc29073]
   - ai@7.0.85
-  - @ai-sdk/provider@4.0.9
-  - @ai-sdk/provider-utils@5.0.34
+  - @alran/provider@4.0.9
+  - @alran/provider-utils@5.0.34
 
 ## 1.0.84
 
@@ -1008,7 +1008,7 @@
 - Updated dependencies [e604532]
 - Updated dependencies [90192f1]
   - ai@7.0.84
-  - @ai-sdk/provider-utils@5.0.33
+  - @alran/provider-utils@5.0.33
 
 ## 1.0.83
 
@@ -1031,7 +1031,7 @@
   separately from an approver's response `reason`.
 - Updated dependencies [3e125ba]
   - ai@7.0.82
-  - @ai-sdk/provider-utils@5.0.32
+  - @alran/provider-utils@5.0.32
 
 ## 1.0.81
 
@@ -1047,7 +1047,7 @@
 - Updated dependencies [35841f5]
 - Updated dependencies [d2f3353]
 - Updated dependencies [eed7950]
-  - @ai-sdk/provider-utils@5.0.31
+  - @alran/provider-utils@5.0.31
   - ai@7.0.80
 
 ## 1.0.79
@@ -1058,8 +1058,8 @@
 - Updated dependencies [591d25b]
 - Updated dependencies [9de0baf]
   - ai@7.0.79
-  - @ai-sdk/provider@4.0.8
-  - @ai-sdk/provider-utils@5.0.30
+  - @alran/provider@4.0.8
+  - @alran/provider-utils@5.0.30
 
 ## 1.0.78
 
@@ -1073,7 +1073,7 @@
 ### Patch Changes
 
 - Updated dependencies [b74971f]
-  - @ai-sdk/provider-utils@5.0.29
+  - @alran/provider-utils@5.0.29
   - ai@7.0.77
 
 ## 1.0.76
@@ -1126,7 +1126,7 @@
 - Updated dependencies [7054073]
 - Updated dependencies [a828527]
 - Updated dependencies [d3cc3fe]
-  - @ai-sdk/provider-utils@5.0.28
+  - @alran/provider-utils@5.0.28
   - ai@7.0.70
 
 ## 1.0.69
@@ -1193,7 +1193,7 @@
 - Updated dependencies [975bb28]
 - Updated dependencies [7fbfc6d]
   - ai@7.0.61
-  - @ai-sdk/provider-utils@5.0.27
+  - @alran/provider-utils@5.0.27
 
 ## 1.0.60
 
@@ -1207,7 +1207,7 @@
 ### Patch Changes
 
 - Updated dependencies [401a4ba]
-  - @ai-sdk/provider-utils@5.0.26
+  - @alran/provider-utils@5.0.26
   - ai@7.0.59
 
 ## 1.0.58
@@ -1218,15 +1218,15 @@
 - Updated dependencies [ad6a650]
 - Updated dependencies [81cd026]
   - ai@7.0.58
-  - @ai-sdk/provider@4.0.7
-  - @ai-sdk/provider-utils@5.0.25
+  - @alran/provider@4.0.7
+  - @alran/provider-utils@5.0.25
 
 ## 1.0.57
 
 ### Patch Changes
 
 - Updated dependencies [1937bef]
-  - @ai-sdk/provider-utils@5.0.24
+  - @alran/provider-utils@5.0.24
   - ai@7.0.57
 
 ## 1.0.56
@@ -1243,9 +1243,9 @@
 ### Patch Changes
 
 - Updated dependencies [3469d0c]
-  - @ai-sdk/provider@4.0.6
+  - @alran/provider@4.0.6
   - ai@7.0.55
-  - @ai-sdk/provider-utils@5.0.23
+  - @alran/provider-utils@5.0.23
 
 ## 1.0.54
 
@@ -1264,7 +1264,7 @@
 - Updated dependencies [2b60826]
 - Updated dependencies [a09fdef]
   - ai@7.0.53
-  - @ai-sdk/provider-utils@5.0.22
+  - @alran/provider-utils@5.0.22
 
 ## 1.0.52
 
@@ -1273,14 +1273,14 @@
 - Updated dependencies [3836a85]
 - Updated dependencies [1bec07d]
   - ai@7.0.52
-  - @ai-sdk/provider-utils@5.0.21
+  - @alran/provider-utils@5.0.21
 
 ## 1.0.51
 
 ### Patch Changes
 
 - Updated dependencies [160ccdb]
-  - @ai-sdk/provider-utils@5.0.20
+  - @alran/provider-utils@5.0.20
   - ai@7.0.51
 
 ## 1.0.50
@@ -1289,9 +1289,9 @@
 
 - Updated dependencies [79e133c]
 - Updated dependencies [da64b51]
-  - @ai-sdk/provider@4.0.5
+  - @alran/provider@4.0.5
   - ai@7.0.50
-  - @ai-sdk/provider-utils@5.0.19
+  - @alran/provider-utils@5.0.19
 
 ## 1.0.49
 
@@ -1311,7 +1311,7 @@
 
 - Updated dependencies [5fc7da5]
 - Updated dependencies [93b2acd]
-  - @ai-sdk/provider-utils@5.0.18
+  - @alran/provider-utils@5.0.18
   - ai@7.0.47
 
 ## 1.0.46
@@ -1328,7 +1328,7 @@
 - Updated dependencies [fa95504]
 - Updated dependencies [349afe7]
   - ai@7.0.45
-  - @ai-sdk/provider-utils@5.0.17
+  - @alran/provider-utils@5.0.17
 
 ## 1.0.44
 
@@ -1343,7 +1343,7 @@
 
 - Updated dependencies [d8210b6]
 - Updated dependencies [b192878]
-  - @ai-sdk/provider-utils@5.0.16
+  - @alran/provider-utils@5.0.16
   - ai@7.0.43
 
 ## 1.0.42
@@ -1354,7 +1354,7 @@
 - Updated dependencies [60f97f6]
 - Updated dependencies [6a5bdff]
 - Updated dependencies [6de2ec1]
-  - @ai-sdk/provider-utils@5.0.15
+  - @alran/provider-utils@5.0.15
   - ai@7.0.42
 
 ## 1.0.41
@@ -1378,7 +1378,7 @@
 - Updated dependencies [0c464d9]
 - Updated dependencies [09a52cb]
 - Updated dependencies [c49380c]
-  - @ai-sdk/provider-utils@5.0.14
+  - @alran/provider-utils@5.0.14
   - ai@7.0.39
 
 ## 1.0.38
@@ -1388,8 +1388,8 @@
 - Updated dependencies [7bd6bdd]
 - Updated dependencies [1e2f324]
   - ai@7.0.38
-  - @ai-sdk/provider@4.0.4
-  - @ai-sdk/provider-utils@5.0.13
+  - @alran/provider@4.0.4
+  - @alran/provider-utils@5.0.13
 
 ## 1.0.37
 
@@ -1426,7 +1426,7 @@
 - Updated dependencies [76cb673]
 - Updated dependencies [e808fa5]
 - Updated dependencies [33647d7]
-  - @ai-sdk/provider-utils@5.0.12
+  - @alran/provider-utils@5.0.12
   - ai@7.0.33
 
 ## 1.0.32
@@ -1445,7 +1445,7 @@
 - Updated dependencies [70f18c3]
 - Updated dependencies [cd06458]
   - ai@7.0.31
-  - @ai-sdk/provider-utils@5.0.11
+  - @alran/provider-utils@5.0.11
 
 ## 1.0.30
 
@@ -1474,7 +1474,7 @@
 - Updated dependencies [31c7be8]
 - Updated dependencies [2696562]
   - ai@7.0.27
-  - @ai-sdk/provider-utils@5.0.10
+  - @alran/provider-utils@5.0.10
 
 ## 1.0.26
 
@@ -1492,7 +1492,7 @@
 - Updated dependencies [7805e4a]
 - Updated dependencies [f8e82fd]
 - Updated dependencies [cd12954]
-  - @ai-sdk/provider-utils@5.0.9
+  - @alran/provider-utils@5.0.9
   - ai@7.0.25
 
 ## 1.0.24
@@ -1501,7 +1501,7 @@
 
 - Updated dependencies [e193290]
 - Updated dependencies [e193290]
-  - @ai-sdk/provider-utils@5.0.8
+  - @alran/provider-utils@5.0.8
   - ai@7.0.24
 
 ## 1.0.23
@@ -1539,7 +1539,7 @@
 
 - aad737d: Use own-property checks when resolving per-tool approvals so tool names and approval ids that match inherited object properties (e.g. `constructor`, `toString`, `valueOf`, `__proto__`) are treated as unconfigured/absent.
 
-  - `@ai-sdk/policy-opa`: `wrapMcpTools` builds its per-tool map with a null prototype and reads supplied approvals via an own-property check, and `shadow` guards its per-tool map lookup the same way.
+  - `@alran/policy-opa`: `wrapMcpTools` builds its per-tool map with a null prototype and reads supplied approvals via an own-property check, and `shadow` guards its per-tool map lookup the same way.
   - `ai`: tool and tool-context lookups keyed by a model- or client-supplied name now go through an own-property check (`getOwn`), so a name matching an inherited object property resolves to "no such tool"/"unconfigured" instead of a prototype value. This covers the approval path (per-tool approval resolution and replay re-validation) as well as tool-call parsing, execution, streaming callbacks, and UI message conversion/validation. The human-in-the-loop approval matching (`collectToolApprovals`) and streaming tool-name maps are built with a null prototype so a client-supplied id that matches an inherited property no longer slips past the "unknown approval" / "tool call not found" guards.
 
 - 47bd0a6: `wrapMcpTools`: per-tool approval functions now fail closed. In the per-tool map form, a per-tool approval function that returns a "no opinion" result (`not-applicable` or `undefined`) is now forced through the configured fallback (`user-approval` by default), matching the generic-function form. Previously such a result passed through and the tool resolved to `not-applicable`, letting it run without an approval request. Static per-tool statuses the caller configured explicitly are unchanged.
@@ -1548,15 +1548,15 @@
 - Updated dependencies [aad737d]
 - Updated dependencies [0f93c57]
   - ai@7.0.19
-  - @ai-sdk/provider@4.0.3
-  - @ai-sdk/provider-utils@5.0.7
+  - @alran/provider@4.0.3
+  - @alran/provider-utils@5.0.7
 
 ## 1.0.18
 
 ### Patch Changes
 
 - Updated dependencies [ac306ed]
-  - @ai-sdk/provider-utils@5.0.6
+  - @alran/provider-utils@5.0.6
   - ai@7.0.18
 
 ## 1.0.17
@@ -1585,8 +1585,8 @@
 - 5c5c0f5: Add experimental streaming transcription support for transcription models, including OpenAI `gpt-realtime-whisper` and xAI WebSocket STT.
 - Updated dependencies [5c5c0f5]
   - ai@7.0.14
-  - @ai-sdk/provider@4.0.2
-  - @ai-sdk/provider-utils@5.0.5
+  - @alran/provider@4.0.2
+  - @alran/provider-utils@5.0.5
 
 ## 1.0.13
 
@@ -1602,7 +1602,7 @@
 - Updated dependencies [a193137]
 - Updated dependencies [c6f5e62]
   - ai@7.0.12
-  - @ai-sdk/provider-utils@5.0.4
+  - @alran/provider-utils@5.0.4
 
 ## 1.0.11
 
@@ -1617,7 +1617,7 @@
 
 - Updated dependencies [8c616f0]
   - ai@7.0.10
-  - @ai-sdk/provider-utils@5.0.3
+  - @alran/provider-utils@5.0.3
 
 ## 1.0.9
 
@@ -1630,9 +1630,9 @@
 ### Patch Changes
 
 - Updated dependencies [0274f34]
-  - @ai-sdk/provider@4.0.1
+  - @alran/provider@4.0.1
   - ai@7.0.8
-  - @ai-sdk/provider-utils@5.0.2
+  - @alran/provider-utils@5.0.2
 
 ## 1.0.7
 
@@ -1660,7 +1660,7 @@
 ### Patch Changes
 
 - Updated dependencies [6a436e3]
-  - @ai-sdk/provider-utils@5.0.1
+  - @alran/provider-utils@5.0.1
   - ai@7.0.4
 
 ## 1.0.3
@@ -1685,7 +1685,7 @@
 
 ### Major Changes
 
-- a94c258: Introduce `@ai-sdk/policy-opa`, an Open Policy Agent adapter for the
+- a94c258: Introduce `@alran/policy-opa`, an Open Policy Agent adapter for the
   `toolApproval` callback on `generateText` / `streamText` / `ToolLoopAgent`.
 
   Everything is exported from the package root. The engine-neutral core is a
@@ -1698,7 +1698,7 @@
   and `normalizeOpaDecision` for users who call OPA themselves.
 
   Sits entirely on top of the public SDK surface, with no changes to `ai`,
-  `@ai-sdk/provider`, or `@ai-sdk/provider-utils`. Transitive enforcement
+  `@alran/provider`, or `@alran/provider-utils`. Transitive enforcement
   (coarse dispatchers like `bash` / `http.request` / MCP proxies) is handled
   inside the user's `toolApproval` by parsing the dispatcher input and routing
   to the same Rego rule that gates the direct tool.
@@ -1732,9 +1732,9 @@
 ### Patch Changes
 
 - Updated dependencies [0416e3e]
-  - @ai-sdk/provider@4.0.0-beta.20
+  - @alran/provider@4.0.0-beta.20
   - ai@7.0.0-beta.184
-  - @ai-sdk/provider-utils@5.0.0-beta.50
+  - @alran/provider-utils@5.0.0-beta.50
 
 ## 1.0.0-beta.20
 
@@ -1782,8 +1782,8 @@
 
 - b8396f0: trigger initial beta release
 - Updated dependencies [b8396f0]
-  - @ai-sdk/provider-utils@5.0.0-beta.49
-  - @ai-sdk/provider@4.0.0-beta.19
+  - @alran/provider-utils@5.0.0-beta.49
+  - @alran/provider@4.0.0-beta.19
   - ai@7.0.0-beta.177
 
 ## 1.0.0-canary.13
@@ -1820,7 +1820,7 @@
 - Updated dependencies [375fdd7]
 - Updated dependencies [f18b08f]
 - Updated dependencies [b4507d5]
-  - @ai-sdk/provider-utils@5.0.0-canary.48
+  - @alran/provider-utils@5.0.0-canary.48
   - ai@7.0.0-canary.172
 
 ## 1.0.0-canary.8
@@ -1839,7 +1839,7 @@
 - Updated dependencies [bae5e2b]
 - Updated dependencies [69d7128]
   - ai@7.0.0-canary.170
-  - @ai-sdk/provider-utils@5.0.0-canary.47
+  - @alran/provider-utils@5.0.0-canary.47
 
 ## 1.0.0-canary.6
 
@@ -1881,9 +1881,9 @@
 ### Patch Changes
 
 - Updated dependencies [ce769dd]
-  - @ai-sdk/provider@4.0.0-canary.18
+  - @alran/provider@4.0.0-canary.18
   - ai@7.0.0-canary.165
-  - @ai-sdk/provider-utils@5.0.0-canary.46
+  - @alran/provider-utils@5.0.0-canary.46
 
 ## 1.0.0-canary.1
 
@@ -1896,7 +1896,7 @@
 
 ### Major Changes
 
-- a94c258: Introduce `@ai-sdk/policy-opa`, an Open Policy Agent adapter for the
+- a94c258: Introduce `@alran/policy-opa`, an Open Policy Agent adapter for the
   `toolApproval` callback on `generateText` / `streamText` / `ToolLoopAgent`.
 
   Everything is exported from the package root. The engine-neutral core is a
@@ -1909,7 +1909,7 @@
   and `normalizeOpaDecision` for users who call OPA themselves.
 
   Sits entirely on top of the public SDK surface, with no changes to `ai`,
-  `@ai-sdk/provider`, or `@ai-sdk/provider-utils`. Transitive enforcement
+  `@alran/provider`, or `@alran/provider-utils`. Transitive enforcement
   (coarse dispatchers like `bash` / `http.request` / MCP proxies) is handled
   inside the user's `toolApproval` by parsing the dispatcher input and routing
   to the same Rego rule that gates the direct tool.
@@ -1919,5 +1919,5 @@
 - Updated dependencies [ee798eb]
 - Updated dependencies [daf6637]
 - Updated dependencies [c907622]
-  - @ai-sdk/provider-utils@5.0.0-canary.45
+  - @alran/provider-utils@5.0.0-canary.45
   - ai@7.0.0-canary.163

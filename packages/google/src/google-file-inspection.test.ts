@@ -1,8 +1,8 @@
 import type {
   LanguageModelV4FilePart,
   LanguageModelV4Prompt,
-} from '@ai-sdk/provider';
-import { convertReadableStreamToArray } from '@ai-sdk/provider-utils/test';
+} from '@alran/provider';
+import { convertReadableStreamToArray } from '@alran/provider-utils/test';
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { convertToGoogleMessages } from './convert-to-google-messages';

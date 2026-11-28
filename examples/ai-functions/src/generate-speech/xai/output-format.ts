@@ -1,5 +1,5 @@
-import { xai, type XaiSpeechModelOptions } from '@ai-sdk/xai';
-import { generateSpeech } from 'ai';
+import { xai, type XaiSpeechModelOptions } from '@alran/xai';
+import { generateSpeech } from '@alran/sdk';
 import { saveAudioFile } from '../../lib/save-audio';
 import { run } from '../../lib/run';
 

@@ -1,4 +1,4 @@
-import { amazonBedrock } from '@ai-sdk/amazon-bedrock';
+import { amazonBedrock } from '@alran/amazon-bedrock';
 import {
   convertToModelMessages,
   generateText,
@@ -10,7 +10,7 @@ import {
   wrapLanguageModel,
   type LanguageModelMiddleware,
   type UIMessage,
-} from 'ai';
+} from '@alran/sdk';
 import { z } from 'zod';
 import { run } from '../../lib/run';
 

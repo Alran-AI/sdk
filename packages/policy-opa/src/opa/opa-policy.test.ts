@@ -1,4 +1,4 @@
-import type { ModelMessage } from '@ai-sdk/provider-utils';
+import type { ModelMessage } from '@alran/provider-utils';
 import { describe, expect, it, vi } from 'vitest';
 import type { PolicyClient } from '../policy-client';
 import {

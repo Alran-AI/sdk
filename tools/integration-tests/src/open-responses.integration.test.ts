@@ -1,14 +1,14 @@
 import {
   createOpenResponses,
   type Experimental_OpenResponsesExtension,
-} from '@ai-sdk/open-responses';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+} from '@alran/open-responses';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import {
   generateText,
   type ModelMessage,
   StreamProviderError,
   streamText,
-} from 'ai';
+} from '@alran/sdk';
 import { describe, expect, it } from 'vitest';
 
 describe('Open Responses integration', () => {

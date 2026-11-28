@@ -1,6 +1,6 @@
-import { gateway } from '@ai-sdk/gateway';
-import { parseJSON } from '@ai-sdk/provider-utils';
-import type { Experimental_RealtimeClientEvent } from 'ai';
+import { gateway } from '@alran/gateway';
+import { parseJSON } from '@alran/provider-utils';
+import type { Experimental_RealtimeClientEvent } from '@alran/sdk';
 import { WebSocket } from 'ws';
 import { run } from '../../lib/run';
 

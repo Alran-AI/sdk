@@ -6,11 +6,11 @@ description: Learn how to set up the Rev.ai provider and check AI Gateway availa
 # Rev.ai Provider
 
 The [Rev.ai](https://www.rev.ai/) provider contains language model support for the Rev.ai transcription API.
-Rev.ai models are not currently available through [AI Gateway](https://vercel.com/ai-gateway/models), so the opening example uses `@ai-sdk/revai` directly. See [Using AI Gateway](#using-ai-gateway) below for supported alternatives.
+Rev.ai models are not currently available through [AI Gateway](https://vercel.com/ai-gateway/models), so the opening example uses `@alran/revai` directly. See [Using AI Gateway](#using-ai-gateway) below for supported alternatives.
 
 ```ts
-import { transcribe } from 'ai';
-import { revai } from '@ai-sdk/revai';
+import { transcribe } from '@alran/sdk';
+import { revai } from '@alran/revai';
 import { readFile } from 'node:fs/promises';
 
 const { text } = await transcribe({
@@ -25,7 +25,7 @@ The example transcribes an `audio.mp3` file from your project.
 
 ## Using AI Gateway
 
-The current [AI Gateway model catalog](https://vercel.com/ai-gateway/models) does not list Rev.ai models. Use `@ai-sdk/revai` for the APIs on this page. To use other transcription models through Gateway, install `ai` and configure a Gateway API key:
+The current [AI Gateway model catalog](https://vercel.com/ai-gateway/models) does not list Rev.ai models. Use `@alran/revai` for the APIs on this page. To use other transcription models through Gateway, install `ai` and configure a Gateway API key:
 
 <InstallPackages packages="ai" />
 
@@ -38,11 +38,11 @@ export AI_GATEWAY_API_KEY=your_api_key_here
 Vercel deployments can also use [OIDC authentication](/providers/ai-sdk-providers/ai-gateway#oidc-authentication-vercel-deployments).
 See the [Gateway documentation](/providers/ai-sdk-providers/ai-gateway) for supported models and APIs.
 
-## Using `@ai-sdk/revai`
+## Using `@alran/revai`
 
-For direct access to Rev.ai, install `ai` and `@ai-sdk/revai`:
+For direct access to Rev.ai, install `ai` and `@alran/revai`:
 
-<InstallPackages packages="ai @ai-sdk/revai" />
+<InstallPackages packages="ai @alran/revai" />
 
 Set your Rev.ai API credential in the `REVAI_API_KEY` environment variable:
 
@@ -51,23 +51,23 @@ export REVAI_API_KEY=your_api_key_here
 ```
 
 <Note>
-  The following sections document the direct `@ai-sdk/revai` provider, including
+  The following sections document the direct `@alran/revai` provider, including
   its model factories and settings. Gateway model and feature availability can
   differ.
 </Note>
 
 ## Provider Instance
 
-You can import the default provider instance `revai` from `@ai-sdk/revai`:
+You can import the default provider instance `revai` from `@alran/revai`:
 
 ```ts
-import { revai } from '@ai-sdk/revai';
+import { revai } from '@alran/revai';
 ```
 
-If you need a customized setup, you can import `createRevai` from `@ai-sdk/revai` and create a provider instance with your settings:
+If you need a customized setup, you can import `createRevai` from `@alran/revai` and create a provider instance with your settings:
 
 ```ts
-import { createRevai } from '@ai-sdk/revai';
+import { createRevai } from '@alran/revai';
 
 const revai = createRevai({
   // custom settings, e.g.
@@ -110,9 +110,9 @@ const model = revai.transcription('machine');
 You can also pass additional provider-specific options using the `providerOptions` argument. For example, supplying the input language in ISO-639-1 (e.g. `en`) format can sometimes improve transcription performance if known beforehand.
 
 ```ts highlight="7"
-import { transcribe } from 'ai';
-import { revai } from '@ai-sdk/revai';
-import { type RevaiTranscriptionModelOptions } from '@ai-sdk/revai';
+import { transcribe } from '@alran/sdk';
+import { revai } from '@alran/revai';
+import { type RevaiTranscriptionModelOptions } from '@alran/revai';
 import { readFile } from 'fs/promises';
 
 const result = await transcribe({

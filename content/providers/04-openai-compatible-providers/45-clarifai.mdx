@@ -9,16 +9,16 @@ description: Use Clarifai OpenAI compatible API with the AI SDK.
 
 ## Setup
 
-The Clarifai provider is available via the `@ai-sdk/openai-compatible` module as it is compatible with the OpenAI API. You can install it with:
+The Clarifai provider is available via the `@alran/openai-compatible` module as it is compatible with the OpenAI API. You can install it with:
 
-<InstallPackages packages="@ai-sdk/openai-compatible" />
+<InstallPackages packages="@alran/openai-compatible" />
 
 ## Provider Instance
 
-To use Clarifai, you can create a custom provider instance with the `createOpenAICompatible` function from `@ai-sdk/openai-compatible`:
+To use Clarifai, you can create a custom provider instance with the `createOpenAICompatible` function from `@alran/openai-compatible`:
 
 ```ts
-import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
+import { createOpenAICompatible } from '@alran/openai-compatible';
 
 const clarifai = createOpenAICompatible({
   name: 'clarifai',
@@ -49,8 +49,8 @@ const model = clarifai.chatModel(
 You can use Clarifai language models to generate text with the `generateText` function:
 
 ```ts
-import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
-import { generateText } from 'ai';
+import { createOpenAICompatible } from '@alran/openai-compatible';
+import { generateText } from '@alran/sdk';
 
 const clarifai = createOpenAICompatible({
   name: 'clarifai',
@@ -77,8 +77,8 @@ console.log('Finish reason:', finishReason);
 You can also stream text responses from Clarifai models using the `streamText` function:
 
 ```ts
-import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
-import { streamText } from 'ai';
+import { createOpenAICompatible } from '@alran/openai-compatible';
+import { streamText } from '@alran/sdk';
 
 const clarifai = createOpenAICompatible({
   name: 'clarifai',

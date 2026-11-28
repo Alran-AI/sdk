@@ -4,9 +4,9 @@ import {
   type HarnessV1CredentialForwarding,
   type HarnessV1MintBridgeTokenCallback,
   type HarnessV1PortEndpoint,
-} from '@ai-sdk/harness';
-import type { SandboxChannelReconnectOptions } from '@ai-sdk/harness/utils';
-import type { ToolSet } from '@ai-sdk/provider-utils';
+} from '@alran/harness';
+import type { SandboxChannelReconnectOptions } from '@alran/harness/utils';
+import type { ToolSet } from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import type { ACPAuthenticationMode, ACPClientApp } from './acp-auth';
 import {

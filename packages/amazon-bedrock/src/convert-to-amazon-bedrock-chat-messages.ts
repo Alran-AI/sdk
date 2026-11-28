@@ -7,7 +7,7 @@ import {
   type LanguageModelV4Prompt,
   type LanguageModelV4ToolResultPart,
   type SharedV4ProviderMetadata,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   stringifyWithBigIntAndCycles,
   convertToBase64,
@@ -17,7 +17,7 @@ import {
   resolveFullMediaType,
   secureJsonParse,
   stripFileExtension,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   BEDROCK_DOCUMENT_MIME_TYPES,
   BEDROCK_IMAGE_MIME_TYPES,

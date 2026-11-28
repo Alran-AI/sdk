@@ -20,7 +20,7 @@ The AI SDK v7 uses a callback-based telemetry system. Langfuse integrates with i
 Install the AI SDK and Langfuse integration packages:
 
 ```bash
-npm install ai @ai-sdk/openai @langfuse/client @langfuse/vercel-ai-sdk @langfuse/tracing @langfuse/otel @opentelemetry/sdk-node
+npm install ai @alran/openai @langfuse/client @langfuse/vercel-ai-sdk @langfuse/tracing @langfuse/otel @opentelemetry/sdk-node
 ```
 
 The `@langfuse/vercel-ai-sdk` package targets AI SDK v7 and requires Node.js 22 or later.
@@ -67,7 +67,7 @@ Next.js has support for OpenTelemetry instrumentation on the framework level. Le
 Create or update your `instrumentation.ts` file:
 
 ```ts filename="instrumentation.ts"
-import { registerTelemetry } from 'ai';
+import { registerTelemetry } from '@alran/sdk';
 import { LangfuseSpanProcessor } from '@langfuse/otel';
 import { LangfuseVercelAiSdkIntegration } from '@langfuse/vercel-ai-sdk';
 import { NodeSDK } from '@opentelemetry/sdk-node';
@@ -91,8 +91,8 @@ If you stream responses from a serverless route, flush the span processor after 
 Add `LangfuseSpanProcessor` to your OpenTelemetry setup and register `LangfuseVercelAiSdkIntegration` with the AI SDK:
 
 ```ts
-import { openai } from '@ai-sdk/openai';
-import { registerTelemetry, generateText } from 'ai';
+import { openai } from '@alran/openai';
+import { registerTelemetry, generateText } from '@alran/sdk';
 import { LangfuseSpanProcessor } from '@langfuse/otel';
 import { LangfuseVercelAiSdkIntegration } from '@langfuse/vercel-ai-sdk';
 import { NodeSDK } from '@opentelemetry/sdk-node';
@@ -189,8 +189,8 @@ const result = await generateText({
 You can link Langfuse Prompt Management versions to AI SDK model-call observations by passing the fetched prompt through `runtimeContext.langfusePrompt` and including that key in telemetry.
 
 ```typescript
-import { openai } from '@ai-sdk/openai';
-import { generateText } from 'ai';
+import { openai } from '@alran/openai';
+import { generateText } from '@alran/sdk';
 import { LangfuseClient } from '@langfuse/client';
 
 const langfuseClient = new LangfuseClient();

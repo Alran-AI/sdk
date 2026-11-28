@@ -22,7 +22,7 @@ with a `stop` reason, for example when it finishes with `tool-calls`. The
 You can check if an error is an instance of `AI_NoOutputGeneratedError` using:
 
 ```typescript
-import { NoOutputGeneratedError } from 'ai';
+import { NoOutputGeneratedError } from '@alran/sdk';
 
 if (NoOutputGeneratedError.isInstance(error)) {
   // Handle the error

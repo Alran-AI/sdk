@@ -1,13 +1,13 @@
 # AI SDK - Code Mode
 
-`@ai-sdk/code-mode` lets models write JavaScript or TypeScript that calls your
+`@alran/code-mode` lets models write JavaScript or TypeScript that calls your
 AI SDK tools. The code runs in an isolated QuickJS sandbox and returns a
 JSON-serializable value.
 
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/code-mode zod
+npm i ai @alran/code-mode zod
 ```
 
 ## Usage
@@ -16,8 +16,8 @@ npm i ai @ai-sdk/code-mode zod
 import {
   DIRECT_TOOL_CALL,
   experimental_codeModeTool as codeModeTool,
-} from '@ai-sdk/code-mode';
-import { generateText, isStepCount, tool } from 'ai';
+} from '@alran/code-mode';
+import { generateText, isStepCount, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const getInventory = tool({

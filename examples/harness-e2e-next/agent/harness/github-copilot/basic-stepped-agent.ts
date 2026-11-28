@@ -2,10 +2,10 @@ import {
   HarnessAgent,
   createFileReporter,
   createTraceTreeReporter,
-} from '@ai-sdk/harness/agent';
-import { githubCopilot } from '@ai-sdk/harness-github-copilot';
+} from '@alran/harness/agent';
+import { githubCopilot } from '@alran/harness-github-copilot';
 import { getUserNameTool } from '@/lib/tools/get-user-name-tool';
-import { isStepCount } from 'ai';
+import { isStepCount } from '@alran/sdk';
 
 export const githubCopilotSteppedWorkflowAgent = new HarnessAgent({
   harness: githubCopilot,

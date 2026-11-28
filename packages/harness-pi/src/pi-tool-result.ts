@@ -5,7 +5,7 @@ import {
   truncateTail,
   type TruncationResult,
 } from '@earendil-works/pi-coding-agent';
-import type { HarnessToolModelOutputContent } from '@ai-sdk/harness/utils';
+import type { HarnessToolModelOutputContent } from '@alran/harness/utils';
 
 function joinContentAndNotice(content: string, notice: string): string {
   return content.length > 0 ? `${content}\n\n[${notice}]` : `[${notice}]`;

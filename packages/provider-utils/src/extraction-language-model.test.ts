@@ -5,7 +5,7 @@ import {
   type Experimental_ExtractionModelV4CallOptions as ExtractionModelV4CallOptions,
   type LanguageModelV4,
   type LanguageModelV4GenerateResult,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import { WORKFLOW_DESERIALIZE, WORKFLOW_SERIALIZE } from '@workflow/serde';
 import { describe, expect, it, vi } from 'vitest';
 import { ExtractionLanguageModel } from './extraction-language-model';

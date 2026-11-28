@@ -1,5 +1,5 @@
-import { TypeValidationError } from '@ai-sdk/provider';
-import { tool } from '@ai-sdk/provider-utils';
+import { TypeValidationError } from '@alran/provider';
+import { tool } from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import type {
   InferUITool,

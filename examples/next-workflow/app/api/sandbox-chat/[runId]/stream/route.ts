@@ -1,4 +1,4 @@
-import { createUIMessageStreamResponse } from 'ai';
+import { createUIMessageStreamResponse } from '@alran/sdk';
 import type { NextRequest } from 'next/server';
 import { getRun } from 'workflow/api';
 import { toUIMessageStream } from '@/workflow/sandbox-agent';

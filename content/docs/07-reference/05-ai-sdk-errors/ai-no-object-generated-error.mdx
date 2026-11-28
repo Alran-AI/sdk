@@ -26,7 +26,7 @@ It can arise due to the following reasons:
 You can check if an error is an instance of `AI_NoObjectGeneratedError` using:
 
 ```typescript
-import { generateText, NoObjectGeneratedError, Output } from 'ai';
+import { generateText, NoObjectGeneratedError, Output } from '@alran/sdk';
 
 try {
   await generateText({ model, output: Output.object({ schema }), prompt });

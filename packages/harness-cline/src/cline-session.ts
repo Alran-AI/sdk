@@ -13,14 +13,14 @@ import {
   type HarnessV1Skill,
   type HarnessV1StreamPart,
   type HarnessV1ToolSpec,
-} from '@ai-sdk/harness';
+} from '@alran/harness';
 import {
   getRestrictedSandboxSession,
   convertHarnessToolModelOutput,
   isSandboxWriteProtectedPath,
   resolveSandboxHomeDir,
-} from '@ai-sdk/harness/utils';
-import type { Experimental_SandboxSession as SandboxSession } from '@ai-sdk/provider-utils';
+} from '@alran/harness/utils';
+import type { Experimental_SandboxSession as SandboxSession } from '@alran/provider-utils';
 import {
   Agent,
   createTool,

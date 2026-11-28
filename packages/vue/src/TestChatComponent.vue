@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { UIMessage } from 'ai';
+import type { UIMessage } from '@alran/sdk';
 import { reactive } from 'vue';
 import { Chat } from './chat.vue';
 

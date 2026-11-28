@@ -1,4 +1,4 @@
-import type { ToolApprovalConfiguration } from 'ai';
+import type { ToolApprovalConfiguration } from '@alran/sdk';
 import { describe, expect, it } from 'vitest';
 import { type PolicyDecisionEvent, shadow } from './shadow';
 

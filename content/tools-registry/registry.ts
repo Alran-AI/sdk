@@ -36,7 +36,7 @@ export const tools: Tool[] = [
       yarn: 'yarn add ai-sdk-tool-code-execution',
       bun: 'bun add ai-sdk-tool-code-execution',
     },
-    codeExample: `import { generateText, isStepCount } from 'ai';
+    codeExample: `import { generateText, isStepCount } from '@alran/sdk';
 import { executeCode } from 'ai-sdk-tool-code-execution';
 
 const { text } = await generateText({
@@ -68,7 +68,7 @@ console.log(text);`,
       yarn: 'yarn add @exalabs/ai-sdk',
       bun: 'bun add @exalabs/ai-sdk',
     },
-    codeExample: `import { generateText, isStepCount } from 'ai';
+    codeExample: `import { generateText, isStepCount } from '@alran/sdk';
 import { webSearch } from '@exalabs/ai-sdk';
 
 const { text } = await generateText({
@@ -100,7 +100,7 @@ console.log(text);`,
       yarn: 'yarn add @parallel-web/ai-sdk-tools',
       bun: 'bun add @parallel-web/ai-sdk-tools',
     },
-    codeExample: `import { generateText, isStepCount } from 'ai';
+    codeExample: `import { generateText, isStepCount } from '@alran/sdk';
 import { searchTool, extractTool } from '@parallel-web/ai-sdk-tools';
 
 const { text } = await generateText({
@@ -132,7 +132,7 @@ console.log(text);`,
       yarn: 'yarn add ctx-zip',
       bun: 'bun add ctx-zip',
     },
-    codeExample: `import { generateText, isStepCount } from 'ai';
+    codeExample: `import { generateText, isStepCount } from '@alran/sdk';
 import { createVercelSandboxCodeMode, SANDBOX_SYSTEM_PROMPT } from 'ctx-zip';
 
 const { tools } = await createVercelSandboxCodeMode({
@@ -185,7 +185,7 @@ console.log(text);
       yarn: 'yarn add @perplexity-ai/ai-sdk',
       bun: 'bun add @perplexity-ai/ai-sdk',
     },
-    codeExample: `import { generateText, isStepCount } from 'ai';
+    codeExample: `import { generateText, isStepCount } from '@alran/sdk';
 import { perplexitySearch } from '@perplexity-ai/ai-sdk';
 
 const { text } = await generateText({
@@ -217,7 +217,7 @@ console.log(text);`,
       yarn: 'yarn add @tavily/ai-sdk',
       bun: 'bun add @tavily/ai-sdk',
     },
-    codeExample: `import { generateText, isStepCount } from 'ai';
+    codeExample: `import { generateText, isStepCount } from '@alran/sdk';
 import { tavilySearch } from '@tavily/ai-sdk';
 
 const { text } = await generateText({
@@ -249,7 +249,7 @@ console.log(text);`,
       yarn: 'yarn add firecrawl-aisdk',
       bun: 'bun add firecrawl-aisdk',
     },
-    codeExample: `import { generateText, isStepCount } from 'ai';
+    codeExample: `import { generateText, isStepCount } from '@alran/sdk';
 import { scrapeTool } from 'firecrawl-aisdk';
 
 const { text } = await generateText({
@@ -281,8 +281,8 @@ console.log(text);`,
       yarn: 'yarn add bedrock-agentcore',
       bun: 'bun add bedrock-agentcore',
     },
-    codeExample: `import { generateText, isStepCount } from 'ai';
-import { bedrock } from '@ai-sdk/amazon-bedrock';
+    codeExample: `import { generateText, isStepCount } from '@alran/sdk';
+import { bedrock } from '@alran/amazon-bedrock';
 import { awsCredentialsProvider } from '@vercel/oidc-aws-credentials-provider';
 import { CodeInterpreterTools } from 'bedrock-agentcore/code-interpreter/vercel-ai';
 import { BrowserTools } from 'bedrock-agentcore/browser/vercel-ai';
@@ -330,9 +330,9 @@ try {
       yarn: 'yarn add @superagent-ai/ai-sdk',
       bun: 'bun add @superagent-ai/ai-sdk',
     },
-    codeExample: `import { generateText, isStepCount } from 'ai';
+    codeExample: `import { generateText, isStepCount } from '@alran/sdk';
 import { guard, redact, verify } from '@superagent-ai/ai-sdk';
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 
 const { text } = await generateText({
   model: openai('gpt-6-luna'),
@@ -365,7 +365,7 @@ console.log(text);`,
       yarn: 'yarn add @takoviz/ai-sdk',
       bun: 'bun add @takoviz/ai-sdk',
     },
-    codeExample: `import { generateText, isStepCount } from 'ai';
+    codeExample: `import { generateText, isStepCount } from '@alran/sdk';
 import { takoSearch, takoAnswer, takoContents } from '@takoviz/ai-sdk';
 
 const { text } = await generateText({
@@ -399,7 +399,7 @@ console.log(text);`,
       yarn: 'yarn add @valyu/ai-sdk',
       bun: 'bun add @valyu/ai-sdk',
     },
-    codeExample: `import { generateText, isStepCount } from 'ai';
+    codeExample: `import { generateText, isStepCount } from '@alran/sdk';
 import { webSearch } from '@valyu/ai-sdk';
 // Available specialised search tools: financeSearch, paperSearch,
 // bioSearch, patentSearch, secSearch, economicsSearch, companyResearch
@@ -433,7 +433,7 @@ console.log(text);`,
       yarn: 'yarn add @airweave/vercel-ai-sdk',
       bun: 'bun add @airweave/vercel-ai-sdk',
     },
-    codeExample: `import { generateText, isStepCount } from 'ai';
+    codeExample: `import { generateText, isStepCount } from '@alran/sdk';
 import { airweaveSearch } from '@airweave/vercel-ai-sdk';
 
 const { text } = await generateText({
@@ -466,7 +466,7 @@ console.log(text);`,
       yarn: 'yarn add bash-tool',
       bun: 'bun add bash-tool',
     },
-    codeExample: `import { generateText, isStepCount } from 'ai';
+    codeExample: `import { generateText, isStepCount } from '@alran/sdk';
 import { createBashTool } from 'bash-tool';
 
 const { tools } = await createBashTool({
@@ -499,7 +499,7 @@ console.log(text);`,
       yarn: 'yarn add @browserbasehq/ai-sdk',
       bun: 'bun add @browserbasehq/ai-sdk',
     },
-    codeExample: `import { generateText, isStepCount } from 'ai';
+    codeExample: `import { generateText, isStepCount } from '@alran/sdk';
 import { createBrowserbaseTools } from '@browserbasehq/ai-sdk';
 
 const browserbase = createBrowserbaseTools();
@@ -532,7 +532,7 @@ await browserbase.closeSession();`,
       yarn: 'yarn add @youdotcom-oss/ai-sdk-plugin',
       bun: 'bun add @youdotcom-oss/ai-sdk-plugin',
     },
-    codeExample: `import { generateText, isStepCount } from 'ai';
+    codeExample: `import { generateText, isStepCount } from '@alran/sdk';
 import { youSearch, youResearch, youContents } from '@youdotcom-oss/ai-sdk-plugin';
 
 const { text } = await generateText({
@@ -562,13 +562,13 @@ console.log(text);`,
     tags: ['email', 'sms', 'marketing', 'mcp', 'automation', 'crm'],
     apiKeyEnvName: 'NITROSEND_API_KEY',
     installCommand: {
-      pnpm: 'pnpm add @nitrosend/ai-sdk ai @ai-sdk/mcp zod @ai-sdk/openai',
-      npm: 'npm install @nitrosend/ai-sdk ai @ai-sdk/mcp zod @ai-sdk/openai',
-      yarn: 'yarn add @nitrosend/ai-sdk ai @ai-sdk/mcp zod @ai-sdk/openai',
-      bun: 'bun add @nitrosend/ai-sdk ai @ai-sdk/mcp zod @ai-sdk/openai',
+      pnpm: 'pnpm add @nitrosend/ai-sdk ai @alran/mcp zod @alran/openai',
+      npm: 'npm install @nitrosend/ai-sdk ai @alran/mcp zod @alran/openai',
+      yarn: 'yarn add @nitrosend/ai-sdk ai @alran/mcp zod @alran/openai',
+      bun: 'bun add @nitrosend/ai-sdk ai @alran/mcp zod @alran/openai',
     },
-    codeExample: `import { generateText, isStepCount } from 'ai';
-import { openai } from '@ai-sdk/openai';
+    codeExample: `import { generateText, isStepCount } from '@alran/sdk';
+import { openai } from '@alran/openai';
 import { withNitrosendTools } from '@nitrosend/ai-sdk';
 
 const result = await withNitrosendTools({}, async ({ tools }) => {
@@ -599,7 +599,7 @@ console.log(result.text);`,
       yarn: 'yarn add @fatstack/ai-sdk-tools ai viem',
       bun: 'bun add @fatstack/ai-sdk-tools ai viem',
     },
-    codeExample: `import { generateText, isStepCount } from 'ai';
+    codeExample: `import { generateText, isStepCount } from '@alran/sdk';
 import { fatstackTools } from '@fatstack/ai-sdk-tools';
 import { privateKeyToAccount } from 'viem/accounts';
 
@@ -639,7 +639,7 @@ console.log(text);`,
       yarn: 'yarn add @pushary/ai-sdk ai zod',
       bun: 'bun add @pushary/ai-sdk ai zod',
     },
-    codeExample: `import { generateText, isStepCount, tool } from 'ai';
+    codeExample: `import { generateText, isStepCount, tool } from '@alran/sdk';
 import { pusharyApproval } from '@pushary/ai-sdk';
 import { z } from 'zod';
 
@@ -703,7 +703,7 @@ console.log(text);`,
       yarn: 'yarn add pexafy-ai-sdk',
       bun: 'bun add pexafy-ai-sdk',
     },
-    codeExample: `import { generateText, isStepCount } from 'ai';
+    codeExample: `import { generateText, isStepCount } from '@alran/sdk';
 import { pexafyTools } from 'pexafy-ai-sdk';
 
 const { text } = await generateText({
@@ -734,7 +734,7 @@ console.log(text);`,
       yarn: 'yarn add agentmail-toolkit',
       bun: 'bun add agentmail-toolkit',
     },
-    codeExample: `import { generateText, isStepCount } from 'ai';
+    codeExample: `import { generateText, isStepCount } from '@alran/sdk';
 import { AgentMailToolkit } from 'agentmail-toolkit/ai-sdk';
 
 const { text } = await generateText({
@@ -765,7 +765,7 @@ console.log(text);`,
       yarn: 'yarn add agentsvc',
       bun: 'bun add agentsvc',
     },
-    codeExample: `import { generateText, isStepCount } from 'ai';
+    codeExample: `import { generateText, isStepCount } from '@alran/sdk';
 import { createAgentsvc } from 'agentsvc';
 import { agentsvcTools } from 'agentsvc/ai-sdk';
 
@@ -801,7 +801,7 @@ console.log(text);`,
       yarn: 'yarn add @specstream/ai-sdk',
       bun: 'bun add @specstream/ai-sdk',
     },
-    codeExample: `import { generateText, isStepCount } from 'ai';
+    codeExample: `import { generateText, isStepCount } from '@alran/sdk';
 import { specstreamTools } from '@specstream/ai-sdk';
 
 const { text } = await generateText({
@@ -832,7 +832,7 @@ console.log(text);`,
       yarn: 'yarn add @msg91comm/m91 ai',
       bun: 'bun add @msg91comm/m91 ai',
     },
-    codeExample: `import { generateText, isStepCount, jsonSchema, tool } from 'ai';
+    codeExample: `import { generateText, isStepCount, jsonSchema, tool } from '@alran/sdk';
 import { M91Client } from '@msg91comm/m91';
 import { createM91ToolApproval } from '@msg91comm/m91/integrations/vercel-ai';
 
@@ -883,7 +883,7 @@ console.log(text);`,
       yarn: 'yarn add @olostep/ai-sdk',
       bun: 'bun add @olostep/ai-sdk',
     },
-    codeExample: `import { generateText, isStepCount } from 'ai';
+    codeExample: `import { generateText, isStepCount } from '@alran/sdk';
 import { olostepTools } from '@olostep/ai-sdk';
 
 const { text } = await generateText({
@@ -912,7 +912,7 @@ console.log(text);`,
       yarn: 'yarn add @cleave-protocol/ai-sdk',
       bun: 'bun add @cleave-protocol/ai-sdk',
     },
-    codeExample: `import { generateText, isStepCount } from 'ai';
+    codeExample: `import { generateText, isStepCount } from '@alran/sdk';
 import { cleaveTools } from '@cleave-protocol/ai-sdk';
 
 const { text } = await generateText({
@@ -942,7 +942,7 @@ console.log(text);`,
       yarn: 'yarn add @redis/vercel-ai-sdk',
       bun: 'bun add @redis/vercel-ai-sdk',
     },
-    codeExample: `import { generateText, isStepCount } from 'ai';
+    codeExample: `import { generateText, isStepCount } from '@alran/sdk';
 import { createRedisAgentMemory, instructions } from '@redis/vercel-ai-sdk';
 
 const memory = createRedisAgentMemory({
@@ -984,7 +984,7 @@ console.log(text);`,
       yarn: 'yarn add @keenable/ai-sdk',
       bun: 'bun add @keenable/ai-sdk',
     },
-    codeExample: `import { generateText, isStepCount } from 'ai';
+    codeExample: `import { generateText, isStepCount } from '@alran/sdk';
 import { keenableTools } from '@keenable/ai-sdk';
 
 const { text } = await generateText({
@@ -1014,7 +1014,7 @@ console.log(text);`,
       yarn: 'yarn add @upstash/agentkit-ai-sdk',
       bun: 'bun add @upstash/agentkit-ai-sdk',
     },
-    codeExample: `import { generateText, isStepCount } from 'ai';
+    codeExample: `import { generateText, isStepCount } from '@alran/sdk';
 import { createMemoryTools } from '@upstash/agentkit-ai-sdk';
 
 // reads UPSTASH_REDIS_REST_URL and UPSTASH_REDIS_REST_TOKEN

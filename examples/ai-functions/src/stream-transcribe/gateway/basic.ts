@@ -1,7 +1,7 @@
 import {
   experimental_streamTranscribe as streamTranscribe,
   generateSpeech,
-} from 'ai';
+} from '@alran/sdk';
 import { run } from '../../lib/run';
 
 // String model IDs resolve through the global provider (AI Gateway by

@@ -2,10 +2,10 @@ import {
   createFileReporter,
   createTraceTreeReporter,
   HarnessAgent,
-} from '@ai-sdk/harness/agent';
-import { deepAgents } from '@ai-sdk/harness-deepagents';
+} from '@alran/harness/agent';
+import { deepAgents } from '@alran/harness-deepagents';
 import { getUserNameTool } from '@/lib/tools/get-user-name-tool';
-import type { InferUITools, UIMessage } from 'ai';
+import type { InferUITools, UIMessage } from '@alran/sdk';
 
 export const deepAgentsHarnessAgent = new HarnessAgent({
   harness: deepAgents,

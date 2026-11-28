@@ -1,5 +1,9 @@
-import { mistral } from '@ai-sdk/mistral';
-import { extractReasoningMiddleware, streamText, wrapLanguageModel } from 'ai';
+import { mistral } from '@alran/mistral';
+import {
+  extractReasoningMiddleware,
+  streamText,
+  wrapLanguageModel,
+} from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

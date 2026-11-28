@@ -1,5 +1,5 @@
 {
-  "name": "@ai-sdk/langchain",
+  "name": "@alran/langchain",
   "version": "3.0.184",
   "type": "module",
   "license": "Apache-2.0",
@@ -35,8 +35,8 @@
     }
   },
   "dependencies": {
-    "@ai-sdk/provider-utils": "workspace:*",
-    "ai": "workspace:*"
+    "@alran/provider-utils": "workspace:*",
+    "@alran/sdk": "workspace:*"
   },
   "devDependencies": {
     "@langchain/core": "^1.1.46",
@@ -63,14 +63,14 @@
     "access": "public",
     "provenance": true
   },
-  "homepage": "https://ai-sdk.dev/docs",
+  "homepage": "https://github.com/Alran-AI/sdk#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/vercel/ai",
+    "url": "https://github.com/Alran-AI/sdk.git",
     "directory": "packages/langchain"
   },
   "bugs": {
-    "url": "https://github.com/vercel/ai/issues"
+    "url": "https://github.com/Alran-AI/sdk/issues"
   },
   "keywords": [
     "ai"

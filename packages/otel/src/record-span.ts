@@ -1,4 +1,4 @@
-import { APICallError } from '@ai-sdk/provider';
+import { APICallError } from '@alran/provider';
 import {
   SpanStatusCode,
   context,
@@ -6,7 +6,7 @@ import {
   type Span,
   type Tracer,
 } from '@opentelemetry/api';
-import { RetryError } from 'ai';
+import { RetryError } from '@alran/sdk';
 
 export async function recordSpan<T>({
   name,

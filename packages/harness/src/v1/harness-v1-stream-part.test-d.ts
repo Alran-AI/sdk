@@ -5,8 +5,8 @@ import type {
   LanguageModelV4ToolCall,
   LanguageModelV4ToolResult,
   LanguageModelV4Usage,
-} from '@ai-sdk/provider';
-import type { CallWarning } from 'ai';
+} from '@alran/provider';
+import type { CallWarning } from '@alran/sdk';
 import type { z } from 'zod/v4';
 import { expectTypeOf, test } from 'vitest';
 import type { HarnessV1CallWarning } from './harness-v1-call-warning';
@@ -119,7 +119,7 @@ test('runtime schema infers exactly the hand-written stream-part type', () => {
   // field surfaces as a non-`never` residue. Assignability (rather than the
   // invariant-position equality trick) is used deliberately — the schema reuses
   // a recursive `JSONValue` encoding, which defeats that trick with false
-  // negatives. This also catches upstream `@ai-sdk/provider` V4 tool-shape
+  // negatives. This also catches upstream `@alran/provider` V4 tool-shape
   // drift, since the type references those primitives directly.
   type Inferred = z.infer<typeof harnessV1StreamPartSchema>;
   expectTypeOf<Exclude<Inferred, HarnessV1StreamPart>>().toEqualTypeOf<never>();

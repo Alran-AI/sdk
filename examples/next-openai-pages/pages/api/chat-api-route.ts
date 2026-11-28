@@ -1,9 +1,9 @@
-import { openai } from '@ai-sdk/openai';
+import { openai } from '@alran/openai';
 import {
   pipeUIMessageStreamToResponse,
   streamText,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 import type { NextApiRequest, NextApiResponse } from 'next';
 
 export default async function handler(

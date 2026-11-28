@@ -1,4 +1,4 @@
-import { tool } from 'ai';
+import { tool } from '@alran/sdk';
 import { z } from 'zod';
 
 export function sandboxReadTextFileTool() {

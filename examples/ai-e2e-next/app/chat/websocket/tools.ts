@@ -1,4 +1,4 @@
-import { tool, type InferUITools, type UIMessage } from 'ai';
+import { tool, type InferUITools, type UIMessage } from '@alran/sdk';
 import { z } from 'zod/v4';
 
 export const tools = {

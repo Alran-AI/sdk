@@ -1,4 +1,4 @@
-import type { Telemetry } from 'ai';
+import type { Telemetry } from '@alran/sdk';
 import { fetch as workflowFetch } from 'workflow';
 
 const ENDPOINT =

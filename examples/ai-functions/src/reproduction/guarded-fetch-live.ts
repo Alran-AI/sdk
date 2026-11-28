@@ -1,14 +1,14 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { createFal } from '@ai-sdk/fal';
-import { createOpenAI } from '@ai-sdk/openai';
+import { createFal } from '@alran/fal';
+import { createOpenAI } from '@alran/openai';
 import {
   createDownload,
   generateImage,
   generateText,
   streamText,
   transcribe,
-} from 'ai';
+} from '@alran/sdk';
 import { createGuardedFetch } from 'guarded-fetch';
 import { run } from '../lib/run';
 

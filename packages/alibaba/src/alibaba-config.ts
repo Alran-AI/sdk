@@ -1,4 +1,4 @@
-import type { Resolvable, FetchFunction } from '@ai-sdk/provider-utils';
+import type { Resolvable, FetchFunction } from '@alran/provider-utils';
 
 export interface AlibabaConfig {
   provider: string;

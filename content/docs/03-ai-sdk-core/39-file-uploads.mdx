@@ -15,8 +15,8 @@ This concept is used for other provider specific asset references too, such as
 uploaded skills.
 
 ```ts
-import { uploadFile, generateText } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { uploadFile, generateText } from '@alran/sdk';
+import { openai } from '@alran/openai';
 import fs from 'node:fs';
 
 const { providerReference } = await uploadFile({
@@ -81,7 +81,7 @@ Some providers accept additional options through `providerOptions`.
 For example, OpenAI requires a `purpose` field:
 
 ```ts highlight="5-9"
-import { openai, type OpenAIFilesOptions } from '@ai-sdk/openai';
+import { openai, type OpenAIFilesOptions } from '@alran/openai';
 
 const { providerReference } = await uploadFile({
   api: openai.files(),

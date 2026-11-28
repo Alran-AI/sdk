@@ -2,7 +2,7 @@ import type {
   Experimental_BatchV4 as BatchV4,
   Experimental_RealtimeModelV4 as RealtimeModelV4,
   LanguageModelV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import { expectTypeOf, it } from 'vitest';
 import { createGateway } from './gateway-provider';
 import {

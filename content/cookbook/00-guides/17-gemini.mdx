@@ -31,8 +31,8 @@ The AI SDK abstracts away the differences between model providers, eliminates bo
 At the center of the AI SDK is [AI SDK Core](/docs/ai-sdk-core/overview), which provides a unified API to call any LLM. The code snippet below is all you need to call Gemini 3 with the AI SDK:
 
 ```ts
-import { google } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: google('gemini-3.1-pro-preview'),
@@ -46,8 +46,8 @@ console.log(text);
 Gemini 3 models can use enhanced reasoning through thinking mode, which improves their ability to solve complex problems. You can control the thinking level using the `thinkingLevel` provider option:
 
 ```ts
-import { google, GoogleLanguageModelOptions } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google, GoogleLanguageModelOptions } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: google('gemini-3.1-pro-preview'),
@@ -76,8 +76,8 @@ Gemini 3 excels at tool calling with improved reliability and consistency for mu
 
 ```ts
 import { z } from 'zod';
-import { generateText, tool, isStepCount } from 'ai';
-import { google } from '@ai-sdk/google';
+import { generateText, tool, isStepCount } from '@alran/sdk';
+import { google } from '@alran/google';
 
 const result = await generateText({
   model: google('gemini-3.1-pro-preview'),
@@ -107,9 +107,9 @@ console.log(result.steps);
 With [search grounding](https://ai.google.dev/gemini-api/docs/google-search), Gemini can access the latest information using Google search. Here's an example of using Google Search with the AI SDK:
 
 ```ts
-import { google } from '@ai-sdk/google';
-import { GoogleProviderMetadata } from '@ai-sdk/google';
-import { generateText } from 'ai';
+import { google } from '@alran/google';
+import { GoogleProviderMetadata } from '@alran/google';
+import { generateText } from '@alran/sdk';
 
 const { text, sources, providerMetadata } = await generateText({
   model: google('gemini-3.1-pro-preview'),
@@ -142,19 +142,19 @@ Let's explore building a chatbot with [Next.js](https://nextjs.org), the AI SDK,
 
 In a new Next.js application, first install the AI SDK and the Google provider:
 
-<Snippet text="pnpm install ai @ai-sdk/google" />
+<Snippet text="pnpm install ai @alran/google" />
 
 Then, create a route handler for the chat endpoint:
 
 ```tsx filename="app/api/chat/route.ts"
-import { google } from '@ai-sdk/google';
+import { google } from '@alran/google';
 import {
   streamText,
   UIMessage,
   convertToModelMessages,
   createUIMessageStreamResponse,
   toUIMessageStream,
-} from 'ai';
+} from '@alran/sdk';
 
 export async function POST(req: Request) {
   const { messages }: { messages: UIMessage[] } = await req.json();
@@ -175,7 +175,7 @@ Finally, update the root page (`app/page.tsx`) to use the `useChat` hook:
 ```tsx filename="app/page.tsx"
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import { useState } from 'react';
 
 export default function Chat() {

@@ -113,7 +113,7 @@ export const providerCodeConfigs: Record<string, ProviderCodeConfig> = {
       'openai/gpt-6-astra': 'your-model-id',
     },
     importCode:
-      "import { createOpenResponses } from '@ai-sdk/open-responses';\n\nconst openResponses = createOpenResponses({\n  name: 'custom',\n  url: process.env.OPEN_RESPONSES_URL!,\n  apiKey: process.env.OPEN_RESPONSES_API_KEY,\n})",
+      "import { createOpenResponses } from '@alran/open-responses';\n\nconst openResponses = createOpenResponses({\n  name: 'custom',\n  url: process.env.OPEN_RESPONSES_URL!,\n  apiKey: process.env.OPEN_RESPONSES_API_KEY,\n})",
   },
   'anthropic-aws': {
     title: 'Claude Platform on AWS',
@@ -494,7 +494,7 @@ export const providerImport = (provider: string): string => {
   const config = providerCodeConfigs[provider];
   return (
     config?.importCode ??
-    `import { ${config?.export ?? provider} } from "@ai-sdk/${config?.pkg ?? provider}"`
+    `import { ${config?.export ?? provider} } from "@alran/${config?.pkg ?? provider}"`
   );
 };
 

@@ -1,5 +1,5 @@
-import { openai } from '@ai-sdk/openai';
-import { generateSpeech } from 'ai';
+import { openai } from '@alran/openai';
+import { generateSpeech } from '@alran/sdk';
 import { saveAudioFile } from '../../lib/save-audio';
 import { run } from '../../lib/run';
 

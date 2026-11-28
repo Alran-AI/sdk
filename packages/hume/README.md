@@ -8,7 +8,7 @@ contains support for the Hume API.
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/hume
+npm i ai @alran/hume
 ```
 
 ## Skill for Coding Agents
@@ -22,8 +22,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { hume } from '@ai-sdk/hume';
-import { generateSpeech } from 'ai';
+import { hume } from '@alran/hume';
+import { generateSpeech } from '@alran/sdk';
 
 const result = await generateSpeech({
   model: hume.speech('aurora'),

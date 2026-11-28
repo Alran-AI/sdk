@@ -1,5 +1,5 @@
 import { getProdiaImageModelEntry } from './prodia-model-catalog';
-import type { ImageModelV4, SharedV4Warning } from '@ai-sdk/provider';
+import type { ImageModelV4, SharedV4Warning } from '@alran/provider';
 import {
   combineHeaders,
   parseJSON,
@@ -10,7 +10,7 @@ import {
   WORKFLOW_SERIALIZE,
   WORKFLOW_DESERIALIZE,
   zodSchema,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   buildProdiaProviderMetadata,
   parseMultipart,

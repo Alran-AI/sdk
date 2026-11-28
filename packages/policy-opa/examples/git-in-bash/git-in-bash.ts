@@ -13,9 +13,9 @@
  * route through `agent/action/decision`, varying only in how `toInput` derives
  * the logical action. Swap the mock model for a real provider in one line.
  */
-import { jsonSchema } from '@ai-sdk/provider-utils';
-import { generateText, isStepCount, tool } from 'ai';
-import { MockLanguageModelV3 } from 'ai/test';
+import { jsonSchema } from '@alran/provider-utils';
+import { generateText, isStepCount, tool } from '@alran/sdk';
+import { MockLanguageModelV3 } from '@alran/sdk/test';
 import { httpPolicyClient } from '../../src/opa/http-policy-client';
 import { opaPolicy } from '../../src/opa/opa-policy';
 import { bashCommandToInput } from './parse-git-invocation';

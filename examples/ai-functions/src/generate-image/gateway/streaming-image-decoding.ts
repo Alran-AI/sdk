@@ -1,5 +1,5 @@
-import type { GatewayProviderOptions } from '@ai-sdk/gateway';
-import { generateImage } from 'ai';
+import type { GatewayProviderOptions } from '@alran/gateway';
+import { generateImage } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

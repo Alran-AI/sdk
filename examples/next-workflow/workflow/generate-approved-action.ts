@@ -1,5 +1,5 @@
-import { WorkflowAgent } from '@ai-sdk/workflow';
-import { tool, type ModelMessage } from 'ai';
+import { WorkflowAgent } from '@alran/workflow';
+import { tool, type ModelMessage } from '@alran/sdk';
 import { z } from 'zod/v4';
 
 async function recordDecision({ description }: { description: string }) {

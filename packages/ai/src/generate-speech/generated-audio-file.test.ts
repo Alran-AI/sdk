@@ -1,4 +1,4 @@
-import { AISDKError, InvalidResponseDataError } from '@ai-sdk/provider';
+import { AISDKError, InvalidResponseDataError } from '@alran/provider';
 import { describe, expect, it } from 'vitest';
 import { DefaultGeneratedAudioFile } from './generated-audio-file';
 

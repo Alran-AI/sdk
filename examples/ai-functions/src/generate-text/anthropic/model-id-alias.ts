@@ -1,5 +1,5 @@
-import { createAnthropic } from '@ai-sdk/anthropic';
-import { generateText } from 'ai';
+import { createAnthropic } from '@alran/anthropic';
+import { generateText } from '@alran/sdk';
 import { createModelIdAliasFetch } from '../../lib/create-model-id-alias-fetch';
 import { run } from '../../lib/run';
 

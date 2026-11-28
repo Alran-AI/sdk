@@ -3,11 +3,11 @@ import {
   type JSONValue,
   type LanguageModelV4Prompt,
   type LanguageModelV4ToolResultPart,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   stringifyWithBigIntAndCycles,
   type ToolNameMapping,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   convertToMistralChatMessages,
   serializeMistralToolCallArguments,

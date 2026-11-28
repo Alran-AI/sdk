@@ -39,7 +39,7 @@ export async function assemble(input, output, value) {
     names.add(pkg.name);
   }
   assert(
-    names.has('ai') && names.has('@ai-sdk/openai'),
+    names.has('@alran/sdk') && names.has('@alran/openai'),
     'Missing smoke-test packages',
   );
   assert.deepEqual(
@@ -113,7 +113,7 @@ export function render(catalog) {
   const c = catalog.context;
   const revision = c.pr ? `PR #${c.pr}` : 'Branch preview';
   const command = (value, label) =>
-    `<pre class="vbg-custom-command" tabindex="0" role="region" aria-label="${h(label)}"><code>${h(value.replace(/ (?=(?:ai|@ai-sdk\/[^@ ]+)@https:)/g, ' \\\n  '))}</code></pre>`;
+    `<pre class="vbg-custom-command" tabindex="0" role="region" aria-label="${h(label)}"><code>${h(value.replace(/ (?=(?:@alran\/[^@ ]+)@https:)/g, ' \\\n  '))}</code></pre>`;
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -133,7 +133,7 @@ export function render(catalog) {
         <span class="vbg-identity"><span class="vbg-wordmark" role="img" aria-label="Vercel"></span></span>
         <div class="vbg-document-meta">
           <span>AI SDK</span>
-          ${c.pr ? `<a href="https://github.com/vercel/ai/pull/${c.pr}">${revision}</a>` : `<span>${revision}</span>`}
+          ${c.pr ? `<a href="https://github.com/Alran-AI/sdk/pull/${c.pr}">${revision}</a>` : `<span>${revision}</span>`}
         </div>
       </div>
     </header>
@@ -150,7 +150,7 @@ export function render(catalog) {
           </div>
           <div class="vbg-custom-revision-field">
             <dt class="vbg-label">Commit</dt>
-            <dd class="vbg-custom-identifier"><a href="https://github.com/vercel/ai/commit/${c.sha}" aria-label="View commit ${c.sha}"><code>${c.sha}</code></a></dd>
+            <dd class="vbg-custom-identifier"><a href="https://github.com/Alran-AI/sdk/commit/${c.sha}" aria-label="View commit ${c.sha}"><code>${c.sha}</code></a></dd>
           </div>
         </dl>
       </section>
@@ -158,10 +158,10 @@ export function render(catalog) {
         <div class="vbg-stack">
           <h2 id="install-title" class="vbg-heading-24">Install AI SDK with OpenAI</h2>
           <p>Run in your project to try this revision.</p>
-          ${command(installCommand(catalog, ['ai', '@ai-sdk/openai']), 'npm install command')}
+          ${command(installCommand(catalog, ['@alran/sdk', '@alran/openai']), 'npm install command')}
           <details class="vbg-custom-manager">
             <summary>Use pnpm</summary>
-            ${command(installCommand(catalog, ['ai', '@ai-sdk/openai'], 'pnpm'), 'pnpm install command')}
+            ${command(installCommand(catalog, ['@alran/sdk', '@alran/openai'], 'pnpm'), 'pnpm install command')}
           </details>
         </div>
       </section>
@@ -204,7 +204,7 @@ export function render(catalog) {
     </main>
     <footer class="vbg-footer">
       <span class="vbg-logo" role="img" aria-label="Vercel"></span>
-      <span><a href="https://github.com/vercel/ai">vercel/ai</a></span>
+      <span><a href="https://github.com/Alran-AI/sdk">Alran-AI/sdk</a></span>
     </footer>
   </div>
 </body>

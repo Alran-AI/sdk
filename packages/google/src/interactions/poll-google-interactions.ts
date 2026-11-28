@@ -6,7 +6,7 @@ import {
   getFromApi,
   isAbortError,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { googleFailedResponseHandler } from '../google-error';
 import { cancelGoogleInteraction } from './cancel-google-interaction';
 import {

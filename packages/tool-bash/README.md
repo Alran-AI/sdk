@@ -5,15 +5,15 @@ A first-party, provider-independent bash tool for the [AI SDK](https://ai-sdk.de
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/tool-bash @ai-sdk/sandbox-just-bash
+npm i ai @alran/tool-bash @alran/sandbox-just-bash
 ```
 
 ## Usage
 
 ```ts
-import { createJustBashNetworkSandboxSession } from '@ai-sdk/sandbox-just-bash';
-import { experimental_createBashTool as createBashTool } from '@ai-sdk/tool-bash';
-import { generateText, isStepCount } from 'ai';
+import { createJustBashNetworkSandboxSession } from '@alran/sandbox-just-bash';
+import { experimental_createBashTool as createBashTool } from '@alran/tool-bash';
+import { generateText, isStepCount } from '@alran/sdk';
 
 const session = await createJustBashNetworkSandboxSession();
 

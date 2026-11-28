@@ -4,7 +4,7 @@ import {
   type Experimental_DecisionModelV4 as DecisionModelV4,
   type Experimental_DecisionModelV4Answer as DecisionModelV4Answer,
   type Experimental_DecisionModelV4Input as DecisionModelV4Input,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   combineHeaders,
   createJsonResponseHandler,
@@ -17,7 +17,7 @@ import {
   WORKFLOW_SERIALIZE,
   type FetchFunction,
   type Resolvable,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { convertToScaleDownState } from './convert-to-scaledown-state';
 import { scaledownDecisionResponseSchema } from './scaledown-decision-api';
 import { scaledownFailedResponseHandler } from './scaledown-error';

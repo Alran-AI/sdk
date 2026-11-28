@@ -32,7 +32,7 @@ test('legacy redirects preserve representative production destinations', () => {
     ],
     ['/api/object', '/docs/reference/ai-sdk-ui/use-object', true],
     ['/getting-started/nextjs-app-router', '/docs/getting-started/nextjs-app-router', true],
-    ['/repo', 'https://github.com/vercel/ai', false],
+    ['/repo', 'https://github.com/Alran-AI/sdk', false],
     ['/stream-data', '/docs/reference/ai-sdk-ui/stream-data', true],
   ]) {
     assert.deepEqual(redirects.get(source), { source, destination, permanent });

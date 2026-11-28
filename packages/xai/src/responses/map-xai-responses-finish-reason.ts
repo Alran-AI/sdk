@@ -1,4 +1,4 @@
-import type { LanguageModelV4FinishReason } from '@ai-sdk/provider';
+import type { LanguageModelV4FinishReason } from '@alran/provider';
 
 export function mapXaiResponsesFinishReason(
   finishReason: string | null | undefined,

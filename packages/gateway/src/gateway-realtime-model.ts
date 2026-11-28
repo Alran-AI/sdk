@@ -7,8 +7,8 @@ import type {
   Experimental_RealtimeModelV4ServerEvent as RealtimeModelV4ServerEvent,
   Experimental_RealtimeModelV4SessionConfig as RealtimeModelV4SessionConfig,
   Experimental_RealtimeModelV4SessionIntent as RealtimeModelV4SessionIntent,
-} from '@ai-sdk/provider';
-import { removeUndefinedEntries } from '@ai-sdk/provider-utils';
+} from '@alran/provider';
+import { removeUndefinedEntries } from '@alran/provider-utils';
 import { getGatewayRealtimeProtocols } from './gateway-realtime-auth';
 
 export type GatewayRealtimeModelConfig = {

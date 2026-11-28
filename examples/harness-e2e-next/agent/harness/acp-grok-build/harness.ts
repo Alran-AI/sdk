@@ -1,5 +1,5 @@
-import { createACP, type ACPResolveHostToolCall } from '@ai-sdk/harness-acp';
-import { createCredentialRequestTransformation } from '@ai-sdk/harness/utils';
+import { createACP, type ACPResolveHostToolCall } from '@alran/harness-acp';
+import { createCredentialRequestTransformation } from '@alran/harness/utils';
 import { grokBuildACPBuiltinTools } from './builtin-tools';
 
 const harnessId = 'acp-grok-build';

@@ -9,7 +9,7 @@ Testing language models can be challenging, because they are non-deterministic
 and calling them is slow and expensive.
 
 To enable you to unit test your code that uses the AI SDK, the AI SDK Core
-includes mock providers and test helpers. You can import the following helpers from `ai/test`:
+includes mock providers and test helpers. You can import the following helpers from `@alran/sdk/test`:
 
 - `MockEmbeddingModelV4`: A mock embedding model using the [embedding model v4 specification](https://github.com/vercel/ai/blob/main/packages/provider/src/embedding-model/v4/embedding-model-v4.ts).
 - `MockLanguageModelV4`: A mock language model using the [language model v4 specification](https://github.com/vercel/ai/blob/main/packages/provider/src/language-model/v4/language-model-v4.ts).
@@ -29,8 +29,8 @@ You can use the test helpers with the AI Core functions in your unit tests:
 ### generateText
 
 ```ts
-import { generateText } from 'ai';
-import { MockLanguageModelV4 } from 'ai/test';
+import { generateText } from '@alran/sdk';
+import { MockLanguageModelV4 } from '@alran/sdk/test';
 
 const result = await generateText({
   model: new MockLanguageModelV4({
@@ -60,8 +60,8 @@ const result = await generateText({
 ### streamText
 
 ```ts
-import { streamText, simulateReadableStream } from 'ai';
-import { MockLanguageModelV4 } from 'ai/test';
+import { streamText, simulateReadableStream } from '@alran/sdk';
+import { MockLanguageModelV4 } from '@alran/sdk/test';
 
 const result = streamText({
   model: new MockLanguageModelV4({
@@ -102,8 +102,8 @@ const result = streamText({
 ### generateText with Output
 
 ```ts
-import { generateText, Output } from 'ai';
-import { MockLanguageModelV4 } from 'ai/test';
+import { generateText, Output } from '@alran/sdk';
+import { MockLanguageModelV4 } from '@alran/sdk/test';
 import { z } from 'zod';
 
 const result = await generateText({
@@ -135,8 +135,8 @@ const result = await generateText({
 ### streamText with Output
 
 ```ts
-import { streamText, Output, simulateReadableStream } from 'ai';
-import { MockLanguageModelV4 } from 'ai/test';
+import { streamText, Output, simulateReadableStream } from '@alran/sdk';
+import { MockLanguageModelV4 } from '@alran/sdk/test';
 import { z } from 'zod';
 
 const result = streamText({
@@ -185,8 +185,8 @@ You can provide a sequence of mock responses to test an agent that calls a tool
 and continues to a final response:
 
 ```ts
-import { ToolLoopAgent, tool } from 'ai';
-import { MockLanguageModelV4 } from 'ai/test';
+import { ToolLoopAgent, tool } from '@alran/sdk';
+import { MockLanguageModelV4 } from '@alran/sdk/test';
 import { expect, it } from 'vitest';
 import { z } from 'zod';
 
@@ -262,7 +262,7 @@ debugging, or demonstration purposes.
 Here is a Next example:
 
 ```ts filename="route.ts"
-import { simulateReadableStream } from 'ai';
+import { simulateReadableStream } from '@alran/sdk';
 
 export async function POST(req: Request) {
   return new Response(

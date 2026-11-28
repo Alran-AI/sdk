@@ -26,7 +26,7 @@ For most use cases, you can use the AI Gateway directly with a model string:
 
 ```ts
 // use plain model string with global provider
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: 'openai/gpt-6-astra',
@@ -36,7 +36,7 @@ const { text } = await generateText({
 
 ```ts
 // use provider instance (requires version 5.0.36 or later)
-import { generateText, gateway } from 'ai';
+import { generateText, gateway } from '@alran/sdk';
 
 const { text } = await generateText({
   model: gateway('openai/gpt-6-astra'),
@@ -56,7 +56,7 @@ The AI SDK automatically uses the AI Gateway when you pass a model string in the
 You can also import the default provider instance `gateway` from `ai`:
 
 ```ts
-import { gateway } from 'ai';
+import { gateway } from '@alran/sdk';
 ```
 
 You may want to create a custom provider instance when you need to:
@@ -69,7 +69,7 @@ You may want to create a custom provider instance when you need to:
 To create a custom provider instance, import `createGateway` from `ai`:
 
 ```ts
-import { createGateway } from 'ai';
+import { createGateway } from '@alran/sdk';
 
 const gateway = createGateway({
   apiKey: process.env.AI_GATEWAY_API_KEY ?? '',
@@ -138,7 +138,7 @@ AI_GATEWAY_API_KEY=your_api_key_here
 Or pass it directly to the provider:
 
 ```ts
-import { createGateway } from 'ai';
+import { createGateway } from '@alran/sdk';
 
 const gateway = createGateway({
   apiKey: 'your_api_key_here',
@@ -151,7 +151,7 @@ For dynamic runtime authentication of model requests, pass a Vercel personal
 access token or Vercel app access token to a custom Gateway provider instance:
 
 ```ts
-import { createGateway } from 'ai';
+import { createGateway } from '@alran/sdk';
 
 const gateway = createGateway({
   apiKey: 'your_vercel_access_token_here',
@@ -211,7 +211,7 @@ Learn more in the [BYOK documentation](https://vercel.com/docs/ai-gateway/byok).
 You can create language models using a provider instance. The first argument is the model ID in the format `creator/model-name`:
 
 ```ts
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: 'openai/gpt-6-astra',
@@ -233,8 +233,8 @@ AI Gateway supports image generation through `generateImage`. To reduce peak
 memory when receiving large images, opt in to streaming base64 decoding:
 
 ```ts
-import { generateImage } from 'ai';
-import type { GatewayProviderOptions } from '@ai-sdk/gateway';
+import { generateImage } from '@alran/sdk';
+import type { GatewayProviderOptions } from '@alran/gateway';
 
 const { image } = await generateImage({
   model: 'bfl/flux-kontext-pro',
@@ -281,7 +281,7 @@ import {
   experimental_startBatch as startBatch,
   type Experimental_BatchReference as BatchReference,
   type GatewayProviderMetadata,
-} from 'ai';
+} from '@alran/sdk';
 
 // The receiver uses this token to look up the expected batch and signing
 // secret before trusting anything in the webhook body.
@@ -467,8 +467,8 @@ when the models differ.
 Pass the batch reference returned by `experimental_startBatch` to request cancellation:
 
 ```ts
-import { gateway } from '@ai-sdk/gateway';
-import { experimental_cancelBatch as cancelBatch } from 'ai';
+import { gateway } from '@alran/gateway';
+import { experimental_cancelBatch as cancelBatch } from '@alran/sdk';
 
 await cancelBatch({ provider: gateway, batch });
 ```
@@ -480,8 +480,8 @@ Cancellation is asynchronous. Continue checking `experimental_getBatchStatus` un
 You can create reranking models using the `rerankingModel` method on the provider instance:
 
 ```ts
-import { rerank } from 'ai';
-import { gateway } from '@ai-sdk/gateway';
+import { rerank } from '@alran/sdk';
+import { gateway } from '@alran/gateway';
 
 const { ranking } = await rerank({
   model: gateway.rerankingModel('cohere/rerank-v3.5'),
@@ -512,8 +512,8 @@ Reranking models are useful for improving search results in retrieval-augmented 
 You can create extraction models using the `extractionModel` method on the provider instance and use them with [`experimental_extract`](/docs/ai-sdk-core/extractions):
 
 ```ts
-import { gateway } from '@ai-sdk/gateway';
-import { experimental_extract } from 'ai';
+import { gateway } from '@alran/gateway';
+import { experimental_extract } from '@alran/sdk';
 
 const { answers } = await experimental_extract({
   model: gateway.extractionModel('scaledown/extract-1'),
@@ -550,7 +550,7 @@ streaming speech support. The model ID below is illustrative; check the catalog
 for current availability.
 
 ```ts
-import { experimental_streamSpeech as streamSpeech } from 'ai';
+import { experimental_streamSpeech as streamSpeech } from '@alran/sdk';
 
 const result = streamSpeech({
   model: 'elevenlabs/eleven-flash-v2.5',
@@ -574,7 +574,7 @@ The token is bound to the streaming speech surface and the requested model.
 
 ```ts
 // Server
-import { gateway } from '@ai-sdk/gateway';
+import { gateway } from '@alran/gateway';
 
 const { token } = await gateway.experimental_speech.getToken({
   model: 'elevenlabs/eleven-flash-v2.5',
@@ -584,8 +584,8 @@ const { token } = await gateway.experimental_speech.getToken({
 
 ```ts
 // Browser
-import { createGateway } from '@ai-sdk/gateway';
-import { experimental_streamSpeech as streamSpeech } from 'ai';
+import { createGateway } from '@alran/gateway';
+import { experimental_streamSpeech as streamSpeech } from '@alran/sdk';
 
 const gateway = createGateway({ apiKey: token });
 
@@ -606,7 +606,7 @@ For a trusted [server-owned connection](/docs/ai-sdk-core/realtime#server-owned-
 You can create realtime models for bidirectional audio/text WebSocket sessions using the `experimental_realtime` method on the provider instance. The first argument is the model ID in the format `creator/model-name`:
 
 ```ts
-import { gateway } from '@ai-sdk/gateway';
+import { gateway } from '@alran/gateway';
 
 const model = gateway.experimental_realtime('openai/gpt-realtime-2');
 ```
@@ -616,7 +616,7 @@ The Gateway normalizes realtime the same way it normalizes every other modality:
 Realtime sessions run in the browser and require a short-lived Gateway client secret created on your server with `gateway.experimental_realtime.getToken()`. The method uses your Gateway credential (`apiKey`, `AI_GATEWAY_API_KEY`, or Vercel OIDC token) to mint a `vcst_` client secret and returns the WebSocket URL for the model.
 
 ```ts filename='app/api/realtime/setup/route.ts'
-import { gateway } from 'ai';
+import { gateway } from '@alran/sdk';
 
 export async function POST() {
   const token = await gateway.experimental_realtime.getToken({
@@ -634,8 +634,8 @@ safe in browser code; only `getToken()` is server-side.
 ```tsx filename='app/realtime/page.tsx'
 'use client';
 
-import { experimental_useRealtime } from '@ai-sdk/react';
-import { gateway } from 'ai';
+import { experimental_useRealtime } from '@alran/react';
+import { gateway } from '@alran/sdk';
 
 export default function RealtimePage() {
   const realtime = experimental_useRealtime({
@@ -672,7 +672,7 @@ model ID the SDK does not know yet, or `{ api: 'realtime' }` to force the
 realtime route.
 
 ```ts
-import { gateway } from '@ai-sdk/gateway';
+import { gateway } from '@alran/gateway';
 
 const live = gateway.experimental_realtime('openai/gpt-live-1.1');
 const newerLive = gateway.experimental_realtime('openai/gpt-live-2', {
@@ -684,7 +684,7 @@ const newerLive = gateway.experimental_realtime('openai/gpt-live-2', {
 the browser can connect straight to the Gateway:
 
 ```ts filename='app/api/live/setup/route.ts'
-import { gateway } from '@ai-sdk/gateway';
+import { gateway } from '@alran/gateway';
 
 export async function POST() {
   const token = await gateway.experimental_realtime.getToken({
@@ -698,8 +698,8 @@ export async function POST() {
 ```tsx filename='app/live/page.tsx'
 'use client';
 
-import { gateway } from '@ai-sdk/gateway';
-import { experimental_useRealtime } from '@ai-sdk/react';
+import { gateway } from '@alran/gateway';
+import { experimental_useRealtime } from '@alran/react';
 
 const model = gateway.experimental_realtime('openai/gpt-live-1.1');
 
@@ -724,7 +724,7 @@ available. Live model IDs must be fully qualified (`creator/model-name`).
 
 <Note>
   Live through the Gateway provider uses WebSocket only. For WebRTC, use
-  `@ai-sdk/openai` directly. Responses delegation is not supported.
+  `@alran/openai` directly. Responses delegation is not supported.
 </Note>
 
 ### Provider Options
@@ -732,7 +732,7 @@ available. Live model IDs must be fully qualified (`creator/model-name`).
 Gateway [provider options](#gateway-provider-options) — `tags`, `user`, `byok`, compliance flags, and so on — are set under `providerOptions.gateway` in the **session configuration**, mirroring how they ride the request body on the non-realtime routes. Include them in the session configuration you send to the Gateway, and the Gateway applies them server-side:
 
 ```ts
-import type { GatewayProviderOptions } from '@ai-sdk/gateway';
+import type { GatewayProviderOptions } from '@alran/gateway';
 
 const gatewayOptions: GatewayProviderOptions = {
   tags: ['cooking-coach', 'v2'],
@@ -745,7 +745,7 @@ const sessionConfig = {
 };
 ```
 
-The `GatewayProviderOptions` type is exported from `@ai-sdk/gateway` for stable client-facing fields. The type also accepts service-owned option keys so the Gateway service can add or change server-side options without requiring an SDK release for every schema change. Runtime validation is owned by the Gateway service.
+The `GatewayProviderOptions` type is exported from `@alran/gateway` for stable client-facing fields. The type also accepts service-owned option keys so the Gateway service can add or change server-side options without requiring an SDK release for every schema change. Runtime validation is owned by the Gateway service.
 
 <Note>
   Provider options are sent in the initial session update after the socket
@@ -766,7 +766,7 @@ For the complete list of available models, see the [AI Gateway documentation](ht
 You can discover available models programmatically:
 
 ```ts
-import { gateway, generateText } from 'ai';
+import { gateway, generateText } from '@alran/sdk';
 
 const availableModels = await gateway.getAvailableModels();
 
@@ -804,7 +804,7 @@ const { text } = await generateText({
 You can check your team's current credit balance and usage:
 
 ```ts
-import { gateway } from 'ai';
+import { gateway } from '@alran/sdk';
 
 const credits = await gateway.getCredits();
 
@@ -824,7 +824,7 @@ Look up detailed information about a specific generation by its ID, including co
 When streaming, the generation ID is injected on the first content chunk, so you can capture it early in the stream without waiting for completion. This is especially useful in cases where a network interruption or mid-stream error could prevent you from receiving the final response — since the gateway records the final status server-side, you can use the generation ID to look up the results (including cost, token usage, and finish reason) later via `getGenerationInfo()`.
 
 ```ts
-import { gateway, generateText } from 'ai';
+import { gateway, generateText } from '@alran/sdk';
 
 // Make a request
 const result = await generateText({
@@ -852,7 +852,7 @@ if (generationId) {
 With `streamText`, you can capture the generation ID from the first chunk via `stream`:
 
 ```ts
-import { gateway, streamText } from 'ai';
+import { gateway, streamText } from '@alran/sdk';
 
 const result = streamText({
   model: gateway('anthropic/claude-sonnet-5.5'),
@@ -882,7 +882,7 @@ so the metadata remains available even if the operation is later aborted while
 a tool is running:
 
 ```ts
-import { gateway, generateText } from 'ai';
+import { gateway, generateText } from '@alran/sdk';
 
 await generateText({
   model: gateway('anthropic/claude-sonnet-5.5'),
@@ -937,7 +937,7 @@ not calculate these fields from other costs.
 ### Basic Text Generation
 
 ```ts
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: 'anthropic/claude-sonnet-5.5',
@@ -950,7 +950,7 @@ console.log(text);
 ### Streaming
 
 ```ts
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 
 const { textStream } = await streamText({
   model: 'openai/gpt-6-astra',
@@ -965,7 +965,7 @@ for await (const textPart of textStream) {
 ### Tool Usage
 
 ```ts
-import { generateText, tool } from 'ai';
+import { generateText, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const { text } = await generateText({
@@ -991,8 +991,8 @@ const { text } = await generateText({
 Some providers offer tools that are executed by the provider itself, such as [OpenAI's web search tool](/providers/ai-sdk-providers/openai#web-search-tool). To use these tools through AI Gateway, import the provider to access the tool definitions:
 
 ```ts
-import { generateText, isStepCount } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText, isStepCount } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 const result = await generateText({
   model: 'openai/gpt-6-luna',
@@ -1021,7 +1021,7 @@ The AI Gateway provider includes built-in tools that are executed by the gateway
 The Perplexity Search tool enables models to search the web using [Perplexity's search API](https://docs.perplexity.ai/guides/search-quickstart). This tool is executed by the AI Gateway and returns web search results that the model can use to provide up-to-date information.
 
 ```ts
-import { gateway, generateText } from 'ai';
+import { gateway, generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: 'openai/gpt-5.4-nano',
@@ -1039,7 +1039,7 @@ console.log('Tool results:', JSON.stringify(result.toolResults, null, 2));
 You can also configure the search with optional parameters:
 
 ```ts
-import { gateway, generateText } from 'ai';
+import { gateway, generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: 'openai/gpt-5.4-nano',
@@ -1093,7 +1093,7 @@ The Perplexity Search tool supports the following optional configuration options
 The tool works with both `generateText` and `streamText`:
 
 ```ts
-import { gateway, streamText } from 'ai';
+import { gateway, streamText } from '@alran/sdk';
 
 const result = streamText({
   model: 'openai/gpt-5.4-nano',
@@ -1123,7 +1123,7 @@ for await (const part of result.stream) {
 The Exa Search tool enables models to search the web using [Exa's Search API](https://exa.ai/docs/reference/search-api-guide-for-coding-agents). This tool is executed by the AI Gateway and returns token-efficient web excerpts for agent workflows.
 
 ```ts
-import { gateway, generateText } from 'ai';
+import { gateway, generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: 'openai/gpt-5.4-nano',
@@ -1142,7 +1142,7 @@ console.log('Tool results:', JSON.stringify(result.toolResults, null, 2));
 You can also configure the search with optional parameters:
 
 ```ts
-import { gateway, generateText } from 'ai';
+import { gateway, generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: 'openai/gpt-5.4-nano',
@@ -1210,7 +1210,7 @@ standard Search.
 The Browserbase Search tool enables models to search the web using [Browserbase's Search API](https://docs.browserbase.com/reference/api/web-search). It is executed by AI Gateway and returns fast, structured search results without opening a browser session.
 
 ```ts
-import { gateway, generateText } from 'ai';
+import { gateway, generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: 'openai/gpt-5.6-luna',
@@ -1229,7 +1229,7 @@ console.log('Tool results:', JSON.stringify(result.toolResults, null, 2));
 You can configure the maximum number of results returned by each search:
 
 ```ts
-import { gateway, generateText } from 'ai';
+import { gateway, generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: 'openai/gpt-5.6-luna',
@@ -1258,7 +1258,7 @@ The tool works with both `generateText` and `streamText`.
 The Browserbase Fetch tool enables models to retrieve page content using [Browserbase's Fetch API](https://docs.browserbase.com/platform/fetch/overview). It is a lightweight option for pages that do not require JavaScript execution or browser interaction, and it supports raw, Markdown, and schema-driven JSON output.
 
 ```ts
-import { gateway, generateText } from 'ai';
+import { gateway, generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: 'openai/gpt-5.6-luna',
@@ -1277,7 +1277,7 @@ console.log('Tool results:', JSON.stringify(result.toolResults, null, 2));
 You can configure the output format and request behavior. For example, use JSON extraction to return content matching a JSON Schema:
 
 ```ts
-import { gateway, generateText } from 'ai';
+import { gateway, generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: 'openai/gpt-5.6-luna',
@@ -1336,7 +1336,7 @@ The Fetch API does not execute JavaScript. Use a browser session for interactive
 The Tako Search tool enables models to search the web and Tako's curated knowledge graph in a single call using [Tako's Search API](https://docs.tako.com/documentation/integrating-tako/search/overview). This tool is executed by the AI Gateway and returns token-efficient web excerpts, plus knowledge-graph results that carry structured data, premium source attribution, and an embed-ready visualization.
 
 ```ts
-import { gateway, generateText } from 'ai';
+import { gateway, generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: 'openai/gpt-5.4-nano',
@@ -1354,7 +1354,7 @@ console.log('Tool results:', JSON.stringify(result.toolResults, null, 2));
 Configure the search with effort, source selection, and localization defaults. These defaults override values the model includes in a tool call. `variableCost`, `maxVariableCostUsd`, and `extraBody` are developer-only: the model can't see or set them.
 
 ```ts
-import { gateway, generateText } from 'ai';
+import { gateway, generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: 'openai/gpt-5.4-nano',
@@ -1420,7 +1420,7 @@ The Tako Search tool supports these optional configuration options:
 When Tako withholds a card's data, it returns a placeholder card instead. A placeholder keeps its title and a description but carries no data. `placeholder.withheld_source` names the source, and `placeholder.reason` is `'not_served'` (variable cost is off, or the account isn't served that source) or `'over_cap'`. `usage.variable_cost.cost_usd` reports the variable-cost charge for the call:
 
 ```ts
-import { gateway, generateText } from 'ai';
+import { gateway, generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: 'openai/gpt-5.4-nano',
@@ -1449,7 +1449,7 @@ For precise entity matching, quote a phrase in the query and optionally append a
 The tool works with both `generateText` and `streamText`:
 
 ```ts
-import { gateway, streamText } from 'ai';
+import { gateway, streamText } from '@alran/sdk';
 
 const result = streamText({
   model: 'openai/gpt-5.4-nano',
@@ -1479,7 +1479,7 @@ for await (const part of result.stream) {
 The Parallel Search tool enables models to search the web using [Parallel AI's Search API](https://docs.parallel.ai/api-reference/search/search). The model provides a research objective and a few keyword queries, and the tool returns relevant excerpts from web pages, optimized for LLM consumption.
 
 ```ts
-import { gateway, generateText } from 'ai';
+import { gateway, generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: 'openai/gpt-5.4-nano',
@@ -1497,7 +1497,7 @@ console.log('Tool results:', JSON.stringify(result.toolResults, null, 2));
 You can also configure the search with optional parameters:
 
 ```ts
-import { gateway, generateText } from 'ai';
+import { gateway, generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: 'openai/gpt-5.4-nano',
@@ -1573,7 +1573,7 @@ Each tool result contains a `search_id` and `results`, ordered by decreasing rel
 The tool works with both `generateText` and `streamText`:
 
 ```ts
-import { gateway, streamText } from 'ai';
+import { gateway, streamText } from '@alran/sdk';
 
 const result = streamText({
   model: 'openai/gpt-5.4-nano',
@@ -1607,7 +1607,7 @@ tool-calling models from any provider. They are separate from a model's built-in
 web search. No additional model provider package is required.
 
 ```ts
-import { gateway, generateText } from 'ai';
+import { gateway, generateText } from '@alran/sdk';
 
 const result = await generateText({
   model: 'openai/gpt-6-luna',
@@ -1672,7 +1672,7 @@ there; failures are not included in `result.toolResults`.
 The tools also work with `streamText`:
 
 ```ts
-import { gateway, streamText } from 'ai';
+import { gateway, streamText } from '@alran/sdk';
 
 const result = streamText({
   model: 'openai/gpt-6-luna',
@@ -1699,8 +1699,8 @@ Track usage per end-user and categorize requests with tags, then query the data 
 #### Usage Tracking with User and Tags
 
 ```ts
-import type { GatewayProviderOptions } from '@ai-sdk/gateway';
-import { generateText } from 'ai';
+import type { GatewayProviderOptions } from '@alran/gateway';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: 'openai/gpt-6-astra',
@@ -1725,7 +1725,7 @@ This allows you to:
 Use the `getSpendReport()` method to query usage data programmatically. The reporting API is only available for Vercel Pro and Enterprise plans. For pricing, see the [Custom Reporting docs](https://vercel.com/docs/ai-gateway/capabilities/custom-reporting).
 
 ```ts
-import { gateway } from 'ai';
+import { gateway } from '@alran/sdk';
 
 const report = await gateway.getSpendReport({
   startDate: '2026-03-01',
@@ -1764,8 +1764,8 @@ Each row in `results` contains a grouping field (matching your `groupBy` choice)
 You can combine tracking and querying to analyze spend by tags you defined:
 
 ```ts
-import type { GatewayProviderOptions } from '@ai-sdk/gateway';
-import { gateway, streamText } from 'ai';
+import type { GatewayProviderOptions } from '@alran/gateway';
+import { gateway, streamText } from '@alran/sdk';
 
 // 1. Make requests with tags
 const result = streamText({
@@ -1800,8 +1800,8 @@ The AI Gateway provider accepts provider options that control routing behavior a
 You can use the `gateway` key in `providerOptions` to control how AI Gateway routes requests. Without any routing options, AI Gateway picks providers based on recent uptime and latency and falls back to other providers that serve the same model, so most applications don't need to set them.
 
 ```ts
-import type { GatewayProviderOptions } from '@ai-sdk/gateway';
-import { generateText } from 'ai';
+import type { GatewayProviderOptions } from '@alran/gateway';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: 'anthropic/claude-sonnet-5.5',
@@ -1930,8 +1930,8 @@ The following gateway provider options are available:
   downgrade behavior on each provider.
 
   ```ts
-  import type { GatewayProviderOptions } from '@ai-sdk/gateway';
-  import { generateText } from 'ai';
+  import type { GatewayProviderOptions } from '@alran/gateway';
+  import { generateText } from '@alran/sdk';
 
   const { text } = await generateText({
     model: 'openai/gpt-6-luna',
@@ -1947,8 +1947,8 @@ The following gateway provider options are available:
 You can combine these options to have fine-grained control over routing and tracking. For example, prefer Vertex AI while keeping fallbacks, and require zero data retention:
 
 ```ts
-import type { GatewayProviderOptions } from '@ai-sdk/gateway';
-import { generateText } from 'ai';
+import type { GatewayProviderOptions } from '@alran/gateway';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: 'anthropic/claude-sonnet-5.5',
@@ -1967,8 +1967,8 @@ const { text } = await generateText({
 The `models` option enables automatic fallback to alternative models when the primary model fails:
 
 ```ts
-import type { GatewayProviderOptions } from '@ai-sdk/gateway';
-import { generateText } from 'ai';
+import type { GatewayProviderOptions } from '@alran/gateway';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: 'openai/gpt-6-astra', // Primary model
@@ -1994,8 +1994,8 @@ configuration under `providerOptions.gateway.models`. `experimental_decide`
 does not have a top-level fallback option.
 
 ```ts
-import type { GatewayProviderOptions } from '@ai-sdk/gateway';
-import { experimental_decide } from 'ai';
+import type { GatewayProviderOptions } from '@alran/gateway';
+import { experimental_decide } from '@alran/sdk';
 
 const questions = {
   department: {
@@ -2049,8 +2049,8 @@ the questions that triggered it in `triggeredBy`.
 Set `zeroDataRetention` to true to route requests to providers with zero data retention agreements with Vercel for AI Gateway. BYOK credentials are skipped by default, since your provider agreements differ from Vercel's. When this filter is on, AI Gateway routes only to providers Vercel has ZDR agreements with for the model. If you have BYOK keys marked as ZDR, those keys are tried first, then AI Gateway falls back to its system credentials. You are responsible for the accuracy of that marking. Applies to both account-wide and request-level ZDR. The request fails if no ZDR-eligible credentials are available. When `zeroDataRetention` is `false` or not specified, there is no enforcement of restricting routing. Request-level ZDR is only available for Vercel Pro and Enterprise plans.
 
 ```ts
-import type { GatewayProviderOptions } from '@ai-sdk/gateway';
-import { generateText } from 'ai';
+import type { GatewayProviderOptions } from '@alran/gateway';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: 'anthropic/claude-sonnet-5.5',
@@ -2068,8 +2068,8 @@ const { text } = await generateText({
 Set `disallowPromptTraining` to true to route requests to providers that have agreements with Vercel for AI Gateway to not use prompts for model training. When using BYOK credentials, this filter is not applied. If BYOK credentials fail and the request falls back to system credentials, only providers that do not train on prompt data will be used. If there are no providers available for the model that disallow prompt training, the request will fail. When `disallowPromptTraining` is `false` or not specified, there is no enforcement of restricting routing.
 
 ```ts
-import type { GatewayProviderOptions } from '@ai-sdk/gateway';
-import { generateText } from 'ai';
+import type { GatewayProviderOptions } from '@alran/gateway';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: 'anthropic/claude-sonnet-5.5',
@@ -2087,8 +2087,8 @@ const { text } = await generateText({
 Set `quotaEntityId` to track and enforce quota against a specific entity. This is useful for multi-tenant applications where you need to manage quota at the entity level (e.g., per organization or team).
 
 ```ts
-import type { GatewayProviderOptions } from '@ai-sdk/gateway';
-import { generateText } from 'ai';
+import type { GatewayProviderOptions } from '@alran/gateway';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: 'anthropic/claude-sonnet-5.5',
@@ -2106,8 +2106,8 @@ const { text } = await generateText({
 Set `has` to restrict routing to provider models that have the specified capabilities. This applies to both BYOK and system credentials, since the capability is a property of the model rather than the credential. `'implicit-caching'` limits routing to models that perform automatic prompt caching, `'vision'` limits routing to models that accept image input, `'reasoning'` limits routing to models that support reasoning, `'structured-output'` limits routing to models that support schema-constrained output, and `'tool-use'` limits routing to models that support tool calling. Weight-format conditions (`'quantization:fp8'` to require, `'!quantization:fp8'` to exclude) limit routing by the serving provider's recorded weight format. If no provider model for the requested model satisfies the capabilities, the request fails.
 
 ```ts
-import type { GatewayProviderOptions } from '@ai-sdk/gateway';
-import { generateText } from 'ai';
+import type { GatewayProviderOptions } from '@alran/gateway';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: 'openai/gpt-6-astra',
@@ -2124,8 +2124,8 @@ Use `'vision'` when the request sends image input, so the gateway only routes to
 provider models that can accept it:
 
 ```ts
-import type { GatewayProviderOptions } from '@ai-sdk/gateway';
-import { generateText } from 'ai';
+import type { GatewayProviderOptions } from '@alran/gateway';
+import { generateText } from '@alran/sdk';
 import fs from 'node:fs';
 
 const { text } = await generateText({
@@ -2156,9 +2156,9 @@ const { text } = await generateText({
 When using provider-specific options through AI Gateway, use the actual provider name (e.g. `anthropic`, `openai`, not `gateway`) as the key:
 
 ```ts
-import type { AnthropicLanguageModelOptions } from '@ai-sdk/anthropic';
-import type { GatewayProviderOptions } from '@ai-sdk/gateway';
-import { generateText } from 'ai';
+import type { AnthropicLanguageModelOptions } from '@alran/anthropic';
+import type { GatewayProviderOptions } from '@alran/gateway';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: 'anthropic/claude-sonnet-4.6',

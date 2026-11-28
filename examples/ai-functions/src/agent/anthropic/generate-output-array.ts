@@ -1,5 +1,5 @@
-import { anthropic } from '@ai-sdk/anthropic';
-import { Output, ToolLoopAgent } from 'ai';
+import { anthropic } from '@alran/anthropic';
+import { Output, ToolLoopAgent } from '@alran/sdk';
 import { z } from 'zod';
 import { print } from '../../lib/print';
 import { run } from '../../lib/run';

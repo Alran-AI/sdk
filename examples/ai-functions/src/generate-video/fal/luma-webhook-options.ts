@@ -1,5 +1,5 @@
-import { type FalVideoModelOptions, fal } from '@ai-sdk/fal';
-import { experimental_generateVideo } from 'ai';
+import { type FalVideoModelOptions, fal } from '@alran/fal';
+import { experimental_generateVideo } from '@alran/sdk';
 import { createWebhook } from '../../lib/create-webhook';
 import { presentVideos } from '../../lib/present-video';
 import { run } from '../../lib/run';

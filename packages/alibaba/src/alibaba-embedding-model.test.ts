@@ -2,8 +2,8 @@ import {
   TooManyEmbeddingValuesForCallError,
   UnsupportedFunctionalityError,
   type EmbeddingModelV4Embedding,
-} from '@ai-sdk/provider';
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+} from '@alran/provider';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import { describe, it, expect, vi } from 'vitest';
 import { createAlibaba } from './alibaba-provider';
 

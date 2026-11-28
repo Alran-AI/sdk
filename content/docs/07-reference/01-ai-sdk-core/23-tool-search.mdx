@@ -7,12 +7,12 @@ description: Search deferred tools and load their definitions on demand for dire
 
 Creates a tool that searches the surrounding generation's deferred tools, using
 keyword matching by default or a custom search callback. Use it with `generateText`,
-`streamText`, `ToolLoopAgent`, or `WorkflowAgent` from `@ai-sdk/workflow`.
+`streamText`, `ToolLoopAgent`, or `WorkflowAgent` from `@alran/workflow`.
 `WorkflowAgent` supports direct tool calling. The other APIs also support code
 mode configured with `toolDiscovery: 'conversation'`.
 
 ```ts
-import { toolSearch } from 'ai';
+import { toolSearch } from '@alran/sdk';
 
 const search = toolSearch();
 ```

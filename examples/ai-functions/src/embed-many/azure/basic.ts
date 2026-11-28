@@ -1,5 +1,5 @@
-import { azure } from '@ai-sdk/azure';
-import { embedMany } from 'ai';
+import { azure } from '@alran/azure';
+import { embedMany } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

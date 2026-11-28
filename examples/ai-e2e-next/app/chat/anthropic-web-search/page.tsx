@@ -6,8 +6,8 @@ import ChatInput from '@/components/chat-input';
 import { ReasoningView } from '@/components/reasoning-view';
 import SourcesView from '@/components/sources-view';
 import AnthropicWebSearchView from '@/components/tool/anthropic-web-search-view';
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 
 export default function TestAnthropicWebSearch() {
   const { error, status, sendMessage, messages, regenerate } =

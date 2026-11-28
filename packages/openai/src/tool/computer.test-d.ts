@@ -1,4 +1,4 @@
-import type { InferSchema, Tool } from '@ai-sdk/provider-utils';
+import type { InferSchema, Tool } from '@alran/provider-utils';
 import { describe, expectTypeOf, it } from 'vitest';
 import {
   computer,

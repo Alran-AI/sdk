@@ -1,12 +1,12 @@
 import type * as os from 'node:os';
 import { describe, expect, it, vi, beforeEach, afterEach } from 'vitest';
-import type { Experimental_SandboxSession as SandboxSession } from '@ai-sdk/provider-utils';
-import { HarnessAgent } from '@ai-sdk/harness/agent';
+import type { Experimental_SandboxSession as SandboxSession } from '@alran/provider-utils';
+import { HarnessAgent } from '@alran/harness/agent';
 import type {
   HarnessV1PromptTurnOptions,
   HarnessV1StreamPart,
   HarnessV1BuiltinToolFiltering,
-} from '@ai-sdk/harness';
+} from '@alran/harness';
 import {
   createFxRuntime,
   type FxRuntimeOptions,
@@ -33,7 +33,7 @@ vi.mock('node:os', async importOriginal => ({
   ...(await importOriginal<typeof os>()),
   homedir: () => '/nonexistent-ai-sdk-fx-test-home',
 }));
-vi.mock('@ai-sdk/harness/utils', async importOriginal => ({
+vi.mock('@alran/harness/utils', async importOriginal => ({
   ...(await importOriginal<Record<string, unknown>>()),
   isSandboxWriteProtectedPath: vi.fn(
     async ({ paths }: { paths: ReadonlyArray<string> }) =>

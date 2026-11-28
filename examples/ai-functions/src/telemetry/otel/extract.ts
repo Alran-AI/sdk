@@ -1,8 +1,8 @@
-import { openai } from '@ai-sdk/openai';
-import { OpenTelemetry } from '@ai-sdk/otel';
+import { openai } from '@alran/openai';
+import { OpenTelemetry } from '@alran/otel';
 import { NodeSDK } from '@opentelemetry/sdk-node';
 import { ConsoleSpanExporter } from '@opentelemetry/sdk-trace-node';
-import { experimental_extract, registerTelemetry } from 'ai';
+import { experimental_extract, registerTelemetry } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 const sdk = new NodeSDK({ traceExporter: new ConsoleSpanExporter() });

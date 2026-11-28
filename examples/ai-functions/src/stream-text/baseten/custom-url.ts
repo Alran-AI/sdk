@@ -1,5 +1,5 @@
-import { createBaseten } from '@ai-sdk/baseten';
-import { streamText } from 'ai';
+import { createBaseten } from '@alran/baseten';
+import { streamText } from '@alran/sdk';
 import { requireEnv } from '../../lib/require-env';
 import { run } from '../../lib/run';
 

@@ -1,8 +1,8 @@
 import {
   googleVertex,
   type GoogleVertexVideoModelOptions,
-} from '@ai-sdk/google-vertex';
-import { experimental_generateVideo as generateVideo } from 'ai';
+} from '@alran/google-vertex';
+import { experimental_generateVideo as generateVideo } from '@alran/sdk';
 import fs from 'node:fs';
 import { presentVideos } from '../../lib/present-video';
 import { run } from '../../lib/run';

@@ -2,7 +2,7 @@ import type {
   ModelEntry,
   ProviderOptionDefinition,
   ProviderOptionDefinitions,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type { LumaImageModelOptions } from './luma-image-model-options';
 /** Known options accepted under providerOptions; open-ended extension keys remain undeclared. */
 export const lumaProviderOptions = {

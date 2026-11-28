@@ -1,4 +1,4 @@
-import { AISDKError } from '@ai-sdk/provider';
+import { AISDKError } from '@alran/provider';
 import type { UIMessage } from '../ui/ui-messages';
 
 const name = 'AI_MessageConversionError';

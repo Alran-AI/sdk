@@ -3,7 +3,7 @@ import {
   getErrorMessage,
   isRecord,
   safeParseJSON,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { MCPClientError } from '../error/mcp-client-error';
 import { VERSION } from '../version';
 import type { JSONRPCMessage, JSONRPCRequest } from './json-rpc-message';

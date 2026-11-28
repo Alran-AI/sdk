@@ -12,7 +12,7 @@ If `tools` is `undefined`, it returns `undefined`.
 `filterActiveTools` is useful for limiting which tools are sent to a model in a particular step.
 
 ```ts
-import { filterActiveTools, tool } from 'ai';
+import { filterActiveTools, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const tools = {
@@ -36,7 +36,7 @@ const filteredTools = filterActiveTools({
 
 ## Import
 
-<Snippet text={`import { filterActiveTools } from "ai"`} prompt={false} />
+<Snippet text={`import { filterActiveTools } from "@alran/sdk"`} prompt={false} />
 
 ## API Signature
 

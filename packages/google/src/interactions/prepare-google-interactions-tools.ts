@@ -1,7 +1,7 @@
 import type {
   LanguageModelV4CallOptions,
   SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import type {
   GoogleInteractionsTool,
   GoogleInteractionsToolChoice,

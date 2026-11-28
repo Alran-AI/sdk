@@ -118,8 +118,8 @@ try {
       }
     }
   }
-  const selected = ['ai', '@ai-sdk/openai'];
-  if (names.has('@ai-sdk/code-mode')) selected.push('@ai-sdk/code-mode');
+  const selected = ['ai', '@alran/openai'];
+  if (names.has('@alran/code-mode')) selected.push('@alran/code-mode');
   for (const manager of ['npm', 'pnpm']) {
     const consumer = join(temp, manager);
     await mkdir(consumer);
@@ -164,8 +164,8 @@ for (const name of ${JSON.stringify(install)}) {
     assert.equal(fromPackage(dep + '/package.json').version, expected);
   }
 }
-const ai = await import('ai');
-const openai = await import('@ai-sdk/openai');
+const ai = await import('@alran/sdk');
+const openai = await import('@alran/openai');
 assert.equal(typeof ai.generateText, 'function');
 assert.equal(typeof openai.createOpenAI, 'function');
 `,

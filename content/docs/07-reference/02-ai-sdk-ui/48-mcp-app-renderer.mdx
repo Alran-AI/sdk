@@ -1,6 +1,6 @@
 ---
 title: MCPAppRenderer
-description: API reference for rendering MCP Apps with @ai-sdk/react.
+description: API reference for rendering MCP Apps with @alran/react.
 ---
 
 # `MCPAppRenderer`
@@ -12,7 +12,7 @@ For tool parts without MCP App metadata, the component renders the `fallback`.
 ## Import
 
 <Snippet
-  text={`import { MCPAppRenderer } from "@ai-sdk/react"`}
+  text={`import { MCPAppRenderer } from "@alran/react"`}
   prompt={false}
 />
 
@@ -27,8 +27,8 @@ import {
   type MCPAppMetadata,
   type MCPAppResource,
   type MCPAppSandboxConfig,
-} from '@ai-sdk/react';
-import { isToolUIPart } from 'ai';
+} from '@alran/react';
+import { isToolUIPart } from '@alran/sdk';
 
 const sandbox = {
   url: '/mcp-app-sandbox',

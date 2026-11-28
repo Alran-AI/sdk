@@ -1,4 +1,4 @@
-import { UIDataTypes, type UIMessage } from 'ai';
+import { UIDataTypes, type UIMessage } from '@alran/sdk';
 export type ElicitationAction = 'accept' | 'decline' | 'cancel';
 
 export interface ElicitationRequest {

@@ -1,5 +1,5 @@
-import { togetherai } from '@ai-sdk/togetherai';
-import { streamText } from 'ai';
+import { togetherai } from '@alran/togetherai';
+import { streamText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

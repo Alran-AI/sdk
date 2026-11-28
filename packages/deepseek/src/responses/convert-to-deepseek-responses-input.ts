@@ -4,14 +4,14 @@ import {
   type LanguageModelV4FilePart,
   type LanguageModelV4Prompt,
   type SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   convertToBase64,
   getTopLevelMediaType,
   parseProviderOptions,
   resolveFullMediaType,
   resolveProviderReference,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { deepseekFilePartProviderOptions } from '../chat/deepseek-file-part-options';
 import type {
   DeepSeekResponsesInput,

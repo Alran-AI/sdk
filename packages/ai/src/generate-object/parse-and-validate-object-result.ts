@@ -1,5 +1,5 @@
-import { JSONParseError, TypeValidationError } from '@ai-sdk/provider';
-import { safeParseJSON } from '@ai-sdk/provider-utils';
+import { JSONParseError, TypeValidationError } from '@alran/provider';
+import { safeParseJSON } from '@alran/provider-utils';
 import { NoObjectGeneratedError } from '../error/no-object-generated-error';
 import type {
   FinishReason,

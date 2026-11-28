@@ -1,5 +1,5 @@
-import { xai, type XaiTranscriptionModelOptions } from '@ai-sdk/xai';
-import { transcribe } from 'ai';
+import { xai, type XaiTranscriptionModelOptions } from '@alran/xai';
+import { transcribe } from '@alran/sdk';
 import { readFile } from 'fs/promises';
 import { run } from '../../lib/run';
 

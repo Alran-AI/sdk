@@ -17,7 +17,7 @@ Agnost AI accepts OTLP/HTTP traces. Register the AI SDK's OpenTelemetry integrat
 
 Install the packages:
 
-<InstallPackages packages="ai @ai-sdk/otel @opentelemetry/sdk-node @opentelemetry/exporter-trace-otlp-proto" />
+<InstallPackages packages="ai @alran/otel @opentelemetry/sdk-node @opentelemetry/exporter-trace-otlp-proto" />
 
 Sign in at [app.agnost.ai](https://app.agnost.ai) and copy your organization ID from **Settings → Organization**. Set it in your environment:
 
@@ -40,8 +40,8 @@ Create `instrumentation.node.ts` alongside `instrumentation.ts` to start the Ope
 ```ts filename="instrumentation.node.ts"
 import { NodeSDK } from '@opentelemetry/sdk-node';
 import { OTLPTraceExporter } from '@opentelemetry/exporter-trace-otlp-proto';
-import { registerTelemetry } from 'ai';
-import { OpenTelemetry } from '@ai-sdk/otel';
+import { registerTelemetry } from '@alran/sdk';
+import { OpenTelemetry } from '@alran/otel';
 
 const sdk = new NodeSDK({
   traceExporter: new OTLPTraceExporter({
@@ -57,8 +57,8 @@ registerTelemetry(new OpenTelemetry({ runtimeContext: true }));
 Pass a user ID and session ID through the runtime context, and allow them in telemetry. Agnost AI uses `sessionId` to group calls into a conversation and `userId` to group conversations by user:
 
 ```ts
-import { generateText } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { generateText } from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 const { text } = await generateText({
   model: openai('gpt-6-astra'),

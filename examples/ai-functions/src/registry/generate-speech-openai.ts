@@ -1,4 +1,4 @@
-import { generateSpeech } from 'ai';
+import { generateSpeech } from '@alran/sdk';
 import { registry } from './setup-registry';
 import { run } from '../lib/run';
 

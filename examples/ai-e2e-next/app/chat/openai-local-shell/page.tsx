@@ -1,10 +1,10 @@
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 import {
   DefaultChatTransport,
   lastAssistantMessageIsCompleteWithApprovalResponses,
-} from 'ai';
+} from '@alran/sdk';
 import ChatInput from '@/components/chat-input';
 import type { OpenAILocalShellMessage } from '@/agent/openai/local-shell-agent';
 import LocalShellView from '@/components/tool/openai-local-shell-view';

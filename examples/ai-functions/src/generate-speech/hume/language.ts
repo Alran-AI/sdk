@@ -1,5 +1,5 @@
-import { hume } from '@ai-sdk/hume';
-import { generateSpeech } from 'ai';
+import { hume } from '@alran/hume';
+import { generateSpeech } from '@alran/sdk';
 import { saveAudioFile } from '../../lib/save-audio';
 import { run } from '../../lib/run';
 

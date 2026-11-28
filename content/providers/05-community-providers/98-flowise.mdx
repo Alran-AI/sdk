@@ -34,7 +34,7 @@ FLOWISE_API_KEY=your_api_key_optional
 
 ```ts
 import { createFlowiseProvider } from '@ahmedrowaihi/flowise-vercel-ai-sdk-provider';
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const flowise = createFlowiseProvider({
   baseUrl: process.env.FLOWISE_BASE_URL!,
@@ -51,7 +51,7 @@ const { text } = await generateText({
 
 ```ts
 import { createFlowiseModel } from '@ahmedrowaihi/flowise-vercel-ai-sdk-provider';
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: createFlowiseModel({
@@ -66,7 +66,7 @@ const { text } = await generateText({
 ### Streaming Example
 
 ```ts
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 import { createFlowiseProvider } from '@ahmedrowaihi/flowise-vercel-ai-sdk-provider';
 
 const flowise = createFlowiseProvider({

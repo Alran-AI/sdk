@@ -1,8 +1,8 @@
 import {
   togetherai,
   type TogetherAIImageModelOptions,
-} from '@ai-sdk/togetherai';
-import { generateImage } from 'ai';
+} from '@alran/togetherai';
+import { generateImage } from '@alran/sdk';
 import { presentImages } from '../../lib/present-image';
 import { run } from '../../lib/run';
 

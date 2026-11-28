@@ -1,5 +1,5 @@
-import { streamText } from 'ai';
-import { gateway } from '@ai-sdk/gateway';
+import { streamText } from '@alran/sdk';
+import { gateway } from '@alran/gateway';
 import { run } from '../../lib/run';
 
 // An integration test for Vercel AI Gateway provider authentication. There are

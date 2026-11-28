@@ -79,7 +79,7 @@ Here are examples of using Cencori with the AI SDK:
 
 ```ts
 import { cencori } from 'cencori/vercel';
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: cencori('gpt-4o'),
@@ -93,7 +93,7 @@ console.log(text);
 
 ```ts
 import { cencori } from 'cencori/vercel';
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 
 const result = streamText({
   model: cencori('claude-3-5-sonnet'),
@@ -111,7 +111,7 @@ Cencori supports tool calling with all compatible models:
 
 ```ts
 import { cencori } from 'cencori/vercel';
-import { generateText, tool } from 'ai';
+import { generateText, tool } from '@alran/sdk';
 import { z } from 'zod';
 
 const { text, toolCalls } = await generateText({
@@ -137,7 +137,7 @@ console.log(text, toolCalls);
 
 ```ts
 import { cencori } from 'cencori/vercel';
-import { streamText } from 'ai';
+import { streamText } from '@alran/sdk';
 
 export async function POST(req: Request) {
   const { messages } = await req.json();
@@ -156,7 +156,7 @@ export async function POST(req: Request) {
 ```tsx
 'use client';
 
-import { useChat } from '@ai-sdk/react';
+import { useChat } from '@alran/react';
 
 export default function Chat() {
   const { messages, input, handleInputChange, handleSubmit } = useChat({

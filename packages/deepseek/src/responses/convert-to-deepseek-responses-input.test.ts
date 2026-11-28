@@ -5,7 +5,7 @@ import {
   UnsupportedFunctionalityError,
   type LanguageModelV4FilePart,
   type LanguageModelV4Prompt,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import { describe, expect, it } from 'vitest';
 import { convertToDeepSeekResponsesInput } from './convert-to-deepseek-responses-input';
 

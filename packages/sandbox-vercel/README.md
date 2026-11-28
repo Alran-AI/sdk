@@ -7,13 +7,13 @@ Sandbox session implementation for [Vercel Sandbox](https://vercel.com/docs/verc
 ## Setup
 
 ```bash
-npm i @ai-sdk/sandbox-vercel
+npm i @alran/sandbox-vercel
 ```
 
 ## Usage
 
 ```ts
-import { createVercelNetworkSandboxSession } from '@ai-sdk/sandbox-vercel';
+import { createVercelNetworkSandboxSession } from '@alran/sandbox-vercel';
 
 const networkSandboxSession = await createVercelNetworkSandboxSession({
   runtime: 'node24',

@@ -1,5 +1,5 @@
-import type { LanguageModelV4Prompt } from '@ai-sdk/provider';
-import type { ModelMessage } from 'ai';
+import type { LanguageModelV4Prompt } from '@alran/provider';
+import type { ModelMessage } from '@alran/sdk';
 
 /**
  * Prepares a workflow-side `LanguageModelV4Prompt` for a second, model-aware

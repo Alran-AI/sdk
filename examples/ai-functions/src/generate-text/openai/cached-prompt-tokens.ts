@@ -1,5 +1,5 @@
-import { openai, type OpenAILanguageModelChatOptions } from '@ai-sdk/openai';
-import { generateText } from 'ai';
+import { openai, type OpenAILanguageModelChatOptions } from '@alran/openai';
+import { generateText } from '@alran/sdk';
 import { setTimeout } from 'node:timers/promises';
 import { performance } from 'node:perf_hooks';
 import { run } from '../../lib/run';

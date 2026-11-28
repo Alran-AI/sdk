@@ -1,6 +1,6 @@
-import { groq } from '@ai-sdk/groq';
-import { runAgentTUI } from '@ai-sdk/tui';
-import { ToolLoopAgent } from 'ai';
+import { groq } from '@alran/groq';
+import { runAgentTUI } from '@alran/tui';
+import { ToolLoopAgent } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 const agent = new ToolLoopAgent({

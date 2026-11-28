@@ -2,8 +2,8 @@ import {
   generateText,
   wrapLanguageModel,
   type LanguageModelMiddleware,
-} from 'ai';
-import { MockLanguageModelV3 } from 'ai/test';
+} from '@alran/sdk';
+import { MockLanguageModelV3 } from '@alran/sdk/test';
 import { run } from '../../lib/run';
 
 function createFailingModel() {

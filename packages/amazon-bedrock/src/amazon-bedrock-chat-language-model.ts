@@ -12,7 +12,7 @@ import type {
   LanguageModelV4StreamResult,
   SharedV4ProviderMetadata,
   SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   lazySchema,
   zodSchema,
@@ -34,12 +34,12 @@ import {
   type FetchFunction,
   type ParseResult,
   type Resolvable,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import {
   getModelCapabilities,
   sanitizeJsonSchema,
   supportsNativeStructuredOutputSchema,
-} from '@ai-sdk/anthropic/internal';
+} from '@alran/anthropic/internal';
 import { z } from 'zod/v4';
 import {
   BEDROCK_STOP_REASONS,

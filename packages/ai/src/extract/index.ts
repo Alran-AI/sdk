@@ -18,4 +18,4 @@ export type {
 export type {
   Experimental_ExtractionModelV4Field as Experimental_ExtractionField,
   Experimental_ExtractionModelV4Source as Experimental_ExtractionSource,
-} from '@ai-sdk/provider';
+} from '@alran/provider';

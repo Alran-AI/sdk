@@ -11,7 +11,7 @@ import type {
   JSONObject,
   SharedV4ProviderMetadata,
   SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   combineHeaders,
   convertJsonResponseToolStream,
@@ -34,7 +34,7 @@ import {
   type FetchFunction,
   type InferSchema,
   type Resolvable,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import {
   continueGoogleStream,

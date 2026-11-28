@@ -1,5 +1,5 @@
-import { azure, type AzureResponsesTextProviderMetadata } from '@ai-sdk/azure';
-import { generateText } from 'ai';
+import { azure, type AzureResponsesTextProviderMetadata } from '@alran/azure';
+import { generateText } from '@alran/sdk';
 import { run } from '../../lib/run';
 
 run(async () => {

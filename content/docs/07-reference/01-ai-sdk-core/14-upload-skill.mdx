@@ -8,8 +8,8 @@ description: API Reference for uploadSkill.
 Uploads a skill (a bundle of files) to a provider and returns a result whose `providerReference` (a `ProviderReference`) can be used in subsequent inference calls.
 
 ```ts
-import { uploadSkill } from 'ai';
-import { anthropic } from '@ai-sdk/anthropic';
+import { uploadSkill } from '@alran/sdk';
+import { anthropic } from '@alran/anthropic';
 import { readFileSync } from 'fs';
 
 const { providerReference } = await uploadSkill({
@@ -26,7 +26,7 @@ const { providerReference } = await uploadSkill({
 
 ## Import
 
-<Snippet text={`import { uploadSkill } from "ai"`} prompt={false} />
+<Snippet text={`import { uploadSkill } from "@alran/sdk"`} prompt={false} />
 
 ## API Signature
 

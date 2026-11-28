@@ -7,7 +7,7 @@ The **[Mistral provider](https://ai-sdk.dev/providers/ai-sdk-providers/mistral)*
 ## Setup
 
 ```bash
-npm i ai @ai-sdk/mistral
+npm i ai @alran/mistral
 ```
 
 ## Skill for Coding Agents
@@ -21,8 +21,8 @@ npx skills add vercel/ai
 ## Usage
 
 ```ts
-import { mistral } from '@ai-sdk/mistral';
-import { generateText } from 'ai';
+import { mistral } from '@alran/mistral';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: mistral('mistral-large-latest'),

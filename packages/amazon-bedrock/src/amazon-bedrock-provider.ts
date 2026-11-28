@@ -1,11 +1,11 @@
-import { anthropicTools } from '@ai-sdk/anthropic/internal';
+import { anthropicTools } from '@alran/anthropic/internal';
 import type {
   EmbeddingModelV4,
   ImageModelV4,
   LanguageModelV4,
   ProviderV4,
   RerankingModelV4,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   generateId,
   loadOptionalSetting,
@@ -13,7 +13,7 @@ import {
   withUserAgentSuffix,
   type FetchFunction,
   type Resolvable,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { AmazonBedrockChatLanguageModel } from './amazon-bedrock-chat-language-model';
 import type {
   AmazonBedrockChatModelId,

@@ -83,7 +83,7 @@ You can use ZeroGPU language models to generate text with the `generateText` fun
 
 ```ts
 import { zerogpu } from '@zerogpu/ai-sdk-provider';
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: zerogpu('gpt-oss-120b'),
@@ -101,7 +101,7 @@ They don't support streaming.
 
 ```ts
 import { zerogpu } from '@zerogpu/ai-sdk-provider';
-import { generateText } from 'ai';
+import { generateText } from '@alran/sdk';
 
 const { text } = await generateText({
   model: zerogpu('zlm-v1-iab-classify-edge'),
@@ -186,7 +186,7 @@ You can create models that call the ZeroGPU embeddings API using the `.embedding
 
 ```ts
 import { zerogpu } from '@zerogpu/ai-sdk-provider';
-import { embed } from 'ai';
+import { embed } from '@alran/sdk';
 
 const { embedding } = await embed({
   model: zerogpu.embeddingModel('bge-small-en-v1.5'),
@@ -205,7 +205,7 @@ You can create models that call the ZeroGPU speech API using the `.speech()` fac
 
 ```ts
 import { zerogpu } from '@zerogpu/ai-sdk-provider';
-import { generateSpeech } from 'ai';
+import { generateSpeech } from '@alran/sdk';
 import { writeFile } from 'node:fs/promises';
 
 const { audio } = await generateSpeech({
@@ -230,7 +230,7 @@ You can create models that call the ZeroGPU transcription API using the `.transc
 
 ```ts
 import { zerogpu } from '@zerogpu/ai-sdk-provider';
-import { transcribe } from 'ai';
+import { transcribe } from '@alran/sdk';
 import { readFile } from 'node:fs/promises';
 
 const result = await transcribe({

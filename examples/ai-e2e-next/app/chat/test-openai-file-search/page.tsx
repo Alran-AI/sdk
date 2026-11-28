@@ -2,8 +2,8 @@
 
 import ChatInput from '@/components/chat-input';
 import FileSearchView from '@/components/tool/openai-file-search-view';
-import { useChat } from '@ai-sdk/react';
-import { DefaultChatTransport } from 'ai';
+import { useChat } from '@alran/react';
+import { DefaultChatTransport } from '@alran/sdk';
 import type { OpenAIFileSearchMessage } from '@/app/api/chat/openai-file-search/route';
 
 export default function TestOpenAIFileSearch() {

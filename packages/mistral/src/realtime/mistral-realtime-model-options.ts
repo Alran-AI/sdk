@@ -2,13 +2,13 @@ import {
   InvalidArgumentError,
   UnsupportedFunctionalityError,
   type Experimental_RealtimeModelV4SessionConfig as RealtimeModelV4SessionConfig,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   lazySchema,
   parseProviderOptions,
   zodSchema,
   type InferSchema,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 
 export const mistralRealtimeModelOptions = lazySchema(() =>

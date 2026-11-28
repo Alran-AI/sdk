@@ -3,7 +3,7 @@ import type {
   ImageModelV4File,
   ImageModelV4Usage,
   SharedV4Warning,
-} from '@ai-sdk/provider';
+} from '@alran/provider';
 import {
   lazySchema,
   zodSchema,
@@ -17,7 +17,7 @@ import {
   resolve,
   type Resolvable,
   type FetchFunction,
-} from '@ai-sdk/provider-utils';
+} from '@alran/provider-utils';
 import { z } from 'zod/v4';
 import type { AzureImageModelMaiOptions } from './azure-mai-image-model-options';
 

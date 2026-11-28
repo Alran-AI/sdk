@@ -5,8 +5,8 @@ import {
   appendClientMessage,
   appendResponseMessages,
   StreamData,
-} from 'ai';
-import { openai } from '@ai-sdk/openai';
+} from '@alran/sdk';
+import { openai } from '@alran/openai';
 
 /* FIXME(@ai-sdk-upgrade-v5): The `appendClientMessage` option has been removed. Please manually migrate following https://ai-sdk.dev/docs/migration-guides/migration-guide-5-0#message-persistence-changes */
 const updatedMessages = appendClientMessage({

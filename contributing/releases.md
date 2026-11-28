@@ -54,9 +54,9 @@ All packages are published with [npm provenance](https://docs.npmjs.com/generati
 - `id-token: write` permission in `.github/workflows/release.yml`
 - A [Trusted Publisher](https://docs.npmjs.com/trusted-publishers) configured per package on npmjs.com, pointing at `vercel/ai`, `release.yml`, and the `npm-release` [environment](https://github.com/vercel/ai/settings/environments)
 
-For an existing package, no action is required — provenance is emitted automatically on every publish. For a **new** package, see [Bootstrapping a new `@ai-sdk/*` package](#bootstrapping-a-new-ai-sdk-package) below.
+For an existing package, no action is required — provenance is emitted automatically on every publish. For a **new** package, see [Bootstrapping a new `@alran/*` package](#bootstrapping-a-new-ai-sdk-package) below.
 
-### Bootstrapping a new `@ai-sdk/*` package
+### Bootstrapping a new `@alran/*` package
 
 npm requires a package to exist before a Trusted Publisher can be configured for it. The first publish therefore has to happen manually, before the package is wired into the monorepo's release workflow. This must be done by a member of the Vercel IT team who has publish rights on the `@ai-sdk` npm scope.
 
@@ -68,13 +68,13 @@ Steps:
 
    ```json
    {
-     "name": "@ai-sdk/<package-name>",
+     "name": "@alran/<package-name>",
      "version": "0.0.0"
    }
    ```
 
 4. Run `npm publish`.
-5. Open `https://www.npmjs.com/package/@ai-sdk/<package-name>/access` and configure the Trusted Publisher with:
+5. Open `https://www.npmjs.com/package/@alran/<package-name>/access` and configure the Trusted Publisher with:
    - **Publisher:** GitHub Actions
    - **Organization or user:** `vercel`
    - **Repository:** `ai`

@@ -1,4 +1,4 @@
-import { InvalidArgumentError } from '@ai-sdk/provider';
+import { InvalidArgumentError } from '@alran/provider';
 import { asSchema, jsonSchema, type FlexibleSchema } from './schema';
 import { convertUint8ArrayToBase64 } from './uint8-utils';
 

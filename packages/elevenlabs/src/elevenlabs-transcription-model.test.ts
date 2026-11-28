@@ -1,9 +1,9 @@
-import { createTestServer } from '@ai-sdk/test-server/with-vitest';
+import { createTestServer } from '@alran/test-server/with-vitest';
 import {
   convertArrayToReadableStream,
   convertReadableStreamToArray,
-} from '@ai-sdk/provider-utils/test';
-import { APICallError, UnsupportedFunctionalityError } from '@ai-sdk/provider';
+} from '@alran/provider-utils/test';
+import { APICallError, UnsupportedFunctionalityError } from '@alran/provider';
 import { ElevenLabsTranscriptionModel } from './elevenlabs-transcription-model';
 import { createElevenLabs } from './elevenlabs-provider';
 import { readFile } from 'node:fs/promises';
