@@ -1,5 +1,11 @@
 # @alran/provider
 
+## 4.0.40
+
+### Patch Changes
+
+- 02d3239: Prepare the independent Alran/Ottili AI SDK source fork and its initial package releases.
+
 ## 4.0.39
 
 ### Patch Changes

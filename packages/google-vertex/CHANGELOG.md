@@ -1,5 +1,17 @@
 # @alran/google-vertex
 
+## 5.0.150
+
+### Patch Changes
+
+- 02d3239: Prepare the independent Alran/Ottili AI SDK source fork and its initial package releases.
+- Updated dependencies [02d3239]
+  - @alran/anthropic@4.0.112
+  - @alran/google@4.0.129
+  - @alran/openai-compatible@3.0.97
+  - @alran/provider@4.0.40
+  - @alran/provider-utils@5.0.86
+
 ## 5.0.149
 
 ### Patch Changes

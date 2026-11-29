@@ -4,6 +4,14 @@
 
 ### Patch Changes
 
+- Updated dependencies [02d3239]
+  - @alran/sdk@0.1.1
+  - @alran/rsc@3.0.185
+
+## 0.0.1
+
+### Patch Changes
+
 - ai@7.0.184
 - @alran/rsc@3.0.184
 

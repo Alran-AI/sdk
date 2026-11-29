@@ -1,5 +1,11 @@
 # @alran/codemod
 
+## 4.0.5
+
+### Patch Changes
+
+- 02d3239: Prepare the independent Alran/Ottili AI SDK source fork and its initial package releases.
+
 ## 4.0.4
 
 ### Patch Changes
