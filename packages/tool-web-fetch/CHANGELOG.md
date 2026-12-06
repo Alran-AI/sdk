@@ -1,5 +1,11 @@
 # @alran/tool-web-fetch
 
+## 1.0.36
+
+### Patch Changes
+
+- @alran/sdk@0.1.2
+
 ## 1.0.35
 
 ### Patch Changes

@@ -1,5 +1,11 @@
 # @alran/tui
 
+## 1.0.187
+
+### Patch Changes
+
+- @alran/sdk@0.1.2
+
 ## 1.0.186
 
 ### Patch Changes

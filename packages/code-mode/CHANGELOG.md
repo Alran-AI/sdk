@@ -1,5 +1,11 @@
 # @alran/code-mode
 
+## 1.0.143
+
+### Patch Changes
+
+- @alran/sdk@0.1.2
+
 ## 1.0.142
 
 ### Patch Changes

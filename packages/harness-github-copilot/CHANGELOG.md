@@ -1,5 +1,12 @@
 # @alran/harness-github-copilot
 
+## 1.0.95
+
+### Patch Changes
+
+- @alran/harness@1.0.198
+- @alran/harness-acp@1.0.138
+
 ## 1.0.94
 
 ### Patch Changes

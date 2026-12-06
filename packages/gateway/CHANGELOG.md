@@ -1,5 +1,14 @@
 # @alran/gateway
 
+## 4.0.159
+
+### Patch Changes
+
+- e148371: chore(provider/gateway): update gateway model settings files
+- 1e6963a: chore(provider/gateway): update gateway model settings files
+- c1ed0a6: chore(provider/gateway): update gateway model settings files
+- 616ae7d: chore(provider/gateway): update gateway model settings files
+
 ## 4.0.158
 
 ### Patch Changes

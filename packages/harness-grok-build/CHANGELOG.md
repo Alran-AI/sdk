@@ -1,5 +1,12 @@
 # @alran/harness-grok-build
 
+## 1.0.137
+
+### Patch Changes
+
+- @alran/harness@1.0.198
+- @alran/harness-acp@1.0.138
+
 ## 1.0.136
 
 ### Patch Changes

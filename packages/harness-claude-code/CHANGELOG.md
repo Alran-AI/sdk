@@ -1,5 +1,11 @@
 # @alran/harness-claude-code
 
+## 1.0.202
+
+### Patch Changes
+
+- @alran/harness@1.0.198
+
 ## 1.0.201
 
 ### Patch Changes

@@ -1,5 +1,11 @@
 # @alran/sandbox-vercel
 
+## 1.0.198
+
+### Patch Changes
+
+- @alran/harness@1.0.198
+
 ## 1.0.197
 
 ### Patch Changes

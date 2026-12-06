@@ -1,5 +1,11 @@
 # @alran/policy
 
+## 1.0.186
+
+### Patch Changes
+
+- @alran/sdk@0.1.2
+
 ## 1.0.185
 
 ### Patch Changes

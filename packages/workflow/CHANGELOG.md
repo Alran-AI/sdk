@@ -1,5 +1,11 @@
 # @alran/workflow
 
+## 2.0.118
+
+### Patch Changes
+
+- @alran/sdk@0.1.2
+
 ## 2.0.117
 
 ### Patch Changes
