@@ -1,5 +1,11 @@
 # @alran/tool-bash
 
+## 1.0.40
+
+### Patch Changes
+
+- @alran/sdk@0.1.2
+
 ## 1.0.39
 
 ### Patch Changes

@@ -1,5 +1,15 @@
 # ai
 
+## 0.1.2
+
+### Patch Changes
+
+- Updated dependencies [e148371]
+- Updated dependencies [1e6963a]
+- Updated dependencies [c1ed0a6]
+- Updated dependencies [616ae7d]
+  - @alran/gateway@4.0.159
+
 ## 0.1.1
 
 ### Patch Changes

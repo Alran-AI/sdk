@@ -1,6 +1,6 @@
 {
   "name": "@alran/svelte",
-  "version": "5.0.185",
+  "version": "5.0.186",
   "license": "Apache-2.0",
   "scripts": {
     "build": "pnpm prepack",

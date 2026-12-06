@@ -1,5 +1,11 @@
 # @alran/harness-cline
 
+## 1.0.126
+
+### Patch Changes
+
+- @alran/harness@1.0.198
+
 ## 1.0.125
 
 ### Patch Changes

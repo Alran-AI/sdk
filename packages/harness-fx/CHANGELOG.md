@@ -1,5 +1,11 @@
 # @alran/harness-fx
 
+## 1.0.115
+
+### Patch Changes
+
+- @alran/harness@1.0.198
+
 ## 1.0.114
 
 ### Patch Changes

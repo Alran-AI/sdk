@@ -1,5 +1,11 @@
 # @alran/vue
 
+## 4.0.186
+
+### Patch Changes
+
+- @alran/sdk@0.1.2
+
 ## 4.0.185
 
 ### Patch Changes
